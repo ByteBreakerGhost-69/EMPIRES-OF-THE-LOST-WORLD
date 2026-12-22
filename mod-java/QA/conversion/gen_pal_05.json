@@ -1,0 +1,68 @@
+{
+ "blocks": 49,
+ "tapered": 8,
+ "slices": 24,
+ "flat": 0,
+ "lip": 0,
+ "max_step_u": 0.3,
+ "texture_matches_build": true,
+ "corner_max_error_u": 0.0,
+ "bounds_error_u": 0.0,
+ "bounds_u": [
+  [
+   -7.9,
+   -6.9,
+   0.0
+  ],
+  [
+   7.9,
+   5.4,
+   33.75
+  ]
+ ],
+ "animation_max_error_u": 0.081,
+ "actions": {
+  "bow": {
+   "seconds": 1.833,
+   "loop": false,
+   "bones": 12,
+   "keys": 129
+  },
+  "curtsy": {
+   "seconds": 1.833,
+   "loop": false,
+   "bones": 16,
+   "keys": 192
+  },
+  "idle": {
+   "seconds": 2.5,
+   "loop": true,
+   "bones": 6,
+   "keys": 30
+  },
+  "present": {
+   "seconds": 2.0,
+   "loop": false,
+   "bones": 6,
+   "keys": 70
+  },
+  "walk": {
+   "seconds": 1.0,
+   "loop": true,
+   "bones": 18,
+   "keys": 171
+  }
+ },
+ "id": "GEN-PAL-05",
+ "resource": "gen_pal_05",
+ "category": "PALACE_ADMINISTRATION",
+ "cubes": 65,
+ "faces": 386,
+ "bones": 35,
+ "texture": [
+  1024,
+  192
+ ],
+ "source_blend": "CHARACTER_PRODUCTION/CHARACTERS/PALACE_ADMINISTRATION/GEN-PAL-05/GEN-PAL-05.blend",
+ "converted": "2026-12-22 17:04:37"
+}

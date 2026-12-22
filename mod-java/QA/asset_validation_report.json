@@ -1,0 +1,2706 @@
+{
+ "summary": {
+  "generated": "2026-12-22 19:15",
+  "source_characters": 112,
+  "converted": 112,
+  "passed": 112,
+  "failed": 0,
+  "not_converted": [],
+  "global_errors": [],
+  "bytes": {
+   "geo": 5605341,
+   "animations": 2093278,
+   "textures/entity": 1962387
+  }
+ },
+ "characters": [
+  {
+   "character_id": "CHR-47D84D76",
+   "result": "PASS",
+   "errors": [],
+   "trace": [
+    "CHARACTER_PRODUCTION/CHARACTERS/IMPERIAL_FAMILY/CHR-47D84D76/CHR-47D84D76.blend",
+    "CHARACTER_PRODUCTION/CHARACTERS/IMPERIAL_FAMILY/CHR-47D84D76/exports/CHR-47D84D76.glb",
+    "empires:geo/chr_47d84d76.geo.json",
+    "empires:textures/entity/chr_47d84d76.png",
+    "empires:animations/chr_47d84d76.animation.json"
+   ],
+   "cubes": 175,
+   "faces": 984,
+   "tapered": 12,
+   "slices": 45,
+   "max_step_u": 0.3,
+   "corner_max_error_u": 0.0001,
+   "bounds_error_u": 0.0,
+   "animation_max_error_u": 0.035,
+   "texture": [
+    1024,
+    320
+   ]
+  },
+  {
+   "character_id": "CHR-19ED1319",
+   "result": "PASS",
+   "errors": [],
+   "trace": [
+    "CHARACTER_PRODUCTION/CHARACTERS/IMPERIAL_FAMILY/CHR-19ED1319/CHR-19ED1319.blend",
+    "CHARACTER_PRODUCTION/CHARACTERS/IMPERIAL_FAMILY/CHR-19ED1319/exports/CHR-19ED1319.glb",
+    "empires:geo/chr_19ed1319.geo.json",
+    "empires:textures/entity/chr_19ed1319.png",
+    "empires:animations/chr_19ed1319.animation.json"
+   ],
+   "cubes": 179,
+   "faces": 1009,
+   "tapered": 13,
+   "slices": 44,
+   "max_step_u": 0.3,
+   "corner_max_error_u": 0.0001,
+   "bounds_error_u": 0.048,
+   "animation_max_error_u": 0.081,
+   "texture": [
+    1024,
+    336
+   ]
+  },
+  {
+   "character_id": "CHR-6DA46409",
+   "result": "PASS",
+   "errors": [],
+   "trace": [
+    "CHARACTER_PRODUCTION/CHARACTERS/IMPERIAL_FAMILY/CHR-6DA46409/CHR-6DA46409.blend",
+    "CHARACTER_PRODUCTION/CHARACTERS/IMPERIAL_FAMILY/CHR-6DA46409/exports/CHR-6DA46409.glb",
+    "empires:geo/chr_6da46409.geo.json",
+    "empires:textures/entity/chr_6da46409.png",
+    "empires:animations/chr_6da46409.animation.json"
+   ],
+   "cubes": 189,
+   "faces": 1069,
+   "tapered": 13,
+   "slices": 44,
+   "max_step_u": 0.3,
+   "corner_max_error_u": 0.0001,
+   "bounds_error_u": 0.048,
+   "animation_max_error_u": 0.081,
+   "texture": [
+    1024,
+    352
+   ]
+  },
+  {
+   "character_id": "CHR-9D822563",
+   "result": "PASS",
+   "errors": [],
+   "trace": [
+    "CHARACTER_PRODUCTION/CHARACTERS/IMPERIAL_FAMILY/CHR-9D822563/CHR-9D822563.blend",
+    "CHARACTER_PRODUCTION/CHARACTERS/IMPERIAL_FAMILY/CHR-9D822563/exports/CHR-9D822563.glb",
+    "empires:geo/chr_9d822563.geo.json",
+    "empires:textures/entity/chr_9d822563.png",
+    "empires:animations/chr_9d822563.animation.json"
+   ],
+   "cubes": 159,
+   "faces": 936,
+   "tapered": 12,
+   "slices": 42,
+   "max_step_u": 0.3,
+   "corner_max_error_u": 0.0,
+   "bounds_error_u": 0.0,
+   "animation_max_error_u": 0.081,
+   "texture": [
+    1024,
+    272
+   ]
+  },
+  {
+   "character_id": "CHR-971EA13B",
+   "result": "PASS",
+   "errors": [],
+   "trace": [
+    "CHARACTER_PRODUCTION/CHARACTERS/IMPERIAL_FAMILY/CHR-971EA13B/CHR-971EA13B.blend",
+    "CHARACTER_PRODUCTION/CHARACTERS/IMPERIAL_FAMILY/CHR-971EA13B/exports/CHR-971EA13B.glb",
+    "empires:geo/chr_971ea13b.geo.json",
+    "empires:textures/entity/chr_971ea13b.png",
+    "empires:animations/chr_971ea13b.animation.json"
+   ],
+   "cubes": 171,
+   "faces": 1014,
+   "tapered": 10,
+   "slices": 34,
+   "max_step_u": 0.3,
+   "corner_max_error_u": 0.0,
+   "bounds_error_u": 0.0,
+   "animation_max_error_u": 0.081,
+   "texture": [
+    1024,
+    272
+   ]
+  },
+  {
+   "character_id": "CHR-C7EA0060",
+   "result": "PASS",
+   "errors": [],
+   "trace": [
+    "CHARACTER_PRODUCTION/CHARACTERS/IMPERIAL_FAMILY/CHR-C7EA0060/CHR-C7EA0060.blend",
+    "CHARACTER_PRODUCTION/CHARACTERS/IMPERIAL_FAMILY/CHR-C7EA0060/exports/CHR-C7EA0060.glb",
+    "empires:geo/chr_c7ea0060.geo.json",
+    "empires:textures/entity/chr_c7ea0060.png",
+    "empires:animations/chr_c7ea0060.animation.json"
+   ],
+   "cubes": 150,
+   "faces": 882,
+   "tapered": 12,
+   "slices": 42,
+   "max_step_u": 0.3,
+   "corner_max_error_u": 0.0,
+   "bounds_error_u": 0.0,
+   "animation_max_error_u": 0.081,
+   "texture": [
+    1024,
+    288
+   ]
+  },
+  {
+   "character_id": "CHR-7738BB95",
+   "result": "PASS",
+   "errors": [],
+   "trace": [
+    "CHARACTER_PRODUCTION/CHARACTERS/IMPERIAL_FAMILY/CHR-7738BB95/CHR-7738BB95.blend",
+    "CHARACTER_PRODUCTION/CHARACTERS/IMPERIAL_FAMILY/CHR-7738BB95/exports/CHR-7738BB95.glb",
+    "empires:geo/chr_7738bb95.geo.json",
+    "empires:textures/entity/chr_7738bb95.png",
+    "empires:animations/chr_7738bb95.animation.json"
+   ],
+   "cubes": 160,
+   "faces": 948,
+   "tapered": 10,
+   "slices": 34,
+   "max_step_u": 0.3,
+   "corner_max_error_u": 0.0,
+   "bounds_error_u": 0.0,
+   "animation_max_error_u": 0.081,
+   "texture": [
+    1024,
+    304
+   ]
+  },
+  {
+   "character_id": "CHR-2368D830",
+   "result": "PASS",
+   "errors": [],
+   "trace": [
+    "CHARACTER_PRODUCTION/CHARACTERS/IMPERIAL_FAMILY/CHR-2368D830/CHR-2368D830.blend",
+    "CHARACTER_PRODUCTION/CHARACTERS/IMPERIAL_FAMILY/CHR-2368D830/exports/CHR-2368D830.glb",
+    "empires:geo/chr_2368d830.geo.json",
+    "empires:textures/entity/chr_2368d830.png",
+    "empires:animations/chr_2368d830.animation.json"
+   ],
+   "cubes": 154,
+   "faces": 906,
+   "tapered": 12,
+   "slices": 42,
+   "max_step_u": 0.3,
+   "corner_max_error_u": 0.0,
+   "bounds_error_u": 0.0,
+   "animation_max_error_u": 0.081,
+   "texture": [
+    1024,
+    288
+   ]
+  },
+  {
+   "character_id": "CHR-B2D3E956",
+   "result": "PASS",
+   "errors": [],
+   "trace": [
+    "CHARACTER_PRODUCTION/CHARACTERS/IMPERIAL_FAMILY/CHR-B2D3E956/CHR-B2D3E956.blend",
+    "CHARACTER_PRODUCTION/CHARACTERS/IMPERIAL_FAMILY/CHR-B2D3E956/exports/CHR-B2D3E956.glb",
+    "empires:geo/chr_b2d3e956.geo.json",
+    "empires:textures/entity/chr_b2d3e956.png",
+    "empires:animations/chr_b2d3e956.animation.json"
+   ],
+   "cubes": 153,
+   "faces": 900,
+   "tapered": 12,
+   "slices": 42,
+   "max_step_u": 0.3,
+   "corner_max_error_u": 0.0,
+   "bounds_error_u": 0.0,
+   "animation_max_error_u": 0.081,
+   "texture": [
+    1024,
+    288
+   ]
+  },
+  {
+   "character_id": "CHR-D918F53F",
+   "result": "PASS",
+   "errors": [],
+   "trace": [
+    "CHARACTER_PRODUCTION/CHARACTERS/GRAND_COUNCIL/CHR-D918F53F/CHR-D918F53F.blend",
+    "CHARACTER_PRODUCTION/CHARACTERS/GRAND_COUNCIL/CHR-D918F53F/exports/CHR-D918F53F.glb",
+    "empires:geo/chr_d918f53f.geo.json",
+    "empires:textures/entity/chr_d918f53f.png",
+    "empires:animations/chr_d918f53f.animation.json"
+   ],
+   "cubes": 186,
+   "faces": 1053,
+   "tapered": 11,
+   "slices": 40,
+   "max_step_u": 0.3,
+   "corner_max_error_u": 0.0001,
+   "bounds_error_u": 0.048,
+   "animation_max_error_u": 0.081,
+   "texture": [
+    1024,
+    336
+   ]
+  },
+  {
+   "character_id": "CHR-6DC42B47",
+   "result": "PASS",
+   "errors": [],
+   "trace": [
+    "CHARACTER_PRODUCTION/CHARACTERS/GRAND_COUNCIL/CHR-6DC42B47/CHR-6DC42B47.blend",
+    "CHARACTER_PRODUCTION/CHARACTERS/GRAND_COUNCIL/CHR-6DC42B47/exports/CHR-6DC42B47.glb",
+    "empires:geo/chr_6dc42b47.geo.json",
+    "empires:textures/entity/chr_6dc42b47.png",
+    "empires:animations/chr_6dc42b47.animation.json"
+   ],
+   "cubes": 186,
+   "faces": 1056,
+   "tapered": 11,
+   "slices": 37,
+   "max_step_u": 0.3,
+   "corner_max_error_u": 0.0001,
+   "bounds_error_u": 0.0,
+   "animation_max_error_u": 0.081,
+   "texture": [
+    1024,
+    352
+   ]
+  },
+  {
+   "character_id": "CHR-8D7E2271",
+   "result": "PASS",
+   "errors": [],
+   "trace": [
+    "CHARACTER_PRODUCTION/CHARACTERS/GRAND_COUNCIL/CHR-8D7E2271/CHR-8D7E2271.blend",
+    "CHARACTER_PRODUCTION/CHARACTERS/GRAND_COUNCIL/CHR-8D7E2271/exports/CHR-8D7E2271.glb",
+    "empires:geo/chr_8d7e2271.geo.json",
+    "empires:textures/entity/chr_8d7e2271.png",
+    "empires:animations/chr_8d7e2271.animation.json"
+   ],
+   "cubes": 180,
+   "faces": 1017,
+   "tapered": 11,
+   "slices": 40,
+   "max_step_u": 0.3,
+   "corner_max_error_u": 0.0001,
+   "bounds_error_u": 0.048,
+   "animation_max_error_u": 0.081,
+   "texture": [
+    1024,
+    352
+   ]
+  },
+  {
+   "character_id": "CHR-E11654D7",
+   "result": "PASS",
+   "errors": [],
+   "trace": [
+    "CHARACTER_PRODUCTION/CHARACTERS/GRAND_COUNCIL/CHR-E11654D7/CHR-E11654D7.blend",
+    "CHARACTER_PRODUCTION/CHARACTERS/GRAND_COUNCIL/CHR-E11654D7/exports/CHR-E11654D7.glb",
+    "empires:geo/chr_e11654d7.geo.json",
+    "empires:textures/entity/chr_e11654d7.png",
+    "empires:animations/chr_e11654d7.animation.json"
+   ],
+   "cubes": 178,
+   "faces": 1005,
+   "tapered": 11,
+   "slices": 40,
+   "max_step_u": 0.3,
+   "corner_max_error_u": 0.0001,
+   "bounds_error_u": 0.048,
+   "animation_max_error_u": 0.081,
+   "texture": [
+    1024,
+    320
+   ]
+  },
+  {
+   "character_id": "CHR-F514BADF",
+   "result": "PASS",
+   "errors": [],
+   "trace": [
+    "CHARACTER_PRODUCTION/CHARACTERS/GRAND_COUNCIL/CHR-F514BADF/CHR-F514BADF.blend",
+    "CHARACTER_PRODUCTION/CHARACTERS/GRAND_COUNCIL/CHR-F514BADF/exports/CHR-F514BADF.glb",
+    "empires:geo/chr_f514badf.geo.json",
+    "empires:textures/entity/chr_f514badf.png",
+    "empires:animations/chr_f514badf.animation.json"
+   ],
+   "cubes": 194,
+   "faces": 1101,
+   "tapered": 11,
+   "slices": 40,
+   "max_step_u": 0.3,
+   "corner_max_error_u": 0.0001,
+   "bounds_error_u": 0.048,
+   "animation_max_error_u": 0.081,
+   "texture": [
+    1024,
+    304
+   ]
+  },
+  {
+   "character_id": "CHR-E3EE828B",
+   "result": "PASS",
+   "errors": [],
+   "trace": [
+    "CHARACTER_PRODUCTION/CHARACTERS/GRAND_COUNCIL/CHR-E3EE828B/CHR-E3EE828B.blend",
+    "CHARACTER_PRODUCTION/CHARACTERS/GRAND_COUNCIL/CHR-E3EE828B/exports/CHR-E3EE828B.glb",
+    "empires:geo/chr_e3ee828b.geo.json",
+    "empires:textures/entity/chr_e3ee828b.png",
+    "empires:animations/chr_e3ee828b.animation.json"
+   ],
+   "cubes": 183,
+   "faces": 1035,
+   "tapered": 11,
+   "slices": 40,
+   "max_step_u": 0.3,
+   "corner_max_error_u": 0.0001,
+   "bounds_error_u": 0.048,
+   "animation_max_error_u": 0.081,
+   "texture": [
+    1024,
+    384
+   ]
+  },
+  {
+   "character_id": "CHR-BD72319C",
+   "result": "PASS",
+   "errors": [],
+   "trace": [
+    "CHARACTER_PRODUCTION/CHARACTERS/GRAND_COUNCIL/CHR-BD72319C/CHR-BD72319C.blend",
+    "CHARACTER_PRODUCTION/CHARACTERS/GRAND_COUNCIL/CHR-BD72319C/exports/CHR-BD72319C.glb",
+    "empires:geo/chr_bd72319c.geo.json",
+    "empires:textures/entity/chr_bd72319c.png",
+    "empires:animations/chr_bd72319c.animation.json"
+   ],
+   "cubes": 177,
+   "faces": 999,
+   "tapered": 11,
+   "slices": 40,
+   "max_step_u": 0.3,
+   "corner_max_error_u": 0.0001,
+   "bounds_error_u": 0.048,
+   "animation_max_error_u": 0.081,
+   "texture": [
+    1024,
+    336
+   ]
+  },
+  {
+   "character_id": "CHR-98F45FC6",
+   "result": "PASS",
+   "errors": [],
+   "trace": [
+    "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-98F45FC6/CHR-98F45FC6.blend",
+    "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-98F45FC6/exports/CHR-98F45FC6.glb",
+    "empires:geo/chr_98f45fc6.geo.json",
+    "empires:textures/entity/chr_98f45fc6.png",
+    "empires:animations/chr_98f45fc6.animation.json"
+   ],
+   "cubes": 181,
+   "faces": 1023,
+   "tapered": 11,
+   "slices": 40,
+   "max_step_u": 0.3,
+   "corner_max_error_u": 0.0001,
+   "bounds_error_u": 0.048,
+   "animation_max_error_u": 0.081,
+   "texture": [
+    1024,
+    320
+   ]
+  },
+  {
+   "character_id": "CHR-35CF77DF",
+   "result": "PASS",
+   "errors": [],
+   "trace": [
+    "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-35CF77DF/CHR-35CF77DF.blend",
+    "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-35CF77DF/exports/CHR-35CF77DF.glb",
+    "empires:geo/chr_35cf77df.geo.json",
+    "empires:textures/entity/chr_35cf77df.png",
+    "empires:animations/chr_35cf77df.animation.json"
+   ],
+   "cubes": 205,
+   "faces": 1167,
+   "tapered": 11,
+   "slices": 40,
+   "max_step_u": 0.3,
+   "corner_max_error_u": 0.0001,
+   "bounds_error_u": 0.048,
+   "animation_max_error_u": 0.081,
+   "texture": [
+    1024,
+    368
+   ]
+  },
+  {
+   "character_id": "CHR-B106CB0F",
+   "result": "PASS",
+   "errors": [],
+   "trace": [
+    "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-B106CB0F/CHR-B106CB0F.blend",
+    "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-B106CB0F/exports/CHR-B106CB0F.glb",
+    "empires:geo/chr_b106cb0f.geo.json",
+    "empires:textures/entity/chr_b106cb0f.png",
+    "empires:animations/chr_b106cb0f.animation.json"
+   ],
+   "cubes": 184,
+   "faces": 1041,
+   "tapered": 11,
+   "slices": 40,
+   "max_step_u": 0.3,
+   "corner_max_error_u": 0.0001,
+   "bounds_error_u": 0.048,
+   "animation_max_error_u": 0.081,
+   "texture": [
+    1024,
+    352
+   ]
+  },
+  {
+   "character_id": "CHR-E90BDECE",
+   "result": "PASS",
+   "errors": [],
+   "trace": [
+    "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-E90BDECE/CHR-E90BDECE.blend",
+    "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-E90BDECE/exports/CHR-E90BDECE.glb",
+    "empires:geo/chr_e90bdece.geo.json",
+    "empires:textures/entity/chr_e90bdece.png",
+    "empires:animations/chr_e90bdece.animation.json"
+   ],
+   "cubes": 173,
+   "faces": 975,
+   "tapered": 11,
+   "slices": 40,
+   "max_step_u": 0.3,
+   "corner_max_error_u": 0.0001,
+   "bounds_error_u": 0.048,
+   "animation_max_error_u": 0.081,
+   "texture": [
+    1024,
+    304
+   ]
+  },
+  {
+   "character_id": "CHR-D01EE04E",
+   "result": "PASS",
+   "errors": [],
+   "trace": [
+    "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-D01EE04E/CHR-D01EE04E.blend",
+    "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-D01EE04E/exports/CHR-D01EE04E.glb",
+    "empires:geo/chr_d01ee04e.geo.json",
+    "empires:textures/entity/chr_d01ee04e.png",
+    "empires:animations/chr_d01ee04e.animation.json"
+   ],
+   "cubes": 189,
+   "faces": 1071,
+   "tapered": 11,
+   "slices": 40,
+   "max_step_u": 0.3,
+   "corner_max_error_u": 0.0001,
+   "bounds_error_u": 0.048,
+   "animation_max_error_u": 0.081,
+   "texture": [
+    1024,
+    400
+   ]
+  },
+  {
+   "character_id": "CHR-01814D51",
+   "result": "PASS",
+   "errors": [],
+   "trace": [
+    "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-01814D51/CHR-01814D51.blend",
+    "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-01814D51/exports/CHR-01814D51.glb",
+    "empires:geo/chr_01814d51.geo.json",
+    "empires:textures/entity/chr_01814d51.png",
+    "empires:animations/chr_01814d51.animation.json"
+   ],
+   "cubes": 183,
+   "faces": 1035,
+   "tapered": 11,
+   "slices": 40,
+   "max_step_u": 0.3,
+   "corner_max_error_u": 0.0001,
+   "bounds_error_u": 0.048,
+   "animation_max_error_u": 0.081,
+   "texture": [
+    1024,
+    336
+   ]
+  },
+  {
+   "character_id": "CHR-6E231F9F",
+   "result": "PASS",
+   "errors": [],
+   "trace": [
+    "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-6E231F9F/CHR-6E231F9F.blend",
+    "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-6E231F9F/exports/CHR-6E231F9F.glb",
+    "empires:geo/chr_6e231f9f.geo.json",
+    "empires:textures/entity/chr_6e231f9f.png",
+    "empires:animations/chr_6e231f9f.animation.json"
+   ],
+   "cubes": 187,
+   "faces": 1057,
+   "tapered": 13,
+   "slices": 44,
+   "max_step_u": 0.3,
+   "corner_max_error_u": 0.0001,
+   "bounds_error_u": 0.048,
+   "animation_max_error_u": 0.081,
+   "texture": [
+    1024,
+    368
+   ]
+  },
+  {
+   "character_id": "CHR-783647B8",
+   "result": "PASS",
+   "errors": [],
+   "trace": [
+    "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-783647B8/CHR-783647B8.blend",
+    "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-783647B8/exports/CHR-783647B8.glb",
+    "empires:geo/chr_783647b8.geo.json",
+    "empires:textures/entity/chr_783647b8.png",
+    "empires:animations/chr_783647b8.animation.json"
+   ],
+   "cubes": 183,
+   "faces": 1033,
+   "tapered": 13,
+   "slices": 44,
+   "max_step_u": 0.3,
+   "corner_max_error_u": 0.0001,
+   "bounds_error_u": 0.048,
+   "animation_max_error_u": 0.081,
+   "texture": [
+    1024,
+    352
+   ]
+  },
+  {
+   "character_id": "CHR-40FF4D12",
+   "result": "PASS",
+   "errors": [],
+   "trace": [
+    "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-40FF4D12/CHR-40FF4D12.blend",
+    "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-40FF4D12/exports/CHR-40FF4D12.glb",
+    "empires:geo/chr_40ff4d12.geo.json",
+    "empires:textures/entity/chr_40ff4d12.png",
+    "empires:animations/chr_40ff4d12.animation.json"
+   ],
+   "cubes": 201,
+   "faces": 1141,
+   "tapered": 13,
+   "slices": 44,
+   "max_step_u": 0.3,
+   "corner_max_error_u": 0.0001,
+   "bounds_error_u": 0.048,
+   "animation_max_error_u": 0.081,
+   "texture": [
+    1024,
+    384
+   ]
+  },
+  {
+   "character_id": "CHR-53BC4096",
+   "result": "PASS",
+   "errors": [],
+   "trace": [
+    "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-53BC4096/CHR-53BC4096.blend",
+    "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-53BC4096/exports/CHR-53BC4096.glb",
+    "empires:geo/chr_53bc4096.geo.json",
+    "empires:textures/entity/chr_53bc4096.png",
+    "empires:animations/chr_53bc4096.animation.json"
+   ],
+   "cubes": 182,
+   "faces": 1027,
+   "tapered": 13,
+   "slices": 44,
+   "max_step_u": 0.3,
+   "corner_max_error_u": 0.0001,
+   "bounds_error_u": 0.048,
+   "animation_max_error_u": 0.081,
+   "texture": [
+    1024,
+    352
+   ]
+  },
+  {
+   "character_id": "CHR-AF91CA02",
+   "result": "PASS",
+   "errors": [],
+   "trace": [
+    "CHARACTER_PRODUCTION/CHARACTERS/MILITARY/CHR-AF91CA02/CHR-AF91CA02.blend",
+    "CHARACTER_PRODUCTION/CHARACTERS/MILITARY/CHR-AF91CA02/exports/CHR-AF91CA02.glb",
+    "empires:geo/chr_af91ca02.geo.json",
+    "empires:textures/entity/chr_af91ca02.png",
+    "empires:animations/chr_af91ca02.animation.json"
+   ],
+   "cubes": 136,
+   "faces": 761,
+   "tapered": 11,
+   "slices": 36,
+   "max_step_u": 0.3,
+   "corner_max_error_u": 0.0001,
+   "bounds_error_u": 0.048,
+   "animation_max_error_u": 0.081,
+   "texture": [
+    1024,
+    336
+   ]
+  },
+  {
+   "character_id": "CHR-5B7E4CDE",
+   "result": "PASS",
+   "errors": [],
+   "trace": [
+    "CHARACTER_PRODUCTION/CHARACTERS/MILITARY/CHR-5B7E4CDE/CHR-5B7E4CDE.blend",
+    "CHARACTER_PRODUCTION/CHARACTERS/MILITARY/CHR-5B7E4CDE/exports/CHR-5B7E4CDE.glb",
+    "empires:geo/chr_5b7e4cde.geo.json",
+    "empires:textures/entity/chr_5b7e4cde.png",
+    "empires:animations/chr_5b7e4cde.animation.json"
+   ],
+   "cubes": 132,
+   "faces": 737,
+   "tapered": 11,
+   "slices": 36,
+   "max_step_u": 0.3,
+   "corner_max_error_u": 0.0001,
+   "bounds_error_u": 0.048,
+   "animation_max_error_u": 0.081,
+   "texture": [
+    1024,
+    336
+   ]
+  },
+  {
+   "character_id": "CHR-11C5A66A",
+   "result": "PASS",
+   "errors": [],
+   "trace": [
+    "CHARACTER_PRODUCTION/CHARACTERS/MILITARY/CHR-11C5A66A/CHR-11C5A66A.blend",
+    "CHARACTER_PRODUCTION/CHARACTERS/MILITARY/CHR-11C5A66A/exports/CHR-11C5A66A.glb",
+    "empires:geo/chr_11c5a66a.geo.json",
+    "empires:textures/entity/chr_11c5a66a.png",
+    "empires:animations/chr_11c5a66a.animation.json"
+   ],
+   "cubes": 138,
+   "faces": 773,
+   "tapered": 11,
+   "slices": 36,
+   "max_step_u": 0.3,
+   "corner_max_error_u": 0.0001,
+   "bounds_error_u": 0.048,
+   "animation_max_error_u": 0.081,
+   "texture": [
+    1024,
+    384
+   ]
+  },
+  {
+   "character_id": "CHR-0CFA7660",
+   "result": "PASS",
+   "errors": [],
+   "trace": [
+    "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-0CFA7660/CHR-0CFA7660.blend",
+    "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-0CFA7660/exports/CHR-0CFA7660.glb",
+    "empires:geo/chr_0cfa7660.geo.json",
+    "empires:textures/entity/chr_0cfa7660.png",
+    "empires:animations/chr_0cfa7660.animation.json"
+   ],
+   "cubes": 185,
+   "faces": 1045,
+   "tapered": 13,
+   "slices": 44,
+   "max_step_u": 0.3,
+   "corner_max_error_u": 0.0001,
+   "bounds_error_u": 0.048,
+   "animation_max_error_u": 0.081,
+   "texture": [
+    1024,
+    352
+   ]
+  },
+  {
+   "character_id": "CHR-BD16C907",
+   "result": "PASS",
+   "errors": [],
+   "trace": [
+    "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-BD16C907/CHR-BD16C907.blend",
+    "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-BD16C907/exports/CHR-BD16C907.glb",
+    "empires:geo/chr_bd16c907.geo.json",
+    "empires:textures/entity/chr_bd16c907.png",
+    "empires:animations/chr_bd16c907.animation.json"
+   ],
+   "cubes": 191,
+   "faces": 1081,
+   "tapered": 13,
+   "slices": 44,
+   "max_step_u": 0.3,
+   "corner_max_error_u": 0.0001,
+   "bounds_error_u": 0.048,
+   "animation_max_error_u": 0.081,
+   "texture": [
+    1024,
+    384
+   ]
+  },
+  {
+   "character_id": "CHR-7EF7C89B",
+   "result": "PASS",
+   "errors": [],
+   "trace": [
+    "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-7EF7C89B/CHR-7EF7C89B.blend",
+    "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-7EF7C89B/exports/CHR-7EF7C89B.glb",
+    "empires:geo/chr_7ef7c89b.geo.json",
+    "empires:textures/entity/chr_7ef7c89b.png",
+    "empires:animations/chr_7ef7c89b.animation.json"
+   ],
+   "cubes": 185,
+   "faces": 1045,
+   "tapered": 13,
+   "slices": 44,
+   "max_step_u": 0.3,
+   "corner_max_error_u": 0.0001,
+   "bounds_error_u": 0.048,
+   "animation_max_error_u": 0.081,
+   "texture": [
+    1024,
+    368
+   ]
+  },
+  {
+   "character_id": "CHR-D82303D7",
+   "result": "PASS",
+   "errors": [],
+   "trace": [
+    "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-D82303D7/CHR-D82303D7.blend",
+    "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-D82303D7/exports/CHR-D82303D7.glb",
+    "empires:geo/chr_d82303d7.geo.json",
+    "empires:textures/entity/chr_d82303d7.png",
+    "empires:animations/chr_d82303d7.animation.json"
+   ],
+   "cubes": 186,
+   "faces": 1051,
+   "tapered": 13,
+   "slices": 44,
+   "max_step_u": 0.3,
+   "corner_max_error_u": 0.0001,
+   "bounds_error_u": 0.048,
+   "animation_max_error_u": 0.081,
+   "texture": [
+    1024,
+    352
+   ]
+  },
+  {
+   "character_id": "CHR-9F73EB9B",
+   "result": "PASS",
+   "errors": [],
+   "trace": [
+    "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-9F73EB9B/CHR-9F73EB9B.blend",
+    "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-9F73EB9B/exports/CHR-9F73EB9B.glb",
+    "empires:geo/chr_9f73eb9b.geo.json",
+    "empires:textures/entity/chr_9f73eb9b.png",
+    "empires:animations/chr_9f73eb9b.animation.json"
+   ],
+   "cubes": 200,
+   "faces": 1135,
+   "tapered": 13,
+   "slices": 44,
+   "max_step_u": 0.3,
+   "corner_max_error_u": 0.0001,
+   "bounds_error_u": 0.048,
+   "animation_max_error_u": 0.081,
+   "texture": [
+    1024,
+    384
+   ]
+  },
+  {
+   "character_id": "CHR-D762BF32",
+   "result": "PASS",
+   "errors": [],
+   "trace": [
+    "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-D762BF32/CHR-D762BF32.blend",
+    "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-D762BF32/exports/CHR-D762BF32.glb",
+    "empires:geo/chr_d762bf32.geo.json",
+    "empires:textures/entity/chr_d762bf32.png",
+    "empires:animations/chr_d762bf32.animation.json"
+   ],
+   "cubes": 187,
+   "faces": 1057,
+   "tapered": 13,
+   "slices": 44,
+   "max_step_u": 0.3,
+   "corner_max_error_u": 0.0001,
+   "bounds_error_u": 0.048,
+   "animation_max_error_u": 0.081,
+   "texture": [
+    1024,
+    368
+   ]
+  },
+  {
+   "character_id": "CHR-DB82E96B",
+   "result": "PASS",
+   "errors": [],
+   "trace": [
+    "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-DB82E96B/CHR-DB82E96B.blend",
+    "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-DB82E96B/exports/CHR-DB82E96B.glb",
+    "empires:geo/chr_db82e96b.geo.json",
+    "empires:textures/entity/chr_db82e96b.png",
+    "empires:animations/chr_db82e96b.animation.json"
+   ],
+   "cubes": 189,
+   "faces": 1069,
+   "tapered": 13,
+   "slices": 44,
+   "max_step_u": 0.3,
+   "corner_max_error_u": 0.0001,
+   "bounds_error_u": 0.048,
+   "animation_max_error_u": 0.081,
+   "texture": [
+    1024,
+    368
+   ]
+  },
+  {
+   "character_id": "CHR-5B7E4CDE-V2",
+   "result": "PASS",
+   "errors": [],
+   "trace": [
+    "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-5B7E4CDE-V2/CHR-5B7E4CDE-V2.blend",
+    "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-5B7E4CDE-V2/exports/CHR-5B7E4CDE-V2.glb",
+    "empires:geo/chr_5b7e4cde_v2.geo.json",
+    "empires:textures/entity/chr_5b7e4cde_v2.png",
+    "empires:animations/chr_5b7e4cde_v2.animation.json"
+   ],
+   "cubes": 190,
+   "faces": 1075,
+   "tapered": 13,
+   "slices": 44,
+   "max_step_u": 0.3,
+   "corner_max_error_u": 0.0001,
+   "bounds_error_u": 0.048,
+   "animation_max_error_u": 0.081,
+   "texture": [
+    1024,
+    384
+   ]
+  },
+  {
+   "character_id": "CHR-11C5A66A-V2",
+   "result": "PASS",
+   "errors": [],
+   "trace": [
+    "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-11C5A66A-V2/CHR-11C5A66A-V2.blend",
+    "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-11C5A66A-V2/exports/CHR-11C5A66A-V2.glb",
+    "empires:geo/chr_11c5a66a_v2.geo.json",
+    "empires:textures/entity/chr_11c5a66a_v2.png",
+    "empires:animations/chr_11c5a66a_v2.animation.json"
+   ],
+   "cubes": 191,
+   "faces": 1081,
+   "tapered": 13,
+   "slices": 44,
+   "max_step_u": 0.3,
+   "corner_max_error_u": 0.0001,
+   "bounds_error_u": 0.048,
+   "animation_max_error_u": 0.081,
+   "texture": [
+    1024,
+    400
+   ]
+  },
+  {
+   "character_id": "CHR-150944A0",
+   "result": "PASS",
+   "errors": [],
+   "trace": [
+    "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-150944A0/CHR-150944A0.blend",
+    "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-150944A0/exports/CHR-150944A0.glb",
+    "empires:geo/chr_150944a0.geo.json",
+    "empires:textures/entity/chr_150944a0.png",
+    "empires:animations/chr_150944a0.animation.json"
+   ],
+   "cubes": 186,
+   "faces": 1051,
+   "tapered": 13,
+   "slices": 44,
+   "max_step_u": 0.3,
+   "corner_max_error_u": 0.0001,
+   "bounds_error_u": 0.048,
+   "animation_max_error_u": 0.081,
+   "texture": [
+    1024,
+    352
+   ]
+  },
+  {
+   "character_id": "CHR-A8E83BEA",
+   "result": "PASS",
+   "errors": [],
+   "trace": [
+    "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-A8E83BEA/CHR-A8E83BEA.blend",
+    "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-A8E83BEA/exports/CHR-A8E83BEA.glb",
+    "empires:geo/chr_a8e83bea.geo.json",
+    "empires:textures/entity/chr_a8e83bea.png",
+    "empires:animations/chr_a8e83bea.animation.json"
+   ],
+   "cubes": 201,
+   "faces": 1141,
+   "tapered": 13,
+   "slices": 44,
+   "max_step_u": 0.3,
+   "corner_max_error_u": 0.0001,
+   "bounds_error_u": 0.048,
+   "animation_max_error_u": 0.081,
+   "texture": [
+    1024,
+    496
+   ]
+  },
+  {
+   "character_id": "CHR-46CC0430",
+   "result": "PASS",
+   "errors": [],
+   "trace": [
+    "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-46CC0430/CHR-46CC0430.blend",
+    "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-46CC0430/exports/CHR-46CC0430.glb",
+    "empires:geo/chr_46cc0430.geo.json",
+    "empires:textures/entity/chr_46cc0430.png",
+    "empires:animations/chr_46cc0430.animation.json"
+   ],
+   "cubes": 203,
+   "faces": 1153,
+   "tapered": 13,
+   "slices": 44,
+   "max_step_u": 0.3,
+   "corner_max_error_u": 0.0001,
+   "bounds_error_u": 0.048,
+   "animation_max_error_u": 0.081,
+   "texture": [
+    1024,
+    384
+   ]
+  },
+  {
+   "character_id": "CHR-8CC0EF81",
+   "result": "PASS",
+   "errors": [],
+   "trace": [
+    "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-8CC0EF81/CHR-8CC0EF81.blend",
+    "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-8CC0EF81/exports/CHR-8CC0EF81.glb",
+    "empires:geo/chr_8cc0ef81.geo.json",
+    "empires:textures/entity/chr_8cc0ef81.png",
+    "empires:animations/chr_8cc0ef81.animation.json"
+   ],
+   "cubes": 203,
+   "faces": 1153,
+   "tapered": 13,
+   "slices": 44,
+   "max_step_u": 0.3,
+   "corner_max_error_u": 0.0001,
+   "bounds_error_u": 0.048,
+   "animation_max_error_u": 0.081,
+   "texture": [
+    1024,
+    352
+   ]
+  },
+  {
+   "character_id": "CHR-279F0E18",
+   "result": "PASS",
+   "errors": [],
+   "trace": [
+    "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-279F0E18/CHR-279F0E18.blend",
+    "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-279F0E18/exports/CHR-279F0E18.glb",
+    "empires:geo/chr_279f0e18.geo.json",
+    "empires:textures/entity/chr_279f0e18.png",
+    "empires:animations/chr_279f0e18.animation.json"
+   ],
+   "cubes": 192,
+   "faces": 1087,
+   "tapered": 13,
+   "slices": 44,
+   "max_step_u": 0.3,
+   "corner_max_error_u": 0.0001,
+   "bounds_error_u": 0.048,
+   "animation_max_error_u": 0.081,
+   "texture": [
+    1024,
+    384
+   ]
+  },
+  {
+   "character_id": "CHR-BF5036C7",
+   "result": "PASS",
+   "errors": [],
+   "trace": [
+    "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-BF5036C7/CHR-BF5036C7.blend",
+    "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-BF5036C7/exports/CHR-BF5036C7.glb",
+    "empires:geo/chr_bf5036c7.geo.json",
+    "empires:textures/entity/chr_bf5036c7.png",
+    "empires:animations/chr_bf5036c7.animation.json"
+   ],
+   "cubes": 218,
+   "faces": 1243,
+   "tapered": 13,
+   "slices": 44,
+   "max_step_u": 0.3,
+   "corner_max_error_u": 0.0001,
+   "bounds_error_u": 0.048,
+   "animation_max_error_u": 0.081,
+   "texture": [
+    1024,
+    384
+   ]
+  },
+  {
+   "character_id": "CHR-4DDC13D7",
+   "result": "PASS",
+   "errors": [],
+   "trace": [
+    "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-4DDC13D7/CHR-4DDC13D7.blend",
+    "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-4DDC13D7/exports/CHR-4DDC13D7.glb",
+    "empires:geo/chr_4ddc13d7.geo.json",
+    "empires:textures/entity/chr_4ddc13d7.png",
+    "empires:animations/chr_4ddc13d7.animation.json"
+   ],
+   "cubes": 183,
+   "faces": 1033,
+   "tapered": 13,
+   "slices": 44,
+   "max_step_u": 0.3,
+   "corner_max_error_u": 0.0001,
+   "bounds_error_u": 0.048,
+   "animation_max_error_u": 0.081,
+   "texture": [
+    1024,
+    352
+   ]
+  },
+  {
+   "character_id": "CHR-5A323708",
+   "result": "PASS",
+   "errors": [],
+   "trace": [
+    "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-5A323708/CHR-5A323708.blend",
+    "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-5A323708/exports/CHR-5A323708.glb",
+    "empires:geo/chr_5a323708.geo.json",
+    "empires:textures/entity/chr_5a323708.png",
+    "empires:animations/chr_5a323708.animation.json"
+   ],
+   "cubes": 184,
+   "faces": 1039,
+   "tapered": 13,
+   "slices": 44,
+   "max_step_u": 0.3,
+   "corner_max_error_u": 0.0001,
+   "bounds_error_u": 0.048,
+   "animation_max_error_u": 0.081,
+   "texture": [
+    1024,
+    352
+   ]
+  },
+  {
+   "character_id": "CHR-4CDDC0A5",
+   "result": "PASS",
+   "errors": [],
+   "trace": [
+    "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-4CDDC0A5/CHR-4CDDC0A5.blend",
+    "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-4CDDC0A5/exports/CHR-4CDDC0A5.glb",
+    "empires:geo/chr_4cddc0a5.geo.json",
+    "empires:textures/entity/chr_4cddc0a5.png",
+    "empires:animations/chr_4cddc0a5.animation.json"
+   ],
+   "cubes": 183,
+   "faces": 1033,
+   "tapered": 13,
+   "slices": 44,
+   "max_step_u": 0.3,
+   "corner_max_error_u": 0.0001,
+   "bounds_error_u": 0.048,
+   "animation_max_error_u": 0.081,
+   "texture": [
+    1024,
+    416
+   ]
+  },
+  {
+   "character_id": "CHR-67C17EFF",
+   "result": "PASS",
+   "errors": [],
+   "trace": [
+    "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-67C17EFF/CHR-67C17EFF.blend",
+    "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-67C17EFF/exports/CHR-67C17EFF.glb",
+    "empires:geo/chr_67c17eff.geo.json",
+    "empires:textures/entity/chr_67c17eff.png",
+    "empires:animations/chr_67c17eff.animation.json"
+   ],
+   "cubes": 188,
+   "faces": 1063,
+   "tapered": 13,
+   "slices": 44,
+   "max_step_u": 0.3,
+   "corner_max_error_u": 0.0001,
+   "bounds_error_u": 0.048,
+   "animation_max_error_u": 0.081,
+   "texture": [
+    1024,
+    384
+   ]
+  },
+  {
+   "character_id": "CHR-9B5C6663",
+   "result": "PASS",
+   "errors": [],
+   "trace": [
+    "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-9B5C6663/CHR-9B5C6663.blend",
+    "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-9B5C6663/exports/CHR-9B5C6663.glb",
+    "empires:geo/chr_9b5c6663.geo.json",
+    "empires:textures/entity/chr_9b5c6663.png",
+    "empires:animations/chr_9b5c6663.animation.json"
+   ],
+   "cubes": 206,
+   "faces": 1171,
+   "tapered": 13,
+   "slices": 44,
+   "max_step_u": 0.3,
+   "corner_max_error_u": 0.0001,
+   "bounds_error_u": 0.048,
+   "animation_max_error_u": 0.081,
+   "texture": [
+    1024,
+    368
+   ]
+  },
+  {
+   "character_id": "CHR-385CB5F0",
+   "result": "PASS",
+   "errors": [],
+   "trace": [
+    "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-385CB5F0/CHR-385CB5F0.blend",
+    "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-385CB5F0/exports/CHR-385CB5F0.glb",
+    "empires:geo/chr_385cb5f0.geo.json",
+    "empires:textures/entity/chr_385cb5f0.png",
+    "empires:animations/chr_385cb5f0.animation.json"
+   ],
+   "cubes": 187,
+   "faces": 1057,
+   "tapered": 13,
+   "slices": 44,
+   "max_step_u": 0.3,
+   "corner_max_error_u": 0.0001,
+   "bounds_error_u": 0.048,
+   "animation_max_error_u": 0.081,
+   "texture": [
+    1024,
+    368
+   ]
+  },
+  {
+   "character_id": "CHR-261E2720",
+   "result": "PASS",
+   "errors": [],
+   "trace": [
+    "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-261E2720/CHR-261E2720.blend",
+    "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-261E2720/exports/CHR-261E2720.glb",
+    "empires:geo/chr_261e2720.geo.json",
+    "empires:textures/entity/chr_261e2720.png",
+    "empires:animations/chr_261e2720.animation.json"
+   ],
+   "cubes": 203,
+   "faces": 1153,
+   "tapered": 13,
+   "slices": 44,
+   "max_step_u": 0.3,
+   "corner_max_error_u": 0.0001,
+   "bounds_error_u": 0.048,
+   "animation_max_error_u": 0.081,
+   "texture": [
+    1024,
+    384
+   ]
+  },
+  {
+   "character_id": "CHR-F4DD3C86",
+   "result": "PASS",
+   "errors": [],
+   "trace": [
+    "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-F4DD3C86/CHR-F4DD3C86.blend",
+    "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-F4DD3C86/exports/CHR-F4DD3C86.glb",
+    "empires:geo/chr_f4dd3c86.geo.json",
+    "empires:textures/entity/chr_f4dd3c86.png",
+    "empires:animations/chr_f4dd3c86.animation.json"
+   ],
+   "cubes": 185,
+   "faces": 1045,
+   "tapered": 13,
+   "slices": 44,
+   "max_step_u": 0.3,
+   "corner_max_error_u": 0.0001,
+   "bounds_error_u": 0.048,
+   "animation_max_error_u": 0.081,
+   "texture": [
+    1024,
+    352
+   ]
+  },
+  {
+   "character_id": "CHR-422762F5",
+   "result": "PASS",
+   "errors": [],
+   "trace": [
+    "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-422762F5/CHR-422762F5.blend",
+    "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-422762F5/exports/CHR-422762F5.glb",
+    "empires:geo/chr_422762f5.geo.json",
+    "empires:textures/entity/chr_422762f5.png",
+    "empires:animations/chr_422762f5.animation.json"
+   ],
+   "cubes": 186,
+   "faces": 1051,
+   "tapered": 13,
+   "slices": 44,
+   "max_step_u": 0.3,
+   "corner_max_error_u": 0.0001,
+   "bounds_error_u": 0.048,
+   "animation_max_error_u": 0.081,
+   "texture": [
+    1024,
+    384
+   ]
+  },
+  {
+   "character_id": "CHR-F11A44CC",
+   "result": "PASS",
+   "errors": [],
+   "trace": [
+    "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-F11A44CC/CHR-F11A44CC.blend",
+    "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-F11A44CC/exports/CHR-F11A44CC.glb",
+    "empires:geo/chr_f11a44cc.geo.json",
+    "empires:textures/entity/chr_f11a44cc.png",
+    "empires:animations/chr_f11a44cc.animation.json"
+   ],
+   "cubes": 188,
+   "faces": 1063,
+   "tapered": 13,
+   "slices": 44,
+   "max_step_u": 0.3,
+   "corner_max_error_u": 0.0001,
+   "bounds_error_u": 0.048,
+   "animation_max_error_u": 0.081,
+   "texture": [
+    1024,
+    352
+   ]
+  },
+  {
+   "character_id": "CHR-D7DFAB16",
+   "result": "PASS",
+   "errors": [],
+   "trace": [
+    "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-D7DFAB16/CHR-D7DFAB16.blend",
+    "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-D7DFAB16/exports/CHR-D7DFAB16.glb",
+    "empires:geo/chr_d7dfab16.geo.json",
+    "empires:textures/entity/chr_d7dfab16.png",
+    "empires:animations/chr_d7dfab16.animation.json"
+   ],
+   "cubes": 185,
+   "faces": 1045,
+   "tapered": 13,
+   "slices": 44,
+   "max_step_u": 0.3,
+   "corner_max_error_u": 0.0001,
+   "bounds_error_u": 0.048,
+   "animation_max_error_u": 0.081,
+   "texture": [
+    1024,
+    336
+   ]
+  },
+  {
+   "character_id": "CHR-26CCA78A",
+   "result": "PASS",
+   "errors": [],
+   "trace": [
+    "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-26CCA78A/CHR-26CCA78A.blend",
+    "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-26CCA78A/exports/CHR-26CCA78A.glb",
+    "empires:geo/chr_26cca78a.geo.json",
+    "empires:textures/entity/chr_26cca78a.png",
+    "empires:animations/chr_26cca78a.animation.json"
+   ],
+   "cubes": 197,
+   "faces": 1117,
+   "tapered": 13,
+   "slices": 44,
+   "max_step_u": 0.3,
+   "corner_max_error_u": 0.0001,
+   "bounds_error_u": 0.048,
+   "animation_max_error_u": 0.081,
+   "texture": [
+    1024,
+    352
+   ]
+  },
+  {
+   "character_id": "CHR-4AAAECDF",
+   "result": "PASS",
+   "errors": [],
+   "trace": [
+    "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-4AAAECDF/CHR-4AAAECDF.blend",
+    "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-4AAAECDF/exports/CHR-4AAAECDF.glb",
+    "empires:geo/chr_4aaaecdf.geo.json",
+    "empires:textures/entity/chr_4aaaecdf.png",
+    "empires:animations/chr_4aaaecdf.animation.json"
+   ],
+   "cubes": 201,
+   "faces": 1141,
+   "tapered": 13,
+   "slices": 44,
+   "max_step_u": 0.3,
+   "corner_max_error_u": 0.0001,
+   "bounds_error_u": 0.048,
+   "animation_max_error_u": 0.081,
+   "texture": [
+    1024,
+    384
+   ]
+  },
+  {
+   "character_id": "CHR-4A1E16A2",
+   "result": "PASS",
+   "errors": [],
+   "trace": [
+    "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-4A1E16A2/CHR-4A1E16A2.blend",
+    "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-4A1E16A2/exports/CHR-4A1E16A2.glb",
+    "empires:geo/chr_4a1e16a2.geo.json",
+    "empires:textures/entity/chr_4a1e16a2.png",
+    "empires:animations/chr_4a1e16a2.animation.json"
+   ],
+   "cubes": 190,
+   "faces": 1075,
+   "tapered": 13,
+   "slices": 44,
+   "max_step_u": 0.3,
+   "corner_max_error_u": 0.0001,
+   "bounds_error_u": 0.048,
+   "animation_max_error_u": 0.081,
+   "texture": [
+    1024,
+    512
+   ]
+  },
+  {
+   "character_id": "CHR-FD37A392",
+   "result": "PASS",
+   "errors": [],
+   "trace": [
+    "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-FD37A392/CHR-FD37A392.blend",
+    "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-FD37A392/exports/CHR-FD37A392.glb",
+    "empires:geo/chr_fd37a392.geo.json",
+    "empires:textures/entity/chr_fd37a392.png",
+    "empires:animations/chr_fd37a392.animation.json"
+   ],
+   "cubes": 204,
+   "faces": 1159,
+   "tapered": 13,
+   "slices": 44,
+   "max_step_u": 0.3,
+   "corner_max_error_u": 0.0001,
+   "bounds_error_u": 0.048,
+   "animation_max_error_u": 0.081,
+   "texture": [
+    1024,
+    400
+   ]
+  },
+  {
+   "character_id": "GEN-PAL-01",
+   "result": "PASS",
+   "errors": [],
+   "trace": [
+    "CHARACTER_PRODUCTION/CHARACTERS/PALACE_ADMINISTRATION/GEN-PAL-01/GEN-PAL-01.blend",
+    "CHARACTER_PRODUCTION/CHARACTERS/PALACE_ADMINISTRATION/GEN-PAL-01/exports/GEN-PAL-01.glb",
+    "empires:geo/gen_pal_01.geo.json",
+    "empires:textures/entity/gen_pal_01.png",
+    "empires:animations/gen_pal_01.animation.json"
+   ],
+   "cubes": 108,
+   "faces": 585,
+   "tapered": 11,
+   "slices": 40,
+   "max_step_u": 0.3,
+   "corner_max_error_u": 0.0,
+   "bounds_error_u": 0.048,
+   "animation_max_error_u": 0.081,
+   "texture": [
+    1024,
+    320
+   ]
+  },
+  {
+   "character_id": "GEN-PAL-02",
+   "result": "PASS",
+   "errors": [],
+   "trace": [
+    "CHARACTER_PRODUCTION/CHARACTERS/PALACE_ADMINISTRATION/GEN-PAL-02/GEN-PAL-02.blend",
+    "CHARACTER_PRODUCTION/CHARACTERS/PALACE_ADMINISTRATION/GEN-PAL-02/exports/GEN-PAL-02.glb",
+    "empires:geo/gen_pal_02.geo.json",
+    "empires:textures/entity/gen_pal_02.png",
+    "empires:animations/gen_pal_02.animation.json"
+   ],
+   "cubes": 86,
+   "faces": 504,
+   "tapered": 8,
+   "slices": 28,
+   "max_step_u": 0.3,
+   "corner_max_error_u": 0.0,
+   "bounds_error_u": 0.0,
+   "animation_max_error_u": 0.081,
+   "texture": [
+    1024,
+    336
+   ]
+  },
+  {
+   "character_id": "GEN-PAL-03",
+   "result": "PASS",
+   "errors": [],
+   "trace": [
+    "CHARACTER_PRODUCTION/CHARACTERS/PALACE_ADMINISTRATION/GEN-PAL-03/GEN-PAL-03.blend",
+    "CHARACTER_PRODUCTION/CHARACTERS/PALACE_ADMINISTRATION/GEN-PAL-03/exports/GEN-PAL-03.glb",
+    "empires:geo/gen_pal_03.geo.json",
+    "empires:textures/entity/gen_pal_03.png",
+    "empires:animations/gen_pal_03.animation.json"
+   ],
+   "cubes": 186,
+   "faces": 1053,
+   "tapered": 11,
+   "slices": 40,
+   "max_step_u": 0.3,
+   "corner_max_error_u": 0.0001,
+   "bounds_error_u": 0.048,
+   "animation_max_error_u": 0.081,
+   "texture": [
+    1024,
+    384
+   ]
+  },
+  {
+   "character_id": "GEN-PAL-04",
+   "result": "PASS",
+   "errors": [],
+   "trace": [
+    "CHARACTER_PRODUCTION/CHARACTERS/PALACE_ADMINISTRATION/GEN-PAL-04/GEN-PAL-04.blend",
+    "CHARACTER_PRODUCTION/CHARACTERS/PALACE_ADMINISTRATION/GEN-PAL-04/exports/GEN-PAL-04.glb",
+    "empires:geo/gen_pal_04.geo.json",
+    "empires:textures/entity/gen_pal_04.png",
+    "empires:animations/gen_pal_04.animation.json"
+   ],
+   "cubes": 71,
+   "faces": 416,
+   "tapered": 6,
+   "slices": 24,
+   "max_step_u": 0.233,
+   "corner_max_error_u": 0.0,
+   "bounds_error_u": 0.0,
+   "animation_max_error_u": 0.081,
+   "texture": [
+    1024,
+    288
+   ]
+  },
+  {
+   "character_id": "GEN-PAL-05",
+   "result": "PASS",
+   "errors": [],
+   "trace": [
+    "CHARACTER_PRODUCTION/CHARACTERS/PALACE_ADMINISTRATION/GEN-PAL-05/GEN-PAL-05.blend",
+    "CHARACTER_PRODUCTION/CHARACTERS/PALACE_ADMINISTRATION/GEN-PAL-05/exports/GEN-PAL-05.glb",
+    "empires:geo/gen_pal_05.geo.json",
+    "empires:textures/entity/gen_pal_05.png",
+    "empires:animations/gen_pal_05.animation.json"
+   ],
+   "cubes": 65,
+   "faces": 386,
+   "tapered": 8,
+   "slices": 24,
+   "max_step_u": 0.3,
+   "corner_max_error_u": 0.0,
+   "bounds_error_u": 0.0,
+   "animation_max_error_u": 0.081,
+   "texture": [
+    1024,
+    192
+   ]
+  },
+  {
+   "character_id": "GEN-PAL-06",
+   "result": "PASS",
+   "errors": [],
+   "trace": [
+    "CHARACTER_PRODUCTION/CHARACTERS/PALACE_ADMINISTRATION/GEN-PAL-06/GEN-PAL-06.blend",
+    "CHARACTER_PRODUCTION/CHARACTERS/PALACE_ADMINISTRATION/GEN-PAL-06/exports/GEN-PAL-06.glb",
+    "empires:geo/gen_pal_06.geo.json",
+    "empires:textures/entity/gen_pal_06.png",
+    "empires:animations/gen_pal_06.animation.json"
+   ],
+   "cubes": 104,
+   "faces": 561,
+   "tapered": 9,
+   "slices": 34,
+   "max_step_u": 0.3,
+   "corner_max_error_u": 0.0,
+   "bounds_error_u": 0.048,
+   "animation_max_error_u": 0.081,
+   "texture": [
+    1024,
+    288
+   ]
+  },
+  {
+   "character_id": "GEN-PAL-07",
+   "result": "PASS",
+   "errors": [],
+   "trace": [
+    "CHARACTER_PRODUCTION/CHARACTERS/PALACE_ADMINISTRATION/GEN-PAL-07/GEN-PAL-07.blend",
+    "CHARACTER_PRODUCTION/CHARACTERS/PALACE_ADMINISTRATION/GEN-PAL-07/exports/GEN-PAL-07.glb",
+    "empires:geo/gen_pal_07.geo.json",
+    "empires:textures/entity/gen_pal_07.png",
+    "empires:animations/gen_pal_07.animation.json"
+   ],
+   "cubes": 90,
+   "faces": 488,
+   "tapered": 9,
+   "slices": 23,
+   "max_step_u": 0.3,
+   "corner_max_error_u": 0.0,
+   "bounds_error_u": 0.0872,
+   "animation_max_error_u": 0.081,
+   "texture": [
+    1024,
+    304
+   ]
+  },
+  {
+   "character_id": "GEN-PAL-08",
+   "result": "PASS",
+   "errors": [],
+   "trace": [
+    "CHARACTER_PRODUCTION/CHARACTERS/PALACE_ADMINISTRATION/GEN-PAL-08/GEN-PAL-08.blend",
+    "CHARACTER_PRODUCTION/CHARACTERS/PALACE_ADMINISTRATION/GEN-PAL-08/exports/GEN-PAL-08.glb",
+    "empires:geo/gen_pal_08.geo.json",
+    "empires:textures/entity/gen_pal_08.png",
+    "empires:animations/gen_pal_08.animation.json"
+   ],
+   "cubes": 110,
+   "faces": 597,
+   "tapered": 9,
+   "slices": 34,
+   "max_step_u": 0.3,
+   "corner_max_error_u": 0.0,
+   "bounds_error_u": 0.0175,
+   "animation_max_error_u": 0.081,
+   "texture": [
+    1024,
+    320
+   ]
+  },
+  {
+   "character_id": "GEN-PAL-09",
+   "result": "PASS",
+   "errors": [],
+   "trace": [
+    "CHARACTER_PRODUCTION/CHARACTERS/PALACE_ADMINISTRATION/GEN-PAL-09/GEN-PAL-09.blend",
+    "CHARACTER_PRODUCTION/CHARACTERS/PALACE_ADMINISTRATION/GEN-PAL-09/exports/GEN-PAL-09.glb",
+    "empires:geo/gen_pal_09.geo.json",
+    "empires:textures/entity/gen_pal_09.png",
+    "empires:animations/gen_pal_09.animation.json"
+   ],
+   "cubes": 111,
+   "faces": 654,
+   "tapered": 8,
+   "slices": 28,
+   "max_step_u": 0.3,
+   "corner_max_error_u": 0.0,
+   "bounds_error_u": 0.0,
+   "animation_max_error_u": 0.081,
+   "texture": [
+    1024,
+    256
+   ]
+  },
+  {
+   "character_id": "GEN-PAL-10",
+   "result": "PASS",
+   "errors": [],
+   "trace": [
+    "CHARACTER_PRODUCTION/CHARACTERS/PALACE_ADMINISTRATION/GEN-PAL-10/GEN-PAL-10.blend",
+    "CHARACTER_PRODUCTION/CHARACTERS/PALACE_ADMINISTRATION/GEN-PAL-10/exports/GEN-PAL-10.glb",
+    "empires:geo/gen_pal_10.geo.json",
+    "empires:textures/entity/gen_pal_10.png",
+    "empires:animations/gen_pal_10.animation.json"
+   ],
+   "cubes": 85,
+   "faces": 506,
+   "tapered": 8,
+   "slices": 20,
+   "max_step_u": 0.3,
+   "corner_max_error_u": 0.0,
+   "bounds_error_u": 0.0,
+   "animation_max_error_u": 0.081,
+   "texture": [
+    1024,
+    416
+   ]
+  },
+  {
+   "character_id": "GEN-PAL-11",
+   "result": "PASS",
+   "errors": [],
+   "trace": [
+    "CHARACTER_PRODUCTION/CHARACTERS/PALACE_ADMINISTRATION/GEN-PAL-11/GEN-PAL-11.blend",
+    "CHARACTER_PRODUCTION/CHARACTERS/PALACE_ADMINISTRATION/GEN-PAL-11/exports/GEN-PAL-11.glb",
+    "empires:geo/gen_pal_11.geo.json",
+    "empires:textures/entity/gen_pal_11.png",
+    "empires:animations/gen_pal_11.animation.json"
+   ],
+   "cubes": 98,
+   "faces": 525,
+   "tapered": 9,
+   "slices": 34,
+   "max_step_u": 0.3,
+   "corner_max_error_u": 0.0,
+   "bounds_error_u": 0.048,
+   "animation_max_error_u": 0.081,
+   "texture": [
+    1024,
+    384
+   ]
+  },
+  {
+   "character_id": "GEN-PAL-12",
+   "result": "PASS",
+   "errors": [],
+   "trace": [
+    "CHARACTER_PRODUCTION/CHARACTERS/PALACE_ADMINISTRATION/GEN-PAL-12/GEN-PAL-12.blend",
+    "CHARACTER_PRODUCTION/CHARACTERS/PALACE_ADMINISTRATION/GEN-PAL-12/exports/GEN-PAL-12.glb",
+    "empires:geo/gen_pal_12.geo.json",
+    "empires:textures/entity/gen_pal_12.png",
+    "empires:animations/gen_pal_12.animation.json"
+   ],
+   "cubes": 62,
+   "faces": 370,
+   "tapered": 6,
+   "slices": 16,
+   "max_step_u": 0.25,
+   "corner_max_error_u": 0.0,
+   "bounds_error_u": 0.0,
+   "animation_max_error_u": 0.081,
+   "texture": [
+    1024,
+    480
+   ]
+  },
+  {
+   "character_id": "GEN-GOV-01",
+   "result": "PASS",
+   "errors": [],
+   "trace": [
+    "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/GEN-GOV-01/GEN-GOV-01.blend",
+    "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/GEN-GOV-01/exports/GEN-GOV-01.glb",
+    "empires:geo/gen_gov_01.geo.json",
+    "empires:textures/entity/gen_gov_01.png",
+    "empires:animations/gen_gov_01.animation.json"
+   ],
+   "cubes": 183,
+   "faces": 1035,
+   "tapered": 11,
+   "slices": 40,
+   "max_step_u": 0.3,
+   "corner_max_error_u": 0.0001,
+   "bounds_error_u": 0.0175,
+   "animation_max_error_u": 0.081,
+   "texture": [
+    1024,
+    336
+   ]
+  },
+  {
+   "character_id": "GEN-GOV-02",
+   "result": "PASS",
+   "errors": [],
+   "trace": [
+    "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/GEN-GOV-02/GEN-GOV-02.blend",
+    "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/GEN-GOV-02/exports/GEN-GOV-02.glb",
+    "empires:geo/gen_gov_02.geo.json",
+    "empires:textures/entity/gen_gov_02.png",
+    "empires:animations/gen_gov_02.animation.json"
+   ],
+   "cubes": 97,
+   "faces": 519,
+   "tapered": 9,
+   "slices": 34,
+   "max_step_u": 0.3,
+   "corner_max_error_u": 0.0,
+   "bounds_error_u": 0.048,
+   "animation_max_error_u": 0.081,
+   "texture": [
+    1024,
+    304
+   ]
+  },
+  {
+   "character_id": "GEN-GOV-03",
+   "result": "PASS",
+   "errors": [],
+   "trace": [
+    "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/GEN-GOV-03/GEN-GOV-03.blend",
+    "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/GEN-GOV-03/exports/GEN-GOV-03.glb",
+    "empires:geo/gen_gov_03.geo.json",
+    "empires:textures/entity/gen_gov_03.png",
+    "empires:animations/gen_gov_03.animation.json"
+   ],
+   "cubes": 84,
+   "faces": 502,
+   "tapered": 6,
+   "slices": 20,
+   "max_step_u": 0.213,
+   "corner_max_error_u": 0.0,
+   "bounds_error_u": 0.0,
+   "animation_max_error_u": 0.081,
+   "texture": [
+    1024,
+    256
+   ]
+  },
+  {
+   "character_id": "GEN-GOV-04",
+   "result": "PASS",
+   "errors": [],
+   "trace": [
+    "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/GEN-GOV-04/GEN-GOV-04.blend",
+    "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/GEN-GOV-04/exports/GEN-GOV-04.glb",
+    "empires:geo/gen_gov_04.geo.json",
+    "empires:textures/entity/gen_gov_04.png",
+    "empires:animations/gen_gov_04.animation.json"
+   ],
+   "cubes": 65,
+   "faces": 388,
+   "tapered": 6,
+   "slices": 16,
+   "max_step_u": 0.225,
+   "corner_max_error_u": 0.0,
+   "bounds_error_u": 0.0,
+   "animation_max_error_u": 0.081,
+   "texture": [
+    1024,
+    320
+   ]
+  },
+  {
+   "character_id": "GEN-GOV-05",
+   "result": "PASS",
+   "errors": [],
+   "trace": [
+    "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/GEN-GOV-05/GEN-GOV-05.blend",
+    "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/GEN-GOV-05/exports/GEN-GOV-05.glb",
+    "empires:geo/gen_gov_05.geo.json",
+    "empires:textures/entity/gen_gov_05.png",
+    "empires:animations/gen_gov_05.animation.json"
+   ],
+   "cubes": 73,
+   "faces": 436,
+   "tapered": 6,
+   "slices": 20,
+   "max_step_u": 0.213,
+   "corner_max_error_u": 0.0,
+   "bounds_error_u": 0.0,
+   "animation_max_error_u": 0.081,
+   "texture": [
+    1024,
+    240
+   ]
+  },
+  {
+   "character_id": "GEN-MIL-01",
+   "result": "PASS",
+   "errors": [],
+   "trace": [
+    "CHARACTER_PRODUCTION/CHARACTERS/MILITARY/GEN-MIL-01/GEN-MIL-01.blend",
+    "CHARACTER_PRODUCTION/CHARACTERS/MILITARY/GEN-MIL-01/exports/GEN-MIL-01.glb",
+    "empires:geo/gen_mil_01.geo.json",
+    "empires:textures/entity/gen_mil_01.png",
+    "empires:animations/gen_mil_01.animation.json"
+   ],
+   "cubes": 103,
+   "faces": 608,
+   "tapered": 10,
+   "slices": 32,
+   "max_step_u": 0.3,
+   "corner_max_error_u": 0.0,
+   "bounds_error_u": 0.0,
+   "animation_max_error_u": 0.081,
+   "texture": [
+    1024,
+    384
+   ]
+  },
+  {
+   "character_id": "GEN-MIL-02",
+   "result": "PASS",
+   "errors": [],
+   "trace": [
+    "CHARACTER_PRODUCTION/CHARACTERS/MILITARY/GEN-MIL-02/GEN-MIL-02.blend",
+    "CHARACTER_PRODUCTION/CHARACTERS/MILITARY/GEN-MIL-02/exports/GEN-MIL-02.glb",
+    "empires:geo/gen_mil_02.geo.json",
+    "empires:textures/entity/gen_mil_02.png",
+    "empires:animations/gen_mil_02.animation.json"
+   ],
+   "cubes": 98,
+   "faces": 578,
+   "tapered": 10,
+   "slices": 32,
+   "max_step_u": 0.3,
+   "corner_max_error_u": 0.0,
+   "bounds_error_u": 0.0,
+   "animation_max_error_u": 0.081,
+   "texture": [
+    1024,
+    480
+   ]
+  },
+  {
+   "character_id": "GEN-MIL-03",
+   "result": "PASS",
+   "errors": [],
+   "trace": [
+    "CHARACTER_PRODUCTION/CHARACTERS/MILITARY/GEN-MIL-03/GEN-MIL-03.blend",
+    "CHARACTER_PRODUCTION/CHARACTERS/MILITARY/GEN-MIL-03/exports/GEN-MIL-03.glb",
+    "empires:geo/gen_mil_03.geo.json",
+    "empires:textures/entity/gen_mil_03.png",
+    "empires:animations/gen_mil_03.animation.json"
+   ],
+   "cubes": 120,
+   "faces": 665,
+   "tapered": 11,
+   "slices": 36,
+   "max_step_u": 0.3,
+   "corner_max_error_u": 0.0001,
+   "bounds_error_u": 0.048,
+   "animation_max_error_u": 0.081,
+   "texture": [
+    1024,
+    320
+   ]
+  },
+  {
+   "character_id": "GEN-MIL-04",
+   "result": "PASS",
+   "errors": [],
+   "trace": [
+    "CHARACTER_PRODUCTION/CHARACTERS/MILITARY/GEN-MIL-04/GEN-MIL-04.blend",
+    "CHARACTER_PRODUCTION/CHARACTERS/MILITARY/GEN-MIL-04/exports/GEN-MIL-04.glb",
+    "empires:geo/gen_mil_04.geo.json",
+    "empires:textures/entity/gen_mil_04.png",
+    "empires:animations/gen_mil_04.animation.json"
+   ],
+   "cubes": 107,
+   "faces": 627,
+   "tapered": 11,
+   "slices": 38,
+   "max_step_u": 0.3,
+   "corner_max_error_u": 0.0,
+   "bounds_error_u": 0.0,
+   "animation_max_error_u": 0.081,
+   "texture": [
+    1024,
+    400
+   ]
+  },
+  {
+   "character_id": "GEN-MIL-05",
+   "result": "PASS",
+   "errors": [],
+   "trace": [
+    "CHARACTER_PRODUCTION/CHARACTERS/MILITARY/GEN-MIL-05/GEN-MIL-05.blend",
+    "CHARACTER_PRODUCTION/CHARACTERS/MILITARY/GEN-MIL-05/exports/GEN-MIL-05.glb",
+    "empires:geo/gen_mil_05.geo.json",
+    "empires:textures/entity/gen_mil_05.png",
+    "empires:animations/gen_mil_05.animation.json"
+   ],
+   "cubes": 95,
+   "faces": 566,
+   "tapered": 8,
+   "slices": 20,
+   "max_step_u": 0.3,
+   "corner_max_error_u": 0.0,
+   "bounds_error_u": 0.0,
+   "animation_max_error_u": 0.081,
+   "texture": [
+    1024,
+    304
+   ]
+  },
+  {
+   "character_id": "GEN-MIL-06",
+   "result": "PASS",
+   "errors": [],
+   "trace": [
+    "CHARACTER_PRODUCTION/CHARACTERS/MILITARY/GEN-MIL-06/GEN-MIL-06.blend",
+    "CHARACTER_PRODUCTION/CHARACTERS/MILITARY/GEN-MIL-06/exports/GEN-MIL-06.glb",
+    "empires:geo/gen_mil_06.geo.json",
+    "empires:textures/entity/gen_mil_06.png",
+    "empires:animations/gen_mil_06.animation.json"
+   ],
+   "cubes": 64,
+   "faces": 382,
+   "tapered": 6,
+   "slices": 16,
+   "max_step_u": 0.225,
+   "corner_max_error_u": 0.0,
+   "bounds_error_u": 0.0,
+   "animation_max_error_u": 0.081,
+   "texture": [
+    1024,
+    400
+   ]
+  },
+  {
+   "character_id": "GEN-MIL-07",
+   "result": "PASS",
+   "errors": [],
+   "trace": [
+    "CHARACTER_PRODUCTION/CHARACTERS/MILITARY/GEN-MIL-07/GEN-MIL-07.blend",
+    "CHARACTER_PRODUCTION/CHARACTERS/MILITARY/GEN-MIL-07/exports/GEN-MIL-07.glb",
+    "empires:geo/gen_mil_07.geo.json",
+    "empires:textures/entity/gen_mil_07.png",
+    "empires:animations/gen_mil_07.animation.json"
+   ],
+   "cubes": 71,
+   "faces": 424,
+   "tapered": 6,
+   "slices": 16,
+   "max_step_u": 0.225,
+   "corner_max_error_u": 0.0,
+   "bounds_error_u": 0.0,
+   "animation_max_error_u": 0.081,
+   "texture": [
+    1024,
+    288
+   ]
+  },
+  {
+   "character_id": "GEN-MIL-08",
+   "result": "PASS",
+   "errors": [],
+   "trace": [
+    "CHARACTER_PRODUCTION/CHARACTERS/MILITARY/GEN-MIL-08/GEN-MIL-08.blend",
+    "CHARACTER_PRODUCTION/CHARACTERS/MILITARY/GEN-MIL-08/exports/GEN-MIL-08.glb",
+    "empires:geo/gen_mil_08.geo.json",
+    "empires:textures/entity/gen_mil_08.png",
+    "empires:animations/gen_mil_08.animation.json"
+   ],
+   "cubes": 95,
+   "faces": 560,
+   "tapered": 10,
+   "slices": 32,
+   "max_step_u": 0.3,
+   "corner_max_error_u": 0.0,
+   "bounds_error_u": 0.0,
+   "animation_max_error_u": 0.081,
+   "texture": [
+    1024,
+    416
+   ]
+  },
+  {
+   "character_id": "GEN-MIL-09",
+   "result": "PASS",
+   "errors": [],
+   "trace": [
+    "CHARACTER_PRODUCTION/CHARACTERS/MILITARY/GEN-MIL-09/GEN-MIL-09.blend",
+    "CHARACTER_PRODUCTION/CHARACTERS/MILITARY/GEN-MIL-09/exports/GEN-MIL-09.glb",
+    "empires:geo/gen_mil_09.geo.json",
+    "empires:textures/entity/gen_mil_09.png",
+    "empires:animations/gen_mil_09.animation.json"
+   ],
+   "cubes": 71,
+   "faces": 422,
+   "tapered": 8,
+   "slices": 20,
+   "max_step_u": 0.3,
+   "corner_max_error_u": 0.0,
+   "bounds_error_u": 0.0,
+   "animation_max_error_u": 0.081,
+   "texture": [
+    1024,
+    336
+   ]
+  },
+  {
+   "character_id": "GEN-MIL-10",
+   "result": "PASS",
+   "errors": [],
+   "trace": [
+    "CHARACTER_PRODUCTION/CHARACTERS/MILITARY/GEN-MIL-10/GEN-MIL-10.blend",
+    "CHARACTER_PRODUCTION/CHARACTERS/MILITARY/GEN-MIL-10/exports/GEN-MIL-10.glb",
+    "empires:geo/gen_mil_10.geo.json",
+    "empires:textures/entity/gen_mil_10.png",
+    "empires:animations/gen_mil_10.animation.json"
+   ],
+   "cubes": 94,
+   "faces": 554,
+   "tapered": 10,
+   "slices": 32,
+   "max_step_u": 0.3,
+   "corner_max_error_u": 0.0,
+   "bounds_error_u": 0.0,
+   "animation_max_error_u": 0.081,
+   "texture": [
+    1024,
+    416
+   ]
+  },
+  {
+   "character_id": "GEN-MIL-11",
+   "result": "PASS",
+   "errors": [],
+   "trace": [
+    "CHARACTER_PRODUCTION/CHARACTERS/MILITARY/GEN-MIL-11/GEN-MIL-11.blend",
+    "CHARACTER_PRODUCTION/CHARACTERS/MILITARY/GEN-MIL-11/exports/GEN-MIL-11.glb",
+    "empires:geo/gen_mil_11.geo.json",
+    "empires:textures/entity/gen_mil_11.png",
+    "empires:animations/gen_mil_11.animation.json"
+   ],
+   "cubes": 63,
+   "faces": 376,
+   "tapered": 6,
+   "slices": 16,
+   "max_step_u": 0.225,
+   "corner_max_error_u": 0.0,
+   "bounds_error_u": 0.0,
+   "animation_max_error_u": 0.081,
+   "texture": [
+    1024,
+    432
+   ]
+  },
+  {
+   "character_id": "GEN-MIL-12",
+   "result": "PASS",
+   "errors": [],
+   "trace": [
+    "CHARACTER_PRODUCTION/CHARACTERS/MILITARY/GEN-MIL-12/GEN-MIL-12.blend",
+    "CHARACTER_PRODUCTION/CHARACTERS/MILITARY/GEN-MIL-12/exports/GEN-MIL-12.glb",
+    "empires:geo/gen_mil_12.geo.json",
+    "empires:textures/entity/gen_mil_12.png",
+    "empires:animations/gen_mil_12.animation.json"
+   ],
+   "cubes": 71,
+   "faces": 424,
+   "tapered": 6,
+   "slices": 16,
+   "max_step_u": 0.225,
+   "corner_max_error_u": 0.0,
+   "bounds_error_u": 0.0,
+   "animation_max_error_u": 0.081,
+   "texture": [
+    1024,
+    336
+   ]
+  },
+  {
+   "character_id": "GEN-MIL-13",
+   "result": "PASS",
+   "errors": [],
+   "trace": [
+    "CHARACTER_PRODUCTION/CHARACTERS/MILITARY/GEN-MIL-13/GEN-MIL-13.blend",
+    "CHARACTER_PRODUCTION/CHARACTERS/MILITARY/GEN-MIL-13/exports/GEN-MIL-13.glb",
+    "empires:geo/gen_mil_13.geo.json",
+    "empires:textures/entity/gen_mil_13.png",
+    "empires:animations/gen_mil_13.animation.json"
+   ],
+   "cubes": 72,
+   "faces": 430,
+   "tapered": 6,
+   "slices": 16,
+   "max_step_u": 0.225,
+   "corner_max_error_u": 0.0,
+   "bounds_error_u": 0.0,
+   "animation_max_error_u": 0.081,
+   "texture": [
+    1024,
+    416
+   ]
+  },
+  {
+   "character_id": "GEN-MIL-14",
+   "result": "PASS",
+   "errors": [],
+   "trace": [
+    "CHARACTER_PRODUCTION/CHARACTERS/MILITARY/GEN-MIL-14/GEN-MIL-14.blend",
+    "CHARACTER_PRODUCTION/CHARACTERS/MILITARY/GEN-MIL-14/exports/GEN-MIL-14.glb",
+    "empires:geo/gen_mil_14.geo.json",
+    "empires:textures/entity/gen_mil_14.png",
+    "empires:animations/gen_mil_14.animation.json"
+   ],
+   "cubes": 88,
+   "faces": 476,
+   "tapered": 9,
+   "slices": 23,
+   "max_step_u": 0.3,
+   "corner_max_error_u": 0.0,
+   "bounds_error_u": 0.0872,
+   "animation_max_error_u": 0.081,
+   "texture": [
+    1024,
+    448
+   ]
+  },
+  {
+   "character_id": "GEN-MIL-15",
+   "result": "PASS",
+   "errors": [],
+   "trace": [
+    "CHARACTER_PRODUCTION/CHARACTERS/MILITARY/GEN-MIL-15/GEN-MIL-15.blend",
+    "CHARACTER_PRODUCTION/CHARACTERS/MILITARY/GEN-MIL-15/exports/GEN-MIL-15.glb",
+    "empires:geo/gen_mil_15.geo.json",
+    "empires:textures/entity/gen_mil_15.png",
+    "empires:animations/gen_mil_15.animation.json"
+   ],
+   "cubes": 62,
+   "faces": 370,
+   "tapered": 6,
+   "slices": 16,
+   "max_step_u": 0.225,
+   "corner_max_error_u": 0.0,
+   "bounds_error_u": 0.0,
+   "animation_max_error_u": 0.081,
+   "texture": [
+    1024,
+    384
+   ]
+  },
+  {
+   "character_id": "GEN-MIL-16",
+   "result": "PASS",
+   "errors": [],
+   "trace": [
+    "CHARACTER_PRODUCTION/CHARACTERS/MILITARY/GEN-MIL-16/GEN-MIL-16.blend",
+    "CHARACTER_PRODUCTION/CHARACTERS/MILITARY/GEN-MIL-16/exports/GEN-MIL-16.glb",
+    "empires:geo/gen_mil_16.geo.json",
+    "empires:textures/entity/gen_mil_16.png",
+    "empires:animations/gen_mil_16.animation.json"
+   ],
+   "cubes": 71,
+   "faces": 424,
+   "tapered": 6,
+   "slices": 20,
+   "max_step_u": 0.213,
+   "corner_max_error_u": 0.0,
+   "bounds_error_u": 0.0,
+   "animation_max_error_u": 0.081,
+   "texture": [
+    1024,
+    464
+   ]
+  },
+  {
+   "character_id": "GEN-MIL-17",
+   "result": "PASS",
+   "errors": [],
+   "trace": [
+    "CHARACTER_PRODUCTION/CHARACTERS/MILITARY/GEN-MIL-17/GEN-MIL-17.blend",
+    "CHARACTER_PRODUCTION/CHARACTERS/MILITARY/GEN-MIL-17/exports/GEN-MIL-17.glb",
+    "empires:geo/gen_mil_17.geo.json",
+    "empires:textures/entity/gen_mil_17.png",
+    "empires:animations/gen_mil_17.animation.json"
+   ],
+   "cubes": 72,
+   "faces": 430,
+   "tapered": 6,
+   "slices": 16,
+   "max_step_u": 0.225,
+   "corner_max_error_u": 0.0,
+   "bounds_error_u": 0.0,
+   "animation_max_error_u": 0.081,
+   "texture": [
+    1024,
+    272
+   ]
+  },
+  {
+   "character_id": "GEN-MIL-18",
+   "result": "PASS",
+   "errors": [],
+   "trace": [
+    "CHARACTER_PRODUCTION/CHARACTERS/MILITARY/GEN-MIL-18/GEN-MIL-18.blend",
+    "CHARACTER_PRODUCTION/CHARACTERS/MILITARY/GEN-MIL-18/exports/GEN-MIL-18.glb",
+    "empires:geo/gen_mil_18.geo.json",
+    "empires:textures/entity/gen_mil_18.png",
+    "empires:animations/gen_mil_18.animation.json"
+   ],
+   "cubes": 67,
+   "faces": 400,
+   "tapered": 6,
+   "slices": 16,
+   "max_step_u": 0.225,
+   "corner_max_error_u": 0.0,
+   "bounds_error_u": 0.0,
+   "animation_max_error_u": 0.081,
+   "texture": [
+    1024,
+    432
+   ]
+  },
+  {
+   "character_id": "GEN-MIL-19",
+   "result": "PASS",
+   "errors": [],
+   "trace": [
+    "CHARACTER_PRODUCTION/CHARACTERS/MILITARY/GEN-MIL-19/GEN-MIL-19.blend",
+    "CHARACTER_PRODUCTION/CHARACTERS/MILITARY/GEN-MIL-19/exports/GEN-MIL-19.glb",
+    "empires:geo/gen_mil_19.geo.json",
+    "empires:textures/entity/gen_mil_19.png",
+    "empires:animations/gen_mil_19.animation.json"
+   ],
+   "cubes": 67,
+   "faces": 400,
+   "tapered": 6,
+   "slices": 16,
+   "max_step_u": 0.25,
+   "corner_max_error_u": 0.0,
+   "bounds_error_u": 0.0,
+   "animation_max_error_u": 0.081,
+   "texture": [
+    1024,
+    480
+   ]
+  },
+  {
+   "character_id": "GEN-MIL-20",
+   "result": "PASS",
+   "errors": [],
+   "trace": [
+    "CHARACTER_PRODUCTION/CHARACTERS/MILITARY/GEN-MIL-20/GEN-MIL-20.blend",
+    "CHARACTER_PRODUCTION/CHARACTERS/MILITARY/GEN-MIL-20/exports/GEN-MIL-20.glb",
+    "empires:geo/gen_mil_20.geo.json",
+    "empires:textures/entity/gen_mil_20.png",
+    "empires:animations/gen_mil_20.animation.json"
+   ],
+   "cubes": 69,
+   "faces": 412,
+   "tapered": 6,
+   "slices": 16,
+   "max_step_u": 0.225,
+   "corner_max_error_u": 0.0,
+   "bounds_error_u": 0.0,
+   "animation_max_error_u": 0.081,
+   "texture": [
+    1024,
+    352
+   ]
+  },
+  {
+   "character_id": "GEN-MIL-21",
+   "result": "PASS",
+   "errors": [],
+   "trace": [
+    "CHARACTER_PRODUCTION/CHARACTERS/MILITARY/GEN-MIL-21/GEN-MIL-21.blend",
+    "CHARACTER_PRODUCTION/CHARACTERS/MILITARY/GEN-MIL-21/exports/GEN-MIL-21.glb",
+    "empires:geo/gen_mil_21.geo.json",
+    "empires:textures/entity/gen_mil_21.png",
+    "empires:animations/gen_mil_21.animation.json"
+   ],
+   "cubes": 70,
+   "faces": 417,
+   "tapered": 7,
+   "slices": 18,
+   "max_step_u": 0.3,
+   "corner_max_error_u": 0.0,
+   "bounds_error_u": 0.0,
+   "animation_max_error_u": 0.081,
+   "texture": [
+    1024,
+    272
+   ]
+  },
+  {
+   "character_id": "GEN-MIL-22",
+   "result": "PASS",
+   "errors": [],
+   "trace": [
+    "CHARACTER_PRODUCTION/CHARACTERS/MILITARY/GEN-MIL-22/GEN-MIL-22.blend",
+    "CHARACTER_PRODUCTION/CHARACTERS/MILITARY/GEN-MIL-22/exports/GEN-MIL-22.glb",
+    "empires:geo/gen_mil_22.geo.json",
+    "empires:textures/entity/gen_mil_22.png",
+    "empires:animations/gen_mil_22.animation.json"
+   ],
+   "cubes": 76,
+   "faces": 406,
+   "tapered": 7,
+   "slices": 19,
+   "max_step_u": 0.225,
+   "corner_max_error_u": 0.0,
+   "bounds_error_u": 0.0872,
+   "animation_max_error_u": 0.081,
+   "texture": [
+    1024,
+    240
+   ]
+  },
+  {
+   "character_id": "GEN-MIL-23",
+   "result": "PASS",
+   "errors": [],
+   "trace": [
+    "CHARACTER_PRODUCTION/CHARACTERS/MILITARY/GEN-MIL-23/GEN-MIL-23.blend",
+    "CHARACTER_PRODUCTION/CHARACTERS/MILITARY/GEN-MIL-23/exports/GEN-MIL-23.glb",
+    "empires:geo/gen_mil_23.geo.json",
+    "empires:textures/entity/gen_mil_23.png",
+    "empires:animations/gen_mil_23.animation.json"
+   ],
+   "cubes": 107,
+   "faces": 632,
+   "tapered": 10,
+   "slices": 32,
+   "max_step_u": 0.3,
+   "corner_max_error_u": 0.0,
+   "bounds_error_u": 0.0,
+   "animation_max_error_u": 0.081,
+   "texture": [
+    1024,
+    464
+   ]
+  },
+  {
+   "character_id": "GEN-OTH-01",
+   "result": "PASS",
+   "errors": [],
+   "trace": [
+    "CHARACTER_PRODUCTION/CHARACTERS/OTHER_NPCS/GEN-OTH-01/GEN-OTH-01.blend",
+    "CHARACTER_PRODUCTION/CHARACTERS/OTHER_NPCS/GEN-OTH-01/exports/GEN-OTH-01.glb",
+    "empires:geo/gen_oth_01.geo.json",
+    "empires:textures/entity/gen_oth_01.png",
+    "empires:animations/gen_oth_01.animation.json"
+   ],
+   "cubes": 60,
+   "faces": 358,
+   "tapered": 6,
+   "slices": 16,
+   "max_step_u": 0.225,
+   "corner_max_error_u": 0.0,
+   "bounds_error_u": 0.0,
+   "animation_max_error_u": 0.081,
+   "texture": [
+    1024,
+    208
+   ]
+  },
+  {
+   "character_id": "GEN-OTH-02",
+   "result": "PASS",
+   "errors": [],
+   "trace": [
+    "CHARACTER_PRODUCTION/CHARACTERS/OTHER_NPCS/GEN-OTH-02/GEN-OTH-02.blend",
+    "CHARACTER_PRODUCTION/CHARACTERS/OTHER_NPCS/GEN-OTH-02/exports/GEN-OTH-02.glb",
+    "empires:geo/gen_oth_02.geo.json",
+    "empires:textures/entity/gen_oth_02.png",
+    "empires:animations/gen_oth_02.animation.json"
+   ],
+   "cubes": 65,
+   "faces": 384,
+   "tapered": 9,
+   "slices": 27,
+   "max_step_u": 0.3,
+   "corner_max_error_u": 0.0,
+   "bounds_error_u": 0.0,
+   "animation_max_error_u": 0.081,
+   "texture": [
+    1024,
+    208
+   ]
+  },
+  {
+   "character_id": "GEN-OTH-03",
+   "result": "PASS",
+   "errors": [],
+   "trace": [
+    "CHARACTER_PRODUCTION/CHARACTERS/OTHER_NPCS/GEN-OTH-03/GEN-OTH-03.blend",
+    "CHARACTER_PRODUCTION/CHARACTERS/OTHER_NPCS/GEN-OTH-03/exports/GEN-OTH-03.glb",
+    "empires:geo/gen_oth_03.geo.json",
+    "empires:textures/entity/gen_oth_03.png",
+    "empires:animations/gen_oth_03.animation.json"
+   ],
+   "cubes": 58,
+   "faces": 344,
+   "tapered": 7,
+   "slices": 19,
+   "max_step_u": 0.25,
+   "corner_max_error_u": 0.0,
+   "bounds_error_u": 0.0,
+   "animation_max_error_u": 0.081,
+   "texture": [
+    1024,
+    496
+   ]
+  },
+  {
+   "character_id": "GEN-OTH-04",
+   "result": "PASS",
+   "errors": [],
+   "trace": [
+    "CHARACTER_PRODUCTION/CHARACTERS/OTHER_NPCS/GEN-OTH-04/GEN-OTH-04.blend",
+    "CHARACTER_PRODUCTION/CHARACTERS/OTHER_NPCS/GEN-OTH-04/exports/GEN-OTH-04.glb",
+    "empires:geo/gen_oth_04.geo.json",
+    "empires:textures/entity/gen_oth_04.png",
+    "empires:animations/gen_oth_04.animation.json"
+   ],
+   "cubes": 67,
+   "faces": 400,
+   "tapered": 7,
+   "slices": 21,
+   "max_step_u": 0.25,
+   "corner_max_error_u": 0.0,
+   "bounds_error_u": 0.0,
+   "animation_max_error_u": 0.081,
+   "texture": [
+    1024,
+    256
+   ]
+  },
+  {
+   "character_id": "GEN-OTH-05",
+   "result": "PASS",
+   "errors": [],
+   "trace": [
+    "CHARACTER_PRODUCTION/CHARACTERS/OTHER_NPCS/GEN-OTH-05/GEN-OTH-05.blend",
+    "CHARACTER_PRODUCTION/CHARACTERS/OTHER_NPCS/GEN-OTH-05/exports/GEN-OTH-05.glb",
+    "empires:geo/gen_oth_05.geo.json",
+    "empires:textures/entity/gen_oth_05.png",
+    "empires:animations/gen_oth_05.animation.json"
+   ],
+   "cubes": 78,
+   "faces": 466,
+   "tapered": 6,
+   "slices": 20,
+   "max_step_u": 0.213,
+   "corner_max_error_u": 0.0,
+   "bounds_error_u": 0.0,
+   "animation_max_error_u": 0.081,
+   "texture": [
+    1024,
+    288
+   ]
+  },
+  {
+   "character_id": "GEN-OTH-06",
+   "result": "PASS",
+   "errors": [],
+   "trace": [
+    "CHARACTER_PRODUCTION/CHARACTERS/OTHER_NPCS/GEN-OTH-06/GEN-OTH-06.blend",
+    "CHARACTER_PRODUCTION/CHARACTERS/OTHER_NPCS/GEN-OTH-06/exports/GEN-OTH-06.glb",
+    "empires:geo/gen_oth_06.geo.json",
+    "empires:textures/entity/gen_oth_06.png",
+    "empires:animations/gen_oth_06.animation.json"
+   ],
+   "cubes": 70,
+   "faces": 418,
+   "tapered": 7,
+   "slices": 21,
+   "max_step_u": 0.25,
+   "corner_max_error_u": 0.0,
+   "bounds_error_u": 0.0,
+   "animation_max_error_u": 0.081,
+   "texture": [
+    1024,
+    240
+   ]
+  },
+  {
+   "character_id": "GEN-OTH-07",
+   "result": "PASS",
+   "errors": [],
+   "trace": [
+    "CHARACTER_PRODUCTION/CHARACTERS/OTHER_NPCS/GEN-OTH-07/GEN-OTH-07.blend",
+    "CHARACTER_PRODUCTION/CHARACTERS/OTHER_NPCS/GEN-OTH-07/exports/GEN-OTH-07.glb",
+    "empires:geo/gen_oth_07.geo.json",
+    "empires:textures/entity/gen_oth_07.png",
+    "empires:animations/gen_oth_07.animation.json"
+   ],
+   "cubes": 82,
+   "faces": 490,
+   "tapered": 8,
+   "slices": 26,
+   "max_step_u": 0.213,
+   "corner_max_error_u": 0.0,
+   "bounds_error_u": 0.0,
+   "animation_max_error_u": 0.081,
+   "texture": [
+    1024,
+    256
+   ]
+  },
+  {
+   "character_id": "GEN-OTH-08",
+   "result": "PASS",
+   "errors": [],
+   "trace": [
+    "CHARACTER_PRODUCTION/CHARACTERS/OTHER_NPCS/GEN-OTH-08/GEN-OTH-08.blend",
+    "CHARACTER_PRODUCTION/CHARACTERS/OTHER_NPCS/GEN-OTH-08/exports/GEN-OTH-08.glb",
+    "empires:geo/gen_oth_08.geo.json",
+    "empires:textures/entity/gen_oth_08.png",
+    "empires:animations/gen_oth_08.animation.json"
+   ],
+   "cubes": 76,
+   "faces": 444,
+   "tapered": 10,
+   "slices": 34,
+   "max_step_u": 0.3,
+   "corner_max_error_u": 0.0,
+   "bounds_error_u": 0.0,
+   "animation_max_error_u": 0.081,
+   "texture": [
+    1024,
+    224
+   ]
+  },
+  {
+   "character_id": "GEN-OTH-09",
+   "result": "PASS",
+   "errors": [],
+   "trace": [
+    "CHARACTER_PRODUCTION/CHARACTERS/OTHER_NPCS/GEN-OTH-09/GEN-OTH-09.blend",
+    "CHARACTER_PRODUCTION/CHARACTERS/OTHER_NPCS/GEN-OTH-09/exports/GEN-OTH-09.glb",
+    "empires:geo/gen_oth_09.geo.json",
+    "empires:textures/entity/gen_oth_09.png",
+    "empires:animations/gen_oth_09.animation.json"
+   ],
+   "cubes": 59,
+   "faces": 352,
+   "tapered": 6,
+   "slices": 16,
+   "max_step_u": 0.225,
+   "corner_max_error_u": 0.0,
+   "bounds_error_u": 0.0,
+   "animation_max_error_u": 0.081,
+   "texture": [
+    1024,
+    256
+   ]
+  },
+  {
+   "character_id": "GEN-OTH-10",
+   "result": "PASS",
+   "errors": [],
+   "trace": [
+    "CHARACTER_PRODUCTION/CHARACTERS/OTHER_NPCS/GEN-OTH-10/GEN-OTH-10.blend",
+    "CHARACTER_PRODUCTION/CHARACTERS/OTHER_NPCS/GEN-OTH-10/exports/GEN-OTH-10.glb",
+    "empires:geo/gen_oth_10.geo.json",
+    "empires:textures/entity/gen_oth_10.png",
+    "empires:animations/gen_oth_10.animation.json"
+   ],
+   "cubes": 89,
+   "faces": 522,
+   "tapered": 8,
+   "slices": 28,
+   "max_step_u": 0.3,
+   "corner_max_error_u": 0.0,
+   "bounds_error_u": 0.0,
+   "animation_max_error_u": 0.081,
+   "texture": [
+    1024,
+    240
+   ]
+  },
+  {
+   "character_id": "GEN-OTH-11",
+   "result": "PASS",
+   "errors": [],
+   "trace": [
+    "CHARACTER_PRODUCTION/CHARACTERS/OTHER_NPCS/GEN-OTH-11/GEN-OTH-11.blend",
+    "CHARACTER_PRODUCTION/CHARACTERS/OTHER_NPCS/GEN-OTH-11/exports/GEN-OTH-11.glb",
+    "empires:geo/gen_oth_11.geo.json",
+    "empires:textures/entity/gen_oth_11.png",
+    "empires:animations/gen_oth_11.animation.json"
+   ],
+   "cubes": 58,
+   "faces": 346,
+   "tapered": 6,
+   "slices": 16,
+   "max_step_u": 0.25,
+   "corner_max_error_u": 0.0,
+   "bounds_error_u": 0.0,
+   "animation_max_error_u": 0.081,
+   "texture": [
+    1024,
+    224
+   ]
+  },
+  {
+   "character_id": "GEN-OTH-12",
+   "result": "PASS",
+   "errors": [],
+   "trace": [
+    "CHARACTER_PRODUCTION/CHARACTERS/OTHER_NPCS/GEN-OTH-12/GEN-OTH-12.blend",
+    "CHARACTER_PRODUCTION/CHARACTERS/OTHER_NPCS/GEN-OTH-12/exports/GEN-OTH-12.glb",
+    "empires:geo/gen_oth_12.geo.json",
+    "empires:textures/entity/gen_oth_12.png",
+    "empires:animations/gen_oth_12.animation.json"
+   ],
+   "cubes": 62,
+   "faces": 366,
+   "tapered": 8,
+   "slices": 22,
+   "max_step_u": 0.3,
+   "corner_max_error_u": 0.0,
+   "bounds_error_u": 0.0,
+   "animation_max_error_u": 0.081,
+   "texture": [
+    1024,
+    256
+   ]
+  },
+  {
+   "character_id": "GEN-OTH-13",
+   "result": "PASS",
+   "errors": [],
+   "trace": [
+    "CHARACTER_PRODUCTION/CHARACTERS/OTHER_NPCS/GEN-OTH-13/GEN-OTH-13.blend",
+    "CHARACTER_PRODUCTION/CHARACTERS/OTHER_NPCS/GEN-OTH-13/exports/GEN-OTH-13.glb",
+    "empires:geo/gen_oth_13.geo.json",
+    "empires:textures/entity/gen_oth_13.png",
+    "empires:animations/gen_oth_13.animation.json"
+   ],
+   "cubes": 70,
+   "faces": 418,
+   "tapered": 6,
+   "slices": 16,
+   "max_step_u": 0.225,
+   "corner_max_error_u": 0.0,
+   "bounds_error_u": 0.0,
+   "animation_max_error_u": 0.081,
+   "texture": [
+    1024,
+    288
+   ]
+  }
+ ]
+}

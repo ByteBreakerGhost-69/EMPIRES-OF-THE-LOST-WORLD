@@ -1,0 +1,2245 @@
+{
+ "generated": "2026-12-22 18:36",
+ "characters": [
+  {
+   "id": "CHR-01814D51",
+   "category": "GOVERNMENT_OFFICIALS",
+   "meshes": 42,
+   "bones": 35,
+   "tris": 4068,
+   "actions": [
+    "BOW",
+    "IDLE",
+    "KOWTOW",
+    "PRESENT",
+    "WALK"
+   ],
+   "atlas_png": [
+    1024,
+    1024
+   ],
+   "production_status": "FINALIZED",
+   "issues": []
+  },
+  {
+   "id": "CHR-0CFA7660",
+   "category": "GOVERNMENT_OFFICIALS",
+   "meshes": 45,
+   "bones": 35,
+   "tris": 4364,
+   "actions": [
+    "BOW",
+    "IDLE",
+    "KOWTOW",
+    "PRESENT",
+    "WALK"
+   ],
+   "atlas_png": [
+    1024,
+    1024
+   ],
+   "production_status": "FINALIZED",
+   "issues": []
+  },
+  {
+   "id": "CHR-11C5A66A-V2",
+   "category": "GOVERNMENT_OFFICIALS",
+   "meshes": 46,
+   "bones": 35,
+   "tris": 4436,
+   "actions": [
+    "BOW",
+    "IDLE",
+    "KOWTOW",
+    "PRESENT",
+    "WALK"
+   ],
+   "atlas_png": [
+    1024,
+    1024
+   ],
+   "production_status": "FINALIZED",
+   "issues": []
+  },
+  {
+   "id": "CHR-150944A0",
+   "category": "GOVERNMENT_OFFICIALS",
+   "meshes": 45,
+   "bones": 35,
+   "tris": 4376,
+   "actions": [
+    "BOW",
+    "IDLE",
+    "KOWTOW",
+    "PRESENT",
+    "WALK"
+   ],
+   "atlas_png": [
+    1024,
+    1024
+   ],
+   "production_status": "FINALIZED",
+   "issues": []
+  },
+  {
+   "id": "CHR-261E2720",
+   "category": "GOVERNMENT_OFFICIALS",
+   "meshes": 45,
+   "bones": 35,
+   "tris": 4580,
+   "actions": [
+    "BOW",
+    "IDLE",
+    "KOWTOW",
+    "PRESENT",
+    "WALK"
+   ],
+   "atlas_png": [
+    1024,
+    1024
+   ],
+   "production_status": "FINALIZED",
+   "issues": []
+  },
+  {
+   "id": "CHR-26CCA78A",
+   "category": "GOVERNMENT_OFFICIALS",
+   "meshes": 46,
+   "bones": 35,
+   "tris": 4508,
+   "actions": [
+    "BOW",
+    "IDLE",
+    "KOWTOW",
+    "PRESENT",
+    "WALK"
+   ],
+   "atlas_png": [
+    1024,
+    1024
+   ],
+   "production_status": "FINALIZED",
+   "issues": []
+  },
+  {
+   "id": "CHR-279F0E18",
+   "category": "GOVERNMENT_OFFICIALS",
+   "meshes": 46,
+   "bones": 35,
+   "tris": 4448,
+   "actions": [
+    "BOW",
+    "IDLE",
+    "KOWTOW",
+    "PRESENT",
+    "WALK"
+   ],
+   "atlas_png": [
+    1024,
+    1024
+   ],
+   "production_status": "FINALIZED",
+   "issues": []
+  },
+  {
+   "id": "CHR-35CF77DF",
+   "category": "GOVERNMENT_OFFICIALS",
+   "meshes": 43,
+   "bones": 35,
+   "tris": 4332,
+   "actions": [
+    "BOW",
+    "IDLE",
+    "KOWTOW",
+    "PRESENT",
+    "WALK"
+   ],
+   "atlas_png": [
+    1024,
+    1024
+   ],
+   "production_status": "FINALIZED",
+   "issues": []
+  },
+  {
+   "id": "CHR-385CB5F0",
+   "category": "GOVERNMENT_OFFICIALS",
+   "meshes": 45,
+   "bones": 35,
+   "tris": 4388,
+   "actions": [
+    "BOW",
+    "IDLE",
+    "KOWTOW",
+    "PRESENT",
+    "WALK"
+   ],
+   "atlas_png": [
+    1024,
+    1024
+   ],
+   "production_status": "FINALIZED",
+   "issues": []
+  },
+  {
+   "id": "CHR-40FF4D12",
+   "category": "GOVERNMENT_OFFICIALS",
+   "meshes": 46,
+   "bones": 35,
+   "tris": 4556,
+   "actions": [
+    "BOW",
+    "IDLE",
+    "KOWTOW",
+    "PRESENT",
+    "WALK"
+   ],
+   "atlas_png": [
+    1024,
+    1024
+   ],
+   "production_status": "FINALIZED",
+   "issues": []
+  },
+  {
+   "id": "CHR-422762F5",
+   "category": "GOVERNMENT_OFFICIALS",
+   "meshes": 45,
+   "bones": 35,
+   "tris": 4376,
+   "actions": [
+    "BOW",
+    "IDLE",
+    "KOWTOW",
+    "PRESENT",
+    "WALK"
+   ],
+   "atlas_png": [
+    1024,
+    1024
+   ],
+   "production_status": "FINALIZED",
+   "issues": []
+  },
+  {
+   "id": "CHR-46CC0430",
+   "category": "GOVERNMENT_OFFICIALS",
+   "meshes": 46,
+   "bones": 35,
+   "tris": 4580,
+   "actions": [
+    "BOW",
+    "IDLE",
+    "KOWTOW",
+    "PRESENT",
+    "WALK"
+   ],
+   "atlas_png": [
+    1024,
+    1024
+   ],
+   "production_status": "FINALIZED",
+   "issues": []
+  },
+  {
+   "id": "CHR-4A1E16A2",
+   "category": "GOVERNMENT_OFFICIALS",
+   "meshes": 45,
+   "bones": 35,
+   "tris": 4424,
+   "actions": [
+    "BOW",
+    "IDLE",
+    "KOWTOW",
+    "PRESENT",
+    "WALK"
+   ],
+   "atlas_png": [
+    1024,
+    1024
+   ],
+   "production_status": "FINALIZED",
+   "issues": []
+  },
+  {
+   "id": "CHR-4AAAECDF",
+   "category": "GOVERNMENT_OFFICIALS",
+   "meshes": 46,
+   "bones": 35,
+   "tris": 4556,
+   "actions": [
+    "BOW",
+    "IDLE",
+    "KOWTOW",
+    "PRESENT",
+    "WALK"
+   ],
+   "atlas_png": [
+    1024,
+    1024
+   ],
+   "production_status": "FINALIZED",
+   "issues": []
+  },
+  {
+   "id": "CHR-4CDDC0A5",
+   "category": "GOVERNMENT_OFFICIALS",
+   "meshes": 45,
+   "bones": 35,
+   "tris": 4340,
+   "actions": [
+    "BOW",
+    "IDLE",
+    "KOWTOW",
+    "PRESENT",
+    "WALK"
+   ],
+   "atlas_png": [
+    1024,
+    1024
+   ],
+   "production_status": "FINALIZED",
+   "issues": []
+  },
+  {
+   "id": "CHR-4DDC13D7",
+   "category": "GOVERNMENT_OFFICIALS",
+   "meshes": 45,
+   "bones": 35,
+   "tris": 4340,
+   "actions": [
+    "BOW",
+    "IDLE",
+    "KOWTOW",
+    "PRESENT",
+    "WALK"
+   ],
+   "atlas_png": [
+    1024,
+    1024
+   ],
+   "production_status": "FINALIZED",
+   "issues": []
+  },
+  {
+   "id": "CHR-53BC4096",
+   "category": "GOVERNMENT_OFFICIALS",
+   "meshes": 45,
+   "bones": 35,
+   "tris": 4328,
+   "actions": [
+    "BOW",
+    "IDLE",
+    "KOWTOW",
+    "PRESENT",
+    "WALK"
+   ],
+   "atlas_png": [
+    1024,
+    1024
+   ],
+   "production_status": "FINALIZED",
+   "issues": []
+  },
+  {
+   "id": "CHR-5A323708",
+   "category": "GOVERNMENT_OFFICIALS",
+   "meshes": 45,
+   "bones": 35,
+   "tris": 4352,
+   "actions": [
+    "BOW",
+    "IDLE",
+    "KOWTOW",
+    "PRESENT",
+    "WALK"
+   ],
+   "atlas_png": [
+    1024,
+    1024
+   ],
+   "production_status": "FINALIZED",
+   "issues": []
+  },
+  {
+   "id": "CHR-5B7E4CDE-V2",
+   "category": "GOVERNMENT_OFFICIALS",
+   "meshes": 46,
+   "bones": 35,
+   "tris": 4424,
+   "actions": [
+    "BOW",
+    "IDLE",
+    "KOWTOW",
+    "PRESENT",
+    "WALK"
+   ],
+   "atlas_png": [
+    1024,
+    1024
+   ],
+   "production_status": "FINALIZED",
+   "issues": []
+  },
+  {
+   "id": "CHR-67C17EFF",
+   "category": "GOVERNMENT_OFFICIALS",
+   "meshes": 45,
+   "bones": 35,
+   "tris": 4400,
+   "actions": [
+    "BOW",
+    "IDLE",
+    "KOWTOW",
+    "PRESENT",
+    "WALK"
+   ],
+   "atlas_png": [
+    1024,
+    1024
+   ],
+   "production_status": "FINALIZED",
+   "issues": []
+  },
+  {
+   "id": "CHR-6E231F9F",
+   "category": "GOVERNMENT_OFFICIALS",
+   "meshes": 45,
+   "bones": 35,
+   "tris": 4388,
+   "actions": [
+    "BOW",
+    "IDLE",
+    "KOWTOW",
+    "PRESENT",
+    "WALK"
+   ],
+   "atlas_png": [
+    1024,
+    1024
+   ],
+   "production_status": "FINALIZED",
+   "issues": []
+  },
+  {
+   "id": "CHR-783647B8",
+   "category": "GOVERNMENT_OFFICIALS",
+   "meshes": 45,
+   "bones": 35,
+   "tris": 4340,
+   "actions": [
+    "BOW",
+    "IDLE",
+    "KOWTOW",
+    "PRESENT",
+    "WALK"
+   ],
+   "atlas_png": [
+    1024,
+    1024
+   ],
+   "production_status": "FINALIZED",
+   "issues": []
+  },
+  {
+   "id": "CHR-7EF7C89B",
+   "category": "GOVERNMENT_OFFICIALS",
+   "meshes": 45,
+   "bones": 35,
+   "tris": 4364,
+   "actions": [
+    "BOW",
+    "IDLE",
+    "KOWTOW",
+    "PRESENT",
+    "WALK"
+   ],
+   "atlas_png": [
+    1024,
+    1024
+   ],
+   "production_status": "FINALIZED",
+   "issues": []
+  },
+  {
+   "id": "CHR-8CC0EF81",
+   "category": "GOVERNMENT_OFFICIALS",
+   "meshes": 46,
+   "bones": 35,
+   "tris": 4580,
+   "actions": [
+    "BOW",
+    "IDLE",
+    "KOWTOW",
+    "PRESENT",
+    "WALK"
+   ],
+   "atlas_png": [
+    1024,
+    1024
+   ],
+   "production_status": "FINALIZED",
+   "issues": []
+  },
+  {
+   "id": "CHR-98F45FC6",
+   "category": "GOVERNMENT_OFFICIALS",
+   "meshes": 42,
+   "bones": 35,
+   "tris": 4044,
+   "actions": [
+    "BOW",
+    "IDLE",
+    "KOWTOW",
+    "PRESENT",
+    "WALK"
+   ],
+   "atlas_png": [
+    1024,
+    1024
+   ],
+   "production_status": "FINALIZED",
+   "issues": []
+  },
+  {
+   "id": "CHR-9B5C6663",
+   "category": "GOVERNMENT_OFFICIALS",
+   "meshes": 46,
+   "bones": 35,
+   "tris": 4616,
+   "actions": [
+    "BOW",
+    "IDLE",
+    "KOWTOW",
+    "PRESENT",
+    "WALK"
+   ],
+   "atlas_png": [
+    1024,
+    1024
+   ],
+   "production_status": "FINALIZED",
+   "issues": []
+  },
+  {
+   "id": "CHR-9F73EB9B",
+   "category": "GOVERNMENT_OFFICIALS",
+   "meshes": 46,
+   "bones": 35,
+   "tris": 4544,
+   "actions": [
+    "BOW",
+    "IDLE",
+    "KOWTOW",
+    "PRESENT",
+    "WALK"
+   ],
+   "atlas_png": [
+    1024,
+    1024
+   ],
+   "production_status": "FINALIZED",
+   "issues": []
+  },
+  {
+   "id": "CHR-A8E83BEA",
+   "category": "GOVERNMENT_OFFICIALS",
+   "meshes": 47,
+   "bones": 35,
+   "tris": 4556,
+   "actions": [
+    "BOW",
+    "IDLE",
+    "KOWTOW",
+    "PRESENT",
+    "WALK"
+   ],
+   "atlas_png": [
+    1024,
+    1024
+   ],
+   "production_status": "FINALIZED",
+   "issues": []
+  },
+  {
+   "id": "CHR-B106CB0F",
+   "category": "GOVERNMENT_OFFICIALS",
+   "meshes": 42,
+   "bones": 35,
+   "tris": 4080,
+   "actions": [
+    "BOW",
+    "IDLE",
+    "KOWTOW",
+    "PRESENT",
+    "WALK"
+   ],
+   "atlas_png": [
+    1024,
+    1024
+   ],
+   "production_status": "FINALIZED",
+   "issues": []
+  },
+  {
+   "id": "CHR-BD16C907",
+   "category": "GOVERNMENT_OFFICIALS",
+   "meshes": 45,
+   "bones": 35,
+   "tris": 4436,
+   "actions": [
+    "BOW",
+    "IDLE",
+    "KOWTOW",
+    "PRESENT",
+    "WALK"
+   ],
+   "atlas_png": [
+    1024,
+    1024
+   ],
+   "production_status": "FINALIZED",
+   "issues": []
+  },
+  {
+   "id": "CHR-BF5036C7",
+   "category": "GOVERNMENT_OFFICIALS",
+   "meshes": 46,
+   "bones": 35,
+   "tris": 4760,
+   "actions": [
+    "BOW",
+    "IDLE",
+    "KOWTOW",
+    "PRESENT",
+    "WALK"
+   ],
+   "atlas_png": [
+    1024,
+    1024
+   ],
+   "production_status": "FINALIZED",
+   "issues": []
+  },
+  {
+   "id": "CHR-D01EE04E",
+   "category": "GOVERNMENT_OFFICIALS",
+   "meshes": 44,
+   "bones": 35,
+   "tris": 4140,
+   "actions": [
+    "BOW",
+    "IDLE",
+    "KOWTOW",
+    "PRESENT",
+    "WALK"
+   ],
+   "atlas_png": [
+    1024,
+    1024
+   ],
+   "production_status": "FINALIZED",
+   "issues": []
+  },
+  {
+   "id": "CHR-D762BF32",
+   "category": "GOVERNMENT_OFFICIALS",
+   "meshes": 45,
+   "bones": 35,
+   "tris": 4388,
+   "actions": [
+    "BOW",
+    "IDLE",
+    "KOWTOW",
+    "PRESENT",
+    "WALK"
+   ],
+   "atlas_png": [
+    1024,
+    1024
+   ],
+   "production_status": "FINALIZED",
+   "issues": []
+  },
+  {
+   "id": "CHR-D7DFAB16",
+   "category": "GOVERNMENT_OFFICIALS",
+   "meshes": 45,
+   "bones": 35,
+   "tris": 4364,
+   "actions": [
+    "BOW",
+    "IDLE",
+    "KOWTOW",
+    "PRESENT",
+    "WALK"
+   ],
+   "atlas_png": [
+    1024,
+    1024
+   ],
+   "production_status": "FINALIZED",
+   "issues": []
+  },
+  {
+   "id": "CHR-D82303D7",
+   "category": "GOVERNMENT_OFFICIALS",
+   "meshes": 45,
+   "bones": 35,
+   "tris": 4376,
+   "actions": [
+    "BOW",
+    "IDLE",
+    "KOWTOW",
+    "PRESENT",
+    "WALK"
+   ],
+   "atlas_png": [
+    1024,
+    1024
+   ],
+   "production_status": "FINALIZED",
+   "issues": []
+  },
+  {
+   "id": "CHR-DB82E96B",
+   "category": "GOVERNMENT_OFFICIALS",
+   "meshes": 45,
+   "bones": 35,
+   "tris": 4412,
+   "actions": [
+    "BOW",
+    "IDLE",
+    "KOWTOW",
+    "PRESENT",
+    "WALK"
+   ],
+   "atlas_png": [
+    1024,
+    1024
+   ],
+   "production_status": "FINALIZED",
+   "issues": []
+  },
+  {
+   "id": "CHR-E90BDECE",
+   "category": "GOVERNMENT_OFFICIALS",
+   "meshes": 41,
+   "bones": 35,
+   "tris": 3948,
+   "actions": [
+    "BOW",
+    "IDLE",
+    "KOWTOW",
+    "PRESENT",
+    "WALK"
+   ],
+   "atlas_png": [
+    1024,
+    1024
+   ],
+   "production_status": "FINALIZED",
+   "issues": []
+  },
+  {
+   "id": "CHR-F11A44CC",
+   "category": "GOVERNMENT_OFFICIALS",
+   "meshes": 46,
+   "bones": 35,
+   "tris": 4400,
+   "actions": [
+    "BOW",
+    "IDLE",
+    "KOWTOW",
+    "PRESENT",
+    "WALK"
+   ],
+   "atlas_png": [
+    1024,
+    1024
+   ],
+   "production_status": "FINALIZED",
+   "issues": []
+  },
+  {
+   "id": "CHR-F4DD3C86",
+   "category": "GOVERNMENT_OFFICIALS",
+   "meshes": 45,
+   "bones": 35,
+   "tris": 4364,
+   "actions": [
+    "BOW",
+    "IDLE",
+    "KOWTOW",
+    "PRESENT",
+    "WALK"
+   ],
+   "atlas_png": [
+    1024,
+    1024
+   ],
+   "production_status": "FINALIZED",
+   "issues": []
+  },
+  {
+   "id": "CHR-FD37A392",
+   "category": "GOVERNMENT_OFFICIALS",
+   "meshes": 45,
+   "bones": 35,
+   "tris": 4592,
+   "actions": [
+    "BOW",
+    "IDLE",
+    "KOWTOW",
+    "PRESENT",
+    "WALK"
+   ],
+   "atlas_png": [
+    1024,
+    1024
+   ],
+   "production_status": "FINALIZED",
+   "issues": []
+  },
+  {
+   "id": "GEN-GOV-01",
+   "category": "GOVERNMENT_OFFICIALS",
+   "meshes": 42,
+   "bones": 35,
+   "tris": 4068,
+   "actions": [
+    "BOW",
+    "IDLE",
+    "KOWTOW",
+    "PRESENT",
+    "WALK"
+   ],
+   "atlas_png": [
+    1024,
+    1024
+   ],
+   "production_status": "FINALIZED",
+   "issues": []
+  },
+  {
+   "id": "GEN-GOV-02",
+   "category": "GOVERNMENT_OFFICIALS",
+   "meshes": 36,
+   "bones": 35,
+   "tris": 2728,
+   "actions": [
+    "BOW",
+    "IDLE",
+    "KOWTOW",
+    "PRESENT",
+    "WALK"
+   ],
+   "atlas_png": [
+    1024,
+    1024
+   ],
+   "production_status": "FINALIZED",
+   "issues": []
+  },
+  {
+   "id": "GEN-GOV-03",
+   "category": "GOVERNMENT_OFFICIALS",
+   "meshes": 35,
+   "bones": 35,
+   "tris": 2496,
+   "actions": [
+    "BOW",
+    "IDLE",
+    "KOWTOW",
+    "WALK",
+    "WORK"
+   ],
+   "atlas_png": [
+    1024,
+    1024
+   ],
+   "production_status": "FINALIZED",
+   "issues": []
+  },
+  {
+   "id": "GEN-GOV-04",
+   "category": "GOVERNMENT_OFFICIALS",
+   "meshes": 33,
+   "bones": 35,
+   "tris": 1996,
+   "actions": [
+    "BOW",
+    "GREET",
+    "IDLE",
+    "KOWTOW",
+    "WALK"
+   ],
+   "atlas_png": [
+    1024,
+    1024
+   ],
+   "production_status": "FINALIZED",
+   "issues": []
+  },
+  {
+   "id": "GEN-GOV-05",
+   "category": "GOVERNMENT_OFFICIALS",
+   "meshes": 34,
+   "bones": 35,
+   "tris": 2364,
+   "actions": [
+    "BOW",
+    "IDLE",
+    "KOWTOW",
+    "PRESENT",
+    "WALK"
+   ],
+   "atlas_png": [
+    1024,
+    1024
+   ],
+   "production_status": "FINALIZED",
+   "issues": []
+  },
+  {
+   "id": "CHR-6DC42B47",
+   "category": "GRAND_COUNCIL",
+   "meshes": 43,
+   "bones": 35,
+   "tris": 4140,
+   "actions": [
+    "BOW",
+    "IDLE",
+    "KOWTOW",
+    "PRESENT",
+    "WALK"
+   ],
+   "atlas_png": [
+    1024,
+    1024
+   ],
+   "production_status": "FINALIZED",
+   "issues": []
+  },
+  {
+   "id": "CHR-8D7E2271",
+   "category": "GRAND_COUNCIL",
+   "meshes": 42,
+   "bones": 35,
+   "tris": 4032,
+   "actions": [
+    "BOW",
+    "IDLE",
+    "KOWTOW",
+    "PRESENT",
+    "WALK"
+   ],
+   "atlas_png": [
+    1024,
+    1024
+   ],
+   "production_status": "FINALIZED",
+   "issues": []
+  },
+  {
+   "id": "CHR-BD72319C",
+   "category": "GRAND_COUNCIL",
+   "meshes": 42,
+   "bones": 35,
+   "tris": 3996,
+   "actions": [
+    "BOW",
+    "IDLE",
+    "KOWTOW",
+    "PRESENT",
+    "WALK"
+   ],
+   "atlas_png": [
+    1024,
+    1024
+   ],
+   "production_status": "FINALIZED",
+   "issues": []
+  },
+  {
+   "id": "CHR-D918F53F",
+   "category": "GRAND_COUNCIL",
+   "meshes": 43,
+   "bones": 35,
+   "tris": 4104,
+   "actions": [
+    "BOW",
+    "IDLE",
+    "KOWTOW",
+    "PRESENT",
+    "WALK"
+   ],
+   "atlas_png": [
+    1024,
+    1024
+   ],
+   "production_status": "FINALIZED",
+   "issues": []
+  },
+  {
+   "id": "CHR-E11654D7",
+   "category": "GRAND_COUNCIL",
+   "meshes": 42,
+   "bones": 35,
+   "tris": 4008,
+   "actions": [
+    "BOW",
+    "IDLE",
+    "KOWTOW",
+    "PRESENT",
+    "WALK"
+   ],
+   "atlas_png": [
+    1024,
+    1024
+   ],
+   "production_status": "FINALIZED",
+   "issues": []
+  },
+  {
+   "id": "CHR-E3EE828B",
+   "category": "GRAND_COUNCIL",
+   "meshes": 42,
+   "bones": 35,
+   "tris": 4068,
+   "actions": [
+    "BOW",
+    "IDLE",
+    "KOWTOW",
+    "PRESENT",
+    "WALK"
+   ],
+   "atlas_png": [
+    1024,
+    1024
+   ],
+   "production_status": "FINALIZED",
+   "issues": []
+  },
+  {
+   "id": "CHR-F514BADF",
+   "category": "GRAND_COUNCIL",
+   "meshes": 43,
+   "bones": 35,
+   "tris": 4200,
+   "actions": [
+    "BOW",
+    "IDLE",
+    "KOWTOW",
+    "PRESENT",
+    "WALK"
+   ],
+   "atlas_png": [
+    1024,
+    1024
+   ],
+   "production_status": "FINALIZED",
+   "issues": []
+  },
+  {
+   "id": "CHR-19ED1319",
+   "category": "IMPERIAL_FAMILY",
+   "meshes": 44,
+   "bones": 35,
+   "tris": 4292,
+   "actions": [
+    "BOW",
+    "IDLE",
+    "KOWTOW",
+    "PRESENT",
+    "WALK"
+   ],
+   "atlas_png": [
+    1024,
+    1024
+   ],
+   "production_status": "FINALIZED",
+   "issues": []
+  },
+  {
+   "id": "CHR-2368D830",
+   "category": "IMPERIAL_FAMILY",
+   "meshes": 43,
+   "bones": 35,
+   "tris": 4064,
+   "actions": [
+    "BOW",
+    "CURTSY",
+    "GREET",
+    "IDLE",
+    "WALK"
+   ],
+   "atlas_png": [
+    1024,
+    1024
+   ],
+   "production_status": "FINALIZED",
+   "issues": []
+  },
+  {
+   "id": "CHR-47D84D76",
+   "category": "IMPERIAL_FAMILY",
+   "meshes": 42,
+   "bones": 33,
+   "tris": 4104,
+   "actions": [
+    "COURT_AUDIENCE",
+    "IDLE",
+    "WALK"
+   ],
+   "atlas_png": [
+    1024,
+    1024
+   ],
+   "production_status": "FINALIZED",
+   "issues": []
+  },
+  {
+   "id": "CHR-6DA46409",
+   "category": "IMPERIAL_FAMILY",
+   "meshes": 46,
+   "bones": 35,
+   "tris": 4412,
+   "actions": [
+    "BOW",
+    "IDLE",
+    "KOWTOW",
+    "PRESENT",
+    "WALK"
+   ],
+   "atlas_png": [
+    1024,
+    1024
+   ],
+   "production_status": "FINALIZED",
+   "issues": []
+  },
+  {
+   "id": "CHR-7738BB95",
+   "category": "IMPERIAL_FAMILY",
+   "meshes": 42,
+   "bones": 35,
+   "tris": 3942,
+   "actions": [
+    "BOW",
+    "CURTSY",
+    "GREET",
+    "IDLE",
+    "WALK"
+   ],
+   "atlas_png": [
+    1024,
+    1024
+   ],
+   "production_status": "FINALIZED",
+   "issues": []
+  },
+  {
+   "id": "CHR-971EA13B",
+   "category": "IMPERIAL_FAMILY",
+   "meshes": 45,
+   "bones": 35,
+   "tris": 4076,
+   "actions": [
+    "BOW",
+    "CURTSY",
+    "GREET",
+    "IDLE",
+    "WALK"
+   ],
+   "atlas_png": [
+    1024,
+    1024
+   ],
+   "production_status": "FINALIZED",
+   "issues": []
+  },
+  {
+   "id": "CHR-9D822563",
+   "category": "IMPERIAL_FAMILY",
+   "meshes": 45,
+   "bones": 35,
+   "tris": 4124,
+   "actions": [
+    "BOW",
+    "CURTSY",
+    "GREET",
+    "IDLE",
+    "WALK"
+   ],
+   "atlas_png": [
+    1024,
+    1024
+   ],
+   "production_status": "FINALIZED",
+   "issues": []
+  },
+  {
+   "id": "CHR-B2D3E956",
+   "category": "IMPERIAL_FAMILY",
+   "meshes": 42,
+   "bones": 35,
+   "tris": 4052,
+   "actions": [
+    "BOW",
+    "CURTSY",
+    "GREET",
+    "IDLE",
+    "WALK"
+   ],
+   "atlas_png": [
+    1024,
+    1024
+   ],
+   "production_status": "FINALIZED",
+   "issues": []
+  },
+  {
+   "id": "CHR-C7EA0060",
+   "category": "IMPERIAL_FAMILY",
+   "meshes": 42,
+   "bones": 35,
+   "tris": 4016,
+   "actions": [
+    "BOW",
+    "CURTSY",
+    "GREET",
+    "IDLE",
+    "WALK"
+   ],
+   "atlas_png": [
+    1024,
+    1024
+   ],
+   "production_status": "FINALIZED",
+   "issues": []
+  },
+  {
+   "id": "CHR-11C5A66A",
+   "category": "MILITARY",
+   "meshes": 44,
+   "bones": 35,
+   "tris": 3448,
+   "actions": [
+    "BOW",
+    "IDLE",
+    "POINT",
+    "SALUTE_KNEEL",
+    "WALK"
+   ],
+   "atlas_png": [
+    1024,
+    1024
+   ],
+   "production_status": "FINALIZED",
+   "issues": []
+  },
+  {
+   "id": "CHR-5B7E4CDE",
+   "category": "MILITARY",
+   "meshes": 42,
+   "bones": 35,
+   "tris": 3376,
+   "actions": [
+    "BOW",
+    "IDLE",
+    "POINT",
+    "SALUTE_KNEEL",
+    "WALK"
+   ],
+   "atlas_png": [
+    1024,
+    1024
+   ],
+   "production_status": "FINALIZED",
+   "issues": []
+  },
+  {
+   "id": "CHR-AF91CA02",
+   "category": "MILITARY",
+   "meshes": 43,
+   "bones": 35,
+   "tris": 3424,
+   "actions": [
+    "BOW",
+    "IDLE",
+    "POINT",
+    "SALUTE_KNEEL",
+    "WALK"
+   ],
+   "atlas_png": [
+    1024,
+    1024
+   ],
+   "production_status": "FINALIZED",
+   "issues": []
+  },
+  {
+   "id": "GEN-MIL-01",
+   "category": "MILITARY",
+   "meshes": 40,
+   "bones": 35,
+   "tris": 3028,
+   "actions": [
+    "BOW",
+    "GUARD",
+    "IDLE",
+    "SALUTE_KNEEL",
+    "WALK"
+   ],
+   "atlas_png": [
+    1024,
+    1024
+   ],
+   "production_status": "FINALIZED",
+   "issues": []
+  },
+  {
+   "id": "GEN-MIL-02",
+   "category": "MILITARY",
+   "meshes": 38,
+   "bones": 35,
+   "tris": 2968,
+   "actions": [
+    "BOW",
+    "GUARD",
+    "IDLE",
+    "SALUTE_KNEEL",
+    "WALK"
+   ],
+   "atlas_png": [
+    1024,
+    1024
+   ],
+   "production_status": "FINALIZED",
+   "issues": []
+  },
+  {
+   "id": "GEN-MIL-03",
+   "category": "MILITARY",
+   "meshes": 40,
+   "bones": 35,
+   "tris": 3296,
+   "actions": [
+    "BOW",
+    "IDLE",
+    "SALUTE_KNEEL",
+    "STRIKE",
+    "WALK"
+   ],
+   "atlas_png": [
+    1024,
+    1024
+   ],
+   "production_status": "FINALIZED",
+   "issues": []
+  },
+  {
+   "id": "GEN-MIL-04",
+   "category": "MILITARY",
+   "meshes": 39,
+   "bones": 35,
+   "tris": 3452,
+   "actions": [
+    "BOW",
+    "IDLE",
+    "POINT",
+    "SALUTE_KNEEL",
+    "WALK"
+   ],
+   "atlas_png": [
+    1024,
+    1024
+   ],
+   "production_status": "FINALIZED",
+   "issues": []
+  },
+  {
+   "id": "GEN-MIL-05",
+   "category": "MILITARY",
+   "meshes": 37,
+   "bones": 35,
+   "tris": 2432,
+   "actions": [
+    "BOW",
+    "IDLE",
+    "POINT",
+    "SALUTE_KNEEL",
+    "WALK"
+   ],
+   "atlas_png": [
+    1024,
+    1024
+   ],
+   "production_status": "FINALIZED",
+   "issues": []
+  },
+  {
+   "id": "GEN-MIL-06",
+   "category": "MILITARY",
+   "meshes": 30,
+   "bones": 35,
+   "tris": 1984,
+   "actions": [
+    "BOW",
+    "IDLE",
+    "POINT",
+    "SALUTE_KNEEL",
+    "WALK"
+   ],
+   "atlas_png": [
+    1024,
+    1024
+   ],
+   "production_status": "FINALIZED",
+   "issues": []
+  },
+  {
+   "id": "GEN-MIL-07",
+   "category": "MILITARY",
+   "meshes": 34,
+   "bones": 35,
+   "tris": 2068,
+   "actions": [
+    "BOW",
+    "IDLE",
+    "SALUTE_KNEEL",
+    "STRIKE",
+    "WALK"
+   ],
+   "atlas_png": [
+    1024,
+    1024
+   ],
+   "production_status": "FINALIZED",
+   "issues": []
+  },
+  {
+   "id": "GEN-MIL-08",
+   "category": "MILITARY",
+   "meshes": 37,
+   "bones": 35,
+   "tris": 2868,
+   "actions": [
+    "BOW",
+    "GUARD",
+    "IDLE",
+    "SALUTE_KNEEL",
+    "WALK"
+   ],
+   "atlas_png": [
+    1024,
+    1024
+   ],
+   "production_status": "FINALIZED",
+   "issues": []
+  },
+  {
+   "id": "GEN-MIL-09",
+   "category": "MILITARY",
+   "meshes": 32,
+   "bones": 35,
+   "tris": 2148,
+   "actions": [
+    "BOW",
+    "DRAW",
+    "IDLE",
+    "SALUTE_KNEEL",
+    "WALK"
+   ],
+   "atlas_png": [
+    1024,
+    1024
+   ],
+   "production_status": "FINALIZED",
+   "issues": []
+  },
+  {
+   "id": "GEN-MIL-10",
+   "category": "MILITARY",
+   "meshes": 37,
+   "bones": 35,
+   "tris": 2920,
+   "actions": [
+    "BOW",
+    "GUARD",
+    "IDLE",
+    "SALUTE_KNEEL",
+    "WALK"
+   ],
+   "atlas_png": [
+    1024,
+    1024
+   ],
+   "production_status": "FINALIZED",
+   "issues": []
+  },
+  {
+   "id": "GEN-MIL-11",
+   "category": "MILITARY",
+   "meshes": 30,
+   "bones": 35,
+   "tris": 1972,
+   "actions": [
+    "BOW",
+    "GUARD",
+    "IDLE",
+    "SALUTE_KNEEL",
+    "WALK"
+   ],
+   "atlas_png": [
+    1024,
+    1024
+   ],
+   "production_status": "FINALIZED",
+   "issues": []
+  },
+  {
+   "id": "GEN-MIL-12",
+   "category": "MILITARY",
+   "meshes": 32,
+   "bones": 35,
+   "tris": 2068,
+   "actions": [
+    "AIM",
+    "BOW",
+    "IDLE",
+    "SALUTE_KNEEL",
+    "WALK"
+   ],
+   "atlas_png": [
+    1024,
+    1024
+   ],
+   "production_status": "FINALIZED",
+   "issues": []
+  },
+  {
+   "id": "GEN-MIL-13",
+   "category": "MILITARY",
+   "meshes": 33,
+   "bones": 35,
+   "tris": 2080,
+   "actions": [
+    "BOW",
+    "IDLE",
+    "SALUTE_KNEEL",
+    "WALK",
+    "WORK"
+   ],
+   "atlas_png": [
+    1024,
+    1024
+   ],
+   "production_status": "FINALIZED",
+   "issues": []
+  },
+  {
+   "id": "GEN-MIL-14",
+   "category": "MILITARY",
+   "meshes": 36,
+   "bones": 35,
+   "tris": 2432,
+   "actions": [
+    "BOW",
+    "IDLE",
+    "RIDE",
+    "SALUTE_KNEEL",
+    "WALK"
+   ],
+   "atlas_png": [
+    1024,
+    1024
+   ],
+   "production_status": "FINALIZED",
+   "issues": []
+  },
+  {
+   "id": "GEN-MIL-15",
+   "category": "MILITARY",
+   "meshes": 30,
+   "bones": 35,
+   "tris": 1960,
+   "actions": [
+    "BOW",
+    "GUARD",
+    "IDLE",
+    "SALUTE_KNEEL",
+    "WALK"
+   ],
+   "atlas_png": [
+    1024,
+    1024
+   ],
+   "production_status": "FINALIZED",
+   "issues": []
+  },
+  {
+   "id": "GEN-MIL-16",
+   "category": "MILITARY",
+   "meshes": 32,
+   "bones": 35,
+   "tris": 2340,
+   "actions": [
+    "BOW",
+    "GUARD",
+    "IDLE",
+    "SALUTE_KNEEL",
+    "WALK"
+   ],
+   "atlas_png": [
+    1024,
+    1024
+   ],
+   "production_status": "FINALIZED",
+   "issues": []
+  },
+  {
+   "id": "GEN-MIL-17",
+   "category": "MILITARY",
+   "meshes": 33,
+   "bones": 35,
+   "tris": 2080,
+   "actions": [
+    "BOW",
+    "IDLE",
+    "POINT",
+    "SALUTE_KNEEL",
+    "WALK"
+   ],
+   "atlas_png": [
+    1024,
+    1024
+   ],
+   "production_status": "FINALIZED",
+   "issues": []
+  },
+  {
+   "id": "GEN-MIL-18",
+   "category": "MILITARY",
+   "meshes": 31,
+   "bones": 35,
+   "tris": 2020,
+   "actions": [
+    "BOW",
+    "GUARD",
+    "IDLE",
+    "SALUTE_KNEEL",
+    "WALK"
+   ],
+   "atlas_png": [
+    1024,
+    1024
+   ],
+   "production_status": "FINALIZED",
+   "issues": []
+  },
+  {
+   "id": "GEN-MIL-19",
+   "category": "MILITARY",
+   "meshes": 34,
+   "bones": 35,
+   "tris": 1828,
+   "actions": [
+    "BOW",
+    "IDLE",
+    "SALUTE_KNEEL",
+    "WALK",
+    "WORK"
+   ],
+   "atlas_png": [
+    1024,
+    1024
+   ],
+   "production_status": "FINALIZED",
+   "issues": []
+  },
+  {
+   "id": "GEN-MIL-20",
+   "category": "MILITARY",
+   "meshes": 32,
+   "bones": 35,
+   "tris": 2044,
+   "actions": [
+    "BOW",
+    "IDLE",
+    "POINT",
+    "SALUTE_KNEEL",
+    "WALK"
+   ],
+   "atlas_png": [
+    1024,
+    1024
+   ],
+   "production_status": "FINALIZED",
+   "issues": []
+  },
+  {
+   "id": "GEN-MIL-21",
+   "category": "MILITARY",
+   "meshes": 35,
+   "bones": 35,
+   "tris": 2032,
+   "actions": [
+    "BOW",
+    "IDLE",
+    "SALUTE_KNEEL",
+    "WALK",
+    "WORK"
+   ],
+   "atlas_png": [
+    1024,
+    1024
+   ],
+   "production_status": "FINALIZED",
+   "issues": []
+  },
+  {
+   "id": "GEN-MIL-22",
+   "category": "MILITARY",
+   "meshes": 32,
+   "bones": 35,
+   "tris": 2208,
+   "actions": [
+    "BOW",
+    "IDLE",
+    "RIDE",
+    "SALUTE_KNEEL",
+    "WALK"
+   ],
+   "atlas_png": [
+    1024,
+    1024
+   ],
+   "production_status": "FINALIZED",
+   "issues": []
+  },
+  {
+   "id": "GEN-MIL-23",
+   "category": "MILITARY",
+   "meshes": 39,
+   "bones": 35,
+   "tris": 3076,
+   "actions": [
+    "BOW",
+    "GUARD",
+    "IDLE",
+    "SALUTE_KNEEL",
+    "WALK"
+   ],
+   "atlas_png": [
+    1024,
+    1024
+   ],
+   "production_status": "FINALIZED",
+   "issues": []
+  },
+  {
+   "id": "GEN-OTH-01",
+   "category": "OTHER_NPCS",
+   "meshes": 32,
+   "bones": 35,
+   "tris": 1936,
+   "actions": [
+    "BOW",
+    "GREET",
+    "IDLE",
+    "KOWTOW",
+    "WALK"
+   ],
+   "atlas_png": [
+    1024,
+    1024
+   ],
+   "production_status": "FINALIZED",
+   "issues": []
+  },
+  {
+   "id": "GEN-OTH-02",
+   "category": "OTHER_NPCS",
+   "meshes": 30,
+   "bones": 35,
+   "tris": 2280,
+   "actions": [
+    "BOW",
+    "CURTSY",
+    "GREET",
+    "IDLE",
+    "WALK"
+   ],
+   "atlas_png": [
+    1024,
+    1024
+   ],
+   "production_status": "FINALIZED",
+   "issues": []
+  },
+  {
+   "id": "GEN-OTH-03",
+   "category": "OTHER_NPCS",
+   "meshes": 29,
+   "bones": 35,
+   "tris": 2036,
+   "actions": [
+    "BOW",
+    "IDLE",
+    "KOWTOW",
+    "WALK",
+    "WORK"
+   ],
+   "atlas_png": [
+    1024,
+    1024
+   ],
+   "production_status": "FINALIZED",
+   "issues": []
+  },
+  {
+   "id": "GEN-OTH-04",
+   "category": "OTHER_NPCS",
+   "meshes": 35,
+   "bones": 35,
+   "tris": 2088,
+   "actions": [
+    "BOW",
+    "IDLE",
+    "KOWTOW",
+    "WALK",
+    "WORK"
+   ],
+   "atlas_png": [
+    1024,
+    1024
+   ],
+   "production_status": "FINALIZED",
+   "issues": []
+  },
+  {
+   "id": "GEN-OTH-05",
+   "category": "OTHER_NPCS",
+   "meshes": 36,
+   "bones": 35,
+   "tris": 2424,
+   "actions": [
+    "BOW",
+    "IDLE",
+    "KOWTOW",
+    "PRESENT",
+    "WALK"
+   ],
+   "atlas_png": [
+    1024,
+    1024
+   ],
+   "production_status": "FINALIZED",
+   "issues": []
+  },
+  {
+   "id": "GEN-OTH-06",
+   "category": "OTHER_NPCS",
+   "meshes": 35,
+   "bones": 35,
+   "tris": 2124,
+   "actions": [
+    "BOW",
+    "IDLE",
+    "KOWTOW",
+    "WALK",
+    "WORK"
+   ],
+   "atlas_png": [
+    1024,
+    1024
+   ],
+   "production_status": "FINALIZED",
+   "issues": []
+  },
+  {
+   "id": "GEN-OTH-07",
+   "category": "OTHER_NPCS",
+   "meshes": 33,
+   "bones": 35,
+   "tris": 2816,
+   "actions": [
+    "BOW",
+    "GREET",
+    "IDLE",
+    "KOWTOW",
+    "WALK"
+   ],
+   "atlas_png": [
+    1024,
+    1024
+   ],
+   "production_status": "FINALIZED",
+   "issues": []
+  },
+  {
+   "id": "GEN-OTH-08",
+   "category": "OTHER_NPCS",
+   "meshes": 32,
+   "bones": 35,
+   "tris": 2776,
+   "actions": [
+    "BOW",
+    "IDLE",
+    "KOWTOW",
+    "PRESENT",
+    "WALK"
+   ],
+   "atlas_png": [
+    1024,
+    1024
+   ],
+   "production_status": "FINALIZED",
+   "issues": []
+  },
+  {
+   "id": "GEN-OTH-09",
+   "category": "OTHER_NPCS",
+   "meshes": 31,
+   "bones": 35,
+   "tris": 1924,
+   "actions": [
+    "BOW",
+    "IDLE",
+    "POINT",
+    "SALUTE_KNEEL",
+    "WALK"
+   ],
+   "atlas_png": [
+    1024,
+    1024
+   ],
+   "production_status": "FINALIZED",
+   "issues": []
+  },
+  {
+   "id": "GEN-OTH-10",
+   "category": "OTHER_NPCS",
+   "meshes": 35,
+   "bones": 35,
+   "tris": 2588,
+   "actions": [
+    "BOW",
+    "IDLE",
+    "KOWTOW",
+    "PRESENT",
+    "WALK"
+   ],
+   "atlas_png": [
+    1024,
+    1024
+   ],
+   "production_status": "FINALIZED",
+   "issues": []
+  },
+  {
+   "id": "GEN-OTH-11",
+   "category": "OTHER_NPCS",
+   "meshes": 33,
+   "bones": 35,
+   "tris": 1720,
+   "actions": [
+    "BOW",
+    "IDLE",
+    "KOWTOW",
+    "WALK",
+    "WORK"
+   ],
+   "atlas_png": [
+    1024,
+    1024
+   ],
+   "production_status": "FINALIZED",
+   "issues": []
+  },
+  {
+   "id": "GEN-OTH-12",
+   "category": "OTHER_NPCS",
+   "meshes": 31,
+   "bones": 35,
+   "tris": 2112,
+   "actions": [
+    "BOW",
+    "IDLE",
+    "KOWTOW",
+    "WALK",
+    "WORK"
+   ],
+   "atlas_png": [
+    1024,
+    1024
+   ],
+   "production_status": "FINALIZED",
+   "issues": []
+  },
+  {
+   "id": "GEN-OTH-13",
+   "category": "OTHER_NPCS",
+   "meshes": 29,
+   "bones": 35,
+   "tris": 2056,
+   "actions": [
+    "BOW",
+    "IDLE",
+    "KOWTOW",
+    "WALK",
+    "WORK"
+   ],
+   "atlas_png": [
+    1024,
+    1024
+   ],
+   "production_status": "FINALIZED",
+   "issues": []
+  },
+  {
+   "id": "GEN-PAL-01",
+   "category": "PALACE_ADMINISTRATION",
+   "meshes": 39,
+   "bones": 35,
+   "tris": 3172,
+   "actions": [
+    "BOW",
+    "IDLE",
+    "KOWTOW",
+    "PRESENT",
+    "WALK"
+   ],
+   "atlas_png": [
+    1024,
+    1024
+   ],
+   "production_status": "FINALIZED",
+   "issues": []
+  },
+  {
+   "id": "GEN-PAL-02",
+   "category": "PALACE_ADMINISTRATION",
+   "meshes": 36,
+   "bones": 35,
+   "tris": 2552,
+   "actions": [
+    "BOW",
+    "IDLE",
+    "KOWTOW",
+    "PRESENT",
+    "WALK"
+   ],
+   "atlas_png": [
+    1024,
+    1024
+   ],
+   "production_status": "FINALIZED",
+   "issues": []
+  },
+  {
+   "id": "GEN-PAL-03",
+   "category": "PALACE_ADMINISTRATION",
+   "meshes": 43,
+   "bones": 35,
+   "tris": 4104,
+   "actions": [
+    "BOW",
+    "IDLE",
+    "KOWTOW",
+    "PRESENT",
+    "WALK"
+   ],
+   "atlas_png": [
+    1024,
+    1024
+   ],
+   "production_status": "FINALIZED",
+   "issues": []
+  },
+  {
+   "id": "GEN-PAL-04",
+   "category": "PALACE_ADMINISTRATION",
+   "meshes": 30,
+   "bones": 35,
+   "tris": 2292,
+   "actions": [
+    "BOW",
+    "IDLE",
+    "KOWTOW",
+    "PRESENT",
+    "WALK"
+   ],
+   "atlas_png": [
+    1024,
+    1024
+   ],
+   "production_status": "FINALIZED",
+   "issues": []
+  },
+  {
+   "id": "GEN-PAL-05",
+   "category": "PALACE_ADMINISTRATION",
+   "meshes": 31,
+   "bones": 35,
+   "tris": 2348,
+   "actions": [
+    "BOW",
+    "CURTSY",
+    "IDLE",
+    "PRESENT",
+    "WALK"
+   ],
+   "atlas_png": [
+    1024,
+    1024
+   ],
+   "production_status": "FINALIZED",
+   "issues": []
+  },
+  {
+   "id": "GEN-PAL-06",
+   "category": "PALACE_ADMINISTRATION",
+   "meshes": 37,
+   "bones": 35,
+   "tris": 2812,
+   "actions": [
+    "BOW",
+    "IDLE",
+    "KOWTOW",
+    "WALK",
+    "WORK"
+   ],
+   "atlas_png": [
+    1024,
+    1024
+   ],
+   "production_status": "FINALIZED",
+   "issues": []
+  },
+  {
+   "id": "GEN-PAL-07",
+   "category": "PALACE_ADMINISTRATION",
+   "meshes": 35,
+   "bones": 35,
+   "tris": 2456,
+   "actions": [
+    "BOW",
+    "DRAW",
+    "IDLE",
+    "SALUTE_KNEEL",
+    "WALK"
+   ],
+   "atlas_png": [
+    1024,
+    1024
+   ],
+   "production_status": "FINALIZED",
+   "issues": []
+  },
+  {
+   "id": "GEN-PAL-08",
+   "category": "PALACE_ADMINISTRATION",
+   "meshes": 38,
+   "bones": 35,
+   "tris": 2884,
+   "actions": [
+    "BOW",
+    "IDLE",
+    "KOWTOW",
+    "PRESENT",
+    "WALK"
+   ],
+   "atlas_png": [
+    1024,
+    1024
+   ],
+   "production_status": "FINALIZED",
+   "issues": []
+  },
+  {
+   "id": "GEN-PAL-09",
+   "category": "PALACE_ADMINISTRATION",
+   "meshes": 38,
+   "bones": 35,
+   "tris": 2852,
+   "actions": [
+    "BOW",
+    "IDLE",
+    "KOWTOW",
+    "WALK",
+    "WORK"
+   ],
+   "atlas_png": [
+    1024,
+    1024
+   ],
+   "production_status": "FINALIZED",
+   "issues": []
+  },
+  {
+   "id": "GEN-PAL-10",
+   "category": "PALACE_ADMINISTRATION",
+   "meshes": 34,
+   "bones": 35,
+   "tris": 2316,
+   "actions": [
+    "BOW",
+    "IDLE",
+    "KOWTOW",
+    "WALK",
+    "WORK"
+   ],
+   "atlas_png": [
+    1024,
+    1024
+   ],
+   "production_status": "FINALIZED",
+   "issues": []
+  },
+  {
+   "id": "GEN-PAL-11",
+   "category": "PALACE_ADMINISTRATION",
+   "meshes": 36,
+   "bones": 35,
+   "tris": 2740,
+   "actions": [
+    "BOW",
+    "GUARD",
+    "IDLE",
+    "KOWTOW",
+    "WALK"
+   ],
+   "atlas_png": [
+    1024,
+    1024
+   ],
+   "production_status": "FINALIZED",
+   "issues": []
+  },
+  {
+   "id": "GEN-PAL-12",
+   "category": "PALACE_ADMINISTRATION",
+   "meshes": 31,
+   "bones": 35,
+   "tris": 1768,
+   "actions": [
+    "BOW",
+    "IDLE",
+    "KOWTOW",
+    "WALK",
+    "WORK"
+   ],
+   "atlas_png": [
+    1024,
+    1024
+   ],
+   "production_status": "FINALIZED",
+   "issues": []
+  }
+ ],
+ "issues": [],
+ "source_tree_changes": []
+}

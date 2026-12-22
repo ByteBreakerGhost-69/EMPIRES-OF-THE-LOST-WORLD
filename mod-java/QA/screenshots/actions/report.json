@@ -1,0 +1,77 @@
+{
+ "CHR-9D822563": {
+  "synced_id": "CHR-9D822563",
+  "model_loaded": true,
+  "animations_loaded": true,
+  "texture_loaded": true,
+  "result": "LOADED",
+  "walked_blocks": 2.8957069963928324
+ },
+ "CHR-D918F53F": {
+  "synced_id": "CHR-D918F53F",
+  "model_loaded": true,
+  "animations_loaded": true,
+  "texture_loaded": true,
+  "result": "LOADED",
+  "walked_blocks": 2.8957069963928324
+ },
+ "CHR-01814D51": {
+  "synced_id": "CHR-01814D51",
+  "model_loaded": true,
+  "animations_loaded": true,
+  "texture_loaded": true,
+  "result": "LOADED",
+  "walked_blocks": 2.8957069963928324
+ },
+ "GEN-PAL-07": {
+  "synced_id": "GEN-PAL-07",
+  "model_loaded": true,
+  "animations_loaded": true,
+  "texture_loaded": true,
+  "result": "LOADED",
+  "walked_blocks": 2.9579954906466934
+ },
+ "GEN-PAL-10": {
+  "synced_id": "GEN-PAL-10",
+  "model_loaded": true,
+  "animations_loaded": true,
+  "texture_loaded": true,
+  "result": "LOADED",
+  "walked_blocks": 2.8957069963928324
+ },
+ "GEN-MIL-03": {
+  "synced_id": "GEN-MIL-03",
+  "model_loaded": true,
+  "animations_loaded": true,
+  "texture_loaded": true,
+  "result": "LOADED",
+  "walked_blocks": 2.8957069963928324
+ },
+ "GEN-MIL-12": {
+  "synced_id": "GEN-MIL-12",
+  "model_loaded": true,
+  "animations_loaded": true,
+  "texture_loaded": true,
+  "result": "LOADED",
+  "walked_blocks": 2.8957069963928324
+ },
+ "GEN-MIL-14": {
+  "synced_id": "GEN-MIL-14",
+  "model_loaded": true,
+  "animations_loaded": true,
+  "texture_loaded": true,
+  "result": "LOADED",
+  "walked_blocks": 2.630224481352583
+ },
+ "GEN-OTH-09": {
+  "synced_id": "GEN-OTH-09",
+  "model_loaded": true,
+  "animations_loaded": true,
+  "texture_loaded": true,
+  "result": "LOADED",
+  "walked_blocks": 2.8957069963928324
+ },
+ "phase": "actions",
+ "minecraft": "1.21.1",
+ "renderer": "Intel(R) Graphics"
+}

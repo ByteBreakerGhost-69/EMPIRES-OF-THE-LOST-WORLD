@@ -1,0 +1,68 @@
+{
+ "blocks": 151,
+ "tapered": 11,
+ "slices": 37,
+ "flat": 9,
+ "lip": 4,
+ "max_step_u": 0.3,
+ "texture_matches_build": false,
+ "corner_max_error_u": 0.0001,
+ "bounds_error_u": 0.0,
+ "bounds_u": [
+  [
+   -8.5,
+   -5.25,
+   0.0
+  ],
+  [
+   8.5,
+   8.2757,
+   36.8675
+  ]
+ ],
+ "animation_max_error_u": 0.081,
+ "actions": {
+  "bow": {
+   "seconds": 1.833,
+   "loop": false,
+   "bones": 12,
+   "keys": 129
+  },
+  "idle": {
+   "seconds": 2.5,
+   "loop": true,
+   "bones": 6,
+   "keys": 30
+  },
+  "kowtow": {
+   "seconds": 3.333,
+   "loop": false,
+   "bones": 18,
+   "keys": 379
+  },
+  "present": {
+   "seconds": 2.0,
+   "loop": false,
+   "bones": 7,
+   "keys": 85
+  },
+  "walk": {
+   "seconds": 1.0,
+   "loop": true,
+   "bones": 19,
+   "keys": 183
+  }
+ },
+ "id": "CHR-6DC42B47",
+ "resource": "chr_6dc42b47",
+ "category": "GRAND_COUNCIL",
+ "cubes": 186,
+ "faces": 1056,
+ "bones": 35,
+ "texture": [
+  1024,
+  352
+ ],
+ "source_blend": "CHARACTER_PRODUCTION/CHARACTERS/GRAND_COUNCIL/CHR-6DC42B47/CHR-6DC42B47.blend",
+ "converted": "2026-12-22 17:03:24"
+}

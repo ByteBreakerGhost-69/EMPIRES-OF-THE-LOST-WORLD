@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "id": "empires_qa",
+  "version": "1.0.0",
+  "name": "Empires QA (development only)",
+  "environment": "*",
+  "entrypoints": {
+    "client": ["empires.lostworld.qa.QaClient"],
+    "fabric-gametest": ["empires.lostworld.qa.NpcGameTests"]
+  },
+  "depends": { "empires": "*" }
+}

@@ -1,0 +1,4395 @@
+{
+ "schema": 1,
+ "generated_by": "tools/build_character_registry.py",
+ "characters": [
+  {
+   "character_id": "CHR-47D84D76",
+   "name": "Kaisar Qianlong",
+   "name_zh": "乾隆帝",
+   "pinyin": "Qianlong Di",
+   "identity": "NAMED",
+   "category": "imperial_family",
+   "role": "Kaisar",
+   "variant_of": null,
+   "model": "empires:geo/chr_47d84d76.geo.json",
+   "texture": "empires:textures/entity/chr_47d84d76.png",
+   "animation": "empires:animations/chr_47d84d76.animation.json",
+   "scale": 1.0,
+   "actions": [
+    "court_audience"
+   ],
+   "action_seconds": {
+    "court_audience": 2.0
+   },
+   "greeting": "court_audience",
+   "status": {
+    "audited": true,
+    "converted": true,
+    "integrated": true,
+    "tested_in_game": "PASS",
+    "owner_approved": false
+   },
+   "source": {
+    "blend": "CHARACTER_PRODUCTION/CHARACTERS/IMPERIAL_FAMILY/CHR-47D84D76/CHR-47D84D76.blend",
+    "glb": "CHARACTER_PRODUCTION/CHARACTERS/IMPERIAL_FAMILY/CHR-47D84D76/exports/CHR-47D84D76.glb",
+    "texture": "CHARACTER_PRODUCTION/CHARACTERS/IMPERIAL_FAMILY/CHR-47D84D76/textures/CHR-47D84D76_atlas.png",
+    "references": [
+     "SOURCE_ASSETS/asset project/Struktur NPC untuk forbidden city/keluarga kekaisaran/kaisar/Kaisar Qianlong (乾隆帝).jpeg"
+    ]
+   }
+  },
+  {
+   "character_id": "CHR-19ED1319",
+   "name": "Yongyan",
+   "name_zh": "永琰",
+   "pinyin": "Yongyan",
+   "identity": "NAMED",
+   "category": "imperial_family",
+   "role": "Putra kaisar",
+   "variant_of": null,
+   "model": "empires:geo/chr_19ed1319.geo.json",
+   "texture": "empires:textures/entity/chr_19ed1319.png",
+   "animation": "empires:animations/chr_19ed1319.animation.json",
+   "scale": 1.0,
+   "actions": [
+    "bow",
+    "kowtow",
+    "present"
+   ],
+   "action_seconds": {
+    "bow": 1.833,
+    "kowtow": 3.333,
+    "present": 2.0
+   },
+   "greeting": "bow",
+   "status": {
+    "audited": true,
+    "converted": true,
+    "integrated": true,
+    "tested_in_game": "PASS",
+    "owner_approved": false
+   },
+   "source": {
+    "blend": "CHARACTER_PRODUCTION/CHARACTERS/IMPERIAL_FAMILY/CHR-19ED1319/CHR-19ED1319.blend",
+    "glb": "CHARACTER_PRODUCTION/CHARACTERS/IMPERIAL_FAMILY/CHR-19ED1319/exports/CHR-19ED1319.glb",
+    "texture": "CHARACTER_PRODUCTION/CHARACTERS/IMPERIAL_FAMILY/CHR-19ED1319/textures/CHR-19ED1319_atlas.png",
+    "references": [
+     "SOURCE_ASSETS/asset project/Struktur NPC untuk forbidden city/keluarga kekaisaran/putra kaisar/永琰/永琰.jpeg"
+    ]
+   }
+  },
+  {
+   "character_id": "CHR-6DA46409",
+   "name": "Yonglin",
+   "name_zh": "永璘",
+   "pinyin": "Yonglin",
+   "identity": "NAMED",
+   "category": "imperial_family",
+   "role": "Putra kaisar",
+   "variant_of": null,
+   "model": "empires:geo/chr_6da46409.geo.json",
+   "texture": "empires:textures/entity/chr_6da46409.png",
+   "animation": "empires:animations/chr_6da46409.animation.json",
+   "scale": 1.0,
+   "actions": [
+    "bow",
+    "kowtow",
+    "present"
+   ],
+   "action_seconds": {
+    "bow": 1.833,
+    "kowtow": 3.333,
+    "present": 2.0
+   },
+   "greeting": "bow",
+   "status": {
+    "audited": true,
+    "converted": true,
+    "integrated": true,
+    "tested_in_game": "PASS",
+    "owner_approved": false
+   },
+   "source": {
+    "blend": "CHARACTER_PRODUCTION/CHARACTERS/IMPERIAL_FAMILY/CHR-6DA46409/CHR-6DA46409.blend",
+    "glb": "CHARACTER_PRODUCTION/CHARACTERS/IMPERIAL_FAMILY/CHR-6DA46409/exports/CHR-6DA46409.glb",
+    "texture": "CHARACTER_PRODUCTION/CHARACTERS/IMPERIAL_FAMILY/CHR-6DA46409/textures/CHR-6DA46409_atlas.png",
+    "references": [
+     "SOURCE_ASSETS/asset project/Struktur NPC untuk forbidden city/keluarga kekaisaran/putra kaisar/永璘/永璘.jpeg"
+    ]
+   }
+  },
+  {
+   "character_id": "CHR-9D822563",
+   "name": "Putri Gulun Hexiao",
+   "name_zh": "固伦和孝公主",
+   "pinyin": "Gulun Hexiao Gongzhu",
+   "identity": "NAMED",
+   "category": "imperial_family",
+   "role": "Putri kaisar",
+   "variant_of": null,
+   "model": "empires:geo/chr_9d822563.geo.json",
+   "texture": "empires:textures/entity/chr_9d822563.png",
+   "animation": "empires:animations/chr_9d822563.animation.json",
+   "scale": 1.0,
+   "actions": [
+    "bow",
+    "curtsy",
+    "greet"
+   ],
+   "action_seconds": {
+    "bow": 1.833,
+    "curtsy": 1.833,
+    "greet": 1.833
+   },
+   "greeting": "curtsy",
+   "status": {
+    "audited": true,
+    "converted": true,
+    "integrated": true,
+    "tested_in_game": "PASS",
+    "owner_approved": false
+   },
+   "source": {
+    "blend": "CHARACTER_PRODUCTION/CHARACTERS/IMPERIAL_FAMILY/CHR-9D822563/CHR-9D822563.blend",
+    "glb": "CHARACTER_PRODUCTION/CHARACTERS/IMPERIAL_FAMILY/CHR-9D822563/exports/CHR-9D822563.glb",
+    "texture": "CHARACTER_PRODUCTION/CHARACTERS/IMPERIAL_FAMILY/CHR-9D822563/textures/CHR-9D822563_atlas.png",
+    "references": [
+     "SOURCE_ASSETS/asset project/Struktur NPC untuk forbidden city/keluarga kekaisaran/putri kaisar/固伦和孝公主/固伦和孝公主.jpeg"
+    ]
+   }
+  },
+  {
+   "character_id": "CHR-971EA13B",
+   "name": "Putri Gulun Hejing",
+   "name_zh": "固伦和敬公主",
+   "pinyin": "Gulun Hejing Gongzhu",
+   "identity": "NAMED",
+   "category": "imperial_family",
+   "role": "Putri kaisar",
+   "variant_of": null,
+   "model": "empires:geo/chr_971ea13b.geo.json",
+   "texture": "empires:textures/entity/chr_971ea13b.png",
+   "animation": "empires:animations/chr_971ea13b.animation.json",
+   "scale": 1.0,
+   "actions": [
+    "bow",
+    "curtsy",
+    "greet"
+   ],
+   "action_seconds": {
+    "bow": 1.833,
+    "curtsy": 1.833,
+    "greet": 1.833
+   },
+   "greeting": "curtsy",
+   "status": {
+    "audited": true,
+    "converted": true,
+    "integrated": true,
+    "tested_in_game": "PASS",
+    "owner_approved": false
+   },
+   "source": {
+    "blend": "CHARACTER_PRODUCTION/CHARACTERS/IMPERIAL_FAMILY/CHR-971EA13B/CHR-971EA13B.blend",
+    "glb": "CHARACTER_PRODUCTION/CHARACTERS/IMPERIAL_FAMILY/CHR-971EA13B/exports/CHR-971EA13B.glb",
+    "texture": "CHARACTER_PRODUCTION/CHARACTERS/IMPERIAL_FAMILY/CHR-971EA13B/textures/CHR-971EA13B_atlas.png",
+    "references": [
+     "SOURCE_ASSETS/asset project/Struktur NPC untuk forbidden city/keluarga kekaisaran/putri kaisar/固伦和敬公主/固伦和敬公主.jpeg"
+    ]
+   }
+  },
+  {
+   "character_id": "CHR-C7EA0060",
+   "name": "Selir Mulia Wan",
+   "name_zh": "婉贵妃",
+   "pinyin": "Wan Guifei",
+   "identity": "NAMED",
+   "category": "imperial_family",
+   "role": "Selir kaisar",
+   "variant_of": null,
+   "model": "empires:geo/chr_c7ea0060.geo.json",
+   "texture": "empires:textures/entity/chr_c7ea0060.png",
+   "animation": "empires:animations/chr_c7ea0060.animation.json",
+   "scale": 1.0,
+   "actions": [
+    "bow",
+    "curtsy",
+    "greet"
+   ],
+   "action_seconds": {
+    "bow": 1.833,
+    "curtsy": 1.833,
+    "greet": 1.833
+   },
+   "greeting": "curtsy",
+   "status": {
+    "audited": true,
+    "converted": true,
+    "integrated": true,
+    "tested_in_game": "PASS",
+    "owner_approved": false
+   },
+   "source": {
+    "blend": "CHARACTER_PRODUCTION/CHARACTERS/IMPERIAL_FAMILY/CHR-C7EA0060/CHR-C7EA0060.blend",
+    "glb": "CHARACTER_PRODUCTION/CHARACTERS/IMPERIAL_FAMILY/CHR-C7EA0060/exports/CHR-C7EA0060.glb",
+    "texture": "CHARACTER_PRODUCTION/CHARACTERS/IMPERIAL_FAMILY/CHR-C7EA0060/textures/CHR-C7EA0060_atlas.png",
+    "references": [
+     "SOURCE_ASSETS/asset project/Struktur NPC untuk forbidden city/keluarga kekaisaran/selir/婉贵妃 Noble Consort Wan/婉贵妃.jpeg"
+    ]
+   }
+  },
+  {
+   "character_id": "CHR-7738BB95",
+   "name": "Selir Mulia Xun",
+   "name_zh": "循贵妃",
+   "pinyin": "Xun Guifei",
+   "identity": "NAMED",
+   "category": "imperial_family",
+   "role": "Selir kaisar",
+   "variant_of": null,
+   "model": "empires:geo/chr_7738bb95.geo.json",
+   "texture": "empires:textures/entity/chr_7738bb95.png",
+   "animation": "empires:animations/chr_7738bb95.animation.json",
+   "scale": 1.0,
+   "actions": [
+    "bow",
+    "curtsy",
+    "greet"
+   ],
+   "action_seconds": {
+    "bow": 1.833,
+    "curtsy": 1.833,
+    "greet": 1.833
+   },
+   "greeting": "curtsy",
+   "status": {
+    "audited": true,
+    "converted": true,
+    "integrated": true,
+    "tested_in_game": "PASS",
+    "owner_approved": false
+   },
+   "source": {
+    "blend": "CHARACTER_PRODUCTION/CHARACTERS/IMPERIAL_FAMILY/CHR-7738BB95/CHR-7738BB95.blend",
+    "glb": "CHARACTER_PRODUCTION/CHARACTERS/IMPERIAL_FAMILY/CHR-7738BB95/exports/CHR-7738BB95.glb",
+    "texture": "CHARACTER_PRODUCTION/CHARACTERS/IMPERIAL_FAMILY/CHR-7738BB95/textures/CHR-7738BB95_atlas.png",
+    "references": [
+     "SOURCE_ASSETS/asset project/Struktur NPC untuk forbidden city/keluarga kekaisaran/selir/循贵妃 Noble Consort Xun/循贵妃.jpeg"
+    ]
+   }
+  },
+  {
+   "character_id": "CHR-2368D830",
+   "name": "Selir Mulia Yu",
+   "name_zh": "愉贵妃",
+   "pinyin": "Yu Guifei",
+   "identity": "NAMED",
+   "category": "imperial_family",
+   "role": "Selir kaisar",
+   "variant_of": null,
+   "model": "empires:geo/chr_2368d830.geo.json",
+   "texture": "empires:textures/entity/chr_2368d830.png",
+   "animation": "empires:animations/chr_2368d830.animation.json",
+   "scale": 1.0,
+   "actions": [
+    "bow",
+    "curtsy",
+    "greet"
+   ],
+   "action_seconds": {
+    "bow": 1.833,
+    "curtsy": 1.833,
+    "greet": 1.833
+   },
+   "greeting": "curtsy",
+   "status": {
+    "audited": true,
+    "converted": true,
+    "integrated": true,
+    "tested_in_game": "PASS",
+    "owner_approved": false
+   },
+   "source": {
+    "blend": "CHARACTER_PRODUCTION/CHARACTERS/IMPERIAL_FAMILY/CHR-2368D830/CHR-2368D830.blend",
+    "glb": "CHARACTER_PRODUCTION/CHARACTERS/IMPERIAL_FAMILY/CHR-2368D830/exports/CHR-2368D830.glb",
+    "texture": "CHARACTER_PRODUCTION/CHARACTERS/IMPERIAL_FAMILY/CHR-2368D830/textures/CHR-2368D830_atlas.png",
+    "references": [
+     "SOURCE_ASSETS/asset project/Struktur NPC untuk forbidden city/keluarga kekaisaran/selir/愉贵妃 Noble Consort Yu/愉贵妃.jpeg"
+    ]
+   }
+  },
+  {
+   "character_id": "CHR-B2D3E956",
+   "name": "Selir Mulia Ying",
+   "name_zh": "穎贵妃",
+   "pinyin": "Ying Guifei",
+   "identity": "NAMED",
+   "category": "imperial_family",
+   "role": "Selir kaisar",
+   "variant_of": null,
+   "model": "empires:geo/chr_b2d3e956.geo.json",
+   "texture": "empires:textures/entity/chr_b2d3e956.png",
+   "animation": "empires:animations/chr_b2d3e956.animation.json",
+   "scale": 1.0,
+   "actions": [
+    "bow",
+    "curtsy",
+    "greet"
+   ],
+   "action_seconds": {
+    "bow": 1.833,
+    "curtsy": 1.833,
+    "greet": 1.833
+   },
+   "greeting": "curtsy",
+   "status": {
+    "audited": true,
+    "converted": true,
+    "integrated": true,
+    "tested_in_game": "PASS",
+    "owner_approved": false
+   },
+   "source": {
+    "blend": "CHARACTER_PRODUCTION/CHARACTERS/IMPERIAL_FAMILY/CHR-B2D3E956/CHR-B2D3E956.blend",
+    "glb": "CHARACTER_PRODUCTION/CHARACTERS/IMPERIAL_FAMILY/CHR-B2D3E956/exports/CHR-B2D3E956.glb",
+    "texture": "CHARACTER_PRODUCTION/CHARACTERS/IMPERIAL_FAMILY/CHR-B2D3E956/textures/CHR-B2D3E956_atlas.png",
+    "references": [
+     "SOURCE_ASSETS/asset project/Struktur NPC untuk forbidden city/keluarga kekaisaran/selir/穎贵妃 Noble Consort Ying/穎贵妃.jpeg"
+    ]
+   }
+  },
+  {
+   "character_id": "CHR-D918F53F",
+   "name": "Heshen",
+   "name_zh": "和珅",
+   "pinyin": "Heshen",
+   "identity": "NAMED",
+   "category": "grand_council",
+   "role": "Dewan Agung dan Sekretaris Agung",
+   "variant_of": null,
+   "model": "empires:geo/chr_d918f53f.geo.json",
+   "texture": "empires:textures/entity/chr_d918f53f.png",
+   "animation": "empires:animations/chr_d918f53f.animation.json",
+   "scale": 1.0,
+   "actions": [
+    "bow",
+    "kowtow",
+    "present"
+   ],
+   "action_seconds": {
+    "bow": 1.833,
+    "kowtow": 3.333,
+    "present": 2.0
+   },
+   "greeting": "bow",
+   "status": {
+    "audited": true,
+    "converted": true,
+    "integrated": true,
+    "tested_in_game": "PASS",
+    "owner_approved": false
+   },
+   "source": {
+    "blend": "CHARACTER_PRODUCTION/CHARACTERS/GRAND_COUNCIL/CHR-D918F53F/CHR-D918F53F.blend",
+    "glb": "CHARACTER_PRODUCTION/CHARACTERS/GRAND_COUNCIL/CHR-D918F53F/exports/CHR-D918F53F.glb",
+    "texture": "CHARACTER_PRODUCTION/CHARACTERS/GRAND_COUNCIL/CHR-D918F53F/textures/CHR-D918F53F_atlas.png",
+    "references": [
+     "SOURCE_ASSETS/asset project/Struktur NPC untuk forbidden city/Penasihat Kekaisaran/Grand Councillors (军机大臣)/和珅/和珅.jpeg",
+     "SOURCE_ASSETS/asset project/Struktur NPC untuk forbidden city/Penasihat Kekaisaran/Grand Secretaries (大学士)/和珅/和珅.jpeg",
+     "SOURCE_ASSETS/asset project/Struktur NPC untuk forbidden city/Penasihat Kekaisaran/Grand Councillors (军机大臣)/和珅/sujud 和珅.jpeg",
+     "SOURCE_ASSETS/asset project/Struktur NPC untuk forbidden city/Penasihat Kekaisaran/Grand Secretaries (大学士)/和珅/sujud 和珅.jpeg"
+    ]
+   }
+  },
+  {
+   "character_id": "CHR-6DC42B47",
+   "name": "Agui",
+   "name_zh": "阿桂",
+   "pinyin": "Agui",
+   "identity": "NAMED",
+   "category": "grand_council",
+   "role": "Dewan Agung dan Sekretaris Agung; juga slot militer kosong",
+   "variant_of": null,
+   "model": "empires:geo/chr_6dc42b47.geo.json",
+   "texture": "empires:textures/entity/chr_6dc42b47.png",
+   "animation": "empires:animations/chr_6dc42b47.animation.json",
+   "scale": 1.0,
+   "actions": [
+    "bow",
+    "kowtow",
+    "present"
+   ],
+   "action_seconds": {
+    "bow": 1.833,
+    "kowtow": 3.333,
+    "present": 2.0
+   },
+   "greeting": "bow",
+   "status": {
+    "audited": true,
+    "converted": true,
+    "integrated": true,
+    "tested_in_game": "PASS",
+    "owner_approved": false
+   },
+   "source": {
+    "blend": "CHARACTER_PRODUCTION/CHARACTERS/GRAND_COUNCIL/CHR-6DC42B47/CHR-6DC42B47.blend",
+    "glb": "CHARACTER_PRODUCTION/CHARACTERS/GRAND_COUNCIL/CHR-6DC42B47/exports/CHR-6DC42B47.glb",
+    "texture": "CHARACTER_PRODUCTION/CHARACTERS/GRAND_COUNCIL/CHR-6DC42B47/textures/CHR-6DC42B47_atlas.png",
+    "references": [
+     "SOURCE_ASSETS/asset project/Struktur NPC untuk forbidden city/Penasihat Kekaisaran/Grand Councillors (军机大臣)/阿桂/阿桂.jpeg",
+     "SOURCE_ASSETS/asset project/Struktur NPC untuk forbidden city/Penasihat Kekaisaran/Grand Secretaries (大学士)/阿桂/阿桂.jpeg",
+     "SOURCE_ASSETS/asset project/Struktur NPC untuk forbidden city/Penasihat Kekaisaran/Grand Councillors (军机大臣)/阿桂/sujud 阿桂.jpeg",
+     "SOURCE_ASSETS/asset project/Struktur NPC untuk forbidden city/Penasihat Kekaisaran/Grand Secretaries (大学士)/阿桂/sujud 阿桂.jpeg"
+    ]
+   }
+  },
+  {
+   "character_id": "CHR-8D7E2271",
+   "name": "Qinggui",
+   "name_zh": "庆桂",
+   "pinyin": "Qinggui",
+   "identity": "NAMED",
+   "category": "grand_council",
+   "role": "Dewan Agung",
+   "variant_of": null,
+   "model": "empires:geo/chr_8d7e2271.geo.json",
+   "texture": "empires:textures/entity/chr_8d7e2271.png",
+   "animation": "empires:animations/chr_8d7e2271.animation.json",
+   "scale": 1.0,
+   "actions": [
+    "bow",
+    "kowtow",
+    "present"
+   ],
+   "action_seconds": {
+    "bow": 1.833,
+    "kowtow": 3.333,
+    "present": 2.0
+   },
+   "greeting": "bow",
+   "status": {
+    "audited": true,
+    "converted": true,
+    "integrated": true,
+    "tested_in_game": "PASS",
+    "owner_approved": false
+   },
+   "source": {
+    "blend": "CHARACTER_PRODUCTION/CHARACTERS/GRAND_COUNCIL/CHR-8D7E2271/CHR-8D7E2271.blend",
+    "glb": "CHARACTER_PRODUCTION/CHARACTERS/GRAND_COUNCIL/CHR-8D7E2271/exports/CHR-8D7E2271.glb",
+    "texture": "CHARACTER_PRODUCTION/CHARACTERS/GRAND_COUNCIL/CHR-8D7E2271/textures/CHR-8D7E2271_atlas.png",
+    "references": [
+     "SOURCE_ASSETS/asset project/Struktur NPC untuk forbidden city/Penasihat Kekaisaran/Grand Councillors (军机大臣)/庆桂/庆桂.jpeg"
+    ]
+   }
+  },
+  {
+   "character_id": "CHR-E11654D7",
+   "name": "Wang Jie",
+   "name_zh": "王杰",
+   "pinyin": "Wang Jie",
+   "identity": "NAMED",
+   "category": "grand_council",
+   "role": "Dewan Agung dan Sekretaris Agung",
+   "variant_of": null,
+   "model": "empires:geo/chr_e11654d7.geo.json",
+   "texture": "empires:textures/entity/chr_e11654d7.png",
+   "animation": "empires:animations/chr_e11654d7.animation.json",
+   "scale": 1.0,
+   "actions": [
+    "bow",
+    "kowtow",
+    "present"
+   ],
+   "action_seconds": {
+    "bow": 1.833,
+    "kowtow": 3.333,
+    "present": 2.0
+   },
+   "greeting": "bow",
+   "status": {
+    "audited": true,
+    "converted": true,
+    "integrated": true,
+    "tested_in_game": "PASS",
+    "owner_approved": false
+   },
+   "source": {
+    "blend": "CHARACTER_PRODUCTION/CHARACTERS/GRAND_COUNCIL/CHR-E11654D7/CHR-E11654D7.blend",
+    "glb": "CHARACTER_PRODUCTION/CHARACTERS/GRAND_COUNCIL/CHR-E11654D7/exports/CHR-E11654D7.glb",
+    "texture": "CHARACTER_PRODUCTION/CHARACTERS/GRAND_COUNCIL/CHR-E11654D7/textures/CHR-E11654D7_atlas.png",
+    "references": [
+     "SOURCE_ASSETS/asset project/Struktur NPC untuk forbidden city/Penasihat Kekaisaran/Grand Councillors (军机大臣)/王杰/王杰.jpeg",
+     "SOURCE_ASSETS/asset project/Struktur NPC untuk forbidden city/Penasihat Kekaisaran/Grand Secretaries (大学士)/王杰/王杰.jpeg"
+    ]
+   }
+  },
+  {
+   "character_id": "CHR-F514BADF",
+   "name": "Fuchang'an",
+   "name_zh": "福长安",
+   "pinyin": "Fuchang'an",
+   "identity": "NAMED",
+   "category": "grand_council",
+   "role": "Dewan Agung",
+   "variant_of": null,
+   "model": "empires:geo/chr_f514badf.geo.json",
+   "texture": "empires:textures/entity/chr_f514badf.png",
+   "animation": "empires:animations/chr_f514badf.animation.json",
+   "scale": 1.0,
+   "actions": [
+    "bow",
+    "kowtow",
+    "present"
+   ],
+   "action_seconds": {
+    "bow": 1.833,
+    "kowtow": 3.333,
+    "present": 2.0
+   },
+   "greeting": "bow",
+   "status": {
+    "audited": true,
+    "converted": true,
+    "integrated": true,
+    "tested_in_game": "PASS",
+    "owner_approved": false
+   },
+   "source": {
+    "blend": "CHARACTER_PRODUCTION/CHARACTERS/GRAND_COUNCIL/CHR-F514BADF/CHR-F514BADF.blend",
+    "glb": "CHARACTER_PRODUCTION/CHARACTERS/GRAND_COUNCIL/CHR-F514BADF/exports/CHR-F514BADF.glb",
+    "texture": "CHARACTER_PRODUCTION/CHARACTERS/GRAND_COUNCIL/CHR-F514BADF/textures/CHR-F514BADF_atlas.png",
+    "references": [
+     "SOURCE_ASSETS/asset project/Struktur NPC untuk forbidden city/Penasihat Kekaisaran/Grand Councillors (军机大臣)/福长安/福长安.jpeg"
+    ]
+   }
+  },
+  {
+   "character_id": "CHR-E3EE828B",
+   "name": "Dong Gao (Dewan Agung)",
+   "name_zh": "董诰",
+   "pinyin": "Dong Gao",
+   "identity": "NAMED",
+   "category": "grand_council",
+   "role": "Dewan Agung",
+   "variant_of": null,
+   "model": "empires:geo/chr_e3ee828b.geo.json",
+   "texture": "empires:textures/entity/chr_e3ee828b.png",
+   "animation": "empires:animations/chr_e3ee828b.animation.json",
+   "scale": 1.0,
+   "actions": [
+    "bow",
+    "kowtow",
+    "present"
+   ],
+   "action_seconds": {
+    "bow": 1.833,
+    "kowtow": 3.333,
+    "present": 2.0
+   },
+   "greeting": "bow",
+   "status": {
+    "audited": true,
+    "converted": true,
+    "integrated": true,
+    "tested_in_game": "PASS",
+    "owner_approved": false
+   },
+   "source": {
+    "blend": "CHARACTER_PRODUCTION/CHARACTERS/GRAND_COUNCIL/CHR-E3EE828B/CHR-E3EE828B.blend",
+    "glb": "CHARACTER_PRODUCTION/CHARACTERS/GRAND_COUNCIL/CHR-E3EE828B/exports/CHR-E3EE828B.glb",
+    "texture": "CHARACTER_PRODUCTION/CHARACTERS/GRAND_COUNCIL/CHR-E3EE828B/textures/CHR-E3EE828B_atlas.png",
+    "references": [
+     "SOURCE_ASSETS/asset project/Struktur NPC untuk forbidden city/Penasihat Kekaisaran/Grand Councillors (军机大臣)/董诰/董诰.jpeg"
+    ]
+   }
+  },
+  {
+   "character_id": "CHR-BD72319C",
+   "name": "Ji Huang (Sekretaris Agung)",
+   "name_zh": "嵇璜",
+   "pinyin": "Ji Huang",
+   "identity": "NAMED",
+   "category": "grand_council",
+   "role": "Sekretaris Agung",
+   "variant_of": null,
+   "model": "empires:geo/chr_bd72319c.geo.json",
+   "texture": "empires:textures/entity/chr_bd72319c.png",
+   "animation": "empires:animations/chr_bd72319c.animation.json",
+   "scale": 1.0,
+   "actions": [
+    "bow",
+    "kowtow",
+    "present"
+   ],
+   "action_seconds": {
+    "bow": 1.833,
+    "kowtow": 3.333,
+    "present": 2.0
+   },
+   "greeting": "bow",
+   "status": {
+    "audited": true,
+    "converted": true,
+    "integrated": true,
+    "tested_in_game": "PASS",
+    "owner_approved": false
+   },
+   "source": {
+    "blend": "CHARACTER_PRODUCTION/CHARACTERS/GRAND_COUNCIL/CHR-BD72319C/CHR-BD72319C.blend",
+    "glb": "CHARACTER_PRODUCTION/CHARACTERS/GRAND_COUNCIL/CHR-BD72319C/exports/CHR-BD72319C.glb",
+    "texture": "CHARACTER_PRODUCTION/CHARACTERS/GRAND_COUNCIL/CHR-BD72319C/textures/CHR-BD72319C_atlas.png",
+    "references": [
+     "SOURCE_ASSETS/asset project/Struktur NPC untuk forbidden city/Penasihat Kekaisaran/Grand Secretaries (大学士)/嵇璜/嵇璜.jpeg"
+    ]
+   }
+  },
+  {
+   "character_id": "CHR-98F45FC6",
+   "name": "Mingliang (Kementerian Hukum)",
+   "name_zh": "明亮",
+   "pinyin": "Mingliang",
+   "identity": "NAMED",
+   "category": "government_officials",
+   "role": "Menteri Hukum",
+   "variant_of": null,
+   "model": "empires:geo/chr_98f45fc6.geo.json",
+   "texture": "empires:textures/entity/chr_98f45fc6.png",
+   "animation": "empires:animations/chr_98f45fc6.animation.json",
+   "scale": 1.0,
+   "actions": [
+    "bow",
+    "kowtow",
+    "present"
+   ],
+   "action_seconds": {
+    "bow": 1.833,
+    "kowtow": 3.333,
+    "present": 2.0
+   },
+   "greeting": "bow",
+   "status": {
+    "audited": true,
+    "converted": true,
+    "integrated": true,
+    "tested_in_game": "PASS",
+    "owner_approved": false
+   },
+   "source": {
+    "blend": "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-98F45FC6/CHR-98F45FC6.blend",
+    "glb": "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-98F45FC6/exports/CHR-98F45FC6.glb",
+    "texture": "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-98F45FC6/textures/CHR-98F45FC6_atlas.png",
+    "references": [
+     "SOURCE_ASSETS/asset project/Struktur NPC untuk forbidden city/Enam kementrian/Enam kementerian utama (六部)/Kementerian Hukum (刑部)/明亮.jpeg",
+     "SOURCE_ASSETS/asset project/Struktur NPC untuk forbidden city/Enam kementrian/Enam kementerian utama (六部)/Kementerian Hukum (刑部)/sujud 明亮.jpeg"
+    ]
+   }
+  },
+  {
+   "character_id": "CHR-35CF77DF",
+   "name": "Bayansan",
+   "name_zh": "巴延三",
+   "pinyin": "Bayansan",
+   "identity": "NAMED",
+   "category": "government_officials",
+   "role": "Menteri Keuangan (Manchu)",
+   "variant_of": null,
+   "model": "empires:geo/chr_35cf77df.geo.json",
+   "texture": "empires:textures/entity/chr_35cf77df.png",
+   "animation": "empires:animations/chr_35cf77df.animation.json",
+   "scale": 1.0,
+   "actions": [
+    "bow",
+    "kowtow",
+    "present"
+   ],
+   "action_seconds": {
+    "bow": 1.833,
+    "kowtow": 3.333,
+    "present": 2.0
+   },
+   "greeting": "bow",
+   "status": {
+    "audited": true,
+    "converted": true,
+    "integrated": true,
+    "tested_in_game": "PASS",
+    "owner_approved": false
+   },
+   "source": {
+    "blend": "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-35CF77DF/CHR-35CF77DF.blend",
+    "glb": "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-35CF77DF/exports/CHR-35CF77DF.glb",
+    "texture": "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-35CF77DF/textures/CHR-35CF77DF_atlas.png",
+    "references": [
+     "SOURCE_ASSETS/asset project/Struktur NPC untuk forbidden city/Enam kementrian/Enam kementerian utama (六部)/Kementerian Keuangan (户部)/Bayansan (巴延三) — Menteri Keuangan Manchu/Bayansan (巴延三) — Menteri Keuangan Manchu..jpeg",
+     "SOURCE_ASSETS/asset project/Struktur NPC untuk forbidden city/Enam kementrian/Enam kementerian utama (六部)/Kementerian Keuangan (户部)/Bayansan (巴延三) — Menteri Keuangan Manchu/sujud Bayansan (巴延三) — Menteri Keuangan Manchu..jpeg"
+    ]
+   }
+  },
+  {
+   "character_id": "CHR-B106CB0F",
+   "name": "Dong Gao (Kementerian Keuangan)",
+   "name_zh": "董诰",
+   "pinyin": "Dong Gao",
+   "identity": "NAMED",
+   "category": "government_officials",
+   "role": "Menteri Keuangan (Han)",
+   "variant_of": "CHR-E3EE828B",
+   "model": "empires:geo/chr_b106cb0f.geo.json",
+   "texture": "empires:textures/entity/chr_b106cb0f.png",
+   "animation": "empires:animations/chr_b106cb0f.animation.json",
+   "scale": 1.0,
+   "actions": [
+    "bow",
+    "kowtow",
+    "present"
+   ],
+   "action_seconds": {
+    "bow": 1.833,
+    "kowtow": 3.333,
+    "present": 2.0
+   },
+   "greeting": "bow",
+   "status": {
+    "audited": true,
+    "converted": true,
+    "integrated": true,
+    "tested_in_game": "PASS",
+    "owner_approved": false
+   },
+   "source": {
+    "blend": "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-B106CB0F/CHR-B106CB0F.blend",
+    "glb": "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-B106CB0F/exports/CHR-B106CB0F.glb",
+    "texture": "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-B106CB0F/textures/CHR-B106CB0F_atlas.png",
+    "references": [
+     "SOURCE_ASSETS/asset project/Struktur NPC untuk forbidden city/Enam kementrian/Enam kementerian utama (六部)/Kementerian Keuangan (户部)/Dong Gao (董诰) — Menteri Keuangan Han/Dong Gao (董诰) — Menteri Keuangan Han..jpeg",
+     "SOURCE_ASSETS/asset project/Struktur NPC untuk forbidden city/Enam kementrian/Enam kementerian utama (六部)/Kementerian Keuangan (户部)/Dong Gao (董诰) — Menteri Keuangan Han/sujud Dong Gao (董诰) — Menteri Keuangan Han..jpeg"
+    ]
+   }
+  },
+  {
+   "character_id": "CHR-E90BDECE",
+   "name": "Ji Huang (Kementerian Pekerjaan Umum)",
+   "name_zh": "嵇璜",
+   "pinyin": "Ji Huang",
+   "identity": "NAMED",
+   "category": "government_officials",
+   "role": "Menteri Pekerjaan Umum",
+   "variant_of": "CHR-BD72319C",
+   "model": "empires:geo/chr_e90bdece.geo.json",
+   "texture": "empires:textures/entity/chr_e90bdece.png",
+   "animation": "empires:animations/chr_e90bdece.animation.json",
+   "scale": 1.0,
+   "actions": [
+    "bow",
+    "kowtow",
+    "present"
+   ],
+   "action_seconds": {
+    "bow": 1.833,
+    "kowtow": 3.333,
+    "present": 2.0
+   },
+   "greeting": "bow",
+   "status": {
+    "audited": true,
+    "converted": true,
+    "integrated": true,
+    "tested_in_game": "PASS",
+    "owner_approved": false
+   },
+   "source": {
+    "blend": "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-E90BDECE/CHR-E90BDECE.blend",
+    "glb": "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-E90BDECE/exports/CHR-E90BDECE.glb",
+    "texture": "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-E90BDECE/textures/CHR-E90BDECE_atlas.png",
+    "references": [
+     "SOURCE_ASSETS/asset project/Struktur NPC untuk forbidden city/Enam kementrian/Enam kementerian utama (六部)/Kementerian Pekerjaan Umum (工部)/嵇璜.jpeg",
+     "SOURCE_ASSETS/asset project/Struktur NPC untuk forbidden city/Enam kementrian/Enam kementerian utama (六部)/Kementerian Pekerjaan Umum (工部)/sujud 嵇璜.jpeg"
+    ]
+   }
+  },
+  {
+   "character_id": "CHR-D01EE04E",
+   "name": "Liu E",
+   "name_zh": "刘峨",
+   "pinyin": "Liu E",
+   "identity": "NAMED",
+   "category": "government_officials",
+   "role": "Menteri Perang",
+   "variant_of": null,
+   "model": "empires:geo/chr_d01ee04e.geo.json",
+   "texture": "empires:textures/entity/chr_d01ee04e.png",
+   "animation": "empires:animations/chr_d01ee04e.animation.json",
+   "scale": 1.0,
+   "actions": [
+    "bow",
+    "kowtow",
+    "present"
+   ],
+   "action_seconds": {
+    "bow": 1.833,
+    "kowtow": 3.333,
+    "present": 2.0
+   },
+   "greeting": "bow",
+   "status": {
+    "audited": true,
+    "converted": true,
+    "integrated": true,
+    "tested_in_game": "PASS",
+    "owner_approved": false
+   },
+   "source": {
+    "blend": "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-D01EE04E/CHR-D01EE04E.blend",
+    "glb": "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-D01EE04E/exports/CHR-D01EE04E.glb",
+    "texture": "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-D01EE04E/textures/CHR-D01EE04E_atlas.png",
+    "references": [
+     "SOURCE_ASSETS/asset project/Struktur NPC untuk forbidden city/Enam kementrian/Enam kementerian utama (六部)/Kementerian Perang (兵部)/刘峨.jpeg",
+     "SOURCE_ASSETS/asset project/Struktur NPC untuk forbidden city/Enam kementrian/Enam kementerian utama (六部)/Kementerian Perang (兵部)/sujud 刘峨.jpeg"
+    ]
+   }
+  },
+  {
+   "character_id": "CHR-01814D51",
+   "name": "E'ertai",
+   "name_zh": "鄂尔泰",
+   "pinyin": "E'ertai",
+   "identity": "NAMED",
+   "category": "government_officials",
+   "role": "Menteri Personalia",
+   "variant_of": null,
+   "model": "empires:geo/chr_01814d51.geo.json",
+   "texture": "empires:textures/entity/chr_01814d51.png",
+   "animation": "empires:animations/chr_01814d51.animation.json",
+   "scale": 1.0,
+   "actions": [
+    "bow",
+    "kowtow",
+    "present"
+   ],
+   "action_seconds": {
+    "bow": 1.833,
+    "kowtow": 3.333,
+    "present": 2.0
+   },
+   "greeting": "bow",
+   "status": {
+    "audited": true,
+    "converted": true,
+    "integrated": true,
+    "tested_in_game": "PASS",
+    "owner_approved": false
+   },
+   "source": {
+    "blend": "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-01814D51/CHR-01814D51.blend",
+    "glb": "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-01814D51/exports/CHR-01814D51.glb",
+    "texture": "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-01814D51/textures/CHR-01814D51_atlas.png",
+    "references": [
+     "SOURCE_ASSETS/asset project/Struktur NPC untuk forbidden city/Enam kementrian/Enam kementerian utama (六部)/Kementerian Personalia (吏部)/鄂尔泰.jpeg",
+     "SOURCE_ASSETS/asset project/Struktur NPC untuk forbidden city/Enam kementrian/Enam kementerian utama (六部)/Kementerian Personalia (吏部)/sujud 鄂尔泰.jpeg"
+    ]
+   }
+  },
+  {
+   "character_id": "CHR-6E231F9F",
+   "name": "Jin Shisong",
+   "name_zh": "金士松",
+   "pinyin": "Jin Shisong",
+   "identity": "NAMED",
+   "category": "government_officials",
+   "role": "Kepala Censorate (Han)",
+   "variant_of": null,
+   "model": "empires:geo/chr_6e231f9f.geo.json",
+   "texture": "empires:textures/entity/chr_6e231f9f.png",
+   "animation": "empires:animations/chr_6e231f9f.animation.json",
+   "scale": 1.0,
+   "actions": [
+    "bow",
+    "kowtow",
+    "present"
+   ],
+   "action_seconds": {
+    "bow": 1.833,
+    "kowtow": 3.333,
+    "present": 2.0
+   },
+   "greeting": "bow",
+   "status": {
+    "audited": true,
+    "converted": true,
+    "integrated": true,
+    "tested_in_game": "PASS",
+    "owner_approved": false
+   },
+   "source": {
+    "blend": "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-6E231F9F/CHR-6E231F9F.blend",
+    "glb": "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-6E231F9F/exports/CHR-6E231F9F.glb",
+    "texture": "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-6E231F9F/textures/CHR-6E231F9F_atlas.png",
+    "references": [
+     "SOURCE_ASSETS/asset project/Struktur NPC untuk forbidden city/Lembaga Pengawasan dan Hukum/Kepala Censorate, Han/金士松/舒常.jpeg"
+    ]
+   }
+  },
+  {
+   "character_id": "CHR-783647B8",
+   "name": "Shuchang",
+   "name_zh": "舒常",
+   "pinyin": "Shuchang",
+   "identity": "NAMED",
+   "category": "government_officials",
+   "role": "Kepala Censorate (Manchu)",
+   "variant_of": null,
+   "model": "empires:geo/chr_783647b8.geo.json",
+   "texture": "empires:textures/entity/chr_783647b8.png",
+   "animation": "empires:animations/chr_783647b8.animation.json",
+   "scale": 1.0,
+   "actions": [
+    "bow",
+    "kowtow",
+    "present"
+   ],
+   "action_seconds": {
+    "bow": 1.833,
+    "kowtow": 3.333,
+    "present": 2.0
+   },
+   "greeting": "bow",
+   "status": {
+    "audited": true,
+    "converted": true,
+    "integrated": true,
+    "tested_in_game": "PASS",
+    "owner_approved": false
+   },
+   "source": {
+    "blend": "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-783647B8/CHR-783647B8.blend",
+    "glb": "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-783647B8/exports/CHR-783647B8.glb",
+    "texture": "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-783647B8/textures/CHR-783647B8_atlas.png",
+    "references": [
+     "SOURCE_ASSETS/asset project/Struktur NPC untuk forbidden city/Lembaga Pengawasan dan Hukum/Kepala Censorate, Manchu/舒常/舒常.jpeg"
+    ]
+   }
+  },
+  {
+   "character_id": "CHR-40FF4D12",
+   "name": "Kaning'a",
+   "name_zh": "喀宁阿",
+   "pinyin": "Kaning'a",
+   "identity": "NAMED",
+   "category": "government_officials",
+   "role": "Mantan Menteri Hukum (Manchu)",
+   "variant_of": null,
+   "model": "empires:geo/chr_40ff4d12.geo.json",
+   "texture": "empires:textures/entity/chr_40ff4d12.png",
+   "animation": "empires:animations/chr_40ff4d12.animation.json",
+   "scale": 1.0,
+   "actions": [
+    "bow",
+    "kowtow",
+    "present"
+   ],
+   "action_seconds": {
+    "bow": 1.833,
+    "kowtow": 3.333,
+    "present": 2.0
+   },
+   "greeting": "bow",
+   "status": {
+    "audited": true,
+    "converted": true,
+    "integrated": true,
+    "tested_in_game": "PASS",
+    "owner_approved": false
+   },
+   "source": {
+    "blend": "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-40FF4D12/CHR-40FF4D12.blend",
+    "glb": "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-40FF4D12/exports/CHR-40FF4D12.glb",
+    "texture": "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-40FF4D12/textures/CHR-40FF4D12_atlas.png",
+    "references": [
+     "SOURCE_ASSETS/asset project/Struktur NPC untuk forbidden city/Lembaga Pengawasan dan Hukum/Mantan Menteri Hukum, Manchu/喀宁阿/喀宁阿.jpeg"
+    ]
+   }
+  },
+  {
+   "character_id": "CHR-53BC4096",
+   "name": "Mingliang (Censorate)",
+   "name_zh": "明亮",
+   "pinyin": "Mingliang",
+   "identity": "NAMED",
+   "category": "government_officials",
+   "role": "Censorate / Menteri Hukum",
+   "variant_of": "CHR-98F45FC6",
+   "model": "empires:geo/chr_53bc4096.geo.json",
+   "texture": "empires:textures/entity/chr_53bc4096.png",
+   "animation": "empires:animations/chr_53bc4096.animation.json",
+   "scale": 1.0,
+   "actions": [
+    "bow",
+    "kowtow",
+    "present"
+   ],
+   "action_seconds": {
+    "bow": 1.833,
+    "kowtow": 3.333,
+    "present": 2.0
+   },
+   "greeting": "bow",
+   "status": {
+    "audited": true,
+    "converted": true,
+    "integrated": true,
+    "tested_in_game": "PASS",
+    "owner_approved": false
+   },
+   "source": {
+    "blend": "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-53BC4096/CHR-53BC4096.blend",
+    "glb": "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-53BC4096/exports/CHR-53BC4096.glb",
+    "texture": "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-53BC4096/textures/CHR-53BC4096_atlas.png",
+    "references": [
+     "SOURCE_ASSETS/asset project/Struktur NPC untuk forbidden city/Lembaga Pengawasan dan Hukum/Menteri Hukum, Manchu/明亮/明亮.jpeg"
+    ]
+   }
+  },
+  {
+   "character_id": "CHR-AF91CA02",
+   "name": "Hailancha",
+   "name_zh": "海兰察",
+   "pinyin": "Hailancha",
+   "identity": "NAMED",
+   "category": "military",
+   "role": "Komandan militer senior",
+   "variant_of": null,
+   "model": "empires:geo/chr_af91ca02.geo.json",
+   "texture": "empires:textures/entity/chr_af91ca02.png",
+   "animation": "empires:animations/chr_af91ca02.animation.json",
+   "scale": 1.0,
+   "actions": [
+    "bow",
+    "point",
+    "salute_kneel"
+   ],
+   "action_seconds": {
+    "bow": 1.833,
+    "point": 1.833,
+    "salute_kneel": 2.0
+   },
+   "greeting": "salute_kneel",
+   "status": {
+    "audited": true,
+    "converted": true,
+    "integrated": true,
+    "tested_in_game": "PASS",
+    "owner_approved": false
+   },
+   "source": {
+    "blend": "CHARACTER_PRODUCTION/CHARACTERS/MILITARY/CHR-AF91CA02/CHR-AF91CA02.blend",
+    "glb": "CHARACTER_PRODUCTION/CHARACTERS/MILITARY/CHR-AF91CA02/exports/CHR-AF91CA02.glb",
+    "texture": "CHARACTER_PRODUCTION/CHARACTERS/MILITARY/CHR-AF91CA02/textures/CHR-AF91CA02_atlas.png",
+    "references": [
+     "SOURCE_ASSETS/asset project/Struktur NPC untuk forbidden city/Militer Kekaisaran/Komandan dan pejabat militer senior/海兰察/海兰察.jpeg"
+    ]
+   }
+  },
+  {
+   "character_id": "CHR-5B7E4CDE",
+   "name": "Fukang'an",
+   "name_zh": "福康安",
+   "pinyin": "Fukang'an",
+   "identity": "NAMED",
+   "category": "military",
+   "role": "Komandan militer senior dan Gubernur Jenderal",
+   "variant_of": null,
+   "model": "empires:geo/chr_5b7e4cde.geo.json",
+   "texture": "empires:textures/entity/chr_5b7e4cde.png",
+   "animation": "empires:animations/chr_5b7e4cde.animation.json",
+   "scale": 1.0,
+   "actions": [
+    "bow",
+    "point",
+    "salute_kneel"
+   ],
+   "action_seconds": {
+    "bow": 1.833,
+    "point": 1.833,
+    "salute_kneel": 2.0
+   },
+   "greeting": "salute_kneel",
+   "status": {
+    "audited": true,
+    "converted": true,
+    "integrated": true,
+    "tested_in_game": "PASS",
+    "owner_approved": false
+   },
+   "source": {
+    "blend": "CHARACTER_PRODUCTION/CHARACTERS/MILITARY/CHR-5B7E4CDE/CHR-5B7E4CDE.blend",
+    "glb": "CHARACTER_PRODUCTION/CHARACTERS/MILITARY/CHR-5B7E4CDE/exports/CHR-5B7E4CDE.glb",
+    "texture": "CHARACTER_PRODUCTION/CHARACTERS/MILITARY/CHR-5B7E4CDE/textures/CHR-5B7E4CDE_atlas.png",
+    "references": [
+     "SOURCE_ASSETS/asset project/Struktur NPC untuk forbidden city/Militer Kekaisaran/Komandan dan pejabat militer senior/福康安/福康安.jpeg"
+    ]
+   }
+  },
+  {
+   "character_id": "CHR-11C5A66A",
+   "name": "Ehui",
+   "name_zh": "鄂辉",
+   "pinyin": "Ehui",
+   "identity": "NAMED",
+   "category": "military",
+   "role": "Komandan militer senior dan Gubernur Jenderal",
+   "variant_of": null,
+   "model": "empires:geo/chr_11c5a66a.geo.json",
+   "texture": "empires:textures/entity/chr_11c5a66a.png",
+   "animation": "empires:animations/chr_11c5a66a.animation.json",
+   "scale": 1.0,
+   "actions": [
+    "bow",
+    "point",
+    "salute_kneel"
+   ],
+   "action_seconds": {
+    "bow": 1.833,
+    "point": 1.833,
+    "salute_kneel": 2.0
+   },
+   "greeting": "salute_kneel",
+   "status": {
+    "audited": true,
+    "converted": true,
+    "integrated": true,
+    "tested_in_game": "PASS",
+    "owner_approved": false
+   },
+   "source": {
+    "blend": "CHARACTER_PRODUCTION/CHARACTERS/MILITARY/CHR-11C5A66A/CHR-11C5A66A.blend",
+    "glb": "CHARACTER_PRODUCTION/CHARACTERS/MILITARY/CHR-11C5A66A/exports/CHR-11C5A66A.glb",
+    "texture": "CHARACTER_PRODUCTION/CHARACTERS/MILITARY/CHR-11C5A66A/textures/CHR-11C5A66A_atlas.png",
+    "references": [
+     "SOURCE_ASSETS/asset project/Struktur NPC untuk forbidden city/Militer Kekaisaran/Komandan dan pejabat militer senior/鄂辉/鄂辉.jpeg"
+    ]
+   }
+  },
+  {
+   "character_id": "CHR-0CFA7660",
+   "name": "Wulana",
+   "name_zh": "伍拉纳",
+   "pinyin": "Wulana",
+   "identity": "NAMED",
+   "category": "government_officials",
+   "role": "Gubernur Jenderal",
+   "variant_of": null,
+   "model": "empires:geo/chr_0cfa7660.geo.json",
+   "texture": "empires:textures/entity/chr_0cfa7660.png",
+   "animation": "empires:animations/chr_0cfa7660.animation.json",
+   "scale": 1.0,
+   "actions": [
+    "bow",
+    "kowtow",
+    "present"
+   ],
+   "action_seconds": {
+    "bow": 1.833,
+    "kowtow": 3.333,
+    "present": 2.0
+   },
+   "greeting": "bow",
+   "status": {
+    "audited": true,
+    "converted": true,
+    "integrated": true,
+    "tested_in_game": "PASS",
+    "owner_approved": false
+   },
+   "source": {
+    "blend": "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-0CFA7660/CHR-0CFA7660.blend",
+    "glb": "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-0CFA7660/exports/CHR-0CFA7660.glb",
+    "texture": "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-0CFA7660/textures/CHR-0CFA7660_atlas.png",
+    "references": [
+     "SOURCE_ASSETS/asset project/Struktur NPC untuk forbidden city/Pemerintahan Daerah/Gubernur Jenderal (总督)/伍拉纳/伍拉纳.jpeg"
+    ]
+   }
+  },
+  {
+   "character_id": "CHR-BD16C907",
+   "name": "Baoning",
+   "name_zh": "保宁",
+   "pinyin": "Baoning",
+   "identity": "NAMED",
+   "category": "government_officials",
+   "role": "Gubernur Jenderal",
+   "variant_of": null,
+   "model": "empires:geo/chr_bd16c907.geo.json",
+   "texture": "empires:textures/entity/chr_bd16c907.png",
+   "animation": "empires:animations/chr_bd16c907.animation.json",
+   "scale": 1.0,
+   "actions": [
+    "bow",
+    "kowtow",
+    "present"
+   ],
+   "action_seconds": {
+    "bow": 1.833,
+    "kowtow": 3.333,
+    "present": 2.0
+   },
+   "greeting": "bow",
+   "status": {
+    "audited": true,
+    "converted": true,
+    "integrated": true,
+    "tested_in_game": "PASS",
+    "owner_approved": false
+   },
+   "source": {
+    "blend": "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-BD16C907/CHR-BD16C907.blend",
+    "glb": "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-BD16C907/exports/CHR-BD16C907.glb",
+    "texture": "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-BD16C907/textures/CHR-BD16C907_atlas.png",
+    "references": [
+     "SOURCE_ASSETS/asset project/Struktur NPC untuk forbidden city/Pemerintahan Daerah/Gubernur Jenderal (总督)/保宁/保宁.jpeg"
+    ]
+   }
+  },
+  {
+   "character_id": "CHR-7EF7C89B",
+   "name": "Lebao",
+   "name_zh": "勒保",
+   "pinyin": "Lebao",
+   "identity": "NAMED",
+   "category": "government_officials",
+   "role": "Gubernur Jenderal",
+   "variant_of": null,
+   "model": "empires:geo/chr_7ef7c89b.geo.json",
+   "texture": "empires:textures/entity/chr_7ef7c89b.png",
+   "animation": "empires:animations/chr_7ef7c89b.animation.json",
+   "scale": 1.0,
+   "actions": [
+    "bow",
+    "kowtow",
+    "present"
+   ],
+   "action_seconds": {
+    "bow": 1.833,
+    "kowtow": 3.333,
+    "present": 2.0
+   },
+   "greeting": "bow",
+   "status": {
+    "audited": true,
+    "converted": true,
+    "integrated": true,
+    "tested_in_game": "PASS",
+    "owner_approved": false
+   },
+   "source": {
+    "blend": "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-7EF7C89B/CHR-7EF7C89B.blend",
+    "glb": "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-7EF7C89B/exports/CHR-7EF7C89B.glb",
+    "texture": "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-7EF7C89B/textures/CHR-7EF7C89B_atlas.png",
+    "references": [
+     "SOURCE_ASSETS/asset project/Struktur NPC untuk forbidden city/Pemerintahan Daerah/Gubernur Jenderal (总督)/勒保/勒保.jpeg"
+    ]
+   }
+  },
+  {
+   "character_id": "CHR-D82303D7",
+   "name": "Sun Shiyi",
+   "name_zh": "孙士毅",
+   "pinyin": "Sun Shiyi",
+   "identity": "NAMED",
+   "category": "government_officials",
+   "role": "Gubernur Jenderal",
+   "variant_of": null,
+   "model": "empires:geo/chr_d82303d7.geo.json",
+   "texture": "empires:textures/entity/chr_d82303d7.png",
+   "animation": "empires:animations/chr_d82303d7.animation.json",
+   "scale": 1.0,
+   "actions": [
+    "bow",
+    "kowtow",
+    "present"
+   ],
+   "action_seconds": {
+    "bow": 1.833,
+    "kowtow": 3.333,
+    "present": 2.0
+   },
+   "greeting": "bow",
+   "status": {
+    "audited": true,
+    "converted": true,
+    "integrated": true,
+    "tested_in_game": "PASS",
+    "owner_approved": false
+   },
+   "source": {
+    "blend": "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-D82303D7/CHR-D82303D7.blend",
+    "glb": "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-D82303D7/exports/CHR-D82303D7.glb",
+    "texture": "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-D82303D7/textures/CHR-D82303D7_atlas.png",
+    "references": [
+     "SOURCE_ASSETS/asset project/Struktur NPC untuk forbidden city/Pemerintahan Daerah/Gubernur Jenderal (总督)/孙士毅/孙士毅.jpeg"
+    ]
+   }
+  },
+  {
+   "character_id": "CHR-9F73EB9B",
+   "name": "Fugang",
+   "name_zh": "富纲",
+   "pinyin": "Fugang",
+   "identity": "NAMED",
+   "category": "government_officials",
+   "role": "Gubernur Jenderal",
+   "variant_of": null,
+   "model": "empires:geo/chr_9f73eb9b.geo.json",
+   "texture": "empires:textures/entity/chr_9f73eb9b.png",
+   "animation": "empires:animations/chr_9f73eb9b.animation.json",
+   "scale": 1.0,
+   "actions": [
+    "bow",
+    "kowtow",
+    "present"
+   ],
+   "action_seconds": {
+    "bow": 1.833,
+    "kowtow": 3.333,
+    "present": 2.0
+   },
+   "greeting": "bow",
+   "status": {
+    "audited": true,
+    "converted": true,
+    "integrated": true,
+    "tested_in_game": "PASS",
+    "owner_approved": false
+   },
+   "source": {
+    "blend": "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-9F73EB9B/CHR-9F73EB9B.blend",
+    "glb": "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-9F73EB9B/exports/CHR-9F73EB9B.glb",
+    "texture": "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-9F73EB9B/textures/CHR-9F73EB9B_atlas.png",
+    "references": [
+     "SOURCE_ASSETS/asset project/Struktur NPC untuk forbidden city/Pemerintahan Daerah/Gubernur Jenderal (总督)/富纲/富纲.jpeg"
+    ]
+   }
+  },
+  {
+   "character_id": "CHR-D762BF32",
+   "name": "Liang Kentang",
+   "name_zh": "梁肯堂",
+   "pinyin": "Liang Kentang",
+   "identity": "NAMED",
+   "category": "government_officials",
+   "role": "Gubernur Jenderal; juga lembar Henan",
+   "variant_of": null,
+   "model": "empires:geo/chr_d762bf32.geo.json",
+   "texture": "empires:textures/entity/chr_d762bf32.png",
+   "animation": "empires:animations/chr_d762bf32.animation.json",
+   "scale": 1.0,
+   "actions": [
+    "bow",
+    "kowtow",
+    "present"
+   ],
+   "action_seconds": {
+    "bow": 1.833,
+    "kowtow": 3.333,
+    "present": 2.0
+   },
+   "greeting": "bow",
+   "status": {
+    "audited": true,
+    "converted": true,
+    "integrated": true,
+    "tested_in_game": "PASS",
+    "owner_approved": false
+   },
+   "source": {
+    "blend": "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-D762BF32/CHR-D762BF32.blend",
+    "glb": "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-D762BF32/exports/CHR-D762BF32.glb",
+    "texture": "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-D762BF32/textures/CHR-D762BF32_atlas.png",
+    "references": [
+     "SOURCE_ASSETS/asset project/Struktur NPC untuk forbidden city/Pemerintahan Daerah/Gubernur Jenderal (总督)/梁肯堂/梁肯堂.jpeg",
+     "SOURCE_ASSETS/asset project/Struktur NPC untuk forbidden city/Pemerintahan Daerah/Gubernur Provinsi (巡抚)/Henan (河南) sudah/梁肯堂/梁肯堂.jpeg"
+    ]
+   }
+  },
+  {
+   "character_id": "CHR-DB82E96B",
+   "name": "Bi Yuan",
+   "name_zh": "毕沅",
+   "pinyin": "Bi Yuan",
+   "identity": "NAMED",
+   "category": "government_officials",
+   "role": "Gubernur Jenderal",
+   "variant_of": null,
+   "model": "empires:geo/chr_db82e96b.geo.json",
+   "texture": "empires:textures/entity/chr_db82e96b.png",
+   "animation": "empires:animations/chr_db82e96b.animation.json",
+   "scale": 1.0,
+   "actions": [
+    "bow",
+    "kowtow",
+    "present"
+   ],
+   "action_seconds": {
+    "bow": 1.833,
+    "kowtow": 3.333,
+    "present": 2.0
+   },
+   "greeting": "bow",
+   "status": {
+    "audited": true,
+    "converted": true,
+    "integrated": true,
+    "tested_in_game": "PASS",
+    "owner_approved": false
+   },
+   "source": {
+    "blend": "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-DB82E96B/CHR-DB82E96B.blend",
+    "glb": "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-DB82E96B/exports/CHR-DB82E96B.glb",
+    "texture": "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-DB82E96B/textures/CHR-DB82E96B_atlas.png",
+    "references": [
+     "SOURCE_ASSETS/asset project/Struktur NPC untuk forbidden city/Pemerintahan Daerah/Gubernur Jenderal (总督)/毕沅/毕沅.jpeg"
+    ]
+   }
+  },
+  {
+   "character_id": "CHR-5B7E4CDE-V2",
+   "name": "Fukang'an (Gubernur Jenderal)",
+   "name_zh": "福康安",
+   "pinyin": "Fukang'an",
+   "identity": "NAMED",
+   "category": "government_officials",
+   "role": "Gubernur Jenderal",
+   "variant_of": "CHR-5B7E4CDE",
+   "model": "empires:geo/chr_5b7e4cde_v2.geo.json",
+   "texture": "empires:textures/entity/chr_5b7e4cde_v2.png",
+   "animation": "empires:animations/chr_5b7e4cde_v2.animation.json",
+   "scale": 1.0,
+   "actions": [
+    "bow",
+    "kowtow",
+    "present"
+   ],
+   "action_seconds": {
+    "bow": 1.833,
+    "kowtow": 3.333,
+    "present": 2.0
+   },
+   "greeting": "bow",
+   "status": {
+    "audited": true,
+    "converted": true,
+    "integrated": true,
+    "tested_in_game": "PASS",
+    "owner_approved": false
+   },
+   "source": {
+    "blend": "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-5B7E4CDE-V2/CHR-5B7E4CDE-V2.blend",
+    "glb": "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-5B7E4CDE-V2/exports/CHR-5B7E4CDE-V2.glb",
+    "texture": "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-5B7E4CDE-V2/textures/CHR-5B7E4CDE-V2_atlas.png",
+    "references": [
+     "SOURCE_ASSETS/asset project/Struktur NPC untuk forbidden city/Pemerintahan Daerah/Gubernur Jenderal (总督)/福康安/福康安.jpeg"
+    ]
+   }
+  },
+  {
+   "character_id": "CHR-11C5A66A-V2",
+   "name": "Ehui (Gubernur Jenderal)",
+   "name_zh": "鄂辉",
+   "pinyin": "Ehui",
+   "identity": "NAMED",
+   "category": "government_officials",
+   "role": "Gubernur Jenderal",
+   "variant_of": "CHR-11C5A66A",
+   "model": "empires:geo/chr_11c5a66a_v2.geo.json",
+   "texture": "empires:textures/entity/chr_11c5a66a_v2.png",
+   "animation": "empires:animations/chr_11c5a66a_v2.animation.json",
+   "scale": 1.0,
+   "actions": [
+    "bow",
+    "kowtow",
+    "present"
+   ],
+   "action_seconds": {
+    "bow": 1.833,
+    "kowtow": 3.333,
+    "present": 2.0
+   },
+   "greeting": "bow",
+   "status": {
+    "audited": true,
+    "converted": true,
+    "integrated": true,
+    "tested_in_game": "PASS",
+    "owner_approved": false
+   },
+   "source": {
+    "blend": "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-11C5A66A-V2/CHR-11C5A66A-V2.blend",
+    "glb": "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-11C5A66A-V2/exports/CHR-11C5A66A-V2.glb",
+    "texture": "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-11C5A66A-V2/textures/CHR-11C5A66A-V2_atlas.png",
+    "references": [
+     "SOURCE_ASSETS/asset project/Struktur NPC untuk forbidden city/Pemerintahan Daerah/Gubernur Jenderal (总督)/鄂辉/鄂辉.jpeg"
+    ]
+   }
+  },
+  {
+   "character_id": "CHR-150944A0",
+   "name": "He Yucheng",
+   "name_zh": "何裕城",
+   "pinyin": "He Yucheng",
+   "identity": "NAMED",
+   "category": "government_officials",
+   "role": "Gubernur provinsi Anhui; juga slot Jiangxi",
+   "variant_of": null,
+   "model": "empires:geo/chr_150944a0.geo.json",
+   "texture": "empires:textures/entity/chr_150944a0.png",
+   "animation": "empires:animations/chr_150944a0.animation.json",
+   "scale": 1.0,
+   "actions": [
+    "bow",
+    "kowtow",
+    "present"
+   ],
+   "action_seconds": {
+    "bow": 1.833,
+    "kowtow": 3.333,
+    "present": 2.0
+   },
+   "greeting": "bow",
+   "status": {
+    "audited": true,
+    "converted": true,
+    "integrated": true,
+    "tested_in_game": "PASS",
+    "owner_approved": false
+   },
+   "source": {
+    "blend": "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-150944A0/CHR-150944A0.blend",
+    "glb": "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-150944A0/exports/CHR-150944A0.glb",
+    "texture": "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-150944A0/textures/CHR-150944A0_atlas.png",
+    "references": [
+     "SOURCE_ASSETS/asset project/Struktur NPC untuk forbidden city/Pemerintahan Daerah/Gubernur Provinsi (巡抚)/Anhui (安徽) sudah/何裕城/何裕城.jpeg",
+     "SOURCE_ASSETS/asset project/Struktur NPC untuk forbidden city/Pemerintahan Daerah/Gubernur Provinsi (巡抚)/Jiangxi (江西) sudah/姚棻/何裕城.jpeg"
+    ]
+   }
+  },
+  {
+   "character_id": "CHR-A8E83BEA",
+   "name": "Kang Jitian",
+   "name_zh": "康基田",
+   "pinyin": "Kang Jitian",
+   "identity": "NAMED",
+   "category": "government_officials",
+   "role": "Gubernur provinsi Anhui",
+   "variant_of": null,
+   "model": "empires:geo/chr_a8e83bea.geo.json",
+   "texture": "empires:textures/entity/chr_a8e83bea.png",
+   "animation": "empires:animations/chr_a8e83bea.animation.json",
+   "scale": 1.0,
+   "actions": [
+    "bow",
+    "kowtow",
+    "present"
+   ],
+   "action_seconds": {
+    "bow": 1.833,
+    "kowtow": 3.333,
+    "present": 2.0
+   },
+   "greeting": "bow",
+   "status": {
+    "audited": true,
+    "converted": true,
+    "integrated": true,
+    "tested_in_game": "PASS",
+    "owner_approved": false
+   },
+   "source": {
+    "blend": "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-A8E83BEA/CHR-A8E83BEA.blend",
+    "glb": "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-A8E83BEA/exports/CHR-A8E83BEA.glb",
+    "texture": "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-A8E83BEA/textures/CHR-A8E83BEA_atlas.png",
+    "references": [
+     "SOURCE_ASSETS/asset project/Struktur NPC untuk forbidden city/Pemerintahan Daerah/Gubernur Provinsi (巡抚)/Anhui (安徽) sudah/康基田/康基田.jpeg"
+    ]
+   }
+  },
+  {
+   "character_id": "CHR-46CC0430",
+   "name": "Zhu Gui",
+   "name_zh": "朱珪",
+   "pinyin": "Zhu Gui",
+   "identity": "NAMED",
+   "category": "government_officials",
+   "role": "Gubernur provinsi Anhui",
+   "variant_of": null,
+   "model": "empires:geo/chr_46cc0430.geo.json",
+   "texture": "empires:textures/entity/chr_46cc0430.png",
+   "animation": "empires:animations/chr_46cc0430.animation.json",
+   "scale": 1.0,
+   "actions": [
+    "bow",
+    "kowtow",
+    "present"
+   ],
+   "action_seconds": {
+    "bow": 1.833,
+    "kowtow": 3.333,
+    "present": 2.0
+   },
+   "greeting": "bow",
+   "status": {
+    "audited": true,
+    "converted": true,
+    "integrated": true,
+    "tested_in_game": "PASS",
+    "owner_approved": false
+   },
+   "source": {
+    "blend": "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-46CC0430/CHR-46CC0430.blend",
+    "glb": "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-46CC0430/exports/CHR-46CC0430.glb",
+    "texture": "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-46CC0430/textures/CHR-46CC0430_atlas.png",
+    "references": [
+     "SOURCE_ASSETS/asset project/Struktur NPC untuk forbidden city/Pemerintahan Daerah/Gubernur Provinsi (巡抚)/Anhui (安徽) sudah/朱珪/朱珪.jpeg"
+    ]
+   }
+  },
+  {
+   "character_id": "CHR-8CC0EF81",
+   "name": "Xu Sizeng",
+   "name_zh": "徐嗣曾",
+   "pinyin": "Xu Sizeng",
+   "identity": "NAMED",
+   "category": "government_officials",
+   "role": "Gubernur provinsi Fujian",
+   "variant_of": null,
+   "model": "empires:geo/chr_8cc0ef81.geo.json",
+   "texture": "empires:textures/entity/chr_8cc0ef81.png",
+   "animation": "empires:animations/chr_8cc0ef81.animation.json",
+   "scale": 1.0,
+   "actions": [
+    "bow",
+    "kowtow",
+    "present"
+   ],
+   "action_seconds": {
+    "bow": 1.833,
+    "kowtow": 3.333,
+    "present": 2.0
+   },
+   "greeting": "bow",
+   "status": {
+    "audited": true,
+    "converted": true,
+    "integrated": true,
+    "tested_in_game": "PASS",
+    "owner_approved": false
+   },
+   "source": {
+    "blend": "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-8CC0EF81/CHR-8CC0EF81.blend",
+    "glb": "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-8CC0EF81/exports/CHR-8CC0EF81.glb",
+    "texture": "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-8CC0EF81/textures/CHR-8CC0EF81_atlas.png",
+    "references": [
+     "SOURCE_ASSETS/asset project/Struktur NPC untuk forbidden city/Pemerintahan Daerah/Gubernur Provinsi (巡抚)/Fujian (福建) sudah/徐嗣曾/徐嗣曾.jpeg"
+    ]
+   }
+  },
+  {
+   "character_id": "CHR-279F0E18",
+   "name": "Pu Lin",
+   "name_zh": "浦霖",
+   "pinyin": "Pu Lin",
+   "identity": "NAMED",
+   "category": "government_officials",
+   "role": "Gubernur provinsi Fujian; juga lembar Hunan",
+   "variant_of": null,
+   "model": "empires:geo/chr_279f0e18.geo.json",
+   "texture": "empires:textures/entity/chr_279f0e18.png",
+   "animation": "empires:animations/chr_279f0e18.animation.json",
+   "scale": 1.0,
+   "actions": [
+    "bow",
+    "kowtow",
+    "present"
+   ],
+   "action_seconds": {
+    "bow": 1.833,
+    "kowtow": 3.333,
+    "present": 2.0
+   },
+   "greeting": "bow",
+   "status": {
+    "audited": true,
+    "converted": true,
+    "integrated": true,
+    "tested_in_game": "PASS",
+    "owner_approved": false
+   },
+   "source": {
+    "blend": "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-279F0E18/CHR-279F0E18.blend",
+    "glb": "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-279F0E18/exports/CHR-279F0E18.glb",
+    "texture": "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-279F0E18/textures/CHR-279F0E18_atlas.png",
+    "references": [
+     "SOURCE_ASSETS/asset project/Struktur NPC untuk forbidden city/Pemerintahan Daerah/Gubernur Provinsi (巡抚)/Fujian (福建) sudah/浦霖/浦霖.jpeg",
+     "SOURCE_ASSETS/asset project/Struktur NPC untuk forbidden city/Pemerintahan Daerah/Gubernur Provinsi (巡抚)/Hunan (湖南) sudah/浦霖/浦霖.jpeg"
+    ]
+   }
+  },
+  {
+   "character_id": "CHR-BF5036C7",
+   "name": "Guo Shixun",
+   "name_zh": "郭世勋",
+   "pinyin": "Guo Shixun",
+   "identity": "NAMED",
+   "category": "government_officials",
+   "role": "Gubernur provinsi Guangdong",
+   "variant_of": null,
+   "model": "empires:geo/chr_bf5036c7.geo.json",
+   "texture": "empires:textures/entity/chr_bf5036c7.png",
+   "animation": "empires:animations/chr_bf5036c7.animation.json",
+   "scale": 1.0,
+   "actions": [
+    "bow",
+    "kowtow",
+    "present"
+   ],
+   "action_seconds": {
+    "bow": 1.833,
+    "kowtow": 3.333,
+    "present": 2.0
+   },
+   "greeting": "bow",
+   "status": {
+    "audited": true,
+    "converted": true,
+    "integrated": true,
+    "tested_in_game": "PASS",
+    "owner_approved": false
+   },
+   "source": {
+    "blend": "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-BF5036C7/CHR-BF5036C7.blend",
+    "glb": "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-BF5036C7/exports/CHR-BF5036C7.glb",
+    "texture": "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-BF5036C7/textures/CHR-BF5036C7_atlas.png",
+    "references": [
+     "SOURCE_ASSETS/asset project/Struktur NPC untuk forbidden city/Pemerintahan Daerah/Gubernur Provinsi (巡抚)/Guangdong (广东) sudah/郭世勋/郭世勋.jpeg"
+    ]
+   }
+  },
+  {
+   "character_id": "CHR-4DDC13D7",
+   "name": "Sun Yongqing",
+   "name_zh": "孙永清",
+   "pinyin": "Sun Yongqing",
+   "identity": "NAMED",
+   "category": "government_officials",
+   "role": "Gubernur provinsi Guangxi",
+   "variant_of": null,
+   "model": "empires:geo/chr_4ddc13d7.geo.json",
+   "texture": "empires:textures/entity/chr_4ddc13d7.png",
+   "animation": "empires:animations/chr_4ddc13d7.animation.json",
+   "scale": 1.0,
+   "actions": [
+    "bow",
+    "kowtow",
+    "present"
+   ],
+   "action_seconds": {
+    "bow": 1.833,
+    "kowtow": 3.333,
+    "present": 2.0
+   },
+   "greeting": "bow",
+   "status": {
+    "audited": true,
+    "converted": true,
+    "integrated": true,
+    "tested_in_game": "PASS",
+    "owner_approved": false
+   },
+   "source": {
+    "blend": "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-4DDC13D7/CHR-4DDC13D7.blend",
+    "glb": "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-4DDC13D7/exports/CHR-4DDC13D7.glb",
+    "texture": "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-4DDC13D7/textures/CHR-4DDC13D7_atlas.png",
+    "references": [
+     "SOURCE_ASSETS/asset project/Struktur NPC untuk forbidden city/Pemerintahan Daerah/Gubernur Provinsi (巡抚)/Guangxi (广西) sudah/孙永清/孙永清.jpeg"
+    ]
+   }
+  },
+  {
+   "character_id": "CHR-5A323708",
+   "name": "Chen Yongfu",
+   "name_zh": "陈用敷",
+   "pinyin": "Chen Yongfu",
+   "identity": "NAMED",
+   "category": "government_officials",
+   "role": "Gubernur provinsi Guangxi",
+   "variant_of": null,
+   "model": "empires:geo/chr_5a323708.geo.json",
+   "texture": "empires:textures/entity/chr_5a323708.png",
+   "animation": "empires:animations/chr_5a323708.animation.json",
+   "scale": 1.0,
+   "actions": [
+    "bow",
+    "kowtow",
+    "present"
+   ],
+   "action_seconds": {
+    "bow": 1.833,
+    "kowtow": 3.333,
+    "present": 2.0
+   },
+   "greeting": "bow",
+   "status": {
+    "audited": true,
+    "converted": true,
+    "integrated": true,
+    "tested_in_game": "PASS",
+    "owner_approved": false
+   },
+   "source": {
+    "blend": "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-5A323708/CHR-5A323708.blend",
+    "glb": "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-5A323708/exports/CHR-5A323708.glb",
+    "texture": "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-5A323708/textures/CHR-5A323708_atlas.png",
+    "references": [
+     "SOURCE_ASSETS/asset project/Struktur NPC untuk forbidden city/Pemerintahan Daerah/Gubernur Provinsi (巡抚)/Guangxi (广西) sudah/陈用敷/陈用敷.jpeg"
+    ]
+   }
+  },
+  {
+   "character_id": "CHR-4CDDC0A5",
+   "name": "Elechun",
+   "name_zh": "额勒春",
+   "pinyin": "Elechun",
+   "identity": "NAMED",
+   "category": "government_officials",
+   "role": "Gubernur provinsi Guizhou",
+   "variant_of": null,
+   "model": "empires:geo/chr_4cddc0a5.geo.json",
+   "texture": "empires:textures/entity/chr_4cddc0a5.png",
+   "animation": "empires:animations/chr_4cddc0a5.animation.json",
+   "scale": 1.0,
+   "actions": [
+    "bow",
+    "kowtow",
+    "present"
+   ],
+   "action_seconds": {
+    "bow": 1.833,
+    "kowtow": 3.333,
+    "present": 2.0
+   },
+   "greeting": "bow",
+   "status": {
+    "audited": true,
+    "converted": true,
+    "integrated": true,
+    "tested_in_game": "PASS",
+    "owner_approved": false
+   },
+   "source": {
+    "blend": "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-4CDDC0A5/CHR-4CDDC0A5.blend",
+    "glb": "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-4CDDC0A5/exports/CHR-4CDDC0A5.glb",
+    "texture": "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-4CDDC0A5/textures/CHR-4CDDC0A5_atlas.png",
+    "references": [
+     "SOURCE_ASSETS/asset project/Struktur NPC untuk forbidden city/Pemerintahan Daerah/Gubernur Provinsi (巡抚)/Guizhou (贵州)sudah/额勒春/额勒春.jpeg"
+    ]
+   }
+  },
+  {
+   "character_id": "CHR-67C17EFF",
+   "name": "Muhelin",
+   "name_zh": "穆和蔺",
+   "pinyin": "Muhelin",
+   "identity": "NAMED",
+   "category": "government_officials",
+   "role": "Gubernur provinsi Henan",
+   "variant_of": null,
+   "model": "empires:geo/chr_67c17eff.geo.json",
+   "texture": "empires:textures/entity/chr_67c17eff.png",
+   "animation": "empires:animations/chr_67c17eff.animation.json",
+   "scale": 1.0,
+   "actions": [
+    "bow",
+    "kowtow",
+    "present"
+   ],
+   "action_seconds": {
+    "bow": 1.833,
+    "kowtow": 3.333,
+    "present": 2.0
+   },
+   "greeting": "bow",
+   "status": {
+    "audited": true,
+    "converted": true,
+    "integrated": true,
+    "tested_in_game": "PASS",
+    "owner_approved": false
+   },
+   "source": {
+    "blend": "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-67C17EFF/CHR-67C17EFF.blend",
+    "glb": "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-67C17EFF/exports/CHR-67C17EFF.glb",
+    "texture": "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-67C17EFF/textures/CHR-67C17EFF_atlas.png",
+    "references": [
+     "SOURCE_ASSETS/asset project/Struktur NPC untuk forbidden city/Pemerintahan Daerah/Gubernur Provinsi (巡抚)/Henan (河南) sudah/穆和蔺/穆和蔺.jpeg"
+    ]
+   }
+  },
+  {
+   "character_id": "CHR-9B5C6663",
+   "name": "Huiling",
+   "name_zh": "惠龄",
+   "pinyin": "Huiling",
+   "identity": "NAMED",
+   "category": "government_officials",
+   "role": "Gubernur provinsi Hubei; juga lembar Shandong",
+   "variant_of": null,
+   "model": "empires:geo/chr_9b5c6663.geo.json",
+   "texture": "empires:textures/entity/chr_9b5c6663.png",
+   "animation": "empires:animations/chr_9b5c6663.animation.json",
+   "scale": 1.0,
+   "actions": [
+    "bow",
+    "kowtow",
+    "present"
+   ],
+   "action_seconds": {
+    "bow": 1.833,
+    "kowtow": 3.333,
+    "present": 2.0
+   },
+   "greeting": "bow",
+   "status": {
+    "audited": true,
+    "converted": true,
+    "integrated": true,
+    "tested_in_game": "PASS",
+    "owner_approved": false
+   },
+   "source": {
+    "blend": "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-9B5C6663/CHR-9B5C6663.blend",
+    "glb": "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-9B5C6663/exports/CHR-9B5C6663.glb",
+    "texture": "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-9B5C6663/textures/CHR-9B5C6663_atlas.png",
+    "references": [
+     "SOURCE_ASSETS/asset project/Struktur NPC untuk forbidden city/Pemerintahan Daerah/Gubernur Provinsi (巡抚)/Hubei (湖北) sudah/惠龄/惠龄.jpeg",
+     "SOURCE_ASSETS/asset project/Struktur NPC untuk forbidden city/Pemerintahan Daerah/Gubernur Provinsi (巡抚)/Shandong (山东)/惠龄/惠龄.jpeg"
+    ]
+   }
+  },
+  {
+   "character_id": "CHR-385CB5F0",
+   "name": "Funing",
+   "name_zh": "福宁",
+   "pinyin": "Funing",
+   "identity": "NAMED",
+   "category": "government_officials",
+   "role": "Gubernur provinsi Hubei",
+   "variant_of": null,
+   "model": "empires:geo/chr_385cb5f0.geo.json",
+   "texture": "empires:textures/entity/chr_385cb5f0.png",
+   "animation": "empires:animations/chr_385cb5f0.animation.json",
+   "scale": 1.0,
+   "actions": [
+    "bow",
+    "kowtow",
+    "present"
+   ],
+   "action_seconds": {
+    "bow": 1.833,
+    "kowtow": 3.333,
+    "present": 2.0
+   },
+   "greeting": "bow",
+   "status": {
+    "audited": true,
+    "converted": true,
+    "integrated": true,
+    "tested_in_game": "PASS",
+    "owner_approved": false
+   },
+   "source": {
+    "blend": "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-385CB5F0/CHR-385CB5F0.blend",
+    "glb": "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-385CB5F0/exports/CHR-385CB5F0.glb",
+    "texture": "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-385CB5F0/textures/CHR-385CB5F0_atlas.png",
+    "references": [
+     "SOURCE_ASSETS/asset project/Struktur NPC untuk forbidden city/Pemerintahan Daerah/Gubernur Provinsi (巡抚)/Hubei (湖北) sudah/福宁/福宁.jpeg"
+    ]
+   }
+  },
+  {
+   "character_id": "CHR-261E2720",
+   "name": "Feng Guangxiong",
+   "name_zh": "冯光熊",
+   "pinyin": "Feng Guangxiong",
+   "identity": "NAMED",
+   "category": "government_officials",
+   "role": "Gubernur provinsi Hunan",
+   "variant_of": null,
+   "model": "empires:geo/chr_261e2720.geo.json",
+   "texture": "empires:textures/entity/chr_261e2720.png",
+   "animation": "empires:animations/chr_261e2720.animation.json",
+   "scale": 1.0,
+   "actions": [
+    "bow",
+    "kowtow",
+    "present"
+   ],
+   "action_seconds": {
+    "bow": 1.833,
+    "kowtow": 3.333,
+    "present": 2.0
+   },
+   "greeting": "bow",
+   "status": {
+    "audited": true,
+    "converted": true,
+    "integrated": true,
+    "tested_in_game": "PASS",
+    "owner_approved": false
+   },
+   "source": {
+    "blend": "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-261E2720/CHR-261E2720.blend",
+    "glb": "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-261E2720/exports/CHR-261E2720.glb",
+    "texture": "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-261E2720/textures/CHR-261E2720_atlas.png",
+    "references": [
+     "SOURCE_ASSETS/asset project/Struktur NPC untuk forbidden city/Pemerintahan Daerah/Gubernur Provinsi (巡抚)/Hunan (湖南) sudah/冯光熊/冯光熊.jpeg"
+    ]
+   }
+  },
+  {
+   "character_id": "CHR-F4DD3C86",
+   "name": "Fusong",
+   "name_zh": "福崧",
+   "pinyin": "Fusong",
+   "identity": "NAMED",
+   "category": "government_officials",
+   "role": "Gubernur provinsi Jiangsu; juga slot Zhejiang",
+   "variant_of": null,
+   "model": "empires:geo/chr_f4dd3c86.geo.json",
+   "texture": "empires:textures/entity/chr_f4dd3c86.png",
+   "animation": "empires:animations/chr_f4dd3c86.animation.json",
+   "scale": 1.0,
+   "actions": [
+    "bow",
+    "kowtow",
+    "present"
+   ],
+   "action_seconds": {
+    "bow": 1.833,
+    "kowtow": 3.333,
+    "present": 2.0
+   },
+   "greeting": "bow",
+   "status": {
+    "audited": true,
+    "converted": true,
+    "integrated": true,
+    "tested_in_game": "PASS",
+    "owner_approved": false
+   },
+   "source": {
+    "blend": "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-F4DD3C86/CHR-F4DD3C86.blend",
+    "glb": "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-F4DD3C86/exports/CHR-F4DD3C86.glb",
+    "texture": "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-F4DD3C86/textures/CHR-F4DD3C86_atlas.png",
+    "references": [
+     "SOURCE_ASSETS/asset project/Struktur NPC untuk forbidden city/Pemerintahan Daerah/Gubernur Provinsi (巡抚)/Jiangsu (江苏) sudah/福崧/福崧 jiangsu.jpeg",
+     "SOURCE_ASSETS/asset project/Struktur NPC untuk forbidden city/Pemerintahan Daerah/Gubernur Provinsi (巡抚)/Zhejiang (浙江) sudah/福崧/福崧.jpeg"
+    ]
+   }
+  },
+  {
+   "character_id": "CHR-422762F5",
+   "name": "Yao Fen",
+   "name_zh": "姚棻",
+   "pinyin": "Yao Fen",
+   "identity": "NAMED",
+   "category": "government_officials",
+   "role": "Gubernur provinsi Jiangxi",
+   "variant_of": null,
+   "model": "empires:geo/chr_422762f5.geo.json",
+   "texture": "empires:textures/entity/chr_422762f5.png",
+   "animation": "empires:animations/chr_422762f5.animation.json",
+   "scale": 1.0,
+   "actions": [
+    "bow",
+    "kowtow",
+    "present"
+   ],
+   "action_seconds": {
+    "bow": 1.833,
+    "kowtow": 3.333,
+    "present": 2.0
+   },
+   "greeting": "bow",
+   "status": {
+    "audited": true,
+    "converted": true,
+    "integrated": true,
+    "tested_in_game": "PASS",
+    "owner_approved": false
+   },
+   "source": {
+    "blend": "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-422762F5/CHR-422762F5.blend",
+    "glb": "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-422762F5/exports/CHR-422762F5.glb",
+    "texture": "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-422762F5/textures/CHR-422762F5_atlas.png",
+    "references": [
+     "SOURCE_ASSETS/asset project/Struktur NPC untuk forbidden city/Pemerintahan Daerah/Gubernur Provinsi (巡抚)/Jiangxi (江西) sudah/何裕城/姚棻.jpeg"
+    ]
+   }
+  },
+  {
+   "character_id": "CHR-F11A44CC",
+   "name": "Qin Cheng'en",
+   "name_zh": "秦承恩",
+   "pinyin": "Qin Cheng'en",
+   "identity": "NAMED",
+   "category": "government_officials",
+   "role": "Gubernur provinsi Shaanxi",
+   "variant_of": null,
+   "model": "empires:geo/chr_f11a44cc.geo.json",
+   "texture": "empires:textures/entity/chr_f11a44cc.png",
+   "animation": "empires:animations/chr_f11a44cc.animation.json",
+   "scale": 1.0,
+   "actions": [
+    "bow",
+    "kowtow",
+    "present"
+   ],
+   "action_seconds": {
+    "bow": 1.833,
+    "kowtow": 3.333,
+    "present": 2.0
+   },
+   "greeting": "bow",
+   "status": {
+    "audited": true,
+    "converted": true,
+    "integrated": true,
+    "tested_in_game": "PASS",
+    "owner_approved": false
+   },
+   "source": {
+    "blend": "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-F11A44CC/CHR-F11A44CC.blend",
+    "glb": "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-F11A44CC/exports/CHR-F11A44CC.glb",
+    "texture": "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-F11A44CC/textures/CHR-F11A44CC_atlas.png",
+    "references": [
+     "SOURCE_ASSETS/asset project/Struktur NPC untuk forbidden city/Pemerintahan Daerah/Gubernur Provinsi (巡抚)/Shaanxi (陕西) sudah/秦承恩/秦承恩.jpeg"
+    ]
+   }
+  },
+  {
+   "character_id": "CHR-D7DFAB16",
+   "name": "Changlin",
+   "name_zh": "长麟",
+   "pinyin": "Changlin",
+   "identity": "NAMED",
+   "category": "government_officials",
+   "role": "Gubernur provinsi Shandong",
+   "variant_of": null,
+   "model": "empires:geo/chr_d7dfab16.geo.json",
+   "texture": "empires:textures/entity/chr_d7dfab16.png",
+   "animation": "empires:animations/chr_d7dfab16.animation.json",
+   "scale": 1.0,
+   "actions": [
+    "bow",
+    "kowtow",
+    "present"
+   ],
+   "action_seconds": {
+    "bow": 1.833,
+    "kowtow": 3.333,
+    "present": 2.0
+   },
+   "greeting": "bow",
+   "status": {
+    "audited": true,
+    "converted": true,
+    "integrated": true,
+    "tested_in_game": "PASS",
+    "owner_approved": false
+   },
+   "source": {
+    "blend": "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-D7DFAB16/CHR-D7DFAB16.blend",
+    "glb": "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-D7DFAB16/exports/CHR-D7DFAB16.glb",
+    "texture": "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-D7DFAB16/textures/CHR-D7DFAB16_atlas.png",
+    "references": [
+     "SOURCE_ASSETS/asset project/Struktur NPC untuk forbidden city/Pemerintahan Daerah/Gubernur Provinsi (巡抚)/Shandong (山东)/长麟/长麟.jpeg"
+    ]
+   }
+  },
+  {
+   "character_id": "CHR-26CCA78A",
+   "name": "Shulin",
+   "name_zh": "书麟",
+   "pinyin": "Shulin",
+   "identity": "NAMED",
+   "category": "government_officials",
+   "role": "Gubernur provinsi Shanxi",
+   "variant_of": null,
+   "model": "empires:geo/chr_26cca78a.geo.json",
+   "texture": "empires:textures/entity/chr_26cca78a.png",
+   "animation": "empires:animations/chr_26cca78a.animation.json",
+   "scale": 1.0,
+   "actions": [
+    "bow",
+    "kowtow",
+    "present"
+   ],
+   "action_seconds": {
+    "bow": 1.833,
+    "kowtow": 3.333,
+    "present": 2.0
+   },
+   "greeting": "bow",
+   "status": {
+    "audited": true,
+    "converted": true,
+    "integrated": true,
+    "tested_in_game": "PASS",
+    "owner_approved": false
+   },
+   "source": {
+    "blend": "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-26CCA78A/CHR-26CCA78A.blend",
+    "glb": "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-26CCA78A/exports/CHR-26CCA78A.glb",
+    "texture": "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-26CCA78A/textures/CHR-26CCA78A_atlas.png",
+    "references": [
+     "SOURCE_ASSETS/asset project/Struktur NPC untuk forbidden city/Pemerintahan Daerah/Gubernur Provinsi (巡抚)/Shanxi (山西) sudah/书麟/书麟.jpeg"
+    ]
+   }
+  },
+  {
+   "character_id": "CHR-4AAAECDF",
+   "name": "Haining",
+   "name_zh": "海宁",
+   "pinyin": "Haining",
+   "identity": "NAMED",
+   "category": "government_officials",
+   "role": "Gubernur provinsi Shanxi; juga lembar Zhejiang",
+   "variant_of": null,
+   "model": "empires:geo/chr_4aaaecdf.geo.json",
+   "texture": "empires:textures/entity/chr_4aaaecdf.png",
+   "animation": "empires:animations/chr_4aaaecdf.animation.json",
+   "scale": 1.0,
+   "actions": [
+    "bow",
+    "kowtow",
+    "present"
+   ],
+   "action_seconds": {
+    "bow": 1.833,
+    "kowtow": 3.333,
+    "present": 2.0
+   },
+   "greeting": "bow",
+   "status": {
+    "audited": true,
+    "converted": true,
+    "integrated": true,
+    "tested_in_game": "PASS",
+    "owner_approved": false
+   },
+   "source": {
+    "blend": "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-4AAAECDF/CHR-4AAAECDF.blend",
+    "glb": "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-4AAAECDF/exports/CHR-4AAAECDF.glb",
+    "texture": "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-4AAAECDF/textures/CHR-4AAAECDF_atlas.png",
+    "references": [
+     "SOURCE_ASSETS/asset project/Struktur NPC untuk forbidden city/Pemerintahan Daerah/Gubernur Provinsi (巡抚)/Shanxi (山西) sudah/海宁/海宁.jpeg",
+     "SOURCE_ASSETS/asset project/Struktur NPC untuk forbidden city/Pemerintahan Daerah/Gubernur Provinsi (巡抚)/Zhejiang (浙江) sudah/海宁/海宁.jpeg"
+    ]
+   }
+  },
+  {
+   "character_id": "CHR-4A1E16A2",
+   "name": "Tan Shangzhong",
+   "name_zh": "谭尚忠",
+   "pinyin": "Tan Shangzhong",
+   "identity": "NAMED",
+   "category": "government_officials",
+   "role": "Gubernur provinsi Yunnan",
+   "variant_of": null,
+   "model": "empires:geo/chr_4a1e16a2.geo.json",
+   "texture": "empires:textures/entity/chr_4a1e16a2.png",
+   "animation": "empires:animations/chr_4a1e16a2.animation.json",
+   "scale": 1.0,
+   "actions": [
+    "bow",
+    "kowtow",
+    "present"
+   ],
+   "action_seconds": {
+    "bow": 1.833,
+    "kowtow": 3.333,
+    "present": 2.0
+   },
+   "greeting": "bow",
+   "status": {
+    "audited": true,
+    "converted": true,
+    "integrated": true,
+    "tested_in_game": "PASS",
+    "owner_approved": false
+   },
+   "source": {
+    "blend": "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-4A1E16A2/CHR-4A1E16A2.blend",
+    "glb": "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-4A1E16A2/exports/CHR-4A1E16A2.glb",
+    "texture": "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-4A1E16A2/textures/CHR-4A1E16A2_atlas.png",
+    "references": [
+     "SOURCE_ASSETS/asset project/Struktur NPC untuk forbidden city/Pemerintahan Daerah/Gubernur Provinsi (巡抚)/Yunnan (云南) sudah/谭尚忠/谭尚忠.jpeg"
+    ]
+   }
+  },
+  {
+   "character_id": "CHR-FD37A392",
+   "name": "Langgan",
+   "name_zh": "琅玕",
+   "pinyin": "Langgan",
+   "identity": "NAMED",
+   "category": "government_officials",
+   "role": "Gubernur provinsi Zhejiang",
+   "variant_of": null,
+   "model": "empires:geo/chr_fd37a392.geo.json",
+   "texture": "empires:textures/entity/chr_fd37a392.png",
+   "animation": "empires:animations/chr_fd37a392.animation.json",
+   "scale": 1.0,
+   "actions": [
+    "bow",
+    "kowtow",
+    "present"
+   ],
+   "action_seconds": {
+    "bow": 1.833,
+    "kowtow": 3.333,
+    "present": 2.0
+   },
+   "greeting": "bow",
+   "status": {
+    "audited": true,
+    "converted": true,
+    "integrated": true,
+    "tested_in_game": "PASS",
+    "owner_approved": false
+   },
+   "source": {
+    "blend": "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-FD37A392/CHR-FD37A392.blend",
+    "glb": "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-FD37A392/exports/CHR-FD37A392.glb",
+    "texture": "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-FD37A392/textures/CHR-FD37A392_atlas.png",
+    "references": [
+     "SOURCE_ASSETS/asset project/Struktur NPC untuk forbidden city/Pemerintahan Daerah/Gubernur Provinsi (巡抚)/Zhejiang (浙江) sudah/琅玕/琅玕.jpeg"
+    ]
+   }
+  },
+  {
+   "character_id": "GEN-PAL-01",
+   "name": "Kepala Kasim",
+   "name_zh": "总管太监",
+   "pinyin": "Zongguan Taijian",
+   "identity": "GENERIC_FICTIONAL",
+   "category": "palace_administration",
+   "role": "Kepala kasim",
+   "variant_of": null,
+   "model": "empires:geo/gen_pal_01.geo.json",
+   "texture": "empires:textures/entity/gen_pal_01.png",
+   "animation": "empires:animations/gen_pal_01.animation.json",
+   "scale": 1.0,
+   "actions": [
+    "bow",
+    "kowtow",
+    "present"
+   ],
+   "action_seconds": {
+    "bow": 1.833,
+    "kowtow": 3.333,
+    "present": 2.0
+   },
+   "greeting": "bow",
+   "status": {
+    "audited": true,
+    "converted": true,
+    "integrated": true,
+    "tested_in_game": "PASS",
+    "owner_approved": false
+   },
+   "source": {
+    "blend": "CHARACTER_PRODUCTION/CHARACTERS/PALACE_ADMINISTRATION/GEN-PAL-01/GEN-PAL-01.blend",
+    "glb": "CHARACTER_PRODUCTION/CHARACTERS/PALACE_ADMINISTRATION/GEN-PAL-01/exports/GEN-PAL-01.glb",
+    "texture": "CHARACTER_PRODUCTION/CHARACTERS/PALACE_ADMINISTRATION/GEN-PAL-01/textures/GEN-PAL-01_atlas.png",
+    "references": []
+   }
+  },
+  {
+   "character_id": "GEN-PAL-02",
+   "name": "Kasim Senior",
+   "name_zh": "首领太监",
+   "pinyin": "Shouling Taijian",
+   "identity": "GENERIC_FICTIONAL",
+   "category": "palace_administration",
+   "role": "Kasim senior",
+   "variant_of": null,
+   "model": "empires:geo/gen_pal_02.geo.json",
+   "texture": "empires:textures/entity/gen_pal_02.png",
+   "animation": "empires:animations/gen_pal_02.animation.json",
+   "scale": 1.0,
+   "actions": [
+    "bow",
+    "kowtow",
+    "present"
+   ],
+   "action_seconds": {
+    "bow": 1.833,
+    "kowtow": 3.333,
+    "present": 2.0
+   },
+   "greeting": "bow",
+   "status": {
+    "audited": true,
+    "converted": true,
+    "integrated": true,
+    "tested_in_game": "PASS",
+    "owner_approved": false
+   },
+   "source": {
+    "blend": "CHARACTER_PRODUCTION/CHARACTERS/PALACE_ADMINISTRATION/GEN-PAL-02/GEN-PAL-02.blend",
+    "glb": "CHARACTER_PRODUCTION/CHARACTERS/PALACE_ADMINISTRATION/GEN-PAL-02/exports/GEN-PAL-02.glb",
+    "texture": "CHARACTER_PRODUCTION/CHARACTERS/PALACE_ADMINISTRATION/GEN-PAL-02/textures/GEN-PAL-02_atlas.png",
+    "references": []
+   }
+  },
+  {
+   "character_id": "GEN-PAL-03",
+   "name": "Menteri Rumah Tangga Istana",
+   "name_zh": "总管内务府大臣",
+   "pinyin": "Zongguan Neiwufu Dachen",
+   "identity": "GENERIC_FICTIONAL",
+   "category": "palace_administration",
+   "role": "Kepala administrasi istana",
+   "variant_of": null,
+   "model": "empires:geo/gen_pal_03.geo.json",
+   "texture": "empires:textures/entity/gen_pal_03.png",
+   "animation": "empires:animations/gen_pal_03.animation.json",
+   "scale": 1.0,
+   "actions": [
+    "bow",
+    "kowtow",
+    "present"
+   ],
+   "action_seconds": {
+    "bow": 1.833,
+    "kowtow": 3.333,
+    "present": 2.0
+   },
+   "greeting": "bow",
+   "status": {
+    "audited": true,
+    "converted": true,
+    "integrated": true,
+    "tested_in_game": "PASS",
+    "owner_approved": false
+   },
+   "source": {
+    "blend": "CHARACTER_PRODUCTION/CHARACTERS/PALACE_ADMINISTRATION/GEN-PAL-03/GEN-PAL-03.blend",
+    "glb": "CHARACTER_PRODUCTION/CHARACTERS/PALACE_ADMINISTRATION/GEN-PAL-03/exports/GEN-PAL-03.glb",
+    "texture": "CHARACTER_PRODUCTION/CHARACTERS/PALACE_ADMINISTRATION/GEN-PAL-03/textures/GEN-PAL-03_atlas.png",
+    "references": []
+   }
+  },
+  {
+   "character_id": "GEN-PAL-04",
+   "name": "Pelayan Istana",
+   "name_zh": "太监",
+   "pinyin": "Taijian",
+   "identity": "GENERIC_FICTIONAL",
+   "category": "palace_administration",
+   "role": "Kasim pelayan pembawa nampan",
+   "variant_of": null,
+   "model": "empires:geo/gen_pal_04.geo.json",
+   "texture": "empires:textures/entity/gen_pal_04.png",
+   "animation": "empires:animations/gen_pal_04.animation.json",
+   "scale": 1.0,
+   "actions": [
+    "bow",
+    "kowtow",
+    "present"
+   ],
+   "action_seconds": {
+    "bow": 1.833,
+    "kowtow": 3.333,
+    "present": 2.0
+   },
+   "greeting": "bow",
+   "status": {
+    "audited": true,
+    "converted": true,
+    "integrated": true,
+    "tested_in_game": "PASS",
+    "owner_approved": false
+   },
+   "source": {
+    "blend": "CHARACTER_PRODUCTION/CHARACTERS/PALACE_ADMINISTRATION/GEN-PAL-04/GEN-PAL-04.blend",
+    "glb": "CHARACTER_PRODUCTION/CHARACTERS/PALACE_ADMINISTRATION/GEN-PAL-04/exports/GEN-PAL-04.glb",
+    "texture": "CHARACTER_PRODUCTION/CHARACTERS/PALACE_ADMINISTRATION/GEN-PAL-04/textures/GEN-PAL-04_atlas.png",
+    "references": []
+   }
+  },
+  {
+   "character_id": "GEN-PAL-05",
+   "name": "Dayang Istana",
+   "name_zh": "宫女",
+   "pinyin": "Gongnü",
+   "identity": "GENERIC_FICTIONAL",
+   "category": "palace_administration",
+   "role": "Dayang pelayan",
+   "variant_of": null,
+   "model": "empires:geo/gen_pal_05.geo.json",
+   "texture": "empires:textures/entity/gen_pal_05.png",
+   "animation": "empires:animations/gen_pal_05.animation.json",
+   "scale": 1.0,
+   "actions": [
+    "bow",
+    "curtsy",
+    "present"
+   ],
+   "action_seconds": {
+    "bow": 1.833,
+    "curtsy": 1.833,
+    "present": 2.0
+   },
+   "greeting": "curtsy",
+   "status": {
+    "audited": true,
+    "converted": true,
+    "integrated": true,
+    "tested_in_game": "PASS",
+    "owner_approved": false
+   },
+   "source": {
+    "blend": "CHARACTER_PRODUCTION/CHARACTERS/PALACE_ADMINISTRATION/GEN-PAL-05/GEN-PAL-05.blend",
+    "glb": "CHARACTER_PRODUCTION/CHARACTERS/PALACE_ADMINISTRATION/GEN-PAL-05/exports/GEN-PAL-05.glb",
+    "texture": "CHARACTER_PRODUCTION/CHARACTERS/PALACE_ADMINISTRATION/GEN-PAL-05/textures/GEN-PAL-05_atlas.png",
+    "references": []
+   }
+  },
+  {
+   "character_id": "GEN-PAL-06",
+   "name": "Petugas Departemen Perbendaharaan",
+   "name_zh": "广储司",
+   "pinyin": "Guangchu Si",
+   "identity": "GENERIC_FICTIONAL",
+   "category": "palace_administration",
+   "role": "Staf gudang dan perbendaharaan",
+   "variant_of": null,
+   "model": "empires:geo/gen_pal_06.geo.json",
+   "texture": "empires:textures/entity/gen_pal_06.png",
+   "animation": "empires:animations/gen_pal_06.animation.json",
+   "scale": 1.0,
+   "actions": [
+    "bow",
+    "kowtow",
+    "work"
+   ],
+   "action_seconds": {
+    "bow": 1.833,
+    "kowtow": 3.333,
+    "work": 1.0
+   },
+   "greeting": "bow",
+   "status": {
+    "audited": true,
+    "converted": true,
+    "integrated": true,
+    "tested_in_game": "PASS",
+    "owner_approved": false
+   },
+   "source": {
+    "blend": "CHARACTER_PRODUCTION/CHARACTERS/PALACE_ADMINISTRATION/GEN-PAL-06/GEN-PAL-06.blend",
+    "glb": "CHARACTER_PRODUCTION/CHARACTERS/PALACE_ADMINISTRATION/GEN-PAL-06/exports/GEN-PAL-06.glb",
+    "texture": "CHARACTER_PRODUCTION/CHARACTERS/PALACE_ADMINISTRATION/GEN-PAL-06/textures/GEN-PAL-06_atlas.png",
+    "references": []
+   }
+  },
+  {
+   "character_id": "GEN-PAL-07",
+   "name": "Petugas Departemen Pengawal dan Perburuan",
+   "name_zh": "都虞司",
+   "pinyin": "Duyu Si",
+   "identity": "GENERIC_FICTIONAL",
+   "category": "palace_administration",
+   "role": "Staf personalia dan perburuan",
+   "variant_of": null,
+   "model": "empires:geo/gen_pal_07.geo.json",
+   "texture": "empires:textures/entity/gen_pal_07.png",
+   "animation": "empires:animations/gen_pal_07.animation.json",
+   "scale": 1.0,
+   "actions": [
+    "bow",
+    "draw",
+    "salute_kneel"
+   ],
+   "action_seconds": {
+    "bow": 1.833,
+    "draw": 2.167,
+    "salute_kneel": 2.0
+   },
+   "greeting": "salute_kneel",
+   "status": {
+    "audited": true,
+    "converted": true,
+    "integrated": true,
+    "tested_in_game": "PASS",
+    "owner_approved": false
+   },
+   "source": {
+    "blend": "CHARACTER_PRODUCTION/CHARACTERS/PALACE_ADMINISTRATION/GEN-PAL-07/GEN-PAL-07.blend",
+    "glb": "CHARACTER_PRODUCTION/CHARACTERS/PALACE_ADMINISTRATION/GEN-PAL-07/exports/GEN-PAL-07.glb",
+    "texture": "CHARACTER_PRODUCTION/CHARACTERS/PALACE_ADMINISTRATION/GEN-PAL-07/textures/GEN-PAL-07_atlas.png",
+    "references": []
+   }
+  },
+  {
+   "character_id": "GEN-PAL-08",
+   "name": "Petugas Departemen Upacara",
+   "name_zh": "掌仪司",
+   "pinyin": "Zhangyi Si",
+   "identity": "GENERIC_FICTIONAL",
+   "category": "palace_administration",
+   "role": "Staf upacara",
+   "variant_of": null,
+   "model": "empires:geo/gen_pal_08.geo.json",
+   "texture": "empires:textures/entity/gen_pal_08.png",
+   "animation": "empires:animations/gen_pal_08.animation.json",
+   "scale": 1.0,
+   "actions": [
+    "bow",
+    "kowtow",
+    "present"
+   ],
+   "action_seconds": {
+    "bow": 1.833,
+    "kowtow": 3.333,
+    "present": 2.0
+   },
+   "greeting": "bow",
+   "status": {
+    "audited": true,
+    "converted": true,
+    "integrated": true,
+    "tested_in_game": "PASS",
+    "owner_approved": false
+   },
+   "source": {
+    "blend": "CHARACTER_PRODUCTION/CHARACTERS/PALACE_ADMINISTRATION/GEN-PAL-08/GEN-PAL-08.blend",
+    "glb": "CHARACTER_PRODUCTION/CHARACTERS/PALACE_ADMINISTRATION/GEN-PAL-08/exports/GEN-PAL-08.glb",
+    "texture": "CHARACTER_PRODUCTION/CHARACTERS/PALACE_ADMINISTRATION/GEN-PAL-08/textures/GEN-PAL-08_atlas.png",
+    "references": []
+   }
+  },
+  {
+   "character_id": "GEN-PAL-09",
+   "name": "Petugas Departemen Akuntansi",
+   "name_zh": "会计司",
+   "pinyin": "Kuaiji Si",
+   "identity": "GENERIC_FICTIONAL",
+   "category": "palace_administration",
+   "role": "Juru hitung tanah dan pendapatan",
+   "variant_of": null,
+   "model": "empires:geo/gen_pal_09.geo.json",
+   "texture": "empires:textures/entity/gen_pal_09.png",
+   "animation": "empires:animations/gen_pal_09.animation.json",
+   "scale": 1.0,
+   "actions": [
+    "bow",
+    "kowtow",
+    "work"
+   ],
+   "action_seconds": {
+    "bow": 1.833,
+    "kowtow": 3.333,
+    "work": 1.0
+   },
+   "greeting": "bow",
+   "status": {
+    "audited": true,
+    "converted": true,
+    "integrated": true,
+    "tested_in_game": "PASS",
+    "owner_approved": false
+   },
+   "source": {
+    "blend": "CHARACTER_PRODUCTION/CHARACTERS/PALACE_ADMINISTRATION/GEN-PAL-09/GEN-PAL-09.blend",
+    "glb": "CHARACTER_PRODUCTION/CHARACTERS/PALACE_ADMINISTRATION/GEN-PAL-09/exports/GEN-PAL-09.glb",
+    "texture": "CHARACTER_PRODUCTION/CHARACTERS/PALACE_ADMINISTRATION/GEN-PAL-09/textures/GEN-PAL-09_atlas.png",
+    "references": []
+   }
+  },
+  {
+   "character_id": "GEN-PAL-10",
+   "name": "Petugas Departemen Konstruksi",
+   "name_zh": "营造司",
+   "pinyin": "Yingzao Si",
+   "identity": "GENERIC_FICTIONAL",
+   "category": "palace_administration",
+   "role": "Pengawas bangunan istana",
+   "variant_of": null,
+   "model": "empires:geo/gen_pal_10.geo.json",
+   "texture": "empires:textures/entity/gen_pal_10.png",
+   "animation": "empires:animations/gen_pal_10.animation.json",
+   "scale": 1.0,
+   "actions": [
+    "bow",
+    "kowtow",
+    "work"
+   ],
+   "action_seconds": {
+    "bow": 1.833,
+    "kowtow": 3.333,
+    "work": 1.0
+   },
+   "greeting": "bow",
+   "status": {
+    "audited": true,
+    "converted": true,
+    "integrated": true,
+    "tested_in_game": "PASS",
+    "owner_approved": false
+   },
+   "source": {
+    "blend": "CHARACTER_PRODUCTION/CHARACTERS/PALACE_ADMINISTRATION/GEN-PAL-10/GEN-PAL-10.blend",
+    "glb": "CHARACTER_PRODUCTION/CHARACTERS/PALACE_ADMINISTRATION/GEN-PAL-10/exports/GEN-PAL-10.glb",
+    "texture": "CHARACTER_PRODUCTION/CHARACTERS/PALACE_ADMINISTRATION/GEN-PAL-10/textures/GEN-PAL-10_atlas.png",
+    "references": []
+   }
+  },
+  {
+   "character_id": "GEN-PAL-11",
+   "name": "Petugas Departemen Peradilan",
+   "name_zh": "慎刑司",
+   "pinyin": "Shenxing Si",
+   "identity": "GENERIC_FICTIONAL",
+   "category": "palace_administration",
+   "role": "Penegak disiplin istana",
+   "variant_of": null,
+   "model": "empires:geo/gen_pal_11.geo.json",
+   "texture": "empires:textures/entity/gen_pal_11.png",
+   "animation": "empires:animations/gen_pal_11.animation.json",
+   "scale": 1.0,
+   "actions": [
+    "bow",
+    "guard",
+    "kowtow"
+   ],
+   "action_seconds": {
+    "bow": 1.833,
+    "guard": 1.833,
+    "kowtow": 3.333
+   },
+   "greeting": "bow",
+   "status": {
+    "audited": true,
+    "converted": true,
+    "integrated": true,
+    "tested_in_game": "PASS",
+    "owner_approved": false
+   },
+   "source": {
+    "blend": "CHARACTER_PRODUCTION/CHARACTERS/PALACE_ADMINISTRATION/GEN-PAL-11/GEN-PAL-11.blend",
+    "glb": "CHARACTER_PRODUCTION/CHARACTERS/PALACE_ADMINISTRATION/GEN-PAL-11/exports/GEN-PAL-11.glb",
+    "texture": "CHARACTER_PRODUCTION/CHARACTERS/PALACE_ADMINISTRATION/GEN-PAL-11/textures/GEN-PAL-11_atlas.png",
+    "references": []
+   }
+  },
+  {
+   "character_id": "GEN-PAL-12",
+   "name": "Petugas Departemen Peternakan",
+   "name_zh": "庆丰司",
+   "pinyin": "Qingfeng Si",
+   "identity": "GENERIC_FICTIONAL",
+   "category": "palace_administration",
+   "role": "Pengurus ternak istana",
+   "variant_of": null,
+   "model": "empires:geo/gen_pal_12.geo.json",
+   "texture": "empires:textures/entity/gen_pal_12.png",
+   "animation": "empires:animations/gen_pal_12.animation.json",
+   "scale": 1.0,
+   "actions": [
+    "bow",
+    "kowtow",
+    "work"
+   ],
+   "action_seconds": {
+    "bow": 1.833,
+    "kowtow": 3.333,
+    "work": 1.0
+   },
+   "greeting": "bow",
+   "status": {
+    "audited": true,
+    "converted": true,
+    "integrated": true,
+    "tested_in_game": "PASS",
+    "owner_approved": false
+   },
+   "source": {
+    "blend": "CHARACTER_PRODUCTION/CHARACTERS/PALACE_ADMINISTRATION/GEN-PAL-12/GEN-PAL-12.blend",
+    "glb": "CHARACTER_PRODUCTION/CHARACTERS/PALACE_ADMINISTRATION/GEN-PAL-12/exports/GEN-PAL-12.glb",
+    "texture": "CHARACTER_PRODUCTION/CHARACTERS/PALACE_ADMINISTRATION/GEN-PAL-12/textures/GEN-PAL-12_atlas.png",
+    "references": []
+   }
+  },
+  {
+   "character_id": "GEN-GOV-01",
+   "name": "Menteri Ritus",
+   "name_zh": "礼部尚书",
+   "pinyin": "Libu Shangshu",
+   "identity": "GENERIC_FICTIONAL",
+   "category": "government_officials",
+   "role": "Menteri Ritus (tokoh generik)",
+   "variant_of": null,
+   "model": "empires:geo/gen_gov_01.geo.json",
+   "texture": "empires:textures/entity/gen_gov_01.png",
+   "animation": "empires:animations/gen_gov_01.animation.json",
+   "scale": 1.0,
+   "actions": [
+    "bow",
+    "kowtow",
+    "present"
+   ],
+   "action_seconds": {
+    "bow": 1.833,
+    "kowtow": 3.333,
+    "present": 2.0
+   },
+   "greeting": "bow",
+   "status": {
+    "audited": true,
+    "converted": true,
+    "integrated": true,
+    "tested_in_game": "PASS",
+    "owner_approved": false
+   },
+   "source": {
+    "blend": "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/GEN-GOV-01/GEN-GOV-01.blend",
+    "glb": "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/GEN-GOV-01/exports/GEN-GOV-01.glb",
+    "texture": "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/GEN-GOV-01/textures/GEN-GOV-01_atlas.png",
+    "references": []
+   }
+  },
+  {
+   "character_id": "GEN-GOV-02",
+   "name": "Staf Kementerian Ritus",
+   "name_zh": "礼部司官",
+   "pinyin": "Libu Siguan",
+   "identity": "GENERIC_FICTIONAL",
+   "category": "government_officials",
+   "role": "Petugas upacara",
+   "variant_of": null,
+   "model": "empires:geo/gen_gov_02.geo.json",
+   "texture": "empires:textures/entity/gen_gov_02.png",
+   "animation": "empires:animations/gen_gov_02.animation.json",
+   "scale": 1.0,
+   "actions": [
+    "bow",
+    "kowtow",
+    "present"
+   ],
+   "action_seconds": {
+    "bow": 1.833,
+    "kowtow": 3.333,
+    "present": 2.0
+   },
+   "greeting": "bow",
+   "status": {
+    "audited": true,
+    "converted": true,
+    "integrated": true,
+    "tested_in_game": "PASS",
+    "owner_approved": false
+   },
+   "source": {
+    "blend": "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/GEN-GOV-02/GEN-GOV-02.blend",
+    "glb": "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/GEN-GOV-02/exports/GEN-GOV-02.glb",
+    "texture": "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/GEN-GOV-02/textures/GEN-GOV-02_atlas.png",
+    "references": []
+   }
+  },
+  {
+   "character_id": "GEN-GOV-03",
+   "name": "Juru Tulis Provinsi",
+   "name_zh": "书吏",
+   "pinyin": "Shuli",
+   "identity": "GENERIC_FICTIONAL",
+   "category": "government_officials",
+   "role": "Juru tulis kantor provinsi",
+   "variant_of": null,
+   "model": "empires:geo/gen_gov_03.geo.json",
+   "texture": "empires:textures/entity/gen_gov_03.png",
+   "animation": "empires:animations/gen_gov_03.animation.json",
+   "scale": 1.0,
+   "actions": [
+    "bow",
+    "kowtow",
+    "work"
+   ],
+   "action_seconds": {
+    "bow": 1.833,
+    "kowtow": 3.333,
+    "work": 1.0
+   },
+   "greeting": "bow",
+   "status": {
+    "audited": true,
+    "converted": true,
+    "integrated": true,
+    "tested_in_game": "PASS",
+    "owner_approved": false
+   },
+   "source": {
+    "blend": "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/GEN-GOV-03/GEN-GOV-03.blend",
+    "glb": "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/GEN-GOV-03/exports/GEN-GOV-03.glb",
+    "texture": "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/GEN-GOV-03/textures/GEN-GOV-03_atlas.png",
+    "references": []
+   }
+  },
+  {
+   "character_id": "GEN-GOV-04",
+   "name": "Pembawa Dokumen Provinsi",
+   "name_zh": "差役",
+   "pinyin": "Chaiyi",
+   "identity": "GENERIC_FICTIONAL",
+   "category": "government_officials",
+   "role": "Pembawa dokumen kantor",
+   "variant_of": null,
+   "model": "empires:geo/gen_gov_04.geo.json",
+   "texture": "empires:textures/entity/gen_gov_04.png",
+   "animation": "empires:animations/gen_gov_04.animation.json",
+   "scale": 1.0,
+   "actions": [
+    "bow",
+    "greet",
+    "kowtow"
+   ],
+   "action_seconds": {
+    "bow": 1.833,
+    "greet": 1.833,
+    "kowtow": 3.333
+   },
+   "greeting": "bow",
+   "status": {
+    "audited": true,
+    "converted": true,
+    "integrated": true,
+    "tested_in_game": "PASS",
+    "owner_approved": false
+   },
+   "source": {
+    "blend": "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/GEN-GOV-04/GEN-GOV-04.blend",
+    "glb": "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/GEN-GOV-04/exports/GEN-GOV-04.glb",
+    "texture": "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/GEN-GOV-04/textures/GEN-GOV-04_atlas.png",
+    "references": []
+   }
+  },
+  {
+   "character_id": "GEN-GOV-05",
+   "name": "Petugas Loket",
+   "name_zh": "典吏",
+   "pinyin": "Dianli",
+   "identity": "GENERIC_FICTIONAL",
+   "category": "government_officials",
+   "role": "Petugas loket pemerintahan; memenuhi peran administrator roster induk",
+   "variant_of": null,
+   "model": "empires:geo/gen_gov_05.geo.json",
+   "texture": "empires:textures/entity/gen_gov_05.png",
+   "animation": "empires:animations/gen_gov_05.animation.json",
+   "scale": 1.0,
+   "actions": [
+    "bow",
+    "kowtow",
+    "present"
+   ],
+   "action_seconds": {
+    "bow": 1.833,
+    "kowtow": 3.333,
+    "present": 2.0
+   },
+   "greeting": "bow",
+   "status": {
+    "audited": true,
+    "converted": true,
+    "integrated": true,
+    "tested_in_game": "PASS",
+    "owner_approved": false
+   },
+   "source": {
+    "blend": "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/GEN-GOV-05/GEN-GOV-05.blend",
+    "glb": "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/GEN-GOV-05/exports/GEN-GOV-05.glb",
+    "texture": "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/GEN-GOV-05/textures/GEN-GOV-05_atlas.png",
+    "references": []
+   }
+  },
+  {
+   "character_id": "GEN-MIL-01",
+   "name": "Komandan Delapan Panji",
+   "name_zh": "八旗都统",
+   "pinyin": "Baqi Dutong",
+   "identity": "GENERIC_FICTIONAL",
+   "category": "military",
+   "role": "Komandan panji",
+   "variant_of": null,
+   "model": "empires:geo/gen_mil_01.geo.json",
+   "texture": "empires:textures/entity/gen_mil_01.png",
+   "animation": "empires:animations/gen_mil_01.animation.json",
+   "scale": 1.0,
+   "actions": [
+    "bow",
+    "guard",
+    "salute_kneel"
+   ],
+   "action_seconds": {
+    "bow": 1.833,
+    "guard": 1.833,
+    "salute_kneel": 2.0
+   },
+   "greeting": "salute_kneel",
+   "status": {
+    "audited": true,
+    "converted": true,
+    "integrated": true,
+    "tested_in_game": "PASS",
+    "owner_approved": false
+   },
+   "source": {
+    "blend": "CHARACTER_PRODUCTION/CHARACTERS/MILITARY/GEN-MIL-01/GEN-MIL-01.blend",
+    "glb": "CHARACTER_PRODUCTION/CHARACTERS/MILITARY/GEN-MIL-01/exports/GEN-MIL-01.glb",
+    "texture": "CHARACTER_PRODUCTION/CHARACTERS/MILITARY/GEN-MIL-01/textures/GEN-MIL-01_atlas.png",
+    "references": []
+   }
+  },
+  {
+   "character_id": "GEN-MIL-02",
+   "name": "Wakil Komandan Panji",
+   "name_zh": "八旗副都统",
+   "pinyin": "Baqi Fu Dutong",
+   "identity": "GENERIC_FICTIONAL",
+   "category": "military",
+   "role": "Wakil komandan panji",
+   "variant_of": null,
+   "model": "empires:geo/gen_mil_02.geo.json",
+   "texture": "empires:textures/entity/gen_mil_02.png",
+   "animation": "empires:animations/gen_mil_02.animation.json",
+   "scale": 1.0,
+   "actions": [
+    "bow",
+    "guard",
+    "salute_kneel"
+   ],
+   "action_seconds": {
+    "bow": 1.833,
+    "guard": 1.833,
+    "salute_kneel": 2.0
+   },
+   "greeting": "salute_kneel",
+   "status": {
+    "audited": true,
+    "converted": true,
+    "integrated": true,
+    "tested_in_game": "PASS",
+    "owner_approved": false
+   },
+   "source": {
+    "blend": "CHARACTER_PRODUCTION/CHARACTERS/MILITARY/GEN-MIL-02/GEN-MIL-02.blend",
+    "glb": "CHARACTER_PRODUCTION/CHARACTERS/MILITARY/GEN-MIL-02/exports/GEN-MIL-02.glb",
+    "texture": "CHARACTER_PRODUCTION/CHARACTERS/MILITARY/GEN-MIL-02/textures/GEN-MIL-02_atlas.png",
+    "references": []
+   }
+  },
+  {
+   "character_id": "GEN-MIL-03",
+   "name": "Pengawal Kaisar",
+   "name_zh": "御前侍卫",
+   "pinyin": "Yuqian Shiwei",
+   "identity": "GENERIC_FICTIONAL",
+   "category": "military",
+   "role": "Pengawal pribadi kaisar; memenuhi bodyguard roster induk",
+   "variant_of": null,
+   "model": "empires:geo/gen_mil_03.geo.json",
+   "texture": "empires:textures/entity/gen_mil_03.png",
+   "animation": "empires:animations/gen_mil_03.animation.json",
+   "scale": 1.0,
+   "actions": [
+    "bow",
+    "salute_kneel",
+    "strike"
+   ],
+   "action_seconds": {
+    "bow": 1.833,
+    "salute_kneel": 2.0,
+    "strike": 1.333
+   },
+   "greeting": "salute_kneel",
+   "status": {
+    "audited": true,
+    "converted": true,
+    "integrated": true,
+    "tested_in_game": "PASS",
+    "owner_approved": false
+   },
+   "source": {
+    "blend": "CHARACTER_PRODUCTION/CHARACTERS/MILITARY/GEN-MIL-03/GEN-MIL-03.blend",
+    "glb": "CHARACTER_PRODUCTION/CHARACTERS/MILITARY/GEN-MIL-03/exports/GEN-MIL-03.glb",
+    "texture": "CHARACTER_PRODUCTION/CHARACTERS/MILITARY/GEN-MIL-03/textures/GEN-MIL-03_atlas.png",
+    "references": []
+   }
+  },
+  {
+   "character_id": "GEN-MIL-04",
+   "name": "Komandan Lapangan",
+   "name_zh": "将领",
+   "pinyin": "Jiangling",
+   "identity": "GENERIC_FICTIONAL",
+   "category": "military",
+   "role": "Komandan lapangan; memenuhi commander roster induk",
+   "variant_of": null,
+   "model": "empires:geo/gen_mil_04.geo.json",
+   "texture": "empires:textures/entity/gen_mil_04.png",
+   "animation": "empires:animations/gen_mil_04.animation.json",
+   "scale": 1.0,
+   "actions": [
+    "bow",
+    "point",
+    "salute_kneel"
+   ],
+   "action_seconds": {
+    "bow": 1.833,
+    "point": 1.833,
+    "salute_kneel": 2.0
+   },
+   "greeting": "salute_kneel",
+   "status": {
+    "audited": true,
+    "converted": true,
+    "integrated": true,
+    "tested_in_game": "PASS",
+    "owner_approved": false
+   },
+   "source": {
+    "blend": "CHARACTER_PRODUCTION/CHARACTERS/MILITARY/GEN-MIL-04/GEN-MIL-04.blend",
+    "glb": "CHARACTER_PRODUCTION/CHARACTERS/MILITARY/GEN-MIL-04/exports/GEN-MIL-04.glb",
+    "texture": "CHARACTER_PRODUCTION/CHARACTERS/MILITARY/GEN-MIL-04/textures/GEN-MIL-04_atlas.png",
+    "references": []
+   }
+  },
+  {
+   "character_id": "GEN-MIL-05",
+   "name": "Kapten",
+   "name_zh": "千总",
+   "pinyin": "Qianzong",
+   "identity": "GENERIC_FICTIONAL",
+   "category": "military",
+   "role": "Kapten; memenuhi captain roster induk",
+   "variant_of": null,
+   "model": "empires:geo/gen_mil_05.geo.json",
+   "texture": "empires:textures/entity/gen_mil_05.png",
+   "animation": "empires:animations/gen_mil_05.animation.json",
+   "scale": 1.0,
+   "actions": [
+    "bow",
+    "point",
+    "salute_kneel"
+   ],
+   "action_seconds": {
+    "bow": 1.833,
+    "point": 1.833,
+    "salute_kneel": 2.0
+   },
+   "greeting": "salute_kneel",
+   "status": {
+    "audited": true,
+    "converted": true,
+    "integrated": true,
+    "tested_in_game": "PASS",
+    "owner_approved": false
+   },
+   "source": {
+    "blend": "CHARACTER_PRODUCTION/CHARACTERS/MILITARY/GEN-MIL-05/GEN-MIL-05.blend",
+    "glb": "CHARACTER_PRODUCTION/CHARACTERS/MILITARY/GEN-MIL-05/exports/GEN-MIL-05.glb",
+    "texture": "CHARACTER_PRODUCTION/CHARACTERS/MILITARY/GEN-MIL-05/textures/GEN-MIL-05_atlas.png",
+    "references": []
+   }
+  },
+  {
+   "character_id": "GEN-MIL-06",
+   "name": "Pembawa Perintah",
+   "name_zh": "传令兵",
+   "pinyin": "Chuanling Bing",
+   "identity": "GENERIC_FICTIONAL",
+   "category": "military",
+   "role": "Pembawa perintah lapangan",
+   "variant_of": null,
+   "model": "empires:geo/gen_mil_06.geo.json",
+   "texture": "empires:textures/entity/gen_mil_06.png",
+   "animation": "empires:animations/gen_mil_06.animation.json",
+   "scale": 1.0,
+   "actions": [
+    "bow",
+    "point",
+    "salute_kneel"
+   ],
+   "action_seconds": {
+    "bow": 1.833,
+    "point": 1.833,
+    "salute_kneel": 2.0
+   },
+   "greeting": "salute_kneel",
+   "status": {
+    "audited": true,
+    "converted": true,
+    "integrated": true,
+    "tested_in_game": "PASS",
+    "owner_approved": false
+   },
+   "source": {
+    "blend": "CHARACTER_PRODUCTION/CHARACTERS/MILITARY/GEN-MIL-06/GEN-MIL-06.blend",
+    "glb": "CHARACTER_PRODUCTION/CHARACTERS/MILITARY/GEN-MIL-06/exports/GEN-MIL-06.glb",
+    "texture": "CHARACTER_PRODUCTION/CHARACTERS/MILITARY/GEN-MIL-06/textures/GEN-MIL-06_atlas.png",
+    "references": []
+   }
+  },
+  {
+   "character_id": "GEN-MIL-07",
+   "name": "Pengatur Formasi",
+   "name_zh": "教习",
+   "pinyin": "Jiaoxi",
+   "identity": "GENERIC_FICTIONAL",
+   "category": "military",
+   "role": "Pengatur formasi dan pelatih",
+   "variant_of": null,
+   "model": "empires:geo/gen_mil_07.geo.json",
+   "texture": "empires:textures/entity/gen_mil_07.png",
+   "animation": "empires:animations/gen_mil_07.animation.json",
+   "scale": 1.0,
+   "actions": [
+    "bow",
+    "salute_kneel",
+    "strike"
+   ],
+   "action_seconds": {
+    "bow": 1.833,
+    "salute_kneel": 2.0,
+    "strike": 1.333
+   },
+   "greeting": "salute_kneel",
+   "status": {
+    "audited": true,
+    "converted": true,
+    "integrated": true,
+    "tested_in_game": "PASS",
+    "owner_approved": false
+   },
+   "source": {
+    "blend": "CHARACTER_PRODUCTION/CHARACTERS/MILITARY/GEN-MIL-07/GEN-MIL-07.blend",
+    "glb": "CHARACTER_PRODUCTION/CHARACTERS/MILITARY/GEN-MIL-07/exports/GEN-MIL-07.glb",
+    "texture": "CHARACTER_PRODUCTION/CHARACTERS/MILITARY/GEN-MIL-07/textures/GEN-MIL-07_atlas.png",
+    "references": []
+   }
+  },
+  {
+   "character_id": "GEN-MIL-08",
+   "name": "Prajurit Garda Depan",
+   "name_zh": "前锋兵",
+   "pinyin": "Qianfeng Bing",
+   "identity": "GENERIC_FICTIONAL",
+   "category": "military",
+   "role": "Garda depan",
+   "variant_of": null,
+   "model": "empires:geo/gen_mil_08.geo.json",
+   "texture": "empires:textures/entity/gen_mil_08.png",
+   "animation": "empires:animations/gen_mil_08.animation.json",
+   "scale": 1.0,
+   "actions": [
+    "bow",
+    "guard",
+    "salute_kneel"
+   ],
+   "action_seconds": {
+    "bow": 1.833,
+    "guard": 1.833,
+    "salute_kneel": 2.0
+   },
+   "greeting": "salute_kneel",
+   "status": {
+    "audited": true,
+    "converted": true,
+    "integrated": true,
+    "tested_in_game": "PASS",
+    "owner_approved": false
+   },
+   "source": {
+    "blend": "CHARACTER_PRODUCTION/CHARACTERS/MILITARY/GEN-MIL-08/GEN-MIL-08.blend",
+    "glb": "CHARACTER_PRODUCTION/CHARACTERS/MILITARY/GEN-MIL-08/exports/GEN-MIL-08.glb",
+    "texture": "CHARACTER_PRODUCTION/CHARACTERS/MILITARY/GEN-MIL-08/textures/GEN-MIL-08_atlas.png",
+    "references": []
+   }
+  },
+  {
+   "character_id": "GEN-MIL-09",
+   "name": "Pemanah",
+   "name_zh": "弓箭手",
+   "pinyin": "Gongjian Shou",
+   "identity": "GENERIC_FICTIONAL",
+   "category": "military",
+   "role": "Pemanah; memenuhi archer roster induk",
+   "variant_of": null,
+   "model": "empires:geo/gen_mil_09.geo.json",
+   "texture": "empires:textures/entity/gen_mil_09.png",
+   "animation": "empires:animations/gen_mil_09.animation.json",
+   "scale": 1.0,
+   "actions": [
+    "bow",
+    "draw",
+    "salute_kneel"
+   ],
+   "action_seconds": {
+    "bow": 1.833,
+    "draw": 2.167,
+    "salute_kneel": 2.0
+   },
+   "greeting": "salute_kneel",
+   "status": {
+    "audited": true,
+    "converted": true,
+    "integrated": true,
+    "tested_in_game": "PASS",
+    "owner_approved": false
+   },
+   "source": {
+    "blend": "CHARACTER_PRODUCTION/CHARACTERS/MILITARY/GEN-MIL-09/GEN-MIL-09.blend",
+    "glb": "CHARACTER_PRODUCTION/CHARACTERS/MILITARY/GEN-MIL-09/exports/GEN-MIL-09.glb",
+    "texture": "CHARACTER_PRODUCTION/CHARACTERS/MILITARY/GEN-MIL-09/textures/GEN-MIL-09_atlas.png",
+    "references": []
+   }
+  },
+  {
+   "character_id": "GEN-MIL-10",
+   "name": "Garda Elite Istana",
+   "name_zh": "护军兵",
+   "pinyin": "Hujun Bing",
+   "identity": "GENERIC_FICTIONAL",
+   "category": "military",
+   "role": "Garda elite istana",
+   "variant_of": null,
+   "model": "empires:geo/gen_mil_10.geo.json",
+   "texture": "empires:textures/entity/gen_mil_10.png",
+   "animation": "empires:animations/gen_mil_10.animation.json",
+   "scale": 1.0,
+   "actions": [
+    "bow",
+    "guard",
+    "salute_kneel"
+   ],
+   "action_seconds": {
+    "bow": 1.833,
+    "guard": 1.833,
+    "salute_kneel": 2.0
+   },
+   "greeting": "salute_kneel",
+   "status": {
+    "audited": true,
+    "converted": true,
+    "integrated": true,
+    "tested_in_game": "PASS",
+    "owner_approved": false
+   },
+   "source": {
+    "blend": "CHARACTER_PRODUCTION/CHARACTERS/MILITARY/GEN-MIL-10/GEN-MIL-10.blend",
+    "glb": "CHARACTER_PRODUCTION/CHARACTERS/MILITARY/GEN-MIL-10/exports/GEN-MIL-10.glb",
+    "texture": "CHARACTER_PRODUCTION/CHARACTERS/MILITARY/GEN-MIL-10/textures/GEN-MIL-10_atlas.png",
+    "references": []
+   }
+  },
+  {
+   "character_id": "GEN-MIL-11",
+   "name": "Prajurit Panji",
+   "name_zh": "旗兵",
+   "pinyin": "Qi Bing",
+   "identity": "GENERIC_FICTIONAL",
+   "category": "military",
+   "role": "Pembawa panji",
+   "variant_of": null,
+   "model": "empires:geo/gen_mil_11.geo.json",
+   "texture": "empires:textures/entity/gen_mil_11.png",
+   "animation": "empires:animations/gen_mil_11.animation.json",
+   "scale": 1.0,
+   "actions": [
+    "bow",
+    "guard",
+    "salute_kneel"
+   ],
+   "action_seconds": {
+    "bow": 1.833,
+    "guard": 1.833,
+    "salute_kneel": 2.0
+   },
+   "greeting": "salute_kneel",
+   "status": {
+    "audited": true,
+    "converted": true,
+    "integrated": true,
+    "tested_in_game": "PASS",
+    "owner_approved": false
+   },
+   "source": {
+    "blend": "CHARACTER_PRODUCTION/CHARACTERS/MILITARY/GEN-MIL-11/GEN-MIL-11.blend",
+    "glb": "CHARACTER_PRODUCTION/CHARACTERS/MILITARY/GEN-MIL-11/exports/GEN-MIL-11.glb",
+    "texture": "CHARACTER_PRODUCTION/CHARACTERS/MILITARY/GEN-MIL-11/textures/GEN-MIL-11_atlas.png",
+    "references": []
+   }
+  },
+  {
+   "character_id": "GEN-MIL-12",
+   "name": "Prajurit Senapan Sundut",
+   "name_zh": "火枪兵",
+   "pinyin": "Huoqiang Bing",
+   "identity": "GENERIC_FICTIONAL",
+   "category": "military",
+   "role": "Penembak senapan sundut",
+   "variant_of": null,
+   "model": "empires:geo/gen_mil_12.geo.json",
+   "texture": "empires:textures/entity/gen_mil_12.png",
+   "animation": "empires:animations/gen_mil_12.animation.json",
+   "scale": 1.0,
+   "actions": [
+    "aim",
+    "bow",
+    "salute_kneel"
+   ],
+   "action_seconds": {
+    "aim": 2.0,
+    "bow": 1.833,
+    "salute_kneel": 2.0
+   },
+   "greeting": "salute_kneel",
+   "status": {
+    "audited": true,
+    "converted": true,
+    "integrated": true,
+    "tested_in_game": "PASS",
+    "owner_approved": false
+   },
+   "source": {
+    "blend": "CHARACTER_PRODUCTION/CHARACTERS/MILITARY/GEN-MIL-12/GEN-MIL-12.blend",
+    "glb": "CHARACTER_PRODUCTION/CHARACTERS/MILITARY/GEN-MIL-12/exports/GEN-MIL-12.glb",
+    "texture": "CHARACTER_PRODUCTION/CHARACTERS/MILITARY/GEN-MIL-12/textures/GEN-MIL-12_atlas.png",
+    "references": []
+   }
+  },
+  {
+   "character_id": "GEN-MIL-13",
+   "name": "Prajurit Meriam Panji",
+   "name_zh": "炮兵",
+   "pinyin": "Pao Bing",
+   "identity": "GENERIC_FICTIONAL",
+   "category": "military",
+   "role": "Awak meriam panji",
+   "variant_of": null,
+   "model": "empires:geo/gen_mil_13.geo.json",
+   "texture": "empires:textures/entity/gen_mil_13.png",
+   "animation": "empires:animations/gen_mil_13.animation.json",
+   "scale": 1.0,
+   "actions": [
+    "bow",
+    "salute_kneel",
+    "work"
+   ],
+   "action_seconds": {
+    "bow": 1.833,
+    "salute_kneel": 2.0,
+    "work": 1.0
+   },
+   "greeting": "salute_kneel",
+   "status": {
+    "audited": true,
+    "converted": true,
+    "integrated": true,
+    "tested_in_game": "PASS",
+    "owner_approved": false
+   },
+   "source": {
+    "blend": "CHARACTER_PRODUCTION/CHARACTERS/MILITARY/GEN-MIL-13/GEN-MIL-13.blend",
+    "glb": "CHARACTER_PRODUCTION/CHARACTERS/MILITARY/GEN-MIL-13/exports/GEN-MIL-13.glb",
+    "texture": "CHARACTER_PRODUCTION/CHARACTERS/MILITARY/GEN-MIL-13/textures/GEN-MIL-13_atlas.png",
+    "references": []
+   }
+  },
+  {
+   "character_id": "GEN-MIL-14",
+   "name": "Penunggang Kavaleri",
+   "name_zh": "骑兵",
+   "pinyin": "Qi Bing (kavaleri)",
+   "identity": "GENERIC_FICTIONAL",
+   "category": "military",
+   "role": "Penunggang kavaleri; memenuhi cavalry rider roster induk",
+   "variant_of": null,
+   "model": "empires:geo/gen_mil_14.geo.json",
+   "texture": "empires:textures/entity/gen_mil_14.png",
+   "animation": "empires:animations/gen_mil_14.animation.json",
+   "scale": 1.0,
+   "actions": [
+    "bow",
+    "ride",
+    "salute_kneel"
+   ],
+   "action_seconds": {
+    "bow": 1.833,
+    "ride": 1.0,
+    "salute_kneel": 2.0
+   },
+   "greeting": "salute_kneel",
+   "status": {
+    "audited": true,
+    "converted": true,
+    "integrated": true,
+    "tested_in_game": "PASS",
+    "owner_approved": false
+   },
+   "source": {
+    "blend": "CHARACTER_PRODUCTION/CHARACTERS/MILITARY/GEN-MIL-14/GEN-MIL-14.blend",
+    "glb": "CHARACTER_PRODUCTION/CHARACTERS/MILITARY/GEN-MIL-14/exports/GEN-MIL-14.glb",
+    "texture": "CHARACTER_PRODUCTION/CHARACTERS/MILITARY/GEN-MIL-14/textures/GEN-MIL-14_atlas.png",
+    "references": []
+   }
+  },
+  {
+   "character_id": "GEN-MIL-15",
+   "name": "Prajurit Penjaga Tembok",
+   "name_zh": "守城兵",
+   "pinyin": "Shoucheng Bing",
+   "identity": "GENERIC_FICTIONAL",
+   "category": "military",
+   "role": "Penjaga tembok kota",
+   "variant_of": null,
+   "model": "empires:geo/gen_mil_15.geo.json",
+   "texture": "empires:textures/entity/gen_mil_15.png",
+   "animation": "empires:animations/gen_mil_15.animation.json",
+   "scale": 1.0,
+   "actions": [
+    "bow",
+    "guard",
+    "salute_kneel"
+   ],
+   "action_seconds": {
+    "bow": 1.833,
+    "guard": 1.833,
+    "salute_kneel": 2.0
+   },
+   "greeting": "salute_kneel",
+   "status": {
+    "audited": true,
+    "converted": true,
+    "integrated": true,
+    "tested_in_game": "PASS",
+    "owner_approved": false
+   },
+   "source": {
+    "blend": "CHARACTER_PRODUCTION/CHARACTERS/MILITARY/GEN-MIL-15/GEN-MIL-15.blend",
+    "glb": "CHARACTER_PRODUCTION/CHARACTERS/MILITARY/GEN-MIL-15/exports/GEN-MIL-15.glb",
+    "texture": "CHARACTER_PRODUCTION/CHARACTERS/MILITARY/GEN-MIL-15/textures/GEN-MIL-15_atlas.png",
+    "references": []
+   }
+  },
+  {
+   "character_id": "GEN-MIL-16",
+   "name": "Prajurit Penjaga Gerbang",
+   "name_zh": "守门兵",
+   "pinyin": "Shoumen Bing",
+   "identity": "GENERIC_FICTIONAL",
+   "category": "military",
+   "role": "Penjaga gerbang; memenuhi gate guard roster induk",
+   "variant_of": null,
+   "model": "empires:geo/gen_mil_16.geo.json",
+   "texture": "empires:textures/entity/gen_mil_16.png",
+   "animation": "empires:animations/gen_mil_16.animation.json",
+   "scale": 1.0,
+   "actions": [
+    "bow",
+    "guard",
+    "salute_kneel"
+   ],
+   "action_seconds": {
+    "bow": 1.833,
+    "guard": 1.833,
+    "salute_kneel": 2.0
+   },
+   "greeting": "salute_kneel",
+   "status": {
+    "audited": true,
+    "converted": true,
+    "integrated": true,
+    "tested_in_game": "PASS",
+    "owner_approved": false
+   },
+   "source": {
+    "blend": "CHARACTER_PRODUCTION/CHARACTERS/MILITARY/GEN-MIL-16/GEN-MIL-16.blend",
+    "glb": "CHARACTER_PRODUCTION/CHARACTERS/MILITARY/GEN-MIL-16/exports/GEN-MIL-16.glb",
+    "texture": "CHARACTER_PRODUCTION/CHARACTERS/MILITARY/GEN-MIL-16/textures/GEN-MIL-16_atlas.png",
+    "references": []
+   }
+  },
+  {
+   "character_id": "GEN-MIL-17",
+   "name": "Prajurit Patroli",
+   "name_zh": "巡逻兵",
+   "pinyin": "Xunluo Bing",
+   "identity": "GENERIC_FICTIONAL",
+   "category": "military",
+   "role": "Patroli malam; memenuhi patrol guard roster induk",
+   "variant_of": null,
+   "model": "empires:geo/gen_mil_17.geo.json",
+   "texture": "empires:textures/entity/gen_mil_17.png",
+   "animation": "empires:animations/gen_mil_17.animation.json",
+   "scale": 1.0,
+   "actions": [
+    "bow",
+    "point",
+    "salute_kneel"
+   ],
+   "action_seconds": {
+    "bow": 1.833,
+    "point": 1.833,
+    "salute_kneel": 2.0
+   },
+   "greeting": "salute_kneel",
+   "status": {
+    "audited": true,
+    "converted": true,
+    "integrated": true,
+    "tested_in_game": "PASS",
+    "owner_approved": false
+   },
+   "source": {
+    "blend": "CHARACTER_PRODUCTION/CHARACTERS/MILITARY/GEN-MIL-17/GEN-MIL-17.blend",
+    "glb": "CHARACTER_PRODUCTION/CHARACTERS/MILITARY/GEN-MIL-17/exports/GEN-MIL-17.glb",
+    "texture": "CHARACTER_PRODUCTION/CHARACTERS/MILITARY/GEN-MIL-17/textures/GEN-MIL-17_atlas.png",
+    "references": []
+   }
+  },
+  {
+   "character_id": "GEN-MIL-18",
+   "name": "Prajurit Infanteri",
+   "name_zh": "步兵",
+   "pinyin": "Bu Bing",
+   "identity": "GENERIC_FICTIONAL",
+   "category": "military",
+   "role": "Infanteri",
+   "variant_of": null,
+   "model": "empires:geo/gen_mil_18.geo.json",
+   "texture": "empires:textures/entity/gen_mil_18.png",
+   "animation": "empires:animations/gen_mil_18.animation.json",
+   "scale": 1.0,
+   "actions": [
+    "bow",
+    "guard",
+    "salute_kneel"
+   ],
+   "action_seconds": {
+    "bow": 1.833,
+    "guard": 1.833,
+    "salute_kneel": 2.0
+   },
+   "greeting": "salute_kneel",
+   "status": {
+    "audited": true,
+    "converted": true,
+    "integrated": true,
+    "tested_in_game": "PASS",
+    "owner_approved": false
+   },
+   "source": {
+    "blend": "CHARACTER_PRODUCTION/CHARACTERS/MILITARY/GEN-MIL-18/GEN-MIL-18.blend",
+    "glb": "CHARACTER_PRODUCTION/CHARACTERS/MILITARY/GEN-MIL-18/exports/GEN-MIL-18.glb",
+    "texture": "CHARACTER_PRODUCTION/CHARACTERS/MILITARY/GEN-MIL-18/textures/GEN-MIL-18_atlas.png",
+    "references": []
+   }
+  },
+  {
+   "character_id": "GEN-MIL-19",
+   "name": "Prajurit Angkatan Air",
+   "name_zh": "水师兵",
+   "pinyin": "Shuishi Bing",
+   "identity": "GENERIC_FICTIONAL",
+   "category": "military",
+   "role": "Prajurit angkatan air",
+   "variant_of": null,
+   "model": "empires:geo/gen_mil_19.geo.json",
+   "texture": "empires:textures/entity/gen_mil_19.png",
+   "animation": "empires:animations/gen_mil_19.animation.json",
+   "scale": 1.0,
+   "actions": [
+    "bow",
+    "salute_kneel",
+    "work"
+   ],
+   "action_seconds": {
+    "bow": 1.833,
+    "salute_kneel": 2.0,
+    "work": 1.0
+   },
+   "greeting": "salute_kneel",
+   "status": {
+    "audited": true,
+    "converted": true,
+    "integrated": true,
+    "tested_in_game": "PASS",
+    "owner_approved": false
+   },
+   "source": {
+    "blend": "CHARACTER_PRODUCTION/CHARACTERS/MILITARY/GEN-MIL-19/GEN-MIL-19.blend",
+    "glb": "CHARACTER_PRODUCTION/CHARACTERS/MILITARY/GEN-MIL-19/exports/GEN-MIL-19.glb",
+    "texture": "CHARACTER_PRODUCTION/CHARACTERS/MILITARY/GEN-MIL-19/textures/GEN-MIL-19_atlas.png",
+    "references": []
+   }
+  },
+  {
+   "character_id": "GEN-MIL-20",
+   "name": "Prajurit Pos Jaga",
+   "name_zh": "汛兵",
+   "pinyin": "Xun Bing",
+   "identity": "GENERIC_FICTIONAL",
+   "category": "military",
+   "role": "Prajurit pos jaga daerah",
+   "variant_of": null,
+   "model": "empires:geo/gen_mil_20.geo.json",
+   "texture": "empires:textures/entity/gen_mil_20.png",
+   "animation": "empires:animations/gen_mil_20.animation.json",
+   "scale": 1.0,
+   "actions": [
+    "bow",
+    "point",
+    "salute_kneel"
+   ],
+   "action_seconds": {
+    "bow": 1.833,
+    "point": 1.833,
+    "salute_kneel": 2.0
+   },
+   "greeting": "salute_kneel",
+   "status": {
+    "audited": true,
+    "converted": true,
+    "integrated": true,
+    "tested_in_game": "PASS",
+    "owner_approved": false
+   },
+   "source": {
+    "blend": "CHARACTER_PRODUCTION/CHARACTERS/MILITARY/GEN-MIL-20/GEN-MIL-20.blend",
+    "glb": "CHARACTER_PRODUCTION/CHARACTERS/MILITARY/GEN-MIL-20/exports/GEN-MIL-20.glb",
+    "texture": "CHARACTER_PRODUCTION/CHARACTERS/MILITARY/GEN-MIL-20/textures/GEN-MIL-20_atlas.png",
+    "references": []
+   }
+  },
+  {
+   "character_id": "GEN-MIL-21",
+   "name": "Prajurit Meriam Provinsi",
+   "name_zh": "炮兵（省）",
+   "pinyin": "Pao Bing (Sheng)",
+   "identity": "GENERIC_FICTIONAL",
+   "category": "military",
+   "role": "Awak meriam provinsi",
+   "variant_of": null,
+   "model": "empires:geo/gen_mil_21.geo.json",
+   "texture": "empires:textures/entity/gen_mil_21.png",
+   "animation": "empires:animations/gen_mil_21.animation.json",
+   "scale": 1.0,
+   "actions": [
+    "bow",
+    "salute_kneel",
+    "work"
+   ],
+   "action_seconds": {
+    "bow": 1.833,
+    "salute_kneel": 2.0,
+    "work": 1.0
+   },
+   "greeting": "salute_kneel",
+   "status": {
+    "audited": true,
+    "converted": true,
+    "integrated": true,
+    "tested_in_game": "PASS",
+    "owner_approved": false
+   },
+   "source": {
+    "blend": "CHARACTER_PRODUCTION/CHARACTERS/MILITARY/GEN-MIL-21/GEN-MIL-21.blend",
+    "glb": "CHARACTER_PRODUCTION/CHARACTERS/MILITARY/GEN-MIL-21/exports/GEN-MIL-21.glb",
+    "texture": "CHARACTER_PRODUCTION/CHARACTERS/MILITARY/GEN-MIL-21/textures/GEN-MIL-21_atlas.png",
+    "references": []
+   }
+  },
+  {
+   "character_id": "GEN-MIL-22",
+   "name": "Prajurit Berkuda Provinsi",
+   "name_zh": "马兵",
+   "pinyin": "Ma Bing",
+   "identity": "GENERIC_FICTIONAL",
+   "category": "military",
+   "role": "Prajurit berkuda provinsi",
+   "variant_of": null,
+   "model": "empires:geo/gen_mil_22.geo.json",
+   "texture": "empires:textures/entity/gen_mil_22.png",
+   "animation": "empires:animations/gen_mil_22.animation.json",
+   "scale": 1.0,
+   "actions": [
+    "bow",
+    "ride",
+    "salute_kneel"
+   ],
+   "action_seconds": {
+    "bow": 1.833,
+    "ride": 1.0,
+    "salute_kneel": 2.0
+   },
+   "greeting": "salute_kneel",
+   "status": {
+    "audited": true,
+    "converted": true,
+    "integrated": true,
+    "tested_in_game": "PASS",
+    "owner_approved": false
+   },
+   "source": {
+    "blend": "CHARACTER_PRODUCTION/CHARACTERS/MILITARY/GEN-MIL-22/GEN-MIL-22.blend",
+    "glb": "CHARACTER_PRODUCTION/CHARACTERS/MILITARY/GEN-MIL-22/exports/GEN-MIL-22.glb",
+    "texture": "CHARACTER_PRODUCTION/CHARACTERS/MILITARY/GEN-MIL-22/textures/GEN-MIL-22_atlas.png",
+    "references": []
+   }
+  },
+  {
+   "character_id": "GEN-MIL-23",
+   "name": "Penjaga Gudang Bawah Tanah",
+   "name_zh": "地库守卫",
+   "pinyin": "Diku Shouwei",
+   "identity": "GENERIC_FICTIONAL",
+   "category": "military",
+   "role": "Penjaga gudang bawah tanah kekaisaran",
+   "variant_of": null,
+   "model": "empires:geo/gen_mil_23.geo.json",
+   "texture": "empires:textures/entity/gen_mil_23.png",
+   "animation": "empires:animations/gen_mil_23.animation.json",
+   "scale": 1.0,
+   "actions": [
+    "bow",
+    "guard",
+    "salute_kneel"
+   ],
+   "action_seconds": {
+    "bow": 1.833,
+    "guard": 1.833,
+    "salute_kneel": 2.0
+   },
+   "greeting": "salute_kneel",
+   "status": {
+    "audited": true,
+    "converted": true,
+    "integrated": true,
+    "tested_in_game": "PASS",
+    "owner_approved": false
+   },
+   "source": {
+    "blend": "CHARACTER_PRODUCTION/CHARACTERS/MILITARY/GEN-MIL-23/GEN-MIL-23.blend",
+    "glb": "CHARACTER_PRODUCTION/CHARACTERS/MILITARY/GEN-MIL-23/exports/GEN-MIL-23.glb",
+    "texture": "CHARACTER_PRODUCTION/CHARACTERS/MILITARY/GEN-MIL-23/textures/GEN-MIL-23_atlas.png",
+    "references": []
+   }
+  },
+  {
+   "character_id": "GEN-OTH-01",
+   "name": "Warga Pria",
+   "name_zh": "居民（男）",
+   "pinyin": "Jumin (Nan)",
+   "identity": "GENERIC_FICTIONAL",
+   "category": "other_npcs",
+   "role": "Warga kota",
+   "variant_of": null,
+   "model": "empires:geo/gen_oth_01.geo.json",
+   "texture": "empires:textures/entity/gen_oth_01.png",
+   "animation": "empires:animations/gen_oth_01.animation.json",
+   "scale": 1.0,
+   "actions": [
+    "bow",
+    "greet",
+    "kowtow"
+   ],
+   "action_seconds": {
+    "bow": 1.833,
+    "greet": 1.833,
+    "kowtow": 3.333
+   },
+   "greeting": "bow",
+   "status": {
+    "audited": true,
+    "converted": true,
+    "integrated": true,
+    "tested_in_game": "PASS",
+    "owner_approved": false
+   },
+   "source": {
+    "blend": "CHARACTER_PRODUCTION/CHARACTERS/OTHER_NPCS/GEN-OTH-01/GEN-OTH-01.blend",
+    "glb": "CHARACTER_PRODUCTION/CHARACTERS/OTHER_NPCS/GEN-OTH-01/exports/GEN-OTH-01.glb",
+    "texture": "CHARACTER_PRODUCTION/CHARACTERS/OTHER_NPCS/GEN-OTH-01/textures/GEN-OTH-01_atlas.png",
+    "references": []
+   }
+  },
+  {
+   "character_id": "GEN-OTH-02",
+   "name": "Warga Wanita",
+   "name_zh": "居民（女）",
+   "pinyin": "Jumin (Nü)",
+   "identity": "GENERIC_FICTIONAL",
+   "category": "other_npcs",
+   "role": "Warga kota",
+   "variant_of": null,
+   "model": "empires:geo/gen_oth_02.geo.json",
+   "texture": "empires:textures/entity/gen_oth_02.png",
+   "animation": "empires:animations/gen_oth_02.animation.json",
+   "scale": 1.0,
+   "actions": [
+    "bow",
+    "curtsy",
+    "greet"
+   ],
+   "action_seconds": {
+    "bow": 1.833,
+    "curtsy": 1.833,
+    "greet": 1.833
+   },
+   "greeting": "curtsy",
+   "status": {
+    "audited": true,
+    "converted": true,
+    "integrated": true,
+    "tested_in_game": "PASS",
+    "owner_approved": false
+   },
+   "source": {
+    "blend": "CHARACTER_PRODUCTION/CHARACTERS/OTHER_NPCS/GEN-OTH-02/GEN-OTH-02.blend",
+    "glb": "CHARACTER_PRODUCTION/CHARACTERS/OTHER_NPCS/GEN-OTH-02/exports/GEN-OTH-02.glb",
+    "texture": "CHARACTER_PRODUCTION/CHARACTERS/OTHER_NPCS/GEN-OTH-02/textures/GEN-OTH-02_atlas.png",
+    "references": []
+   }
+  },
+  {
+   "character_id": "GEN-OTH-03",
+   "name": "Petani",
+   "name_zh": "农民",
+   "pinyin": "Nongmin",
+   "identity": "GENERIC_FICTIONAL",
+   "category": "other_npcs",
+   "role": "Petani",
+   "variant_of": null,
+   "model": "empires:geo/gen_oth_03.geo.json",
+   "texture": "empires:textures/entity/gen_oth_03.png",
+   "animation": "empires:animations/gen_oth_03.animation.json",
+   "scale": 1.0,
+   "actions": [
+    "bow",
+    "kowtow",
+    "work"
+   ],
+   "action_seconds": {
+    "bow": 1.833,
+    "kowtow": 3.333,
+    "work": 1.0
+   },
+   "greeting": "bow",
+   "status": {
+    "audited": true,
+    "converted": true,
+    "integrated": true,
+    "tested_in_game": "PASS",
+    "owner_approved": false
+   },
+   "source": {
+    "blend": "CHARACTER_PRODUCTION/CHARACTERS/OTHER_NPCS/GEN-OTH-03/GEN-OTH-03.blend",
+    "glb": "CHARACTER_PRODUCTION/CHARACTERS/OTHER_NPCS/GEN-OTH-03/exports/GEN-OTH-03.glb",
+    "texture": "CHARACTER_PRODUCTION/CHARACTERS/OTHER_NPCS/GEN-OTH-03/textures/GEN-OTH-03_atlas.png",
+    "references": []
+   }
+  },
+  {
+   "character_id": "GEN-OTH-04",
+   "name": "Juru Masak",
+   "name_zh": "厨师",
+   "pinyin": "Chushi",
+   "identity": "GENERIC_FICTIONAL",
+   "category": "other_npcs",
+   "role": "Juru masak",
+   "variant_of": null,
+   "model": "empires:geo/gen_oth_04.geo.json",
+   "texture": "empires:textures/entity/gen_oth_04.png",
+   "animation": "empires:animations/gen_oth_04.animation.json",
+   "scale": 1.0,
+   "actions": [
+    "bow",
+    "kowtow",
+    "work"
+   ],
+   "action_seconds": {
+    "bow": 1.833,
+    "kowtow": 3.333,
+    "work": 1.0
+   },
+   "greeting": "bow",
+   "status": {
+    "audited": true,
+    "converted": true,
+    "integrated": true,
+    "tested_in_game": "PASS",
+    "owner_approved": false
+   },
+   "source": {
+    "blend": "CHARACTER_PRODUCTION/CHARACTERS/OTHER_NPCS/GEN-OTH-04/GEN-OTH-04.blend",
+    "glb": "CHARACTER_PRODUCTION/CHARACTERS/OTHER_NPCS/GEN-OTH-04/exports/GEN-OTH-04.glb",
+    "texture": "CHARACTER_PRODUCTION/CHARACTERS/OTHER_NPCS/GEN-OTH-04/textures/GEN-OTH-04_atlas.png",
+    "references": []
+   }
+  },
+  {
+   "character_id": "GEN-OTH-05",
+   "name": "Pedagang",
+   "name_zh": "商人",
+   "pinyin": "Shangren",
+   "identity": "GENERIC_FICTIONAL",
+   "category": "other_npcs",
+   "role": "Pedagang kain",
+   "variant_of": null,
+   "model": "empires:geo/gen_oth_05.geo.json",
+   "texture": "empires:textures/entity/gen_oth_05.png",
+   "animation": "empires:animations/gen_oth_05.animation.json",
+   "scale": 1.0,
+   "actions": [
+    "bow",
+    "kowtow",
+    "present"
+   ],
+   "action_seconds": {
+    "bow": 1.833,
+    "kowtow": 3.333,
+    "present": 2.0
+   },
+   "greeting": "bow",
+   "status": {
+    "audited": true,
+    "converted": true,
+    "integrated": true,
+    "tested_in_game": "PASS",
+    "owner_approved": false
+   },
+   "source": {
+    "blend": "CHARACTER_PRODUCTION/CHARACTERS/OTHER_NPCS/GEN-OTH-05/GEN-OTH-05.blend",
+    "glb": "CHARACTER_PRODUCTION/CHARACTERS/OTHER_NPCS/GEN-OTH-05/exports/GEN-OTH-05.glb",
+    "texture": "CHARACTER_PRODUCTION/CHARACTERS/OTHER_NPCS/GEN-OTH-05/textures/GEN-OTH-05_atlas.png",
+    "references": []
+   }
+  },
+  {
+   "character_id": "GEN-OTH-06",
+   "name": "Perajin",
+   "name_zh": "工匠",
+   "pinyin": "Gongjiang",
+   "identity": "GENERIC_FICTIONAL",
+   "category": "other_npcs",
+   "role": "Tukang kayu",
+   "variant_of": null,
+   "model": "empires:geo/gen_oth_06.geo.json",
+   "texture": "empires:textures/entity/gen_oth_06.png",
+   "animation": "empires:animations/gen_oth_06.animation.json",
+   "scale": 1.0,
+   "actions": [
+    "bow",
+    "kowtow",
+    "work"
+   ],
+   "action_seconds": {
+    "bow": 1.833,
+    "kowtow": 3.333,
+    "work": 1.0
+   },
+   "greeting": "bow",
+   "status": {
+    "audited": true,
+    "converted": true,
+    "integrated": true,
+    "tested_in_game": "PASS",
+    "owner_approved": false
+   },
+   "source": {
+    "blend": "CHARACTER_PRODUCTION/CHARACTERS/OTHER_NPCS/GEN-OTH-06/GEN-OTH-06.blend",
+    "glb": "CHARACTER_PRODUCTION/CHARACTERS/OTHER_NPCS/GEN-OTH-06/exports/GEN-OTH-06.glb",
+    "texture": "CHARACTER_PRODUCTION/CHARACTERS/OTHER_NPCS/GEN-OTH-06/textures/GEN-OTH-06_atlas.png",
+    "references": []
+   }
+  },
+  {
+   "character_id": "GEN-OTH-07",
+   "name": "Tabib",
+   "name_zh": "郎中",
+   "pinyin": "Langzhong",
+   "identity": "GENERIC_FICTIONAL",
+   "category": "other_npcs",
+   "role": "Tabib",
+   "variant_of": null,
+   "model": "empires:geo/gen_oth_07.geo.json",
+   "texture": "empires:textures/entity/gen_oth_07.png",
+   "animation": "empires:animations/gen_oth_07.animation.json",
+   "scale": 1.0,
+   "actions": [
+    "bow",
+    "greet",
+    "kowtow"
+   ],
+   "action_seconds": {
+    "bow": 1.833,
+    "greet": 1.833,
+    "kowtow": 3.333
+   },
+   "greeting": "bow",
+   "status": {
+    "audited": true,
+    "converted": true,
+    "integrated": true,
+    "tested_in_game": "PASS",
+    "owner_approved": false
+   },
+   "source": {
+    "blend": "CHARACTER_PRODUCTION/CHARACTERS/OTHER_NPCS/GEN-OTH-07/GEN-OTH-07.blend",
+    "glb": "CHARACTER_PRODUCTION/CHARACTERS/OTHER_NPCS/GEN-OTH-07/exports/GEN-OTH-07.glb",
+    "texture": "CHARACTER_PRODUCTION/CHARACTERS/OTHER_NPCS/GEN-OTH-07/textures/GEN-OTH-07_atlas.png",
+    "references": []
+   }
+  },
+  {
+   "character_id": "GEN-OTH-08",
+   "name": "Cendekiawan",
+   "name_zh": "书生",
+   "pinyin": "Shusheng",
+   "identity": "GENERIC_FICTIONAL",
+   "category": "other_npcs",
+   "role": "Cendekiawan",
+   "variant_of": null,
+   "model": "empires:geo/gen_oth_08.geo.json",
+   "texture": "empires:textures/entity/gen_oth_08.png",
+   "animation": "empires:animations/gen_oth_08.animation.json",
+   "scale": 1.0,
+   "actions": [
+    "bow",
+    "kowtow",
+    "present"
+   ],
+   "action_seconds": {
+    "bow": 1.833,
+    "kowtow": 3.333,
+    "present": 2.0
+   },
+   "greeting": "bow",
+   "status": {
+    "audited": true,
+    "converted": true,
+    "integrated": true,
+    "tested_in_game": "PASS",
+    "owner_approved": false
+   },
+   "source": {
+    "blend": "CHARACTER_PRODUCTION/CHARACTERS/OTHER_NPCS/GEN-OTH-08/GEN-OTH-08.blend",
+    "glb": "CHARACTER_PRODUCTION/CHARACTERS/OTHER_NPCS/GEN-OTH-08/exports/GEN-OTH-08.glb",
+    "texture": "CHARACTER_PRODUCTION/CHARACTERS/OTHER_NPCS/GEN-OTH-08/textures/GEN-OTH-08_atlas.png",
+    "references": []
+   }
+  },
+  {
+   "character_id": "GEN-OTH-09",
+   "name": "Kurir Pos",
+   "name_zh": "驿卒",
+   "pinyin": "Yizu",
+   "identity": "GENERIC_FICTIONAL",
+   "category": "other_npcs",
+   "role": "Kurir pos",
+   "variant_of": null,
+   "model": "empires:geo/gen_oth_09.geo.json",
+   "texture": "empires:textures/entity/gen_oth_09.png",
+   "animation": "empires:animations/gen_oth_09.animation.json",
+   "scale": 1.0,
+   "actions": [
+    "bow",
+    "point",
+    "salute_kneel"
+   ],
+   "action_seconds": {
+    "bow": 1.833,
+    "point": 1.833,
+    "salute_kneel": 2.0
+   },
+   "greeting": "salute_kneel",
+   "status": {
+    "audited": true,
+    "converted": true,
+    "integrated": true,
+    "tested_in_game": "PASS",
+    "owner_approved": false
+   },
+   "source": {
+    "blend": "CHARACTER_PRODUCTION/CHARACTERS/OTHER_NPCS/GEN-OTH-09/GEN-OTH-09.blend",
+    "glb": "CHARACTER_PRODUCTION/CHARACTERS/OTHER_NPCS/GEN-OTH-09/exports/GEN-OTH-09.glb",
+    "texture": "CHARACTER_PRODUCTION/CHARACTERS/OTHER_NPCS/GEN-OTH-09/textures/GEN-OTH-09_atlas.png",
+    "references": []
+   }
+  },
+  {
+   "character_id": "GEN-OTH-10",
+   "name": "Kurator Museum",
+   "name_zh": "典藏官",
+   "pinyin": "Diancang Guan",
+   "identity": "GENERIC_FICTIONAL",
+   "category": "other_npcs",
+   "role": "Kurator Aula Sejarah",
+   "variant_of": null,
+   "model": "empires:geo/gen_oth_10.geo.json",
+   "texture": "empires:textures/entity/gen_oth_10.png",
+   "animation": "empires:animations/gen_oth_10.animation.json",
+   "scale": 1.0,
+   "actions": [
+    "bow",
+    "kowtow",
+    "present"
+   ],
+   "action_seconds": {
+    "bow": 1.833,
+    "kowtow": 3.333,
+    "present": 2.0
+   },
+   "greeting": "bow",
+   "status": {
+    "audited": true,
+    "converted": true,
+    "integrated": true,
+    "tested_in_game": "PASS",
+    "owner_approved": false
+   },
+   "source": {
+    "blend": "CHARACTER_PRODUCTION/CHARACTERS/OTHER_NPCS/GEN-OTH-10/GEN-OTH-10.blend",
+    "glb": "CHARACTER_PRODUCTION/CHARACTERS/OTHER_NPCS/GEN-OTH-10/exports/GEN-OTH-10.glb",
+    "texture": "CHARACTER_PRODUCTION/CHARACTERS/OTHER_NPCS/GEN-OTH-10/textures/GEN-OTH-10_atlas.png",
+    "references": []
+   }
+  },
+  {
+   "character_id": "GEN-OTH-11",
+   "name": "Pengurus Kandang",
+   "name_zh": "马夫",
+   "pinyin": "Mafu",
+   "identity": "GENERIC_FICTIONAL",
+   "category": "other_npcs",
+   "role": "Pengurus kandang kuda",
+   "variant_of": null,
+   "model": "empires:geo/gen_oth_11.geo.json",
+   "texture": "empires:textures/entity/gen_oth_11.png",
+   "animation": "empires:animations/gen_oth_11.animation.json",
+   "scale": 1.0,
+   "actions": [
+    "bow",
+    "kowtow",
+    "work"
+   ],
+   "action_seconds": {
+    "bow": 1.833,
+    "kowtow": 3.333,
+    "work": 1.0
+   },
+   "greeting": "bow",
+   "status": {
+    "audited": true,
+    "converted": true,
+    "integrated": true,
+    "tested_in_game": "PASS",
+    "owner_approved": false
+   },
+   "source": {
+    "blend": "CHARACTER_PRODUCTION/CHARACTERS/OTHER_NPCS/GEN-OTH-11/GEN-OTH-11.blend",
+    "glb": "CHARACTER_PRODUCTION/CHARACTERS/OTHER_NPCS/GEN-OTH-11/exports/GEN-OTH-11.glb",
+    "texture": "CHARACTER_PRODUCTION/CHARACTERS/OTHER_NPCS/GEN-OTH-11/textures/GEN-OTH-11_atlas.png",
+    "references": []
+   }
+  },
+  {
+   "character_id": "GEN-OTH-12",
+   "name": "Pekerja Servis",
+   "name_zh": "杂役",
+   "pinyin": "Zayi",
+   "identity": "GENERIC_FICTIONAL",
+   "category": "other_npcs",
+   "role": "Pekerja kebersihan dan air",
+   "variant_of": null,
+   "model": "empires:geo/gen_oth_12.geo.json",
+   "texture": "empires:textures/entity/gen_oth_12.png",
+   "animation": "empires:animations/gen_oth_12.animation.json",
+   "scale": 1.0,
+   "actions": [
+    "bow",
+    "kowtow",
+    "work"
+   ],
+   "action_seconds": {
+    "bow": 1.833,
+    "kowtow": 3.333,
+    "work": 1.0
+   },
+   "greeting": "bow",
+   "status": {
+    "audited": true,
+    "converted": true,
+    "integrated": true,
+    "tested_in_game": "PASS",
+    "owner_approved": false
+   },
+   "source": {
+    "blend": "CHARACTER_PRODUCTION/CHARACTERS/OTHER_NPCS/GEN-OTH-12/GEN-OTH-12.blend",
+    "glb": "CHARACTER_PRODUCTION/CHARACTERS/OTHER_NPCS/GEN-OTH-12/exports/GEN-OTH-12.glb",
+    "texture": "CHARACTER_PRODUCTION/CHARACTERS/OTHER_NPCS/GEN-OTH-12/textures/GEN-OTH-12_atlas.png",
+    "references": []
+   }
+  },
+  {
+   "character_id": "GEN-OTH-13",
+   "name": "Penjaga Fasilitas",
+   "name_zh": "看守",
+   "pinyin": "Kanshou",
+   "identity": "GENERIC_FICTIONAL",
+   "category": "other_npcs",
+   "role": "Penjaga lampu dan fasilitas",
+   "variant_of": null,
+   "model": "empires:geo/gen_oth_13.geo.json",
+   "texture": "empires:textures/entity/gen_oth_13.png",
+   "animation": "empires:animations/gen_oth_13.animation.json",
+   "scale": 1.0,
+   "actions": [
+    "bow",
+    "kowtow",
+    "work"
+   ],
+   "action_seconds": {
+    "bow": 1.833,
+    "kowtow": 3.333,
+    "work": 1.0
+   },
+   "greeting": "bow",
+   "status": {
+    "audited": true,
+    "converted": true,
+    "integrated": true,
+    "tested_in_game": "PASS",
+    "owner_approved": false
+   },
+   "source": {
+    "blend": "CHARACTER_PRODUCTION/CHARACTERS/OTHER_NPCS/GEN-OTH-13/GEN-OTH-13.blend",
+    "glb": "CHARACTER_PRODUCTION/CHARACTERS/OTHER_NPCS/GEN-OTH-13/exports/GEN-OTH-13.glb",
+    "texture": "CHARACTER_PRODUCTION/CHARACTERS/OTHER_NPCS/GEN-OTH-13/textures/GEN-OTH-13_atlas.png",
+    "references": []
+   }
+  }
+ ]
+}

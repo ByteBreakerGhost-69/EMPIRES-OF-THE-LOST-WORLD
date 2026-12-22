@@ -1,0 +1,11 @@
+{
+  "entity.empires.qing_npc": "Karakter Qing",
+  "message.empires.introduce": "%1$s (%2$s), %3$s",
+  "commands.empires.unknown": "Karakter \"%s\" tidak dikenal. Ketik /empires list untuk melihat semua ID.",
+  "commands.empires.no_category": "Tidak ada karakter di kategori \"%s\".",
+  "commands.empires.not_npc": "Entitas itu bukan karakter Empires.",
+  "commands.empires.failed": "Karakter tidak bisa ditempatkan di sini.",
+  "commands.empires.spawned": "%1$s [%2$s] dimunculkan",
+  "commands.empires.info": "%1$s: %2$s (%3$s, %4$s). Peran: %5$s. Kategori: %6$s. Identitas: %7$s. Aksi: %8$s",
+  "commands.empires.no_action": "Karakter ini tidak punya aksi \"%1$s\". Yang tersedia: %2$s"
+}

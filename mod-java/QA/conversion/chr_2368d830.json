@@ -1,0 +1,68 @@
+{
+ "blocks": 124,
+ "tapered": 12,
+ "slices": 42,
+ "flat": 0,
+ "lip": 0,
+ "max_step_u": 0.3,
+ "texture_matches_build": true,
+ "corner_max_error_u": 0.0,
+ "bounds_error_u": 0.0,
+ "bounds_u": [
+  [
+   -8.5,
+   -4.85,
+   0.0
+  ],
+  [
+   8.5,
+   6.3,
+   37.075
+  ]
+ ],
+ "animation_max_error_u": 0.081,
+ "actions": {
+  "bow": {
+   "seconds": 1.833,
+   "loop": false,
+   "bones": 12,
+   "keys": 129
+  },
+  "curtsy": {
+   "seconds": 1.833,
+   "loop": false,
+   "bones": 16,
+   "keys": 192
+  },
+  "greet": {
+   "seconds": 1.833,
+   "loop": false,
+   "bones": 8,
+   "keys": 152
+  },
+  "idle": {
+   "seconds": 2.5,
+   "loop": true,
+   "bones": 6,
+   "keys": 30
+  },
+  "walk": {
+   "seconds": 1.0,
+   "loop": true,
+   "bones": 19,
+   "keys": 178
+  }
+ },
+ "id": "CHR-2368D830",
+ "resource": "chr_2368d830",
+ "category": "IMPERIAL_FAMILY",
+ "cubes": 154,
+ "faces": 906,
+ "bones": 35,
+ "texture": [
+  1024,
+  288
+ ],
+ "source_blend": "CHARACTER_PRODUCTION/CHARACTERS/IMPERIAL_FAMILY/CHR-2368D830/CHR-2368D830.blend",
+ "converted": "2026-12-22 17:03:20"
+}

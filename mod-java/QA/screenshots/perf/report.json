@@ -1,0 +1,30 @@
+{
+  "npcs_0": {
+    "fps": 264.375,
+    "heap_used_mb": 382,
+    "server_tick_ms": 2.723942
+  },
+  "npcs_10": {
+    "fps": 138.5,
+    "heap_used_mb": 381,
+    "server_tick_ms": 3.103989
+  },
+  "npcs_25": {
+    "fps": 110.125,
+    "heap_used_mb": 382,
+    "server_tick_ms": 1.960982
+  },
+  "npcs_50": {
+    "fps": 67.25,
+    "heap_used_mb": 383,
+    "server_tick_ms": 2.329346
+  },
+  "npcs_100": {
+    "fps": 42.75,
+    "heap_used_mb": 385,
+    "server_tick_ms": 2.840262
+  },
+  "phase": "perf",
+  "minecraft": "1.21.1",
+  "renderer": "Intel(R) Graphics"
+}

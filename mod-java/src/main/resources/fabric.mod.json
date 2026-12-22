@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "empires",
+  "version": "${version}",
+  "name": "Empires of the Lost World",
+  "description": "Qing dynasty characters as living Minecraft NPCs.",
+  "authors": ["Empires of the Lost World"],
+  "license": "All-Rights-Reserved",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["empires.lostworld.EmpiresMod"],
+    "client": ["empires.lostworld.EmpiresClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.3",
+    "minecraft": "${minecraft}",
+    "java": ">=21",
+    "fabric-api": "*",
+    "geckolib": ">=${geckolib}"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "entity.empires.qing_npc": "Qing character",
+  "message.empires.introduce": "%1$s (%2$s), %3$s",
+  "commands.empires.unknown": "Unknown character \"%s\". Use /empires list to see all ids.",
+  "commands.empires.no_category": "No characters in category \"%s\".",
+  "commands.empires.not_npc": "That entity is not an Empires character.",
+  "commands.empires.failed": "The character could not be placed here.",
+  "commands.empires.spawned": "Spawned %1$s [%2$s]",
+  "commands.empires.info": "%1$s: %2$s (%3$s, %4$s). Role: %5$s. Category: %6$s. Identity: %7$s. Actions: %8$s",
+  "commands.empires.no_action": "This character has no action \"%1$s\". Available: %2$s"
+}

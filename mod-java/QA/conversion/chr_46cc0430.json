@@ -1,0 +1,68 @@
+{
+ "blocks": 163,
+ "tapered": 13,
+ "slices": 44,
+ "flat": 9,
+ "lip": 4,
+ "max_step_u": 0.3,
+ "texture_matches_build": false,
+ "corner_max_error_u": 0.0001,
+ "bounds_error_u": 0.048,
+ "bounds_u": [
+  [
+   -9.1715,
+   -5.4175,
+   0.0
+  ],
+  [
+   9.1715,
+   8.2757,
+   36.8675
+  ]
+ ],
+ "animation_max_error_u": 0.081,
+ "actions": {
+  "bow": {
+   "seconds": 1.833,
+   "loop": false,
+   "bones": 12,
+   "keys": 129
+  },
+  "idle": {
+   "seconds": 2.5,
+   "loop": true,
+   "bones": 6,
+   "keys": 30
+  },
+  "kowtow": {
+   "seconds": 3.333,
+   "loop": false,
+   "bones": 18,
+   "keys": 379
+  },
+  "present": {
+   "seconds": 2.0,
+   "loop": false,
+   "bones": 7,
+   "keys": 85
+  },
+  "walk": {
+   "seconds": 1.0,
+   "loop": true,
+   "bones": 19,
+   "keys": 183
+  }
+ },
+ "id": "CHR-46CC0430",
+ "resource": "chr_46cc0430",
+ "category": "GOVERNMENT_OFFICIALS",
+ "cubes": 203,
+ "faces": 1153,
+ "bones": 35,
+ "texture": [
+  1024,
+  384
+ ],
+ "source_blend": "CHARACTER_PRODUCTION/CHARACTERS/GOVERNMENT_OFFICIALS/CHR-46CC0430/CHR-46CC0430.blend",
+ "converted": "2026-12-22 17:04:06"
+}

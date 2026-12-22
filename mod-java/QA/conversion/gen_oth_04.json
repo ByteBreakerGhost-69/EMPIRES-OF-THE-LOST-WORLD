@@ -1,0 +1,68 @@
+{
+ "blocks": 53,
+ "tapered": 7,
+ "slices": 21,
+ "flat": 0,
+ "lip": 0,
+ "max_step_u": 0.25,
+ "texture_matches_build": true,
+ "corner_max_error_u": 0.0,
+ "bounds_error_u": 0.0,
+ "bounds_u": [
+  [
+   -7.7,
+   -5.0,
+   0.0
+  ],
+  [
+   7.7,
+   5.25,
+   33.4
+  ]
+ ],
+ "animation_max_error_u": 0.081,
+ "actions": {
+  "bow": {
+   "seconds": 1.833,
+   "loop": false,
+   "bones": 12,
+   "keys": 129
+  },
+  "idle": {
+   "seconds": 2.5,
+   "loop": true,
+   "bones": 6,
+   "keys": 30
+  },
+  "kowtow": {
+   "seconds": 3.333,
+   "loop": false,
+   "bones": 18,
+   "keys": 384
+  },
+  "walk": {
+   "seconds": 1.0,
+   "loop": true,
+   "bones": 17,
+   "keys": 159
+  },
+  "work": {
+   "seconds": 1.0,
+   "loop": false,
+   "bones": 5,
+   "keys": 35
+  }
+ },
+ "id": "GEN-OTH-04",
+ "resource": "gen_oth_04",
+ "category": "OTHER_NPCS",
+ "cubes": 67,
+ "faces": 400,
+ "bones": 35,
+ "texture": [
+  1024,
+  256
+ ],
+ "source_blend": "CHARACTER_PRODUCTION/CHARACTERS/OTHER_NPCS/GEN-OTH-04/GEN-OTH-04.blend",
+ "converted": "2026-12-22 17:05:17"
+}

@@ -1,0 +1,68 @@
+{
+ "blocks": 104,
+ "tapered": 11,
+ "slices": 36,
+ "flat": 9,
+ "lip": 4,
+ "max_step_u": 0.3,
+ "texture_matches_build": false,
+ "corner_max_error_u": 0.0001,
+ "bounds_error_u": 0.048,
+ "bounds_u": [
+  [
+   -7.9,
+   -5.4175,
+   0.0
+  ],
+  [
+   7.9,
+   8.2757,
+   36.8675
+  ]
+ ],
+ "animation_max_error_u": 0.081,
+ "actions": {
+  "bow": {
+   "seconds": 1.833,
+   "loop": false,
+   "bones": 12,
+   "keys": 129
+  },
+  "idle": {
+   "seconds": 2.5,
+   "loop": true,
+   "bones": 6,
+   "keys": 30
+  },
+  "point": {
+   "seconds": 1.833,
+   "loop": false,
+   "bones": 4,
+   "keys": 54
+  },
+  "salute_kneel": {
+   "seconds": 2.0,
+   "loop": false,
+   "bones": 16,
+   "keys": 164
+  },
+  "walk": {
+   "seconds": 1.0,
+   "loop": true,
+   "bones": 17,
+   "keys": 159
+  }
+ },
+ "id": "CHR-11C5A66A",
+ "resource": "chr_11c5a66a",
+ "category": "MILITARY",
+ "cubes": 138,
+ "faces": 773,
+ "bones": 35,
+ "texture": [
+  1024,
+  384
+ ],
+ "source_blend": "CHARACTER_PRODUCTION/CHARACTERS/MILITARY/CHR-11C5A66A/CHR-11C5A66A.blend",
+ "converted": "2026-12-22 17:03:49"
+}

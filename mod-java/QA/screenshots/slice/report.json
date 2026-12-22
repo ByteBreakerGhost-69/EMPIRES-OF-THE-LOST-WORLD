@@ -1,0 +1,29 @@
+{
+  "CHR-47D84D76": {
+    "synced_id": "CHR-47D84D76",
+    "model_loaded": true,
+    "animations_loaded": true,
+    "texture_loaded": true,
+    "result": "LOADED",
+    "walked_blocks": 2.8957069963928324
+  },
+  "CHR-98F45FC6": {
+    "synced_id": "CHR-98F45FC6",
+    "model_loaded": true,
+    "animations_loaded": true,
+    "texture_loaded": true,
+    "result": "LOADED",
+    "walked_blocks": 2.8957069963928324
+  },
+  "GEN-MIL-10": {
+    "synced_id": "GEN-MIL-10",
+    "model_loaded": true,
+    "animations_loaded": true,
+    "texture_loaded": true,
+    "result": "LOADED",
+    "walked_blocks": 2.8957069963928324
+  },
+  "phase": "slice",
+  "minecraft": "1.21.1",
+  "renderer": "Intel(R) Graphics"
+}

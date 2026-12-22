@@ -1,0 +1,74 @@
+plugins {
+    id 'net.fabricmc.fabric-loom-remap' version "${loom_version}"
+}
+
+version = "${project.mod_version}+${project.minecraft_version}"
+group = project.maven_group
+base { archivesName = project.archives_base_name }
+
+repositories {
+    exclusiveContent {
+        forRepository {
+            maven { name = 'GeckoLib'; url = 'https://dl.cloudsmith.io/public/geckolib3/geckolib/maven/' }
+        }
+        filter { includeGroup('software.bernie.geckolib') }
+    }
+}
+
+loom {
+    splitEnvironmentSourceSets()
+    mods {
+        empires {
+            sourceSet sourceSets.main
+            sourceSet sourceSets.client
+        }
+    }
+}
+
+// Development-only QA mod (in-game screenshots, game tests). It is never part of the release jar.
+sourceSets {
+    qa {
+        compileClasspath += main.compileClasspath + main.output + client.compileClasspath + client.output
+        runtimeClasspath += main.runtimeClasspath + main.output + client.runtimeClasspath + client.output
+    }
+}
+loom {
+    mods { empires_qa { sourceSet sourceSets.qa } }
+    runs {
+        client { client(); configName = 'Minecraft Client'; vmArg '-Xmx2G' }
+        server { server(); configName = 'Minecraft Server'; vmArg '-Xmx1G' }
+        qaClient {
+            client(); configName = 'QA Client'; source sourceSets.qa; runDir 'build/run/qa'; vmArg '-Xmx2G'
+            property 'empires.qa.phase', (project.findProperty('qaPhase') ?: 'slice')
+            property 'empires.qa.out', file('QA/screenshots').absolutePath
+            property 'empires.qa.ids', (project.findProperty('qaIds') ?: '')
+        }
+        gametest {
+            server(); name = 'Game Test'; source sourceSets.qa; runDir 'build/run/gametest'; vmArg '-Xmx1G'
+            vmArg '-Dfabric-api.gametest'
+            vmArg "-Dfabric-api.gametest.report-file=${file('QA/logs/gametest-junit.xml')}"
+        }
+    }
+}
+
+dependencies {
+    minecraft "com.mojang:minecraft:${project.minecraft_version}"
+    mappings loom.officialMojangMappings()
+    modImplementation "net.fabricmc:fabric-loader:${project.loader_version}"
+    modImplementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_version}"
+    modImplementation "software.bernie.geckolib:geckolib-fabric-${project.minecraft_version}:${project.geckolib_version}"
+}
+
+processResources {
+    from('CHARACTER_REGISTRY.json') { into 'data/empires'; rename { 'character_registry.json' } }
+    inputs.property 'version', project.version
+    filesMatching('fabric.mod.json') {
+        expand version: project.version, minecraft: project.minecraft_version, loader: project.loader_version, geckolib: project.geckolib_version
+    }
+}
+
+java {
+    toolchain { languageVersion = JavaLanguageVersion.of(21) }
+    withSourcesJar()
+}
+tasks.withType(JavaCompile).configureEach { options.encoding = 'UTF-8'; options.release = 21 }

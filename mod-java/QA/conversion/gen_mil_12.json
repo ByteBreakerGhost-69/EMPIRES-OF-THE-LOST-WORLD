@@ -1,0 +1,68 @@
+{
+ "blocks": 61,
+ "tapered": 6,
+ "slices": 16,
+ "flat": 0,
+ "lip": 0,
+ "max_step_u": 0.225,
+ "texture_matches_build": true,
+ "corner_max_error_u": 0.0,
+ "bounds_error_u": 0.0,
+ "bounds_u": [
+  [
+   -7.55,
+   -5.1,
+   0.0
+  ],
+  [
+   7.55,
+   5.25,
+   32.3
+  ]
+ ],
+ "animation_max_error_u": 0.081,
+ "actions": {
+  "aim": {
+   "seconds": 2.0,
+   "loop": false,
+   "bones": 5,
+   "keys": 62
+  },
+  "bow": {
+   "seconds": 1.833,
+   "loop": false,
+   "bones": 12,
+   "keys": 129
+  },
+  "idle": {
+   "seconds": 2.5,
+   "loop": true,
+   "bones": 6,
+   "keys": 28
+  },
+  "salute_kneel": {
+   "seconds": 2.0,
+   "loop": false,
+   "bones": 16,
+   "keys": 164
+  },
+  "walk": {
+   "seconds": 1.0,
+   "loop": true,
+   "bones": 16,
+   "keys": 147
+  }
+ },
+ "id": "GEN-MIL-12",
+ "resource": "gen_mil_12",
+ "category": "MILITARY",
+ "cubes": 71,
+ "faces": 424,
+ "bones": 35,
+ "texture": [
+  1024,
+  336
+ ],
+ "source_blend": "CHARACTER_PRODUCTION/CHARACTERS/MILITARY/GEN-MIL-12/GEN-MIL-12.blend",
+ "converted": "2026-12-22 17:05:00"
+}
