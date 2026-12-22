@@ -1,0 +1,25 @@
+{
+ "character_id": "GEN-OTH-02",
+ "display_name": "Warga Wanita",
+ "mandarin_name": "居民（女）",
+ "pinyin": "Jumin (Nü)",
+ "role": "Warga kota",
+ "category": "OTHER_NPCS",
+ "historical_status": "GENERIC_FICTIONAL",
+ "source_images": [],
+ "variant_of": null,
+ "rig_version": "qing_voxel-1",
+ "actions": [
+  "ACT_GEN-OTH-02_BOW",
+  "ACT_GEN-OTH-02_CURTSY",
+  "ACT_GEN-OTH-02_GREET",
+  "ACT_GEN-OTH-02_IDLE",
+  "ACT_GEN-OTH-02_WALK"
+ ],
+ "blend_file": "GEN-OTH-02.blend",
+ "glb_file": "exports/GEN-OTH-02.glb",
+ "approval": "FINALIZED",
+ "prd": "docs/10 resident",
+ "blender_version": "5.2.0 LTS",
+ "verification_sources": []
+}

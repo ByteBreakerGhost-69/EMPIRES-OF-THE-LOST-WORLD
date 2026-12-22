@@ -1,0 +1,25 @@
+{
+ "character_id": "GEN-MIL-15",
+ "display_name": "Prajurit Penjaga Tembok",
+ "mandarin_name": "守城兵",
+ "pinyin": "Shoucheng Bing",
+ "role": "Penjaga tembok kota",
+ "category": "MILITARY",
+ "historical_status": "GENERIC_FICTIONAL",
+ "source_images": [],
+ "variant_of": null,
+ "rig_version": "qing_voxel-1",
+ "actions": [
+  "ACT_GEN-MIL-15_BOW",
+  "ACT_GEN-MIL-15_GUARD",
+  "ACT_GEN-MIL-15_IDLE",
+  "ACT_GEN-MIL-15_SALUTE_KNEEL",
+  "ACT_GEN-MIL-15_WALK"
+ ],
+ "blend_file": "GEN-MIL-15.blend",
+ "glb_file": "exports/GEN-MIL-15.glb",
+ "approval": "FINALIZED",
+ "prd": "MISS-021, MISS-044",
+ "blender_version": "5.2.0 LTS",
+ "verification_sources": []
+}

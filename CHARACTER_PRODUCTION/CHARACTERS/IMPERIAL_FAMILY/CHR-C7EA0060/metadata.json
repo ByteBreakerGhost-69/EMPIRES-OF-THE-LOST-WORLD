@@ -1,0 +1,29 @@
+{
+ "character_id": "CHR-C7EA0060",
+ "display_name": "Selir Mulia Wan",
+ "mandarin_name": "婉贵妃",
+ "pinyin": "Wan Guifei",
+ "role": "Selir kaisar",
+ "category": "IMPERIAL_FAMILY",
+ "historical_status": "NEEDS_VERIFICATION",
+ "source_images": [
+  "SOURCE_ASSETS/asset project/Struktur NPC untuk forbidden city/keluarga kekaisaran/selir/婉贵妃 Noble Consort Wan/婉贵妃.jpeg"
+ ],
+ "variant_of": null,
+ "rig_version": "qing_voxel-1",
+ "actions": [
+  "ACT_CHR-C7EA0060_BOW",
+  "ACT_CHR-C7EA0060_CURTSY",
+  "ACT_CHR-C7EA0060_GREET",
+  "ACT_CHR-C7EA0060_IDLE",
+  "ACT_CHR-C7EA0060_WALK"
+ ],
+ "blend_file": "CHR-C7EA0060.blend",
+ "glb_file": "exports/CHR-C7EA0060.glb",
+ "approval": "FINALIZED",
+ "prd": [
+  "SRC-018"
+ ],
+ "blender_version": "5.2.0 LTS",
+ "verification_sources": []
+}

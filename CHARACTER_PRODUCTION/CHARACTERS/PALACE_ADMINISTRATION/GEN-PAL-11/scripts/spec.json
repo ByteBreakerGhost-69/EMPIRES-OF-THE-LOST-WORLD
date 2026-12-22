@@ -1,0 +1,39 @@
+{
+ "style": "servant",
+ "cap": "court",
+ "brim": "BLACK",
+ "finial": "CLEAR",
+ "robe": "BLACK",
+ "lapel": "center",
+ "chest": "beast",
+ "bframe": "SILVER",
+ "chest1": 0,
+ "trim": "CRIMSON",
+ "cuff": "CRIMSON",
+ "cuffs": "plain",
+ "belt": "CRIMSON",
+ "under": null,
+ "act": "GUARD",
+ "wide": 1,
+ "neck": "WHITE",
+ "miss": "MISS-005, MISS-032",
+ "hem": "band",
+ "hemc": "CRIMSON",
+ "right": "baton",
+ "waist": [
+  [
+   "rope",
+   2.4
+  ]
+ ],
+ "beard": "full",
+ "brow": "angry",
+ "id": "GEN-PAL-11",
+ "name": "Petugas Departemen Peradilan",
+ "zh": "慎刑司",
+ "pinyin": "Shenxing Si",
+ "cat": "PALACE_ADMINISTRATION",
+ "role": "Penegak disiplin istana",
+ "src": [],
+ "kind": "GENERIC_FICTIONAL"
+}

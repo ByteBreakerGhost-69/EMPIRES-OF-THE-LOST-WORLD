@@ -1,0 +1,28 @@
+{
+ "style": "servant",
+ "cap": "summer",
+ "robe": "SLATE",
+ "lapel": "center",
+ "belt": "NAVY",
+ "cuff": null,
+ "cuffs": "plain",
+ "neck": "WHITE",
+ "act": "PRESENT",
+ "wide": 1,
+ "miss": "MISS-001, MISS-004, MISS-031",
+ "right": [
+  "tray",
+  "CRIMSON",
+  "tea"
+ ],
+ "finial": null,
+ "freckle": 1,
+ "id": "GEN-PAL-04",
+ "name": "Pelayan Istana",
+ "zh": "太监",
+ "pinyin": "Taijian",
+ "cat": "PALACE_ADMINISTRATION",
+ "role": "Kasim pelayan pembawa nampan",
+ "src": [],
+ "kind": "GENERIC_FICTIONAL"
+}

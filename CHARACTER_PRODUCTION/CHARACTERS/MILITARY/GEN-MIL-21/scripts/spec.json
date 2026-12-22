@@ -1,0 +1,41 @@
+{
+ "style": "soldier",
+ "cap": "cloth",
+ "length": "jacket",
+ "lapel": "none",
+ "belt": "LEATHER",
+ "neck": "WHITE",
+ "trouser": "INDIGO",
+ "wrap": "WHITE",
+ "greet": "one_knee",
+ "act": "WORK",
+ "brow": "flat",
+ "wide": 0,
+ "chest1": 0,
+ "miss": "MISS-027, MISS-050; MISS-020",
+ "robe": "GREYBLUE",
+ "vest": "GREYBLUE",
+ "vestc": "CRIMSON",
+ "vestm": [
+  "兵"
+ ],
+ "capcol": "CRIMSON",
+ "right": "linstock",
+ "left": "bucket",
+ "waist": [
+  [
+   "powder",
+   -2.4
+  ]
+ ],
+ "beard": "mou",
+ "roll": 1,
+ "id": "GEN-MIL-21",
+ "name": "Prajurit Meriam Provinsi",
+ "zh": "炮兵（省）",
+ "pinyin": "Pao Bing (Sheng)",
+ "cat": "MILITARY",
+ "role": "Awak meriam provinsi",
+ "src": [],
+ "kind": "GENERIC_FICTIONAL"
+}

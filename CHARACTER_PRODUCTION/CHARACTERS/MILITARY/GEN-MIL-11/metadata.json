@@ -1,0 +1,25 @@
+{
+ "character_id": "GEN-MIL-11",
+ "display_name": "Prajurit Panji",
+ "mandarin_name": "旗兵",
+ "pinyin": "Qi Bing",
+ "role": "Pembawa panji",
+ "category": "MILITARY",
+ "historical_status": "GENERIC_FICTIONAL",
+ "source_images": [],
+ "variant_of": null,
+ "rig_version": "qing_voxel-1",
+ "actions": [
+  "ACT_GEN-MIL-11_BOW",
+  "ACT_GEN-MIL-11_GUARD",
+  "ACT_GEN-MIL-11_IDLE",
+  "ACT_GEN-MIL-11_SALUTE_KNEEL",
+  "ACT_GEN-MIL-11_WALK"
+ ],
+ "blend_file": "GEN-MIL-11.blend",
+ "glb_file": "exports/GEN-MIL-11.glb",
+ "approval": "FINALIZED",
+ "prd": "MISS-016, MISS-040",
+ "blender_version": "5.2.0 LTS",
+ "verification_sources": []
+}

@@ -1,0 +1,38 @@
+{
+ "objects": 64,
+ "bones": 37,
+ "faces": 547746,
+ "tris": 1095492,
+ "faces_by_object": {
+  "Head": 120712,
+  "Hat_Fur": 99000,
+  "Hat_RedFloss": 62400,
+  "Robe_Upper": 43558,
+  "BackHair": 28424,
+  "Hand_L": 28092,
+  "Hand_R": 28092,
+  "Skirt_Pleated": 23364,
+  "Boot_L": 15512,
+  "Boot_R": 15512
+ },
+ "unweighted_verts": {},
+ "missing_images": [],
+ "absolute_paths": [],
+ "nonmanifold_edges_gt2": {},
+ "degenerate_faces": {
+  "Dragon_Back": 9,
+  "Dragon_Chest": 10,
+  "Dragon_Sleeve_L": 9,
+  "Dragon_Sleeve_R": 12
+ },
+ "nan_verts": [],
+ "clipping_presentation_pose": {
+  "robe_verts_above_cape": 0,
+  "hand_verts_inside_skirt": 0
+ },
+ "height_with_hat_m": 1.936,
+ "clipping_stress_pose": {
+  "robe_verts_above_cape": 0,
+  "hand_verts_inside_skirt": 0
+ }
+}

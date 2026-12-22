@@ -1,0 +1,31 @@
+{
+ "character_id": "CHR-35CF77DF",
+ "display_name": "Bayansan",
+ "mandarin_name": "巴延三",
+ "pinyin": "Bayansan",
+ "role": "Menteri Keuangan (Manchu)",
+ "category": "GOVERNMENT_OFFICIALS",
+ "historical_status": "NEEDS_VERIFICATION",
+ "source_images": [
+  "SOURCE_ASSETS/asset project/Struktur NPC untuk forbidden city/Enam kementrian/Enam kementerian utama (六部)/Kementerian Keuangan (户部)/Bayansan (巴延三) — Menteri Keuangan Manchu/Bayansan (巴延三) — Menteri Keuangan Manchu..jpeg",
+  "SOURCE_ASSETS/asset project/Struktur NPC untuk forbidden city/Enam kementrian/Enam kementerian utama (六部)/Kementerian Keuangan (户部)/Bayansan (巴延三) — Menteri Keuangan Manchu/sujud Bayansan (巴延三) — Menteri Keuangan Manchu..jpeg"
+ ],
+ "variant_of": null,
+ "rig_version": "qing_voxel-1",
+ "actions": [
+  "ACT_CHR-35CF77DF_BOW",
+  "ACT_CHR-35CF77DF_IDLE",
+  "ACT_CHR-35CF77DF_KOWTOW",
+  "ACT_CHR-35CF77DF_PRESENT",
+  "ACT_CHR-35CF77DF_WALK"
+ ],
+ "blend_file": "CHR-35CF77DF.blend",
+ "glb_file": "exports/CHR-35CF77DF.glb",
+ "approval": "FINALIZED",
+ "prd": [
+  "SRC-003",
+  "SRC-004"
+ ],
+ "blender_version": "5.2.0 LTS",
+ "verification_sources": []
+}

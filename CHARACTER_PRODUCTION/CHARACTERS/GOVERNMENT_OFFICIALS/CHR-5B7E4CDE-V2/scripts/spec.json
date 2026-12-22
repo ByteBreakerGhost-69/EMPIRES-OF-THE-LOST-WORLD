@@ -1,0 +1,46 @@
+{
+ "style": "official",
+ "cap": "court",
+ "feather": 1,
+ "hem": "wave",
+ "slit": 1,
+ "wide": 1,
+ "act": "PRESENT",
+ "robe": "NAVY",
+ "collar": "pointed",
+ "chest": "dragon",
+ "cuff": "NAVY",
+ "under": "STRIPEB",
+ "ustripe": "WAVE_LIGHT",
+ "beads": "BEAD",
+ "beads2": "BLUEBEAD",
+ "belt": "BLACK",
+ "finial": "RUBY",
+ "left": "tablet",
+ "waist": [
+  [
+   "pouch",
+   2.6
+  ],
+  [
+   "sabre",
+   4.9
+  ]
+ ],
+ "beard": "mou",
+ "brow": "angry",
+ "cheek": 1,
+ "variant_of": "CHR-5B7E4CDE",
+ "right": "command",
+ "interp": "pedang pinggang",
+ "id": "CHR-5B7E4CDE-V2",
+ "name": "Fukang'an (Gubernur Jenderal)",
+ "zh": "福康安",
+ "pinyin": "Fukang'an",
+ "cat": "GOVERNMENT_OFFICIALS",
+ "role": "Gubernur Jenderal",
+ "src": [
+  36
+ ],
+ "kind": "NAMED"
+}

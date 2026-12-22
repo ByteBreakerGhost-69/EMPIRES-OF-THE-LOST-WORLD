@@ -1,0 +1,25 @@
+{
+ "character_id": "GEN-PAL-09",
+ "display_name": "Petugas Departemen Akuntansi",
+ "mandarin_name": "会计司",
+ "pinyin": "Kuaiji Si",
+ "role": "Juru hitung tanah dan pendapatan",
+ "category": "PALACE_ADMINISTRATION",
+ "historical_status": "GENERIC_FICTIONAL",
+ "source_images": [],
+ "variant_of": null,
+ "rig_version": "qing_voxel-1",
+ "actions": [
+  "ACT_GEN-PAL-09_BOW",
+  "ACT_GEN-PAL-09_IDLE",
+  "ACT_GEN-PAL-09_KOWTOW",
+  "ACT_GEN-PAL-09_WALK",
+  "ACT_GEN-PAL-09_WORK"
+ ],
+ "blend_file": "GEN-PAL-09.blend",
+ "glb_file": "exports/GEN-PAL-09.glb",
+ "approval": "FINALIZED",
+ "prd": "MISS-005, MISS-032",
+ "blender_version": "5.2.0 LTS",
+ "verification_sources": []
+}

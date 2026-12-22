@@ -1,0 +1,29 @@
+{
+ "character_id": "CHR-6E231F9F",
+ "display_name": "Jin Shisong",
+ "mandarin_name": "金士松",
+ "pinyin": "Jin Shisong",
+ "role": "Kepala Censorate (Han)",
+ "category": "GOVERNMENT_OFFICIALS",
+ "historical_status": "NEEDS_VERIFICATION",
+ "source_images": [
+  "SOURCE_ASSETS/asset project/Struktur NPC untuk forbidden city/Lembaga Pengawasan dan Hukum/Kepala Censorate, Han/金士松/舒常.jpeg"
+ ],
+ "variant_of": null,
+ "rig_version": "qing_voxel-1",
+ "actions": [
+  "ACT_CHR-6E231F9F_BOW",
+  "ACT_CHR-6E231F9F_IDLE",
+  "ACT_CHR-6E231F9F_KOWTOW",
+  "ACT_CHR-6E231F9F_PRESENT",
+  "ACT_CHR-6E231F9F_WALK"
+ ],
+ "blend_file": "CHR-6E231F9F.blend",
+ "glb_file": "exports/CHR-6E231F9F.glb",
+ "approval": "FINALIZED",
+ "prd": [
+  "SRC-022"
+ ],
+ "blender_version": "5.2.0 LTS",
+ "verification_sources": []
+}

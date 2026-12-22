@@ -1,0 +1,35 @@
+{
+ "style": "civil",
+ "cap": "summer",
+ "robe": "NAVY",
+ "lapel": "center",
+ "edge": "NAVY",
+ "neck": "WHITE",
+ "belt": "BLACK",
+ "cuff": null,
+ "act": "GREET",
+ "trouser": "NAVY",
+ "boot": "BLACK",
+ "miss": "MISS-052",
+ "length": "jacket",
+ "vest": "CRIMSON",
+ "vestc": "BLACK",
+ "wrap": "WHITE",
+ "right": "folio",
+ "left": "tube",
+ "waist": [
+  [
+   "token",
+   -2.4
+  ]
+ ],
+ "brow": "flat",
+ "id": "GEN-GOV-04",
+ "name": "Pembawa Dokumen Provinsi",
+ "zh": "差役",
+ "pinyin": "Chaiyi",
+ "cat": "GOVERNMENT_OFFICIALS",
+ "role": "Pembawa dokumen kantor",
+ "src": [],
+ "kind": "GENERIC_FICTIONAL"
+}

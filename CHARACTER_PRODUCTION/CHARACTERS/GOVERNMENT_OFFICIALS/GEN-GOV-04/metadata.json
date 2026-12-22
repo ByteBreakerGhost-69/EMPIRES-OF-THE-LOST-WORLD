@@ -1,0 +1,25 @@
+{
+ "character_id": "GEN-GOV-04",
+ "display_name": "Pembawa Dokumen Provinsi",
+ "mandarin_name": "差役",
+ "pinyin": "Chaiyi",
+ "role": "Pembawa dokumen kantor",
+ "category": "GOVERNMENT_OFFICIALS",
+ "historical_status": "GENERIC_FICTIONAL",
+ "source_images": [],
+ "variant_of": null,
+ "rig_version": "qing_voxel-1",
+ "actions": [
+  "ACT_GEN-GOV-04_BOW",
+  "ACT_GEN-GOV-04_GREET",
+  "ACT_GEN-GOV-04_IDLE",
+  "ACT_GEN-GOV-04_KOWTOW",
+  "ACT_GEN-GOV-04_WALK"
+ ],
+ "blend_file": "GEN-GOV-04.blend",
+ "glb_file": "exports/GEN-GOV-04.glb",
+ "approval": "FINALIZED",
+ "prd": "MISS-052",
+ "blender_version": "5.2.0 LTS",
+ "verification_sources": []
+}

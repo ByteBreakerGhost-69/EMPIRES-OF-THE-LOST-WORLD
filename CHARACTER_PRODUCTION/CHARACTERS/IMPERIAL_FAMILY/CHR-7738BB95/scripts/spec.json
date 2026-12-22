@@ -1,0 +1,41 @@
+{
+ "style": "lady",
+ "female": 1,
+ "cap": "liangbatou",
+ "queue": 0,
+ "lapel": "pipa",
+ "collar": "round",
+ "wide": 1,
+ "beads": "PALEBEAD",
+ "hem": null,
+ "right": "openfan",
+ "undercuff": "PEARL",
+ "boot": "CREAM",
+ "sole": "PEARL",
+ "act": "GREET",
+ "neck": "SKIN",
+ "robe": "PINK",
+ "edge": "TRIMGOLD",
+ "cuff": "TRIMGOLD",
+ "under": "PALEPINK",
+ "motif": 19,
+ "crown": [
+  "PINK",
+  "lotus"
+ ],
+ "sidef": "PINK",
+ "backf": "GOLD_CLOTH",
+ "tassel": "PINK",
+ "pendant": "JADE",
+ "interp": "kipas terbuka",
+ "id": "CHR-7738BB95",
+ "name": "Selir Mulia Xun",
+ "zh": "循贵妃",
+ "pinyin": "Xun Guifei",
+ "cat": "IMPERIAL_FAMILY",
+ "role": "Selir kaisar",
+ "src": [
+  19
+ ],
+ "kind": "NAMED"
+}

@@ -1,0 +1,31 @@
+{
+ "character_id": "CHR-F4DD3C86",
+ "display_name": "Fusong",
+ "mandarin_name": "福崧",
+ "pinyin": "Fusong",
+ "role": "Gubernur provinsi Jiangsu; juga slot Zhejiang",
+ "category": "GOVERNMENT_OFFICIALS",
+ "historical_status": "NEEDS_VERIFICATION",
+ "source_images": [
+  "SOURCE_ASSETS/asset project/Struktur NPC untuk forbidden city/Pemerintahan Daerah/Gubernur Provinsi (巡抚)/Jiangsu (江苏) sudah/福崧/福崧 jiangsu.jpeg",
+  "SOURCE_ASSETS/asset project/Struktur NPC untuk forbidden city/Pemerintahan Daerah/Gubernur Provinsi (巡抚)/Zhejiang (浙江) sudah/福崧/福崧.jpeg"
+ ],
+ "variant_of": null,
+ "rig_version": "qing_voxel-1",
+ "actions": [
+  "ACT_CHR-F4DD3C86_BOW",
+  "ACT_CHR-F4DD3C86_IDLE",
+  "ACT_CHR-F4DD3C86_KOWTOW",
+  "ACT_CHR-F4DD3C86_PRESENT",
+  "ACT_CHR-F4DD3C86_WALK"
+ ],
+ "blend_file": "CHR-F4DD3C86.blend",
+ "glb_file": "exports/CHR-F4DD3C86.glb",
+ "approval": "FINALIZED",
+ "prd": [
+  "SRC-053",
+  "SRC-064"
+ ],
+ "blender_version": "5.2.0 LTS",
+ "verification_sources": []
+}

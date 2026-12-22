@@ -1,0 +1,72 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://eotlw.invalid/schemas/museum-exhibit.schema.json",
+  "title": "EOTLW Museum Exhibit",
+  "type": "object",
+  "required": [
+    "exhibit_id",
+    "period_id",
+    "title_key",
+    "summary_key",
+    "claim_ids",
+    "visual_type",
+    "review_status"
+  ],
+  "properties": {
+    "exhibit_id": {
+      "type": "string"
+    },
+    "period_id": {
+      "type": "string"
+    },
+    "title_key": {
+      "type": "string"
+    },
+    "summary_key": {
+      "type": "string"
+    },
+    "detail_key": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "date_label": {
+      "type": "string"
+    },
+    "claim_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "minItems": 1
+    },
+    "visual_type": {
+      "enum": [
+        "original_art",
+        "public_domain_scan",
+        "licensed_asset",
+        "map_diagram",
+        "in_game_diorama"
+      ]
+    },
+    "reconstruction_label_required": {
+      "type": "boolean"
+    },
+    "review_status": {
+      "enum": [
+        "draft",
+        "fact_checked",
+        "culture_reviewed",
+        "approved"
+      ]
+    },
+    "asset_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  },
+  "additionalProperties": false
+}

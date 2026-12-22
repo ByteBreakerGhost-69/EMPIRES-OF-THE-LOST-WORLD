@@ -1,0 +1,39 @@
+{
+ "style": "official",
+ "cap": "court",
+ "feather": 1,
+ "hem": "scroll",
+ "slit": 1,
+ "wide": 1,
+ "act": "PRESENT",
+ "collar": "stepped",
+ "chest": "crane",
+ "shoulder": null,
+ "cuff": "NAVY",
+ "under": "STRIPEB",
+ "ustripe": "WAVE_LIGHT",
+ "beads": "BEAD",
+ "right": "books",
+ "left": "tablet",
+ "finial": "GOLD",
+ "neck": "NAVY",
+ "robe": "NAVY",
+ "collarc": [
+  "NAVY",
+  "GOLD_DARK"
+ ],
+ "beard": "mou",
+ "brow": "flat",
+ "cheek": 1,
+ "interp": "tumpukan buku",
+ "id": "CHR-BD72319C",
+ "name": "Ji Huang (Sekretaris Agung)",
+ "zh": "嵇璜",
+ "pinyin": "Ji Huang",
+ "cat": "GRAND_COUNCIL",
+ "role": "Sekretaris Agung",
+ "src": [
+  75
+ ],
+ "kind": "NAMED"
+}

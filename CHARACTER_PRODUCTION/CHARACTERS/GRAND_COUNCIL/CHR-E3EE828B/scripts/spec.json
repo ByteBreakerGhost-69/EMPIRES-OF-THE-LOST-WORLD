@@ -1,0 +1,38 @@
+{
+ "style": "official",
+ "cap": "court",
+ "feather": 1,
+ "hem": "scroll",
+ "slit": 1,
+ "wide": 1,
+ "act": "PRESENT",
+ "collar": "stepped",
+ "chest": "crane",
+ "shoulder": null,
+ "cuff": "NAVY",
+ "under": "STRIPEB",
+ "ustripe": "WAVE_LIGHT",
+ "beads": "BEAD",
+ "right": "map",
+ "left": "tablet",
+ "finial": "GOLD",
+ "neck": "NAVY",
+ "robe": "NAVY",
+ "collarc": [
+  "NAVY",
+  "GOLD_DARK"
+ ],
+ "beard": "full",
+ "brow": "thick",
+ "interp": "gulungan lukisan terbuka",
+ "id": "CHR-E3EE828B",
+ "name": "Dong Gao (Dewan Agung)",
+ "zh": "董诰",
+ "pinyin": "Dong Gao",
+ "cat": "GRAND_COUNCIL",
+ "role": "Dewan Agung",
+ "src": [
+  70
+ ],
+ "kind": "NAMED"
+}

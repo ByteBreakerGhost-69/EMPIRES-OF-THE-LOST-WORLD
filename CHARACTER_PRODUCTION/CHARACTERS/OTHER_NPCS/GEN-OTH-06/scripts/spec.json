@@ -1,0 +1,38 @@
+{
+ "style": "civil",
+ "cap": "scarf",
+ "robe": "RUST",
+ "lapel": "cross",
+ "edge": "CREAM",
+ "neck": "WHITE",
+ "belt": "LEATHER",
+ "cuff": null,
+ "act": "WORK",
+ "trouser": "INDIGO",
+ "boot": "BLACK",
+ "miss": "docs/10 craftsperson",
+ "length": "jacket",
+ "roll": 1,
+ "capcol": "RUST",
+ "apron": "LEATHER",
+ "bib": 1,
+ "right": "hammer",
+ "left": "plane",
+ "waist": [
+  [
+   "tools",
+   -2.8
+  ]
+ ],
+ "beard": "square",
+ "brow": "thick",
+ "skin": "SKIN2",
+ "id": "GEN-OTH-06",
+ "name": "Perajin",
+ "zh": "工匠",
+ "pinyin": "Gongjiang",
+ "cat": "OTHER_NPCS",
+ "role": "Tukang kayu",
+ "src": [],
+ "kind": "GENERIC_FICTIONAL"
+}

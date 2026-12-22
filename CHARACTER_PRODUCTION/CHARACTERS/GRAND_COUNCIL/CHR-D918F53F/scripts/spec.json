@@ -1,0 +1,47 @@
+{
+ "style": "official",
+ "cap": "court",
+ "feather": 1,
+ "hem": "scroll",
+ "slit": 1,
+ "wide": 1,
+ "act": "PRESENT",
+ "collar": "stepped",
+ "chest": "crane",
+ "shoulder": "GOLD",
+ "cuff": "NAVY",
+ "under": "STRIPEB",
+ "ustripe": "WAVE_LIGHT",
+ "beads": "BEAD",
+ "right": "scroll",
+ "left": "tablet",
+ "finial": "GOLD",
+ "neck": "NAVY",
+ "robe": "NAVY",
+ "collarc": [
+  "NAVY",
+  "GOLD_DARK"
+ ],
+ "beard": "goatee",
+ "brow": "flat",
+ "waist": [
+  [
+   "jade",
+   2.6
+  ]
+ ],
+ "interp": "giok pinggang",
+ "id": "CHR-D918F53F",
+ "name": "Heshen",
+ "zh": "和珅",
+ "pinyin": "Heshen",
+ "cat": "GRAND_COUNCIL",
+ "role": "Dewan Agung dan Sekretaris Agung",
+ "src": [
+  66,
+  74,
+  65,
+  73
+ ],
+ "kind": "NAMED"
+}

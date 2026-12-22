@@ -1,0 +1,42 @@
+{
+ "style": "official",
+ "cap": "court",
+ "feather": 1,
+ "hem": "wave",
+ "slit": 1,
+ "wide": 1,
+ "act": "PRESENT",
+ "robe": "NAVY",
+ "collar": "pointed",
+ "chest": "dragon",
+ "cuff": "NAVY",
+ "under": "STRIPEB",
+ "ustripe": "WAVE_LIGHT",
+ "beads": "BEAD",
+ "beads2": "BLUEBEAD",
+ "belt": "BLACK",
+ "finial": "RUBY",
+ "left": "tablet",
+ "waist": [
+  [
+   "pouch",
+   2.6
+  ]
+ ],
+ "beard": "goatee_l",
+ "bcol": "DARKGREY",
+ "brow": "angry",
+ "right": "sealbox",
+ "interp": "kotak segel",
+ "id": "CHR-D762BF32",
+ "name": "Liang Kentang",
+ "zh": "梁肯堂",
+ "pinyin": "Liang Kentang",
+ "cat": "GOVERNMENT_OFFICIALS",
+ "role": "Gubernur Jenderal; juga lembar Henan",
+ "src": [
+  34,
+  47
+ ],
+ "kind": "NAMED"
+}

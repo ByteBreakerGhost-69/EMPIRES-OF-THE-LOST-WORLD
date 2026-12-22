@@ -1,0 +1,25 @@
+{
+ "character_id": "GEN-OTH-07",
+ "display_name": "Tabib",
+ "mandarin_name": "郎中",
+ "pinyin": "Langzhong",
+ "role": "Tabib",
+ "category": "OTHER_NPCS",
+ "historical_status": "GENERIC_FICTIONAL",
+ "source_images": [],
+ "variant_of": null,
+ "rig_version": "qing_voxel-1",
+ "actions": [
+  "ACT_GEN-OTH-07_BOW",
+  "ACT_GEN-OTH-07_GREET",
+  "ACT_GEN-OTH-07_IDLE",
+  "ACT_GEN-OTH-07_KOWTOW",
+  "ACT_GEN-OTH-07_WALK"
+ ],
+ "blend_file": "GEN-OTH-07.blend",
+ "glb_file": "exports/GEN-OTH-07.glb",
+ "approval": "FINALIZED",
+ "prd": "docs/10 physician/healer",
+ "blender_version": "5.2.0 LTS",
+ "verification_sources": []
+}

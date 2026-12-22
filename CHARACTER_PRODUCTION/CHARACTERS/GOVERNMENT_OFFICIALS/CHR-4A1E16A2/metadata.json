@@ -1,0 +1,29 @@
+{
+ "character_id": "CHR-4A1E16A2",
+ "display_name": "Tan Shangzhong",
+ "mandarin_name": "谭尚忠",
+ "pinyin": "Tan Shangzhong",
+ "role": "Gubernur provinsi Yunnan",
+ "category": "GOVERNMENT_OFFICIALS",
+ "historical_status": "NEEDS_VERIFICATION",
+ "source_images": [
+  "SOURCE_ASSETS/asset project/Struktur NPC untuk forbidden city/Pemerintahan Daerah/Gubernur Provinsi (巡抚)/Yunnan (云南) sudah/谭尚忠/谭尚忠.jpeg"
+ ],
+ "variant_of": null,
+ "rig_version": "qing_voxel-1",
+ "actions": [
+  "ACT_CHR-4A1E16A2_BOW",
+  "ACT_CHR-4A1E16A2_IDLE",
+  "ACT_CHR-4A1E16A2_KOWTOW",
+  "ACT_CHR-4A1E16A2_PRESENT",
+  "ACT_CHR-4A1E16A2_WALK"
+ ],
+ "blend_file": "CHR-4A1E16A2.blend",
+ "glb_file": "exports/CHR-4A1E16A2.glb",
+ "approval": "FINALIZED",
+ "prd": [
+  "SRC-061"
+ ],
+ "blender_version": "5.2.0 LTS",
+ "verification_sources": []
+}

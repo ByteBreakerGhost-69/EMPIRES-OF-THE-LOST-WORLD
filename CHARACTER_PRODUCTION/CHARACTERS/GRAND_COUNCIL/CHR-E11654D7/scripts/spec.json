@@ -1,0 +1,39 @@
+{
+ "style": "official",
+ "cap": "court",
+ "feather": 1,
+ "hem": "scroll",
+ "slit": 1,
+ "wide": 1,
+ "act": "PRESENT",
+ "collar": "stepped",
+ "chest": "crane",
+ "shoulder": null,
+ "cuff": "NAVY",
+ "under": "STRIPEB",
+ "ustripe": "WAVE_LIGHT",
+ "beads": "BEAD",
+ "right": "brush",
+ "left": "folio",
+ "finial": "GOLD",
+ "neck": "NAVY",
+ "robe": "NAVY",
+ "collarc": [
+  "NAVY",
+  "GOLD_DARK"
+ ],
+ "beard": "fu",
+ "brow": "thick",
+ "interp": "kuas dan folio",
+ "id": "CHR-E11654D7",
+ "name": "Wang Jie",
+ "zh": "王杰",
+ "pinyin": "Wang Jie",
+ "cat": "GRAND_COUNCIL",
+ "role": "Dewan Agung dan Sekretaris Agung",
+ "src": [
+  68,
+  76
+ ],
+ "kind": "NAMED"
+}

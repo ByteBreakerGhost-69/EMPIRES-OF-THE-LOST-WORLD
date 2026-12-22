@@ -1,0 +1,267 @@
+{
+  "schema_version": 2,
+  "note": "All tests start NOT_RUN. Static validation is separate from Minecraft playtesting and device profiling.",
+  "tests": [
+    {
+      "test_id": "T-P0-001",
+      "name": "World envelopes match master",
+      "priority": "P0",
+      "category": "static",
+      "expected_result": "All Java/Bedrock envelope sizes and coordinates match WORLD_LAYOUT_MASTER.json.",
+      "status": "NOT_RUN",
+      "evidence_path": null
+    },
+    {
+      "test_id": "T-P0-002",
+      "name": "Spawn safety zone clear",
+      "priority": "P0",
+      "category": "static",
+      "expected_result": "No major landmark lies within 1,024 blocks of spawn.",
+      "status": "NOT_RUN",
+      "evidence_path": null
+    },
+    {
+      "test_id": "T-P0-003",
+      "name": "All 38 archetype footprints valid",
+      "priority": "P0",
+      "category": "static",
+      "expected_result": "Each width_x × length_z equals footprint_area_blocks2.",
+      "status": "NOT_RUN",
+      "evidence_path": null
+    },
+    {
+      "test_id": "T-P0-004",
+      "name": "All fixed bounds use max-exclusive convention",
+      "priority": "P0",
+      "category": "static",
+      "expected_result": "Bounds exactly match centre and dimensions.",
+      "status": "NOT_RUN",
+      "evidence_path": null
+    },
+    {
+      "test_id": "T-P0-005",
+      "name": "No independent parcel overlaps",
+      "priority": "P0",
+      "category": "static",
+      "expected_result": "District, village and camp parcels do not overlap unless explicitly nested.",
+      "status": "NOT_RUN",
+      "evidence_path": null
+    },
+    {
+      "test_id": "T-P0-006",
+      "name": "All authored regions are lowland",
+      "priority": "P0",
+      "category": "static",
+      "expected_result": "No mountain/alpine sites; relief ≤6/128 and ≤12/512.",
+      "status": "NOT_RUN",
+      "evidence_path": null
+    },
+    {
+      "test_id": "T-P0-007",
+      "name": "Lowland temple configuration is canonical",
+      "priority": "P0",
+      "category": "static",
+      "expected_result": "No legacy mountain structure ID; Temple of the Eternal Plain is 401×401×91.",
+      "status": "NOT_RUN",
+      "evidence_path": null
+    },
+    {
+      "test_id": "T-P0-008",
+      "name": "Vertical bounds fit design envelope",
+      "priority": "P0",
+      "category": "static",
+      "expected_result": "Museum full bounds Y=52..109; roof rise +45. Sahara -14..127; Eternal Plain 27..118; vault -56..64 (120 layers, 8-block nominal margin above Y=-64).",
+      "status": "NOT_RUN",
+      "evidence_path": null
+    },
+    {
+      "test_id": "T-P0-009",
+      "name": "Major placements fit correct parent region",
+      "priority": "P0",
+      "category": "static",
+      "expected_result": "All fixed district and landmark bounds lie within their parent envelope.",
+      "status": "NOT_RUN",
+      "evidence_path": null
+    },
+    {
+      "test_id": "T-P0-010",
+      "name": "No Qing–Mongol warfare in V1",
+      "priority": "P0",
+      "category": "static",
+      "expected_result": "No cross-empire raid, invasion or auto-battle event exists.",
+      "status": "NOT_RUN",
+      "evidence_path": null
+    },
+    {
+      "test_id": "T-P0-011",
+      "name": "Atlas granted exactly once",
+      "priority": "P0",
+      "category": "gameplay",
+      "expected_result": "First temple completion grants one atlas; repeat trigger creates no duplicate.",
+      "status": "NOT_RUN",
+      "evidence_path": null
+    },
+    {
+      "test_id": "T-P0-012",
+      "name": "Second temple unique relic",
+      "priority": "P0",
+      "category": "gameplay",
+      "expected_result": "Second completed temple grants distinct relic/lore.",
+      "status": "NOT_RUN",
+      "evidence_path": null
+    },
+    {
+      "test_id": "T-P0-013",
+      "name": "Puzzle checkpoint and reset",
+      "priority": "P0",
+      "category": "gameplay",
+      "expected_result": "Failure can be reset; checkpoints persist after reload.",
+      "status": "NOT_RUN",
+      "evidence_path": null
+    },
+    {
+      "test_id": "T-P0-014",
+      "name": "World generation dry run",
+      "priority": "P0",
+      "category": "integration",
+      "expected_result": "Dry run outputs bounds/material/chunk plan and changes no blocks.",
+      "status": "NOT_RUN",
+      "evidence_path": null
+    },
+    {
+      "test_id": "T-P0-015",
+      "name": "Interrupted generation recovery",
+      "priority": "P0",
+      "category": "integration",
+      "expected_result": "Batch resumes or rolls back without duplicate blocks.",
+      "status": "NOT_RUN",
+      "evidence_path": null
+    },
+    {
+      "test_id": "T-P0-016",
+      "name": "Protected player blocks remain intact",
+      "priority": "P0",
+      "category": "integration",
+      "expected_result": "Build update never overwrites protected player modifications.",
+      "status": "NOT_RUN",
+      "evidence_path": null
+    },
+    {
+      "test_id": "T-P0-017",
+      "name": "Backup restoration",
+      "priority": "P0",
+      "category": "integration",
+      "expected_result": "Known-good backup opens in a duplicate clean world.",
+      "status": "NOT_RUN",
+      "evidence_path": null
+    },
+    {
+      "test_id": "T-P0-018",
+      "name": "Bedrock Android import smoke test",
+      "priority": "P0",
+      "category": "integration",
+      "expected_result": "World and packs import/open on the named Oppo device.",
+      "status": "NOT_RUN",
+      "evidence_path": null
+    },
+    {
+      "test_id": "T-P0-019",
+      "name": "Java clean build and launch",
+      "priority": "P0",
+      "category": "integration",
+      "expected_result": "Pinned build compiles and test world loads from clean checkout.",
+      "status": "NOT_RUN",
+      "evidence_path": null
+    },
+    {
+      "test_id": "T-P1-020",
+      "name": "Road grade and crossing checks",
+      "priority": "P1",
+      "category": "world",
+      "expected_result": "Road grade ≤1:16 and every route crosses water with a valid bridge/culvert.",
+      "status": "NOT_RUN",
+      "evidence_path": null
+    },
+    {
+      "test_id": "T-P1-021",
+      "name": "Basement dry test",
+      "priority": "P1",
+      "category": "world",
+      "expected_result": "Vault, museum and both temples remain dry after water/chunk/save-load tests.",
+      "status": "NOT_RUN",
+      "evidence_path": null
+    },
+    {
+      "test_id": "T-P1-022",
+      "name": "NPC routine progression",
+      "priority": "P1",
+      "category": "gameplay",
+      "expected_result": "Sample NPCs complete ≥3 routine transitions in 10 min without stuck loops.",
+      "status": "NOT_RUN",
+      "evidence_path": null
+    },
+    {
+      "test_id": "T-P1-023",
+      "name": "Distant settlement persistence",
+      "priority": "P1",
+      "category": "gameplay",
+      "expected_result": "Aggregate population/resource state advances and persists.",
+      "status": "NOT_RUN",
+      "evidence_path": null
+    },
+    {
+      "test_id": "T-P1-024",
+      "name": "Bedrock performance soak",
+      "priority": "P1",
+      "category": "performance",
+      "expected_result": "Median ≥30 FPS, 1% low ≥20 FPS over 20 min on named reference Oppo or deviation signed.",
+      "status": "NOT_RUN",
+      "evidence_path": null
+    },
+    {
+      "test_id": "T-P1-025",
+      "name": "Java performance soak",
+      "priority": "P1",
+      "category": "performance",
+      "expected_result": "Median ≥60 FPS, 1% low ≥30 FPS on recorded PC or deviation signed.",
+      "status": "NOT_RUN",
+      "evidence_path": null
+    },
+    {
+      "test_id": "T-P1-026",
+      "name": "Museum evidence and provenance",
+      "priority": "P1",
+      "category": "content",
+      "expected_result": "All factual claims have sources; generated reconstructions are labelled.",
+      "status": "NOT_RUN",
+      "evidence_path": null
+    },
+    {
+      "test_id": "T-P2-027",
+      "name": "Localization key coverage",
+      "priority": "P2",
+      "category": "content",
+      "expected_result": "No missing Indonesian/English keys for critical player-facing text.",
+      "status": "NOT_RUN",
+      "evidence_path": null
+    },
+    {
+      "test_id": "T-P1-028",
+      "name": "As-built evidence package",
+      "priority": "P1",
+      "category": "construction",
+      "expected_result": "Major buildings have measured bounds, palette counts and deviation logs.",
+      "status": "NOT_RUN",
+      "evidence_path": null
+    },
+    {
+      "test_id": "T-P0-029",
+      "name": "Imperial Vault minimum-Y exception approved on both platforms",
+      "priority": "P0",
+      "category": "platform_and_world",
+      "expected_result": "Java and Bedrock target minimum Y are measured; if both are -64, the Y=-56 vault floor has an 8-block margin and still requires approved ADR plus dry excavation/rollback prototype. Otherwise vault design is blocked and all canonical data must be revised together.",
+      "status": "NOT_RUN",
+      "evidence_path": null
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+ "blender": "5.2.0 LTS",
+ "meshes": 40,
+ "bones": 35,
+ "missing_bones": [],
+ "rest_bounds_u": [
+  [
+   -8.35,
+   -5.7,
+   -0.0
+  ],
+  [
+   8.35,
+   5.65,
+   38.9
+  ]
+ ],
+ "faces": 1514,
+ "tris": 3028,
+ "zero_area_faces": 0,
+ "bad_weights": 0,
+ "smooth_faces": 0,
+ "default_names": [],
+ "missing_images": [],
+ "absolute_paths": [],
+ "actions": {
+  "ACT_GEN-MIL-01_BOW": {
+   "frames": [
+    1,
+    45
+   ],
+   "loops": true,
+   "lowest_point_u": [
+    -0.0,
+    -0.0
+   ]
+  },
+  "ACT_GEN-MIL-01_GUARD": {
+   "frames": [
+    1,
+    45
+   ],
+   "loops": true,
+   "lowest_point_u": [
+    -0.0,
+    -0.0
+   ]
+  },
+  "ACT_GEN-MIL-01_IDLE": {
+   "frames": [
+    1,
+    61
+   ],
+   "loops": true,
+   "lowest_point_u": [
+    -0.0,
+    -0.0
+   ]
+  },
+  "ACT_GEN-MIL-01_SALUTE_KNEEL": {
+   "frames": [
+    1,
+    49
+   ],
+   "loops": true,
+   "lowest_point_u": [
+    -0.0,
+    -0.0
+   ]
+  },
+  "ACT_GEN-MIL-01_WALK": {
+   "frames": [
+    1,
+    25
+   ],
+   "loops": true,
+   "lowest_point_u": [
+    -0.0,
+    -0.0
+   ]
+  }
+ },
+ "glb": {
+  "bytes": 397904,
+  "meshes_match": true,
+  "max_bounds_error_u": 0.0,
+  "tris_match": true,
+  "actions": [
+   "ACT_GEN-MIL-01_BOW",
+   "ACT_GEN-MIL-01_GUARD",
+   "ACT_GEN-MIL-01_IDLE",
+   "ACT_GEN-MIL-01_SALUTE_KNEEL",
+   "ACT_GEN-MIL-01_WALK"
+  ],
+  "images": 1
+ },
+ "issues": []
+}

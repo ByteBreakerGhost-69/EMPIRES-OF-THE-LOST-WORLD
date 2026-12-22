@@ -1,0 +1,43 @@
+{
+ "style": "official",
+ "cap": "court",
+ "feather": 1,
+ "hem": "wave",
+ "slit": 1,
+ "wide": 1,
+ "act": "PRESENT",
+ "robe": "NAVY",
+ "collar": "pointed",
+ "chest": "dragon",
+ "cuff": "YELLOW",
+ "under": "YELLOW",
+ "ustripe": null,
+ "beads": "BEAD",
+ "beads2": "BLUEBEAD",
+ "belt": "GOLD_CLOTH",
+ "finial": "RUBY",
+ "left": "tablet",
+ "cuffp": "GOLD_CLOTH_LIGHT",
+ "shoulder": "GOLD",
+ "waist": [
+  [
+   "tassel",
+   2.6,
+   "JADE"
+  ]
+ ],
+ "beard": "none",
+ "brow": "flat",
+ "right": "folio",
+ "interp": "folio kuning di tangan kanan",
+ "id": "CHR-19ED1319",
+ "name": "Yongyan",
+ "zh": "永琰",
+ "pinyin": "Yongyan",
+ "cat": "IMPERIAL_FAMILY",
+ "role": "Putra kaisar",
+ "src": [
+  14
+ ],
+ "kind": "NAMED"
+}

@@ -1,0 +1,25 @@
+{
+ "character_id": "GEN-MIL-02",
+ "display_name": "Wakil Komandan Panji",
+ "mandarin_name": "八旗副都统",
+ "pinyin": "Baqi Fu Dutong",
+ "role": "Wakil komandan panji",
+ "category": "MILITARY",
+ "historical_status": "GENERIC_FICTIONAL",
+ "source_images": [],
+ "variant_of": null,
+ "rig_version": "qing_voxel-1",
+ "actions": [
+  "ACT_GEN-MIL-02_BOW",
+  "ACT_GEN-MIL-02_GUARD",
+  "ACT_GEN-MIL-02_IDLE",
+  "ACT_GEN-MIL-02_SALUTE_KNEEL",
+  "ACT_GEN-MIL-02_WALK"
+ ],
+ "blend_file": "GEN-MIL-02.blend",
+ "glb_file": "exports/GEN-MIL-02.glb",
+ "approval": "FINALIZED",
+ "prd": "MISS-008, MISS-034",
+ "blender_version": "5.2.0 LTS",
+ "verification_sources": []
+}

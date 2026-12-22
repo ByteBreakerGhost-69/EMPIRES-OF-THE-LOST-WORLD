@@ -1,0 +1,42 @@
+{
+ "style": "official",
+ "cap": "court",
+ "feather": 1,
+ "hem": "wave",
+ "slit": 1,
+ "wide": 1,
+ "act": "PRESENT",
+ "robe": "NAVY",
+ "collar": "pointed",
+ "chest": "dragon",
+ "cuff": "NAVY",
+ "under": "STRIPEB",
+ "ustripe": "WAVE_LIGHT",
+ "beads": "BEAD",
+ "beads2": "BLUEBEAD",
+ "belt": "BLACK",
+ "finial": "RUBY",
+ "left": "books",
+ "waist": [
+  [
+   "pouch",
+   2.6
+  ]
+ ],
+ "hair": "WHITEHAIR",
+ "elder": 1,
+ "beard": "droop",
+ "brow": "soft",
+ "right": "brush",
+ "interp": "kuas dan buku",
+ "id": "CHR-DB82E96B",
+ "name": "Bi Yuan",
+ "zh": "毕沅",
+ "pinyin": "Bi Yuan",
+ "cat": "GOVERNMENT_OFFICIALS",
+ "role": "Gubernur Jenderal",
+ "src": [
+  35
+ ],
+ "kind": "NAMED"
+}

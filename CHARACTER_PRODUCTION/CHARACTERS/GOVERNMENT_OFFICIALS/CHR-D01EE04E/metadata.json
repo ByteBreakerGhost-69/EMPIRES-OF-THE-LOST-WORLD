@@ -1,0 +1,31 @@
+{
+ "character_id": "CHR-D01EE04E",
+ "display_name": "Liu E",
+ "mandarin_name": "刘峨",
+ "pinyin": "Liu E",
+ "role": "Menteri Perang",
+ "category": "GOVERNMENT_OFFICIALS",
+ "historical_status": "NEEDS_VERIFICATION",
+ "source_images": [
+  "SOURCE_ASSETS/asset project/Struktur NPC untuk forbidden city/Enam kementrian/Enam kementerian utama (六部)/Kementerian Perang (兵部)/刘峨.jpeg",
+  "SOURCE_ASSETS/asset project/Struktur NPC untuk forbidden city/Enam kementrian/Enam kementerian utama (六部)/Kementerian Perang (兵部)/sujud 刘峨.jpeg"
+ ],
+ "variant_of": null,
+ "rig_version": "qing_voxel-1",
+ "actions": [
+  "ACT_CHR-D01EE04E_BOW",
+  "ACT_CHR-D01EE04E_IDLE",
+  "ACT_CHR-D01EE04E_KOWTOW",
+  "ACT_CHR-D01EE04E_PRESENT",
+  "ACT_CHR-D01EE04E_WALK"
+ ],
+ "blend_file": "CHR-D01EE04E.blend",
+ "glb_file": "exports/CHR-D01EE04E.glb",
+ "approval": "FINALIZED",
+ "prd": [
+  "SRC-010",
+  "SRC-009"
+ ],
+ "blender_version": "5.2.0 LTS",
+ "verification_sources": []
+}

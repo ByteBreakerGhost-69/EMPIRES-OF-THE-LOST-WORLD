@@ -1,0 +1,242 @@
+{
+  "schema_version": 3,
+  "project": "EMPIRES OF THE LOST WORLD",
+  "version_scope": "1.0 construction-first lowland baseline",
+  "coordinate_convention": {
+    "axes": "+X east, -X west, +Z south, -Z north",
+    "origin": "spawn reference at X=0,Z=0",
+    "unit": "Minecraft blocks; one block is one planning unit, not a literal metre",
+    "region_bounds": "min inclusive, max exclusive",
+    "height_datum": "Y=64 nominal lowland finished-ground datum; site datum overrides require survey."
+  },
+  "spawn": {
+    "x": 0,
+    "y": "surveyed_surface_y+2",
+    "z": 0,
+    "safe_radius_blocks": 512,
+    "no_major_structure_radius_blocks": 1024
+  },
+  "regions": {
+    "qing_empire": {
+      "center_x": 24000,
+      "center_z": 0,
+      "java_envelope": {
+        "x_min": 19000,
+        "x_max": 29000,
+        "z_min": -15000,
+        "z_max": 15000,
+        "width_x": 10000,
+        "length_z": 30000
+      },
+      "bedrock_envelope": {
+        "x_min": 21500,
+        "x_max": 26500,
+        "z_min": -5000,
+        "z_max": 5000,
+        "width_x": 5000,
+        "length_z": 10000
+      },
+      "capital_core": {
+        "center_x": 24000,
+        "center_z": 0,
+        "width_x": 4001,
+        "length_z": 3201
+      },
+      "density_policy": "High-density capital core, medium suburbs, low-density roads, farms, gardens, scenic wilderness",
+      "terrain_class": "lowland alluvial plain; no mountain relief"
+    },
+    "mongol_empire": {
+      "center_x": -24000,
+      "center_z": 0,
+      "java_envelope": {
+        "x_min": -29000,
+        "x_max": -19000,
+        "z_min": -15000,
+        "z_max": 15000,
+        "width_x": 10000,
+        "length_z": 30000
+      },
+      "bedrock_envelope": {
+        "x_min": -26500,
+        "x_max": -21500,
+        "z_min": -5000,
+        "z_max": 5000,
+        "width_x": 5000,
+        "length_z": 10000
+      },
+      "central_ordu": {
+        "center_x": -24000,
+        "center_z": 0,
+        "width_x": 901,
+        "length_z": 701
+      },
+      "density_policy": "Dispersed ger villages, seasonal camps, pasture, horse routes, rivers and watch posts; no continuous urban grid",
+      "terrain_class": "lowland steppe / meadow plain; no mountain relief"
+    }
+  },
+  "temples": {
+    "great_temple_of_sahara": {
+      "center_x": 7500,
+      "center_z": 2500,
+      "search_region_radius": 1200,
+      "biome_requirement": "lowland desert basin",
+      "footprint_width_x": 401,
+      "footprint_length_z": 401,
+      "ground_y": 64,
+      "top_elevation_y": 127,
+      "bottom_elevation_y": -14,
+      "player_map_reveal": "hidden_until_discovery"
+    },
+    "temple_of_eternal_plain": {
+      "center_x": -8000,
+      "center_z": -3000,
+      "search_region_radius": 1200,
+      "biome_requirement": "lowland river plain / ceremonial basin",
+      "footprint_width_x": 401,
+      "footprint_length_z": 401,
+      "vertical_extent": 91,
+      "ground_y": 64,
+      "top_elevation_y": 118,
+      "bottom_elevation_y": 27,
+      "player_map_reveal": "hidden_until_discovery"
+    }
+  },
+  "separation_checks": {
+    "spawn_to_nearest_empire_envelope_edge_java_blocks": 19000,
+    "edge_to_edge_empire_separation_java_blocks": 38000,
+    "edge_to_edge_empire_separation_bedrock_blocks": 43000,
+    "minimum_major_landmark_clearance_blocks": 64,
+    "minimum_major_building_clearance_blocks": 32
+  },
+  "edition_rules": {
+    "java": {
+      "regional_envelope": "10000 x 30000",
+      "extra_chinese_settlements": "24-36 sparse small/medium settlements",
+      "worldgen_mode": "mod-driven deterministic generation only if feasibility spike passes; otherwise pre-authored structures"
+    },
+    "bedrock": {
+      "regional_envelope": "5000 x 10000",
+      "extra_chinese_settlements": "none beyond shared Qing capital",
+      "world_delivery": "authored world template plus behavior/resource packs",
+      "mobile_first": true
+    }
+  },
+  "version_1_0_invariants": [
+    "No Qing-versus-Mongol warfare, invasion, conquest, raid or automated battle simulation.",
+    "No complete Lost Atlas at spawn; discovery precedes map reveal.",
+    "First completed temple grants the Lost Atlas exactly once.",
+    "Second temple grants a distinct relic/lore reward, not a duplicate atlas.",
+    "Distant civilizations use aggregate persistent simulation rather than permanently loaded entities.",
+    "All authored project regions and landmarks are lowland; no mountain biome or mountain-dependent structure.",
+    "Project scope is world construction, architecture, terrain, NPC life, exploration and technical implementation."
+  ],
+  "global_lowland_terrain": {
+    "world_intent": "All authored project regions and connecting playable corridors are low-relief lowlands. No mountain ranges, alpine biomes, dominant cliffs or mountain-based landmarks.",
+    "nominal_finished_ground_y": 64,
+    "ordinary_ground_y_min": 60,
+    "ordinary_ground_y_max": 68,
+    "local_exception_y_min": 58,
+    "local_exception_y_max": 72,
+    "maximum_natural_relief_in_128_block_window": 6,
+    "maximum_natural_relief_in_512_block_window": 12,
+    "maximum_road_grade": "1:16",
+    "preferred_road_grade": "1:32 or flatter",
+    "water_surface_y": 62,
+    "typical_riverbed_y": "54..59",
+    "typical_canal_bed_y": 57,
+    "water_table_design_reference_y": 58,
+    "site_survey_required": true,
+    "do_not_flatten_by_truncating_world_height": true,
+    "terrain_generation_policy": "Select a low-relief world preset/seed or use a pre-authored lowland world. Cut/fill only surveyed building pads and road corridors. Do not reduce world height as a terrain-flattening shortcut."
+  },
+  "vertical_build_limits": {
+    "target_java_min_y": -64,
+    "target_java_max_y_exclusive": 320,
+    "target_bedrock_min_y": -64,
+    "target_bedrock_max_y_exclusive": 320,
+    "minimum_foundation_margin_above_world_bottom": 16,
+    "minimum_excavation_margin_above_world_bottom": 16,
+    "note": "Confirm exact build limits against the selected game version in a real test world. Default foundation/excavation margin is 16 blocks; the Imperial Vault 8-block margin is a named exception and is not approved until an ADR and prototype evidence exist.",
+    "approved_site_specific_excavation_exceptions": {
+      "qing:vault/imperial_treasure_vault": {
+        "lowest_finished_floor_y": -56,
+        "minimum_margin_above_nominal_world_bottom": 8,
+        "nominal_world_bottom_y": -64,
+        "rationale": "The project calls for a deep imperial treasury approaching, but never entering, the bottom bedrock region.",
+        "approval_required_before_build": true,
+        "required_evidence": [
+          "actual Java and Bedrock minimum build Y verified in target versions",
+          "recorded ADR approving the 8-block exception",
+          "dry excavation prototype with support and drainage",
+          "successful backup and rollback test"
+        ],
+        "fallback": "If any target platform cannot preserve the 8-block margin, do not excavate; revise all vault sections, registry, schedule and tests through ADR."
+      }
+    }
+  },
+  "fixed_sites": {
+    "qing_outer_wall": {
+      "center_x": 24000,
+      "center_z": 0,
+      "width_x": 4001,
+      "length_z": 3201,
+      "datum_y": 64
+    },
+    "forbidden_city": {
+      "center_x": 24000,
+      "center_z": 0,
+      "width_x": 1201,
+      "length_z": 901,
+      "datum_y": 64
+    },
+    "history_hall": {
+      "center_x": 25300,
+      "center_z": 0,
+      "width_x": 1201,
+      "length_z": 901,
+      "datum_y": 64,
+      "lowest_floor_y": 52,
+      "roof_top_y": 109
+    },
+    "imperial_vault": {
+      "center_x": 24000,
+      "center_z": -900,
+      "width_x": 301,
+      "length_z": 241,
+      "datum_y": 64,
+      "lowest_floor_y": -56
+    },
+    "mongol_ordu": {
+      "center_x": -24000,
+      "center_z": 0,
+      "width_x": 901,
+      "length_z": 701,
+      "datum_y": 64
+    },
+    "great_temple_of_sahara": {
+      "center_x": 7500,
+      "center_z": 2500,
+      "width_x": 401,
+      "length_z": 401,
+      "ground_y": 64,
+      "top_y": 127,
+      "bottom_y": -14,
+      "biome": "lowland desert basin"
+    },
+    "temple_of_eternal_plain": {
+      "center_x": -8000,
+      "center_z": -3000,
+      "width_x": 401,
+      "length_z": 401,
+      "ground_y": 64,
+      "top_y": 118,
+      "bottom_y": 27,
+      "biome": "lowland river plain / ceremonial basin"
+    }
+  },
+  "implementation_profiles": {
+    "java": "Separate Java mod/datapack/resource-pack build with exact game/loader versions pinned after a compile-and-run spike. Use deterministic placement or tested worldgen hooks.",
+    "bedrock": "Pre-generated lowland .mcworld plus behavior/resource packs. Use Script API for supported gameplay and state, not as a promise of arbitrary terrain replacement.",
+    "shared_content_contract": "Canonical coordinate/structure data with separate tested Java and Bedrock adapters."
+  }
+}

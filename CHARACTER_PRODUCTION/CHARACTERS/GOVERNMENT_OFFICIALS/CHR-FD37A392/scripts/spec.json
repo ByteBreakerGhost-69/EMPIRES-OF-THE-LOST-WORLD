@@ -1,0 +1,43 @@
+{
+ "style": "official",
+ "cap": "court",
+ "feather": 1,
+ "hem": "wave",
+ "slit": 1,
+ "wide": 1,
+ "act": "PRESENT",
+ "robe": "NAVY",
+ "collar": "pointed",
+ "chest": "dragon",
+ "cuff": "TRIMTEAL",
+ "under": "STRIPEB",
+ "ustripe": "WAVE_LIGHT",
+ "beads": "BEAD",
+ "beads2": "BLUEBEAD",
+ "belt": "BLACK",
+ "finial": "SAPPHIRE",
+ "left": "tablet",
+ "waist": [
+  [
+   "jade",
+   2.6,
+   "JADE",
+   "GREEN"
+  ]
+ ],
+ "beard": "fu",
+ "brow": "angry",
+ "right": "openfan",
+ "dup": 51,
+ "interp": "kipas",
+ "id": "CHR-FD37A392",
+ "name": "Langgan",
+ "zh": "琅玕",
+ "pinyin": "Langgan",
+ "cat": "GOVERNMENT_OFFICIALS",
+ "role": "Gubernur provinsi Zhejiang",
+ "src": [
+  63
+ ],
+ "kind": "NAMED"
+}

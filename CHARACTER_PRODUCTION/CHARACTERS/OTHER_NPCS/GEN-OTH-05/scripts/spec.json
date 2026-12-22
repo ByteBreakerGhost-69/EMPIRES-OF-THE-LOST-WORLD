@@ -1,0 +1,39 @@
+{
+ "style": "civil",
+ "cap": "skull",
+ "robe": "AMBER",
+ "lapel": "center",
+ "edge": "CRIMSON",
+ "neck": "WHITE",
+ "belt": null,
+ "cuff": null,
+ "act": "PRESENT",
+ "trouser": "INDIGO",
+ "boot": "BLACK",
+ "miss": "docs/10 merchant",
+ "vest": "CRIMSON",
+ "vestc": "GOLD_CLOTH",
+ "pattern": [
+  "coin",
+  "TRIMGOLD"
+ ],
+ "capjade": 1,
+ "right": "scale",
+ "left": "cloth",
+ "beard": "goatee_s",
+ "girth": 0.7,
+ "waist": [
+  [
+   "pouch",
+   2.4
+  ]
+ ],
+ "id": "GEN-OTH-05",
+ "name": "Pedagang",
+ "zh": "商人",
+ "pinyin": "Shangren",
+ "cat": "OTHER_NPCS",
+ "role": "Pedagang kain",
+ "src": [],
+ "kind": "GENERIC_FICTIONAL"
+}

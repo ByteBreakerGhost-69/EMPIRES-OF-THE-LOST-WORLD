@@ -1,0 +1,29 @@
+{
+ "character_id": "CHR-D82303D7",
+ "display_name": "Sun Shiyi",
+ "mandarin_name": "孙士毅",
+ "pinyin": "Sun Shiyi",
+ "role": "Gubernur Jenderal",
+ "category": "GOVERNMENT_OFFICIALS",
+ "historical_status": "NEEDS_VERIFICATION",
+ "source_images": [
+  "SOURCE_ASSETS/asset project/Struktur NPC untuk forbidden city/Pemerintahan Daerah/Gubernur Jenderal (总督)/孙士毅/孙士毅.jpeg"
+ ],
+ "variant_of": null,
+ "rig_version": "qing_voxel-1",
+ "actions": [
+  "ACT_CHR-D82303D7_BOW",
+  "ACT_CHR-D82303D7_IDLE",
+  "ACT_CHR-D82303D7_KOWTOW",
+  "ACT_CHR-D82303D7_PRESENT",
+  "ACT_CHR-D82303D7_WALK"
+ ],
+ "blend_file": "CHR-D82303D7.blend",
+ "glb_file": "exports/CHR-D82303D7.glb",
+ "approval": "FINALIZED",
+ "prd": [
+  "SRC-032"
+ ],
+ "blender_version": "5.2.0 LTS",
+ "verification_sources": []
+}

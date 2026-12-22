@@ -1,0 +1,25 @@
+{
+ "character_id": "GEN-GOV-05",
+ "display_name": "Petugas Loket",
+ "mandarin_name": "典吏",
+ "pinyin": "Dianli",
+ "role": "Petugas loket pemerintahan; memenuhi peran administrator roster induk",
+ "category": "GOVERNMENT_OFFICIALS",
+ "historical_status": "GENERIC_FICTIONAL",
+ "source_images": [],
+ "variant_of": null,
+ "rig_version": "qing_voxel-1",
+ "actions": [
+  "ACT_GEN-GOV-05_BOW",
+  "ACT_GEN-GOV-05_IDLE",
+  "ACT_GEN-GOV-05_KOWTOW",
+  "ACT_GEN-GOV-05_PRESENT",
+  "ACT_GEN-GOV-05_WALK"
+ ],
+ "blend_file": "GEN-GOV-05.blend",
+ "glb_file": "exports/GEN-GOV-05.glb",
+ "approval": "FINALIZED",
+ "prd": "MISS-052; docs/10 administrator",
+ "blender_version": "5.2.0 LTS",
+ "verification_sources": []
+}

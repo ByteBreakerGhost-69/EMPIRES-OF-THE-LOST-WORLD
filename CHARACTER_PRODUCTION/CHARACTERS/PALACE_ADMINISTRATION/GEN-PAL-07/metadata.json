@@ -1,0 +1,25 @@
+{
+ "character_id": "GEN-PAL-07",
+ "display_name": "Petugas Departemen Pengawal dan Perburuan",
+ "mandarin_name": "都虞司",
+ "pinyin": "Duyu Si",
+ "role": "Staf personalia dan perburuan",
+ "category": "PALACE_ADMINISTRATION",
+ "historical_status": "GENERIC_FICTIONAL",
+ "source_images": [],
+ "variant_of": null,
+ "rig_version": "qing_voxel-1",
+ "actions": [
+  "ACT_GEN-PAL-07_BOW",
+  "ACT_GEN-PAL-07_DRAW",
+  "ACT_GEN-PAL-07_IDLE",
+  "ACT_GEN-PAL-07_SALUTE_KNEEL",
+  "ACT_GEN-PAL-07_WALK"
+ ],
+ "blend_file": "GEN-PAL-07.blend",
+ "glb_file": "exports/GEN-PAL-07.glb",
+ "approval": "FINALIZED",
+ "prd": "MISS-005, MISS-032",
+ "blender_version": "5.2.0 LTS",
+ "verification_sources": []
+}

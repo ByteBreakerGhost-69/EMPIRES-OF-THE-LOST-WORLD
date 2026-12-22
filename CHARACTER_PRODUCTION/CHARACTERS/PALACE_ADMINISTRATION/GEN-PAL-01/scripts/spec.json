@@ -1,0 +1,41 @@
+{
+ "style": "official",
+ "cap": "court",
+ "feather": null,
+ "hem": "scroll",
+ "slit": 1,
+ "wide": 1,
+ "act": "PRESENT",
+ "miss": "MISS-002, MISS-029",
+ "robe": "PURPLENAVY",
+ "chest": "bird",
+ "bframe": "SILVER",
+ "cuff": "PURPLE",
+ "collar": "stepped",
+ "collarc": [
+  "PURPLE",
+  "GOLD"
+ ],
+ "under": "PURPLE",
+ "belt": "PURPLE",
+ "buckle": "GOLD",
+ "beads": null,
+ "finial": "CLEAR",
+ "elder": 1,
+ "hair": "GREYHAIR",
+ "right": "whisk",
+ "waist": [
+  [
+   "keys",
+   2.4
+  ]
+ ],
+ "id": "GEN-PAL-01",
+ "name": "Kepala Kasim",
+ "zh": "总管太监",
+ "pinyin": "Zongguan Taijian",
+ "cat": "PALACE_ADMINISTRATION",
+ "role": "Kepala kasim",
+ "src": [],
+ "kind": "GENERIC_FICTIONAL"
+}

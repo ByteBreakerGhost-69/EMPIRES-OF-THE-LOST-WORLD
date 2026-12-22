@@ -1,0 +1,41 @@
+{
+ "style": "official",
+ "cap": "court",
+ "feather": 1,
+ "hem": "wave",
+ "slit": 1,
+ "wide": 1,
+ "act": "PRESENT",
+ "robe": "NAVY",
+ "collar": "pointed",
+ "chest": "dragon",
+ "cuff": "NAVY",
+ "under": "PURPLE",
+ "ustripe": "PURPLE_LIGHT",
+ "beads": "BEAD",
+ "beads2": "BLUEBEAD",
+ "belt": "BLACK",
+ "finial": "RUBY",
+ "left": "tablet",
+ "waist": [
+  [
+   "tassel",
+   2.6
+  ]
+ ],
+ "hair": "WHITEHAIR",
+ "elder": 1,
+ "glasses": "square",
+ "beard": "droop",
+ "right": "books",
+ "id": "CHR-40FF4D12",
+ "name": "Kaning'a",
+ "zh": "喀宁阿",
+ "pinyin": "Kaning'a",
+ "cat": "GOVERNMENT_OFFICIALS",
+ "role": "Mantan Menteri Hukum (Manchu)",
+ "src": [
+  24
+ ],
+ "kind": "NAMED"
+}

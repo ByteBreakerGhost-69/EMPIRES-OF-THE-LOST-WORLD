@@ -1,0 +1,29 @@
+{
+ "character_id": "CHR-422762F5",
+ "display_name": "Yao Fen",
+ "mandarin_name": "姚棻",
+ "pinyin": "Yao Fen",
+ "role": "Gubernur provinsi Jiangxi",
+ "category": "GOVERNMENT_OFFICIALS",
+ "historical_status": "NEEDS_VERIFICATION",
+ "source_images": [
+  "SOURCE_ASSETS/asset project/Struktur NPC untuk forbidden city/Pemerintahan Daerah/Gubernur Provinsi (巡抚)/Jiangxi (江西) sudah/何裕城/姚棻.jpeg"
+ ],
+ "variant_of": null,
+ "rig_version": "qing_voxel-1",
+ "actions": [
+  "ACT_CHR-422762F5_BOW",
+  "ACT_CHR-422762F5_IDLE",
+  "ACT_CHR-422762F5_KOWTOW",
+  "ACT_CHR-422762F5_PRESENT",
+  "ACT_CHR-422762F5_WALK"
+ ],
+ "blend_file": "CHR-422762F5.blend",
+ "glb_file": "exports/CHR-422762F5.glb",
+ "approval": "FINALIZED",
+ "prd": [
+  "SRC-054"
+ ],
+ "blender_version": "5.2.0 LTS",
+ "verification_sources": []
+}

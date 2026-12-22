@@ -1,0 +1,29 @@
+{
+ "character_id": "CHR-A8E83BEA",
+ "display_name": "Kang Jitian",
+ "mandarin_name": "康基田",
+ "pinyin": "Kang Jitian",
+ "role": "Gubernur provinsi Anhui",
+ "category": "GOVERNMENT_OFFICIALS",
+ "historical_status": "NEEDS_VERIFICATION",
+ "source_images": [
+  "SOURCE_ASSETS/asset project/Struktur NPC untuk forbidden city/Pemerintahan Daerah/Gubernur Provinsi (巡抚)/Anhui (安徽) sudah/康基田/康基田.jpeg"
+ ],
+ "variant_of": null,
+ "rig_version": "qing_voxel-1",
+ "actions": [
+  "ACT_CHR-A8E83BEA_BOW",
+  "ACT_CHR-A8E83BEA_IDLE",
+  "ACT_CHR-A8E83BEA_KOWTOW",
+  "ACT_CHR-A8E83BEA_PRESENT",
+  "ACT_CHR-A8E83BEA_WALK"
+ ],
+ "blend_file": "CHR-A8E83BEA.blend",
+ "glb_file": "exports/CHR-A8E83BEA.glb",
+ "approval": "FINALIZED",
+ "prd": [
+  "SRC-039"
+ ],
+ "blender_version": "5.2.0 LTS",
+ "verification_sources": []
+}

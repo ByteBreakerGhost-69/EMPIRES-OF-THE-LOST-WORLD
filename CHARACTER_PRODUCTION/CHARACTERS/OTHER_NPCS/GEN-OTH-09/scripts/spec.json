@@ -1,0 +1,45 @@
+{
+ "style": "civil",
+ "cap": "summer",
+ "robe": "NAVY",
+ "lapel": "cross",
+ "edge": "NAVY",
+ "neck": "WHITE",
+ "belt": "BLACK",
+ "cuff": null,
+ "act": "POINT",
+ "trouser": "ORANGE",
+ "boot": "BLACK",
+ "miss": "docs/10 courier; MISS-054",
+ "length": "jacket",
+ "vest": "ORANGE",
+ "vestm": [
+  "驿",
+  "FOAM",
+  "NAVY"
+ ],
+ "wrap": "BLACK",
+ "right": "tube",
+ "back": [
+  [
+   "mail"
+  ]
+ ],
+ "waist": [
+  [
+   "token",
+   -2.4
+  ]
+ ],
+ "beard": "none",
+ "freckle": 1,
+ "greet": "one_knee",
+ "id": "GEN-OTH-09",
+ "name": "Kurir Pos",
+ "zh": "驿卒",
+ "pinyin": "Yizu",
+ "cat": "OTHER_NPCS",
+ "role": "Kurir pos",
+ "src": [],
+ "kind": "GENERIC_FICTIONAL"
+}

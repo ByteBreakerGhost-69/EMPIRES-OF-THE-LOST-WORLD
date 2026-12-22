@@ -1,0 +1,29 @@
+{
+ "character_id": "CHR-AF91CA02",
+ "display_name": "Hailancha",
+ "mandarin_name": "海兰察",
+ "pinyin": "Hailancha",
+ "role": "Komandan militer senior",
+ "category": "MILITARY",
+ "historical_status": "NEEDS_VERIFICATION",
+ "source_images": [
+  "SOURCE_ASSETS/asset project/Struktur NPC untuk forbidden city/Militer Kekaisaran/Komandan dan pejabat militer senior/海兰察/海兰察.jpeg"
+ ],
+ "variant_of": null,
+ "rig_version": "qing_voxel-1",
+ "actions": [
+  "ACT_CHR-AF91CA02_BOW",
+  "ACT_CHR-AF91CA02_IDLE",
+  "ACT_CHR-AF91CA02_POINT",
+  "ACT_CHR-AF91CA02_SALUTE_KNEEL",
+  "ACT_CHR-AF91CA02_WALK"
+ ],
+ "blend_file": "CHR-AF91CA02.blend",
+ "glb_file": "exports/CHR-AF91CA02.glb",
+ "approval": "FINALIZED",
+ "prd": [
+  "SRC-026"
+ ],
+ "blender_version": "5.2.0 LTS",
+ "verification_sources": []
+}

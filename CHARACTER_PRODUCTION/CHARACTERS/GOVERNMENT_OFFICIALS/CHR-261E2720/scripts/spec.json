@@ -1,0 +1,42 @@
+{
+ "style": "official",
+ "cap": "court",
+ "feather": 1,
+ "hem": "wave",
+ "slit": 1,
+ "wide": 1,
+ "act": "PRESENT",
+ "robe": "NAVY",
+ "collar": "pointed",
+ "chest": "dragon",
+ "cuff": "TRIMTEAL",
+ "under": "STRIPEB",
+ "ustripe": "WAVE_LIGHT",
+ "beads": "BEAD",
+ "beads2": "BLUEBEAD",
+ "belt": "BLACK",
+ "finial": "SAPPHIRE",
+ "left": "tablet",
+ "waist": [
+  [
+   "pouch",
+   2.6,
+   "BRASS",
+   "GREEN"
+  ]
+ ],
+ "beard": "goatee_l",
+ "brow": "angry",
+ "right": "abacus",
+ "interp": "sempoa",
+ "id": "CHR-261E2720",
+ "name": "Feng Guangxiong",
+ "zh": "冯光熊",
+ "pinyin": "Feng Guangxiong",
+ "cat": "GOVERNMENT_OFFICIALS",
+ "role": "Gubernur provinsi Hunan",
+ "src": [
+  51
+ ],
+ "kind": "NAMED"
+}

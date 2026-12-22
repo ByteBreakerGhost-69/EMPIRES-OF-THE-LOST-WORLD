@@ -1,0 +1,29 @@
+{
+ "character_id": "CHR-11C5A66A-V2",
+ "display_name": "Ehui (Gubernur Jenderal)",
+ "mandarin_name": "鄂辉",
+ "pinyin": "Ehui",
+ "role": "Gubernur Jenderal",
+ "category": "GOVERNMENT_OFFICIALS",
+ "historical_status": "NEEDS_VERIFICATION",
+ "source_images": [
+  "SOURCE_ASSETS/asset project/Struktur NPC untuk forbidden city/Pemerintahan Daerah/Gubernur Jenderal (总督)/鄂辉/鄂辉.jpeg"
+ ],
+ "variant_of": "CHR-11C5A66A",
+ "rig_version": "qing_voxel-1",
+ "actions": [
+  "ACT_CHR-11C5A66A-V2_BOW",
+  "ACT_CHR-11C5A66A-V2_IDLE",
+  "ACT_CHR-11C5A66A-V2_KOWTOW",
+  "ACT_CHR-11C5A66A-V2_PRESENT",
+  "ACT_CHR-11C5A66A-V2_WALK"
+ ],
+ "blend_file": "CHR-11C5A66A-V2.blend",
+ "glb_file": "exports/CHR-11C5A66A-V2.glb",
+ "approval": "FINALIZED",
+ "prd": [
+  "SRC-037"
+ ],
+ "blender_version": "5.2.0 LTS",
+ "verification_sources": []
+}

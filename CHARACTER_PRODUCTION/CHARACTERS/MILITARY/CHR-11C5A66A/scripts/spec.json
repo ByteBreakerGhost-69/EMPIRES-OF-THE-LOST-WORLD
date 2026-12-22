@@ -1,0 +1,53 @@
+{
+ "style": "officer",
+ "cap": "court",
+ "brim": "MIDNIGHT",
+ "feather": 1,
+ "robe": "MIDNIGHT",
+ "finial": "AMBER",
+ "chest": "geo",
+ "cuff": "SKYF",
+ "cuffs": "plain",
+ "belt": "LEATHER",
+ "buckle": "STEEL",
+ "hem": "trim",
+ "slit": 1,
+ "under": "STRIPEB",
+ "neck": "STRIPEB",
+ "greet": "one_knee",
+ "act": "POINT",
+ "zlo": 5.4,
+ "zund": 3.2,
+ "beard": "goatee",
+ "brow": "thick",
+ "collar": "scallop",
+ "right": "mace",
+ "waist": [
+  [
+   "sabre",
+   4.9
+  ],
+  [
+   "tassel",
+   -2.4,
+   "RED"
+  ],
+  [
+   "tassel",
+   2.4,
+   "RED"
+  ]
+ ],
+ "cape": 1,
+ "interp": "gada komando",
+ "id": "CHR-11C5A66A",
+ "name": "Ehui",
+ "zh": "鄂辉",
+ "pinyin": "Ehui",
+ "cat": "MILITARY",
+ "role": "Komandan militer senior dan Gubernur Jenderal",
+ "src": [
+  28
+ ],
+ "kind": "NAMED"
+}

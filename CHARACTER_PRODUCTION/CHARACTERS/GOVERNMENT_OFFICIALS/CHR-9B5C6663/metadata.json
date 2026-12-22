@@ -1,0 +1,31 @@
+{
+ "character_id": "CHR-9B5C6663",
+ "display_name": "Huiling",
+ "mandarin_name": "惠龄",
+ "pinyin": "Huiling",
+ "role": "Gubernur provinsi Hubei; juga lembar Shandong",
+ "category": "GOVERNMENT_OFFICIALS",
+ "historical_status": "NEEDS_VERIFICATION",
+ "source_images": [
+  "SOURCE_ASSETS/asset project/Struktur NPC untuk forbidden city/Pemerintahan Daerah/Gubernur Provinsi (巡抚)/Hubei (湖北) sudah/惠龄/惠龄.jpeg",
+  "SOURCE_ASSETS/asset project/Struktur NPC untuk forbidden city/Pemerintahan Daerah/Gubernur Provinsi (巡抚)/Shandong (山东)/惠龄/惠龄.jpeg"
+ ],
+ "variant_of": null,
+ "rig_version": "qing_voxel-1",
+ "actions": [
+  "ACT_CHR-9B5C6663_BOW",
+  "ACT_CHR-9B5C6663_IDLE",
+  "ACT_CHR-9B5C6663_KOWTOW",
+  "ACT_CHR-9B5C6663_PRESENT",
+  "ACT_CHR-9B5C6663_WALK"
+ ],
+ "blend_file": "CHR-9B5C6663.blend",
+ "glb_file": "exports/CHR-9B5C6663.glb",
+ "approval": "FINALIZED",
+ "prd": [
+  "SRC-049",
+  "SRC-057"
+ ],
+ "blender_version": "5.2.0 LTS",
+ "verification_sources": []
+}

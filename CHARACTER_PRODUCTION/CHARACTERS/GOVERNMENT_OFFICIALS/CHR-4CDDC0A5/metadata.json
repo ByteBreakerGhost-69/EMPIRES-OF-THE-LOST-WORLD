@@ -1,0 +1,29 @@
+{
+ "character_id": "CHR-4CDDC0A5",
+ "display_name": "Elechun",
+ "mandarin_name": "额勒春",
+ "pinyin": "Elechun",
+ "role": "Gubernur provinsi Guizhou",
+ "category": "GOVERNMENT_OFFICIALS",
+ "historical_status": "NEEDS_VERIFICATION",
+ "source_images": [
+  "SOURCE_ASSETS/asset project/Struktur NPC untuk forbidden city/Pemerintahan Daerah/Gubernur Provinsi (巡抚)/Guizhou (贵州)sudah/额勒春/额勒春.jpeg"
+ ],
+ "variant_of": null,
+ "rig_version": "qing_voxel-1",
+ "actions": [
+  "ACT_CHR-4CDDC0A5_BOW",
+  "ACT_CHR-4CDDC0A5_IDLE",
+  "ACT_CHR-4CDDC0A5_KOWTOW",
+  "ACT_CHR-4CDDC0A5_PRESENT",
+  "ACT_CHR-4CDDC0A5_WALK"
+ ],
+ "blend_file": "CHR-4CDDC0A5.blend",
+ "glb_file": "exports/CHR-4CDDC0A5.glb",
+ "approval": "FINALIZED",
+ "prd": [
+  "SRC-046"
+ ],
+ "blender_version": "5.2.0 LTS",
+ "verification_sources": []
+}

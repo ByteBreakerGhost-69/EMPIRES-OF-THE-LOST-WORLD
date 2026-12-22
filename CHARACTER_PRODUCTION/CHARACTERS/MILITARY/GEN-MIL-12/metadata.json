@@ -1,0 +1,25 @@
+{
+ "character_id": "GEN-MIL-12",
+ "display_name": "Prajurit Senapan Sundut",
+ "mandarin_name": "火枪兵",
+ "pinyin": "Huoqiang Bing",
+ "role": "Penembak senapan sundut",
+ "category": "MILITARY",
+ "historical_status": "GENERIC_FICTIONAL",
+ "source_images": [],
+ "variant_of": null,
+ "rig_version": "qing_voxel-1",
+ "actions": [
+  "ACT_GEN-MIL-12_AIM",
+  "ACT_GEN-MIL-12_BOW",
+  "ACT_GEN-MIL-12_IDLE",
+  "ACT_GEN-MIL-12_SALUTE_KNEEL",
+  "ACT_GEN-MIL-12_WALK"
+ ],
+ "blend_file": "GEN-MIL-12.blend",
+ "glb_file": "exports/GEN-MIL-12.glb",
+ "approval": "FINALIZED",
+ "prd": "MISS-017, MISS-041",
+ "blender_version": "5.2.0 LTS",
+ "verification_sources": []
+}

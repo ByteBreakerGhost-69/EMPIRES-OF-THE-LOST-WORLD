@@ -1,0 +1,31 @@
+{
+ "character_id": "CHR-E11654D7",
+ "display_name": "Wang Jie",
+ "mandarin_name": "王杰",
+ "pinyin": "Wang Jie",
+ "role": "Dewan Agung dan Sekretaris Agung",
+ "category": "GRAND_COUNCIL",
+ "historical_status": "NEEDS_VERIFICATION",
+ "source_images": [
+  "SOURCE_ASSETS/asset project/Struktur NPC untuk forbidden city/Penasihat Kekaisaran/Grand Councillors (军机大臣)/王杰/王杰.jpeg",
+  "SOURCE_ASSETS/asset project/Struktur NPC untuk forbidden city/Penasihat Kekaisaran/Grand Secretaries (大学士)/王杰/王杰.jpeg"
+ ],
+ "variant_of": null,
+ "rig_version": "qing_voxel-1",
+ "actions": [
+  "ACT_CHR-E11654D7_BOW",
+  "ACT_CHR-E11654D7_IDLE",
+  "ACT_CHR-E11654D7_KOWTOW",
+  "ACT_CHR-E11654D7_PRESENT",
+  "ACT_CHR-E11654D7_WALK"
+ ],
+ "blend_file": "CHR-E11654D7.blend",
+ "glb_file": "exports/CHR-E11654D7.glb",
+ "approval": "FINALIZED",
+ "prd": [
+  "SRC-068",
+  "SRC-076"
+ ],
+ "blender_version": "5.2.0 LTS",
+ "verification_sources": []
+}

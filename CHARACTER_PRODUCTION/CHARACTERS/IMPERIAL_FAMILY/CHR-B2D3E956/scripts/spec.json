@@ -1,0 +1,40 @@
+{
+ "style": "lady",
+ "female": 1,
+ "cap": "liangbatou",
+ "queue": 0,
+ "lapel": "pipa",
+ "collar": "round",
+ "wide": 1,
+ "beads": "PALEBEAD",
+ "hem": null,
+ "right": "handkerchief",
+ "undercuff": "PEARL",
+ "boot": "CREAM",
+ "sole": "PEARL",
+ "act": "GREET",
+ "neck": "SKIN",
+ "robe": "PURPLE",
+ "edge": "TRIMGOLD",
+ "cuff": "TRIMGOLD",
+ "under": "BEIGE",
+ "motif": 21,
+ "crown": [
+  "KING",
+  "fan"
+ ],
+ "sidef": "RED",
+ "backf": "RED",
+ "tassel": "RED",
+ "pendant": "RED",
+ "id": "CHR-B2D3E956",
+ "name": "Selir Mulia Ying",
+ "zh": "穎贵妃",
+ "pinyin": "Ying Guifei",
+ "cat": "IMPERIAL_FAMILY",
+ "role": "Selir kaisar",
+ "src": [
+  21
+ ],
+ "kind": "NAMED"
+}

@@ -1,0 +1,25 @@
+{
+ "character_id": "GEN-PAL-05",
+ "display_name": "Dayang Istana",
+ "mandarin_name": "宫女",
+ "pinyin": "Gongnü",
+ "role": "Dayang pelayan",
+ "category": "PALACE_ADMINISTRATION",
+ "historical_status": "GENERIC_FICTIONAL",
+ "source_images": [],
+ "variant_of": null,
+ "rig_version": "qing_voxel-1",
+ "actions": [
+  "ACT_GEN-PAL-05_BOW",
+  "ACT_GEN-PAL-05_CURTSY",
+  "ACT_GEN-PAL-05_IDLE",
+  "ACT_GEN-PAL-05_PRESENT",
+  "ACT_GEN-PAL-05_WALK"
+ ],
+ "blend_file": "GEN-PAL-05.blend",
+ "glb_file": "exports/GEN-PAL-05.glb",
+ "approval": "FINALIZED",
+ "prd": "MISS-001, MISS-004, MISS-031",
+ "blender_version": "5.2.0 LTS",
+ "verification_sources": []
+}

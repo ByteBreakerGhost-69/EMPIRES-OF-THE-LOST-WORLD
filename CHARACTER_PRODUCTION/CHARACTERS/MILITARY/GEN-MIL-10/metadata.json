@@ -1,0 +1,25 @@
+{
+ "character_id": "GEN-MIL-10",
+ "display_name": "Garda Elite Istana",
+ "mandarin_name": "护军兵",
+ "pinyin": "Hujun Bing",
+ "role": "Garda elite istana",
+ "category": "MILITARY",
+ "historical_status": "GENERIC_FICTIONAL",
+ "source_images": [],
+ "variant_of": null,
+ "rig_version": "qing_voxel-1",
+ "actions": [
+  "ACT_GEN-MIL-10_BOW",
+  "ACT_GEN-MIL-10_GUARD",
+  "ACT_GEN-MIL-10_IDLE",
+  "ACT_GEN-MIL-10_SALUTE_KNEEL",
+  "ACT_GEN-MIL-10_WALK"
+ ],
+ "blend_file": "GEN-MIL-10.blend",
+ "glb_file": "exports/GEN-MIL-10.glb",
+ "approval": "FINALIZED",
+ "prd": "MISS-015, MISS-039; docs/10 elite palace guard",
+ "blender_version": "5.2.0 LTS",
+ "verification_sources": []
+}

@@ -1,0 +1,38 @@
+{
+ "style": "soldier",
+ "cap": "turban",
+ "length": "jacket",
+ "lapel": "none",
+ "belt": "LEATHER",
+ "neck": "WHITE",
+ "trouser": "INDIGO",
+ "wrap": "WHITE",
+ "greet": "one_knee",
+ "act": "WORK",
+ "brow": "flat",
+ "wide": 0,
+ "chest1": 0,
+ "miss": "MISS-018, MISS-042",
+ "robe": "BLACK",
+ "vest": "ORANGE",
+ "vestc": "BLACK",
+ "right": "ramrod",
+ "left": "ball",
+ "waist": [
+  [
+   "powder",
+   2.4
+  ]
+ ],
+ "capcol": "CRIMSON",
+ "skin": "SKIN2",
+ "beard": "full",
+ "id": "GEN-MIL-13",
+ "name": "Prajurit Meriam Panji",
+ "zh": "炮兵",
+ "pinyin": "Pao Bing",
+ "cat": "MILITARY",
+ "role": "Awak meriam panji",
+ "src": [],
+ "kind": "GENERIC_FICTIONAL"
+}

@@ -1,0 +1,29 @@
+{
+ "character_id": "CHR-67C17EFF",
+ "display_name": "Muhelin",
+ "mandarin_name": "穆和蔺",
+ "pinyin": "Muhelin",
+ "role": "Gubernur provinsi Henan",
+ "category": "GOVERNMENT_OFFICIALS",
+ "historical_status": "NEEDS_VERIFICATION",
+ "source_images": [
+  "SOURCE_ASSETS/asset project/Struktur NPC untuk forbidden city/Pemerintahan Daerah/Gubernur Provinsi (巡抚)/Henan (河南) sudah/穆和蔺/穆和蔺.jpeg"
+ ],
+ "variant_of": null,
+ "rig_version": "qing_voxel-1",
+ "actions": [
+  "ACT_CHR-67C17EFF_BOW",
+  "ACT_CHR-67C17EFF_IDLE",
+  "ACT_CHR-67C17EFF_KOWTOW",
+  "ACT_CHR-67C17EFF_PRESENT",
+  "ACT_CHR-67C17EFF_WALK"
+ ],
+ "blend_file": "CHR-67C17EFF.blend",
+ "glb_file": "exports/CHR-67C17EFF.glb",
+ "approval": "FINALIZED",
+ "prd": [
+  "SRC-048"
+ ],
+ "blender_version": "5.2.0 LTS",
+ "verification_sources": []
+}

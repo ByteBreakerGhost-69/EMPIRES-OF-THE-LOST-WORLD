@@ -1,0 +1,29 @@
+{
+ "character_id": "CHR-4DDC13D7",
+ "display_name": "Sun Yongqing",
+ "mandarin_name": "孙永清",
+ "pinyin": "Sun Yongqing",
+ "role": "Gubernur provinsi Guangxi",
+ "category": "GOVERNMENT_OFFICIALS",
+ "historical_status": "NEEDS_VERIFICATION",
+ "source_images": [
+  "SOURCE_ASSETS/asset project/Struktur NPC untuk forbidden city/Pemerintahan Daerah/Gubernur Provinsi (巡抚)/Guangxi (广西) sudah/孙永清/孙永清.jpeg"
+ ],
+ "variant_of": null,
+ "rig_version": "qing_voxel-1",
+ "actions": [
+  "ACT_CHR-4DDC13D7_BOW",
+  "ACT_CHR-4DDC13D7_IDLE",
+  "ACT_CHR-4DDC13D7_KOWTOW",
+  "ACT_CHR-4DDC13D7_PRESENT",
+  "ACT_CHR-4DDC13D7_WALK"
+ ],
+ "blend_file": "CHR-4DDC13D7.blend",
+ "glb_file": "exports/CHR-4DDC13D7.glb",
+ "approval": "FINALIZED",
+ "prd": [
+  "SRC-044"
+ ],
+ "blender_version": "5.2.0 LTS",
+ "verification_sources": []
+}

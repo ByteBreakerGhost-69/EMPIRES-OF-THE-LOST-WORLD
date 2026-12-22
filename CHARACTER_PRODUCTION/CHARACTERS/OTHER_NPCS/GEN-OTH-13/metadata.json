@@ -1,0 +1,25 @@
+{
+ "character_id": "GEN-OTH-13",
+ "display_name": "Penjaga Fasilitas",
+ "mandarin_name": "看守",
+ "pinyin": "Kanshou",
+ "role": "Penjaga lampu dan fasilitas",
+ "category": "OTHER_NPCS",
+ "historical_status": "GENERIC_FICTIONAL",
+ "source_images": [],
+ "variant_of": null,
+ "rig_version": "qing_voxel-1",
+ "actions": [
+  "ACT_GEN-OTH-13_BOW",
+  "ACT_GEN-OTH-13_IDLE",
+  "ACT_GEN-OTH-13_KOWTOW",
+  "ACT_GEN-OTH-13_WALK",
+  "ACT_GEN-OTH-13_WORK"
+ ],
+ "blend_file": "GEN-OTH-13.blend",
+ "glb_file": "exports/GEN-OTH-13.glb",
+ "approval": "FINALIZED",
+ "prd": "MISS-054",
+ "blender_version": "5.2.0 LTS",
+ "verification_sources": []
+}

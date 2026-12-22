@@ -1,0 +1,42 @@
+{
+ "style": "official",
+ "cap": "court",
+ "feather": 1,
+ "hem": "wave",
+ "slit": 1,
+ "wide": 1,
+ "act": "PRESENT",
+ "robe": "NAVY",
+ "collar": "pointed",
+ "chest": "dragon",
+ "cuff": "PURPLE",
+ "under": "STRIPEB",
+ "ustripe": "WAVE_LIGHT",
+ "beads": "BEAD",
+ "beads2": "BLUEBEAD",
+ "belt": "BLACK",
+ "finial": "SAPPHIRE",
+ "left": "tablet",
+ "waist": [
+  [
+   "tassel",
+   2.6,
+   "VIOLET"
+  ]
+ ],
+ "beard": "goatee",
+ "brow": "flat",
+ "right": "baton",
+ "dup": 42,
+ "interp": "tongkat dan manset ungu",
+ "id": "CHR-4CDDC0A5",
+ "name": "Elechun",
+ "zh": "额勒春",
+ "pinyin": "Elechun",
+ "cat": "GOVERNMENT_OFFICIALS",
+ "role": "Gubernur provinsi Guizhou",
+ "src": [
+  46
+ ],
+ "kind": "NAMED"
+}

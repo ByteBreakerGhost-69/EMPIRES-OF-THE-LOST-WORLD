@@ -1,0 +1,29 @@
+{
+ "character_id": "CHR-7738BB95",
+ "display_name": "Selir Mulia Xun",
+ "mandarin_name": "循贵妃",
+ "pinyin": "Xun Guifei",
+ "role": "Selir kaisar",
+ "category": "IMPERIAL_FAMILY",
+ "historical_status": "NEEDS_VERIFICATION",
+ "source_images": [
+  "SOURCE_ASSETS/asset project/Struktur NPC untuk forbidden city/keluarga kekaisaran/selir/循贵妃 Noble Consort Xun/循贵妃.jpeg"
+ ],
+ "variant_of": null,
+ "rig_version": "qing_voxel-1",
+ "actions": [
+  "ACT_CHR-7738BB95_BOW",
+  "ACT_CHR-7738BB95_CURTSY",
+  "ACT_CHR-7738BB95_GREET",
+  "ACT_CHR-7738BB95_IDLE",
+  "ACT_CHR-7738BB95_WALK"
+ ],
+ "blend_file": "CHR-7738BB95.blend",
+ "glb_file": "exports/CHR-7738BB95.glb",
+ "approval": "FINALIZED",
+ "prd": [
+  "SRC-019"
+ ],
+ "blender_version": "5.2.0 LTS",
+ "verification_sources": []
+}

@@ -1,0 +1,31 @@
+{
+ "character_id": "CHR-4AAAECDF",
+ "display_name": "Haining",
+ "mandarin_name": "海宁",
+ "pinyin": "Haining",
+ "role": "Gubernur provinsi Shanxi; juga lembar Zhejiang",
+ "category": "GOVERNMENT_OFFICIALS",
+ "historical_status": "NEEDS_VERIFICATION",
+ "source_images": [
+  "SOURCE_ASSETS/asset project/Struktur NPC untuk forbidden city/Pemerintahan Daerah/Gubernur Provinsi (巡抚)/Shanxi (山西) sudah/海宁/海宁.jpeg",
+  "SOURCE_ASSETS/asset project/Struktur NPC untuk forbidden city/Pemerintahan Daerah/Gubernur Provinsi (巡抚)/Zhejiang (浙江) sudah/海宁/海宁.jpeg"
+ ],
+ "variant_of": null,
+ "rig_version": "qing_voxel-1",
+ "actions": [
+  "ACT_CHR-4AAAECDF_BOW",
+  "ACT_CHR-4AAAECDF_IDLE",
+  "ACT_CHR-4AAAECDF_KOWTOW",
+  "ACT_CHR-4AAAECDF_PRESENT",
+  "ACT_CHR-4AAAECDF_WALK"
+ ],
+ "blend_file": "CHR-4AAAECDF.blend",
+ "glb_file": "exports/CHR-4AAAECDF.glb",
+ "approval": "FINALIZED",
+ "prd": [
+  "SRC-060",
+  "SRC-062"
+ ],
+ "blender_version": "5.2.0 LTS",
+ "verification_sources": []
+}

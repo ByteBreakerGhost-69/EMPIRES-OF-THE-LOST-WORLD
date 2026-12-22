@@ -1,0 +1,31 @@
+{
+ "character_id": "CHR-98F45FC6",
+ "display_name": "Mingliang (Kementerian Hukum)",
+ "mandarin_name": "明亮",
+ "pinyin": "Mingliang",
+ "role": "Menteri Hukum",
+ "category": "GOVERNMENT_OFFICIALS",
+ "historical_status": "NEEDS_VERIFICATION",
+ "source_images": [
+  "SOURCE_ASSETS/asset project/Struktur NPC untuk forbidden city/Enam kementrian/Enam kementerian utama (六部)/Kementerian Hukum (刑部)/明亮.jpeg",
+  "SOURCE_ASSETS/asset project/Struktur NPC untuk forbidden city/Enam kementrian/Enam kementerian utama (六部)/Kementerian Hukum (刑部)/sujud 明亮.jpeg"
+ ],
+ "variant_of": null,
+ "rig_version": "qing_voxel-1",
+ "actions": [
+  "ACT_CHR-98F45FC6_BOW",
+  "ACT_CHR-98F45FC6_IDLE",
+  "ACT_CHR-98F45FC6_KOWTOW",
+  "ACT_CHR-98F45FC6_PRESENT",
+  "ACT_CHR-98F45FC6_WALK"
+ ],
+ "blend_file": "CHR-98F45FC6.blend",
+ "glb_file": "exports/CHR-98F45FC6.glb",
+ "approval": "FINALIZED",
+ "prd": [
+  "SRC-002",
+  "SRC-001"
+ ],
+ "blender_version": "5.2.0 LTS",
+ "verification_sources": []
+}

@@ -1,0 +1,29 @@
+{
+ "character_id": "CHR-385CB5F0",
+ "display_name": "Funing",
+ "mandarin_name": "福宁",
+ "pinyin": "Funing",
+ "role": "Gubernur provinsi Hubei",
+ "category": "GOVERNMENT_OFFICIALS",
+ "historical_status": "NEEDS_VERIFICATION",
+ "source_images": [
+  "SOURCE_ASSETS/asset project/Struktur NPC untuk forbidden city/Pemerintahan Daerah/Gubernur Provinsi (巡抚)/Hubei (湖北) sudah/福宁/福宁.jpeg"
+ ],
+ "variant_of": null,
+ "rig_version": "qing_voxel-1",
+ "actions": [
+  "ACT_CHR-385CB5F0_BOW",
+  "ACT_CHR-385CB5F0_IDLE",
+  "ACT_CHR-385CB5F0_KOWTOW",
+  "ACT_CHR-385CB5F0_PRESENT",
+  "ACT_CHR-385CB5F0_WALK"
+ ],
+ "blend_file": "CHR-385CB5F0.blend",
+ "glb_file": "exports/CHR-385CB5F0.glb",
+ "approval": "FINALIZED",
+ "prd": [
+  "SRC-050"
+ ],
+ "blender_version": "5.2.0 LTS",
+ "verification_sources": []
+}

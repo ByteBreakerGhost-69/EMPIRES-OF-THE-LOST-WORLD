@@ -1,0 +1,29 @@
+{
+ "character_id": "CHR-F11A44CC",
+ "display_name": "Qin Cheng'en",
+ "mandarin_name": "秦承恩",
+ "pinyin": "Qin Cheng'en",
+ "role": "Gubernur provinsi Shaanxi",
+ "category": "GOVERNMENT_OFFICIALS",
+ "historical_status": "NEEDS_VERIFICATION",
+ "source_images": [
+  "SOURCE_ASSETS/asset project/Struktur NPC untuk forbidden city/Pemerintahan Daerah/Gubernur Provinsi (巡抚)/Shaanxi (陕西) sudah/秦承恩/秦承恩.jpeg"
+ ],
+ "variant_of": null,
+ "rig_version": "qing_voxel-1",
+ "actions": [
+  "ACT_CHR-F11A44CC_BOW",
+  "ACT_CHR-F11A44CC_IDLE",
+  "ACT_CHR-F11A44CC_KOWTOW",
+  "ACT_CHR-F11A44CC_PRESENT",
+  "ACT_CHR-F11A44CC_WALK"
+ ],
+ "blend_file": "CHR-F11A44CC.blend",
+ "glb_file": "exports/CHR-F11A44CC.glb",
+ "approval": "FINALIZED",
+ "prd": [
+  "SRC-056"
+ ],
+ "blender_version": "5.2.0 LTS",
+ "verification_sources": []
+}

@@ -1,0 +1,31 @@
+{
+ "character_id": "CHR-B106CB0F",
+ "display_name": "Dong Gao (Kementerian Keuangan)",
+ "mandarin_name": "董诰",
+ "pinyin": "Dong Gao",
+ "role": "Menteri Keuangan (Han)",
+ "category": "GOVERNMENT_OFFICIALS",
+ "historical_status": "NEEDS_VERIFICATION",
+ "source_images": [
+  "SOURCE_ASSETS/asset project/Struktur NPC untuk forbidden city/Enam kementrian/Enam kementerian utama (六部)/Kementerian Keuangan (户部)/Dong Gao (董诰) — Menteri Keuangan Han/Dong Gao (董诰) — Menteri Keuangan Han..jpeg",
+  "SOURCE_ASSETS/asset project/Struktur NPC untuk forbidden city/Enam kementrian/Enam kementerian utama (六部)/Kementerian Keuangan (户部)/Dong Gao (董诰) — Menteri Keuangan Han/sujud Dong Gao (董诰) — Menteri Keuangan Han..jpeg"
+ ],
+ "variant_of": "CHR-E3EE828B",
+ "rig_version": "qing_voxel-1",
+ "actions": [
+  "ACT_CHR-B106CB0F_BOW",
+  "ACT_CHR-B106CB0F_IDLE",
+  "ACT_CHR-B106CB0F_KOWTOW",
+  "ACT_CHR-B106CB0F_PRESENT",
+  "ACT_CHR-B106CB0F_WALK"
+ ],
+ "blend_file": "CHR-B106CB0F.blend",
+ "glb_file": "exports/CHR-B106CB0F.glb",
+ "approval": "FINALIZED",
+ "prd": [
+  "SRC-005",
+  "SRC-006"
+ ],
+ "blender_version": "5.2.0 LTS",
+ "verification_sources": []
+}

@@ -1,0 +1,31 @@
+{
+ "character_id": "CHR-D762BF32",
+ "display_name": "Liang Kentang",
+ "mandarin_name": "梁肯堂",
+ "pinyin": "Liang Kentang",
+ "role": "Gubernur Jenderal; juga lembar Henan",
+ "category": "GOVERNMENT_OFFICIALS",
+ "historical_status": "NEEDS_VERIFICATION",
+ "source_images": [
+  "SOURCE_ASSETS/asset project/Struktur NPC untuk forbidden city/Pemerintahan Daerah/Gubernur Jenderal (总督)/梁肯堂/梁肯堂.jpeg",
+  "SOURCE_ASSETS/asset project/Struktur NPC untuk forbidden city/Pemerintahan Daerah/Gubernur Provinsi (巡抚)/Henan (河南) sudah/梁肯堂/梁肯堂.jpeg"
+ ],
+ "variant_of": null,
+ "rig_version": "qing_voxel-1",
+ "actions": [
+  "ACT_CHR-D762BF32_BOW",
+  "ACT_CHR-D762BF32_IDLE",
+  "ACT_CHR-D762BF32_KOWTOW",
+  "ACT_CHR-D762BF32_PRESENT",
+  "ACT_CHR-D762BF32_WALK"
+ ],
+ "blend_file": "CHR-D762BF32.blend",
+ "glb_file": "exports/CHR-D762BF32.glb",
+ "approval": "FINALIZED",
+ "prd": [
+  "SRC-034",
+  "SRC-047"
+ ],
+ "blender_version": "5.2.0 LTS",
+ "verification_sources": []
+}

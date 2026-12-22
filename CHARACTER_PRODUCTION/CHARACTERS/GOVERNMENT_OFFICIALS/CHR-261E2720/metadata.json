@@ -1,0 +1,29 @@
+{
+ "character_id": "CHR-261E2720",
+ "display_name": "Feng Guangxiong",
+ "mandarin_name": "冯光熊",
+ "pinyin": "Feng Guangxiong",
+ "role": "Gubernur provinsi Hunan",
+ "category": "GOVERNMENT_OFFICIALS",
+ "historical_status": "NEEDS_VERIFICATION",
+ "source_images": [
+  "SOURCE_ASSETS/asset project/Struktur NPC untuk forbidden city/Pemerintahan Daerah/Gubernur Provinsi (巡抚)/Hunan (湖南) sudah/冯光熊/冯光熊.jpeg"
+ ],
+ "variant_of": null,
+ "rig_version": "qing_voxel-1",
+ "actions": [
+  "ACT_CHR-261E2720_BOW",
+  "ACT_CHR-261E2720_IDLE",
+  "ACT_CHR-261E2720_KOWTOW",
+  "ACT_CHR-261E2720_PRESENT",
+  "ACT_CHR-261E2720_WALK"
+ ],
+ "blend_file": "CHR-261E2720.blend",
+ "glb_file": "exports/CHR-261E2720.glb",
+ "approval": "FINALIZED",
+ "prd": [
+  "SRC-051"
+ ],
+ "blender_version": "5.2.0 LTS",
+ "verification_sources": []
+}

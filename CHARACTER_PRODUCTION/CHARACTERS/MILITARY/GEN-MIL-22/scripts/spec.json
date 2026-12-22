@@ -1,0 +1,37 @@
+{
+ "style": "soldier",
+ "cap": "fur",
+ "length": "jacket",
+ "lapel": "none",
+ "belt": "LEATHER",
+ "neck": "WHITE",
+ "trouser": "TAN",
+ "wrap": null,
+ "greet": "one_knee",
+ "act": "RIDE",
+ "brow": "flat",
+ "wide": 0,
+ "chest1": 0,
+ "miss": "MISS-028, MISS-051; MISS-020",
+ "robe": "BROWN",
+ "vest": "GREEN",
+ "vestc": "CRIMSON",
+ "finial": null,
+ "boot": "LEATHER",
+ "right": "sabre",
+ "left": "whip",
+ "back": [
+  [
+   "saddle"
+  ]
+ ],
+ "beard": "goatee",
+ "id": "GEN-MIL-22",
+ "name": "Prajurit Berkuda Provinsi",
+ "zh": "马兵",
+ "pinyin": "Ma Bing",
+ "cat": "MILITARY",
+ "role": "Prajurit berkuda provinsi",
+ "src": [],
+ "kind": "GENERIC_FICTIONAL"
+}

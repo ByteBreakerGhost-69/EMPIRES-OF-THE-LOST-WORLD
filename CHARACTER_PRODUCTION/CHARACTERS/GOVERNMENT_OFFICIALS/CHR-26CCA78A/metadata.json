@@ -1,0 +1,29 @@
+{
+ "character_id": "CHR-26CCA78A",
+ "display_name": "Shulin",
+ "mandarin_name": "书麟",
+ "pinyin": "Shulin",
+ "role": "Gubernur provinsi Shanxi",
+ "category": "GOVERNMENT_OFFICIALS",
+ "historical_status": "NEEDS_VERIFICATION",
+ "source_images": [
+  "SOURCE_ASSETS/asset project/Struktur NPC untuk forbidden city/Pemerintahan Daerah/Gubernur Provinsi (巡抚)/Shanxi (山西) sudah/书麟/书麟.jpeg"
+ ],
+ "variant_of": null,
+ "rig_version": "qing_voxel-1",
+ "actions": [
+  "ACT_CHR-26CCA78A_BOW",
+  "ACT_CHR-26CCA78A_IDLE",
+  "ACT_CHR-26CCA78A_KOWTOW",
+  "ACT_CHR-26CCA78A_PRESENT",
+  "ACT_CHR-26CCA78A_WALK"
+ ],
+ "blend_file": "CHR-26CCA78A.blend",
+ "glb_file": "exports/CHR-26CCA78A.glb",
+ "approval": "FINALIZED",
+ "prd": [
+  "SRC-059"
+ ],
+ "blender_version": "5.2.0 LTS",
+ "verification_sources": []
+}

@@ -1,0 +1,41 @@
+{
+ "style": "official",
+ "cap": "court",
+ "feather": 1,
+ "hem": "wave",
+ "slit": 1,
+ "wide": 1,
+ "act": "PRESENT",
+ "robe": "NAVY",
+ "collar": "pointed",
+ "chest": "dragon",
+ "cuff": "NAVY",
+ "under": "STRIPEB",
+ "ustripe": "WAVE_LIGHT",
+ "beads": "BEAD",
+ "beads2": "BLUEBEAD",
+ "belt": "BLACK",
+ "finial": "SAPPHIRE",
+ "left": "tablet",
+ "waist": [
+  [
+   "gourd",
+   2.6
+  ]
+ ],
+ "hair": "WHITEHAIR",
+ "elder": 1,
+ "beard": "droop",
+ "right": "folio",
+ "interp": "labu dan folio",
+ "id": "CHR-67C17EFF",
+ "name": "Muhelin",
+ "zh": "穆和蔺",
+ "pinyin": "Muhelin",
+ "cat": "GOVERNMENT_OFFICIALS",
+ "role": "Gubernur provinsi Henan",
+ "src": [
+  48
+ ],
+ "kind": "NAMED"
+}

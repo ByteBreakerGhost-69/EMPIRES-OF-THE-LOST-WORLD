@@ -1,0 +1,25 @@
+{
+ "character_id": "GEN-PAL-06",
+ "display_name": "Petugas Departemen Perbendaharaan",
+ "mandarin_name": "广储司",
+ "pinyin": "Guangchu Si",
+ "role": "Staf gudang dan perbendaharaan",
+ "category": "PALACE_ADMINISTRATION",
+ "historical_status": "GENERIC_FICTIONAL",
+ "source_images": [],
+ "variant_of": null,
+ "rig_version": "qing_voxel-1",
+ "actions": [
+  "ACT_GEN-PAL-06_BOW",
+  "ACT_GEN-PAL-06_IDLE",
+  "ACT_GEN-PAL-06_KOWTOW",
+  "ACT_GEN-PAL-06_WALK",
+  "ACT_GEN-PAL-06_WORK"
+ ],
+ "blend_file": "GEN-PAL-06.blend",
+ "glb_file": "exports/GEN-PAL-06.glb",
+ "approval": "FINALIZED",
+ "prd": "MISS-005, MISS-032",
+ "blender_version": "5.2.0 LTS",
+ "verification_sources": []
+}

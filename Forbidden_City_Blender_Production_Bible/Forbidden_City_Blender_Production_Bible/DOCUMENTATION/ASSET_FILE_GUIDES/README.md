@@ -1,0 +1,82 @@
+# Asset file guide index
+
+Total source JPEG files: **78**. Each entry has an individual guide in `ASSET_FILE_GUIDES/` and an individual source-to-3D PRD in `../PRD/01_SOURCE_TO_3D/`.
+
+- **001. `sujud 明亮.jpeg`** — Enam Kementerian — [SOURCE_001_sujud.md](ASSET_FILE_GUIDES/SOURCE_001_sujud.md) — `0.99 MB`
+- **002. `明亮.jpeg`** — Enam Kementerian — [SOURCE_002_asset.md](ASSET_FILE_GUIDES/SOURCE_002_asset.md) — `1.02 MB`
+- **003. `Bayansan (巴延三) — Menteri Keuangan Manchu..jpeg`** — Enam Kementerian — [SOURCE_003_bayansan_menteri_keuangan_manchu.md](ASSET_FILE_GUIDES/SOURCE_003_bayansan_menteri_keuangan_manchu.md) — `1.07 MB`
+- **004. `sujud Bayansan (巴延三) — Menteri Keuangan Manchu..jpeg`** — Enam Kementerian — [SOURCE_004_sujud_bayansan_menteri_keuangan_manchu.md](ASSET_FILE_GUIDES/SOURCE_004_sujud_bayansan_menteri_keuangan_manchu.md) — `1.06 MB`
+- **005. `Dong Gao (董诰) — Menteri Keuangan Han..jpeg`** — Enam Kementerian — [SOURCE_005_dong_gao_menteri_keuangan_han.md](ASSET_FILE_GUIDES/SOURCE_005_dong_gao_menteri_keuangan_han.md) — `1.14 MB`
+- **006. `sujud Dong Gao (董诰) — Menteri Keuangan Han..jpeg`** — Enam Kementerian — [SOURCE_006_sujud_dong_gao_menteri_keuangan_han.md](ASSET_FILE_GUIDES/SOURCE_006_sujud_dong_gao_menteri_keuangan_han.md) — `1.16 MB`
+- **007. `sujud 嵇璜.jpeg`** — Enam Kementerian — [SOURCE_007_sujud.md](ASSET_FILE_GUIDES/SOURCE_007_sujud.md) — `0.72 MB`
+- **008. `嵇璜.jpeg`** — Enam Kementerian — [SOURCE_008_asset.md](ASSET_FILE_GUIDES/SOURCE_008_asset.md) — `0.75 MB`
+- **009. `sujud 刘峨.jpeg`** — Enam Kementerian — [SOURCE_009_sujud.md](ASSET_FILE_GUIDES/SOURCE_009_sujud.md) — `1.00 MB`
+- **010. `刘峨.jpeg`** — Enam Kementerian — [SOURCE_010_asset.md](ASSET_FILE_GUIDES/SOURCE_010_asset.md) — `1.01 MB`
+- **011. `sujud 鄂尔泰.jpeg`** — Enam Kementerian — [SOURCE_011_sujud.md](ASSET_FILE_GUIDES/SOURCE_011_sujud.md) — `0.95 MB`
+- **012. `鄂尔泰.jpeg`** — Enam Kementerian — [SOURCE_012_asset.md](ASSET_FILE_GUIDES/SOURCE_012_asset.md) — `0.95 MB`
+- **013. `Kaisar Qianlong (乾隆帝).jpeg`** — Keluarga Kekaisaran — [SOURCE_013_kaisar_qianlong.md](ASSET_FILE_GUIDES/SOURCE_013_kaisar_qianlong.md) — `0.80 MB`
+- **014. `永琰.jpeg`** — Keluarga Kekaisaran — [SOURCE_014_asset.md](ASSET_FILE_GUIDES/SOURCE_014_asset.md) — `2.04 MB`
+- **015. `永璘.jpeg`** — Keluarga Kekaisaran — [SOURCE_015_asset.md](ASSET_FILE_GUIDES/SOURCE_015_asset.md) — `2.10 MB`
+- **016. `固伦和孝公主.jpeg`** — Keluarga Kekaisaran — [SOURCE_016_asset.md](ASSET_FILE_GUIDES/SOURCE_016_asset.md) — `2.26 MB`
+- **017. `固伦和敬公主.jpeg`** — Keluarga Kekaisaran — [SOURCE_017_asset.md](ASSET_FILE_GUIDES/SOURCE_017_asset.md) — `2.20 MB`
+- **018. `婉贵妃.jpeg`** — Keluarga Kekaisaran — [SOURCE_018_asset.md](ASSET_FILE_GUIDES/SOURCE_018_asset.md) — `1.99 MB`
+- **019. `循贵妃.jpeg`** — Keluarga Kekaisaran — [SOURCE_019_asset.md](ASSET_FILE_GUIDES/SOURCE_019_asset.md) — `1.81 MB`
+- **020. `愉贵妃.jpeg`** — Keluarga Kekaisaran — [SOURCE_020_asset.md](ASSET_FILE_GUIDES/SOURCE_020_asset.md) — `1.87 MB`
+- **021. `穎贵妃.jpeg`** — Keluarga Kekaisaran — [SOURCE_021_asset.md](ASSET_FILE_GUIDES/SOURCE_021_asset.md) — `1.94 MB`
+- **022. `舒常.jpeg`** — Pengawasan dan Hukum — [SOURCE_022_asset.md](ASSET_FILE_GUIDES/SOURCE_022_asset.md) — `2.34 MB`
+- **023. `舒常.jpeg`** — Pengawasan dan Hukum — [SOURCE_023_asset.md](ASSET_FILE_GUIDES/SOURCE_023_asset.md) — `2.28 MB`
+- **024. `喀宁阿.jpeg`** — Pengawasan dan Hukum — [SOURCE_024_asset.md](ASSET_FILE_GUIDES/SOURCE_024_asset.md) — `2.50 MB`
+- **025. `明亮.jpeg`** — Pengawasan dan Hukum — [SOURCE_025_asset.md](ASSET_FILE_GUIDES/SOURCE_025_asset.md) — `2.41 MB`
+- **026. `海兰察.jpeg`** — Militer Kekaisaran — [SOURCE_026_asset.md](ASSET_FILE_GUIDES/SOURCE_026_asset.md) — `0.63 MB`
+- **027. `福康安.jpeg`** — Militer Kekaisaran — [SOURCE_027_asset.md](ASSET_FILE_GUIDES/SOURCE_027_asset.md) — `0.70 MB`
+- **028. `鄂辉.jpeg`** — Militer Kekaisaran — [SOURCE_028_asset.md](ASSET_FILE_GUIDES/SOURCE_028_asset.md) — `0.60 MB`
+- **029. `伍拉纳.jpeg`** — Pemerintahan Daerah — [SOURCE_029_asset.md](ASSET_FILE_GUIDES/SOURCE_029_asset.md) — `2.98 MB`
+- **030. `保宁.jpeg`** — Pemerintahan Daerah — [SOURCE_030_asset.md](ASSET_FILE_GUIDES/SOURCE_030_asset.md) — `2.72 MB`
+- **031. `勒保.jpeg`** — Pemerintahan Daerah — [SOURCE_031_asset.md](ASSET_FILE_GUIDES/SOURCE_031_asset.md) — `2.90 MB`
+- **032. `孙士毅.jpeg`** — Pemerintahan Daerah — [SOURCE_032_asset.md](ASSET_FILE_GUIDES/SOURCE_032_asset.md) — `2.64 MB`
+- **033. `富纲.jpeg`** — Pemerintahan Daerah — [SOURCE_033_asset.md](ASSET_FILE_GUIDES/SOURCE_033_asset.md) — `3.22 MB`
+- **034. `梁肯堂.jpeg`** — Pemerintahan Daerah — [SOURCE_034_asset.md](ASSET_FILE_GUIDES/SOURCE_034_asset.md) — `2.57 MB`
+- **035. `毕沅.jpeg`** — Pemerintahan Daerah — [SOURCE_035_asset.md](ASSET_FILE_GUIDES/SOURCE_035_asset.md) — `3.08 MB`
+- **036. `福康安.jpeg`** — Pemerintahan Daerah — [SOURCE_036_asset.md](ASSET_FILE_GUIDES/SOURCE_036_asset.md) — `3.15 MB`
+- **037. `鄂辉.jpeg`** — Pemerintahan Daerah — [SOURCE_037_asset.md](ASSET_FILE_GUIDES/SOURCE_037_asset.md) — `2.80 MB`
+- **038. `何裕城.jpeg`** — Pemerintahan Daerah — [SOURCE_038_asset.md](ASSET_FILE_GUIDES/SOURCE_038_asset.md) — `3.46 MB`
+- **039. `康基田.jpeg`** — Pemerintahan Daerah — [SOURCE_039_asset.md](ASSET_FILE_GUIDES/SOURCE_039_asset.md) — `3.58 MB`
+- **040. `朱珪.jpeg`** — Pemerintahan Daerah — [SOURCE_040_asset.md](ASSET_FILE_GUIDES/SOURCE_040_asset.md) — `3.38 MB`
+- **041. `徐嗣曾.jpeg`** — Pemerintahan Daerah — [SOURCE_041_asset.md](ASSET_FILE_GUIDES/SOURCE_041_asset.md) — `3.38 MB`
+- **042. `浦霖.jpeg`** — Pemerintahan Daerah — [SOURCE_042_asset.md](ASSET_FILE_GUIDES/SOURCE_042_asset.md) — `3.66 MB`
+- **043. `郭世勋.jpeg`** — Pemerintahan Daerah — [SOURCE_043_asset.md](ASSET_FILE_GUIDES/SOURCE_043_asset.md) — `0.84 MB`
+- **044. `孙永清.jpeg`** — Pemerintahan Daerah — [SOURCE_044_asset.md](ASSET_FILE_GUIDES/SOURCE_044_asset.md) — `3.80 MB`
+- **045. `陈用敷.jpeg`** — Pemerintahan Daerah — [SOURCE_045_asset.md](ASSET_FILE_GUIDES/SOURCE_045_asset.md) — `0.82 MB`
+- **046. `额勒春.jpeg`** — Pemerintahan Daerah — [SOURCE_046_asset.md](ASSET_FILE_GUIDES/SOURCE_046_asset.md) — `3.66 MB`
+- **047. `梁肯堂.jpeg`** — Pemerintahan Daerah — [SOURCE_047_asset.md](ASSET_FILE_GUIDES/SOURCE_047_asset.md) — `3.66 MB`
+- **048. `穆和蔺.jpeg`** — Pemerintahan Daerah — [SOURCE_048_asset.md](ASSET_FILE_GUIDES/SOURCE_048_asset.md) — `3.73 MB`
+- **049. `惠龄.jpeg`** — Pemerintahan Daerah — [SOURCE_049_asset.md](ASSET_FILE_GUIDES/SOURCE_049_asset.md) — `0.91 MB`
+- **050. `福宁.jpeg`** — Pemerintahan Daerah — [SOURCE_050_asset.md](ASSET_FILE_GUIDES/SOURCE_050_asset.md) — `0.91 MB`
+- **051. `冯光熊.jpeg`** — Pemerintahan Daerah — [SOURCE_051_asset.md](ASSET_FILE_GUIDES/SOURCE_051_asset.md) — `0.87 MB`
+- **052. `浦霖.jpeg`** — Pemerintahan Daerah — [SOURCE_052_asset.md](ASSET_FILE_GUIDES/SOURCE_052_asset.md) — `0.89 MB`
+- **053. `福崧 jiangsu.jpeg`** — Pemerintahan Daerah — [SOURCE_053_jiangsu.md](ASSET_FILE_GUIDES/SOURCE_053_jiangsu.md) — `3.31 MB`
+- **054. `姚棻.jpeg`** — Pemerintahan Daerah — [SOURCE_054_asset.md](ASSET_FILE_GUIDES/SOURCE_054_asset.md) — `3.31 MB`
+- **055. `何裕城.jpeg`** — Pemerintahan Daerah — [SOURCE_055_asset.md](ASSET_FILE_GUIDES/SOURCE_055_asset.md) — `3.66 MB`
+- **056. `秦承恩.jpeg`** — Pemerintahan Daerah — [SOURCE_056_asset.md](ASSET_FILE_GUIDES/SOURCE_056_asset.md) — `3.80 MB`
+- **057. `惠龄.jpeg`** — Pemerintahan Daerah — [SOURCE_057_asset.md](ASSET_FILE_GUIDES/SOURCE_057_asset.md) — `0.82 MB`
+- **058. `长麟.jpeg`** — Pemerintahan Daerah — [SOURCE_058_asset.md](ASSET_FILE_GUIDES/SOURCE_058_asset.md) — `3.80 MB`
+- **059. `书麟.jpeg`** — Pemerintahan Daerah — [SOURCE_059_asset.md](ASSET_FILE_GUIDES/SOURCE_059_asset.md) — `3.38 MB`
+- **060. `海宁.jpeg`** — Pemerintahan Daerah — [SOURCE_060_asset.md](ASSET_FILE_GUIDES/SOURCE_060_asset.md) — `3.38 MB`
+- **061. `谭尚忠.jpeg`** — Pemerintahan Daerah — [SOURCE_061_asset.md](ASSET_FILE_GUIDES/SOURCE_061_asset.md) — `3.73 MB`
+- **062. `海宁.jpeg`** — Pemerintahan Daerah — [SOURCE_062_asset.md](ASSET_FILE_GUIDES/SOURCE_062_asset.md) — `0.84 MB`
+- **063. `琅玕.jpeg`** — Pemerintahan Daerah — [SOURCE_063_asset.md](ASSET_FILE_GUIDES/SOURCE_063_asset.md) — `0.87 MB`
+- **064. `福崧.jpeg`** — Pemerintahan Daerah — [SOURCE_064_asset.md](ASSET_FILE_GUIDES/SOURCE_064_asset.md) — `0.84 MB`
+- **065. `sujud 和珅.jpeg`** — Penasihat Kekaisaran — [SOURCE_065_sujud.md](ASSET_FILE_GUIDES/SOURCE_065_sujud.md) — `1.29 MB`
+- **066. `和珅.jpeg`** — Penasihat Kekaisaran — [SOURCE_066_asset.md](ASSET_FILE_GUIDES/SOURCE_066_asset.md) — `1.30 MB`
+- **067. `庆桂.jpeg`** — Penasihat Kekaisaran — [SOURCE_067_asset.md](ASSET_FILE_GUIDES/SOURCE_067_asset.md) — `1.46 MB`
+- **068. `王杰.jpeg`** — Penasihat Kekaisaran — [SOURCE_068_asset.md](ASSET_FILE_GUIDES/SOURCE_068_asset.md) — `1.40 MB`
+- **069. `福长安.jpeg`** — Penasihat Kekaisaran — [SOURCE_069_asset.md](ASSET_FILE_GUIDES/SOURCE_069_asset.md) — `1.60 MB`
+- **070. `董诰.jpeg`** — Penasihat Kekaisaran — [SOURCE_070_asset.md](ASSET_FILE_GUIDES/SOURCE_070_asset.md) — `1.53 MB`
+- **071. `sujud 阿桂.jpeg`** — Penasihat Kekaisaran — [SOURCE_071_sujud.md](ASSET_FILE_GUIDES/SOURCE_071_sujud.md) — `1.22 MB`
+- **072. `阿桂.jpeg`** — Penasihat Kekaisaran — [SOURCE_072_asset.md](ASSET_FILE_GUIDES/SOURCE_072_asset.md) — `1.22 MB`
+- **073. `sujud 和珅.jpeg`** — Penasihat Kekaisaran — [SOURCE_073_sujud.md](ASSET_FILE_GUIDES/SOURCE_073_sujud.md) — `1.29 MB`
+- **074. `和珅.jpeg`** — Penasihat Kekaisaran — [SOURCE_074_asset.md](ASSET_FILE_GUIDES/SOURCE_074_asset.md) — `1.30 MB`
+- **075. `嵇璜.jpeg`** — Penasihat Kekaisaran — [SOURCE_075_asset.md](ASSET_FILE_GUIDES/SOURCE_075_asset.md) — `1.66 MB`
+- **076. `王杰.jpeg`** — Penasihat Kekaisaran — [SOURCE_076_asset.md](ASSET_FILE_GUIDES/SOURCE_076_asset.md) — `1.74 MB`
+- **077. `sujud 阿桂.jpeg`** — Penasihat Kekaisaran — [SOURCE_077_sujud.md](ASSET_FILE_GUIDES/SOURCE_077_sujud.md) — `1.22 MB`
+- **078. `阿桂.jpeg`** — Penasihat Kekaisaran — [SOURCE_078_asset.md](ASSET_FILE_GUIDES/SOURCE_078_asset.md) — `1.22 MB`

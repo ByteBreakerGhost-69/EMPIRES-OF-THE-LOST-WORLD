@@ -1,0 +1,41 @@
+{
+ "style": "soldier",
+ "cap": "turban",
+ "length": "jacket",
+ "lapel": "none",
+ "belt": "LEATHER",
+ "neck": "WHITE",
+ "trouser": "INDIGO",
+ "wrap": "WHITE",
+ "greet": "one_knee",
+ "act": "AIM",
+ "brow": "flat",
+ "wide": 0,
+ "chest1": 0,
+ "miss": "MISS-017, MISS-041",
+ "robe": "INDIGO",
+ "vest": "CRIMSON",
+ "vestm": [
+  "勇"
+ ],
+ "right": "matchlock",
+ "waist": [
+  [
+   "powder",
+   2.4
+  ],
+  [
+   "cartridge",
+   -1.9
+  ]
+ ],
+ "beard": "stubble",
+ "id": "GEN-MIL-12",
+ "name": "Prajurit Senapan Sundut",
+ "zh": "火枪兵",
+ "pinyin": "Huoqiang Bing",
+ "cat": "MILITARY",
+ "role": "Penembak senapan sundut",
+ "src": [],
+ "kind": "GENERIC_FICTIONAL"
+}

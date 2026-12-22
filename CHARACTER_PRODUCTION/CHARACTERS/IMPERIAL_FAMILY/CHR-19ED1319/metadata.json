@@ -1,0 +1,29 @@
+{
+ "character_id": "CHR-19ED1319",
+ "display_name": "Yongyan",
+ "mandarin_name": "永琰",
+ "pinyin": "Yongyan",
+ "role": "Putra kaisar",
+ "category": "IMPERIAL_FAMILY",
+ "historical_status": "NEEDS_VERIFICATION",
+ "source_images": [
+  "SOURCE_ASSETS/asset project/Struktur NPC untuk forbidden city/keluarga kekaisaran/putra kaisar/永琰/永琰.jpeg"
+ ],
+ "variant_of": null,
+ "rig_version": "qing_voxel-1",
+ "actions": [
+  "ACT_CHR-19ED1319_BOW",
+  "ACT_CHR-19ED1319_IDLE",
+  "ACT_CHR-19ED1319_KOWTOW",
+  "ACT_CHR-19ED1319_PRESENT",
+  "ACT_CHR-19ED1319_WALK"
+ ],
+ "blend_file": "CHR-19ED1319.blend",
+ "glb_file": "exports/CHR-19ED1319.glb",
+ "approval": "FINALIZED",
+ "prd": [
+  "SRC-014"
+ ],
+ "blender_version": "5.2.0 LTS",
+ "verification_sources": []
+}

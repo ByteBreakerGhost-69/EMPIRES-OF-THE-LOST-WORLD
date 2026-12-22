@@ -1,0 +1,29 @@
+{
+ "character_id": "CHR-9F73EB9B",
+ "display_name": "Fugang",
+ "mandarin_name": "富纲",
+ "pinyin": "Fugang",
+ "role": "Gubernur Jenderal",
+ "category": "GOVERNMENT_OFFICIALS",
+ "historical_status": "NEEDS_VERIFICATION",
+ "source_images": [
+  "SOURCE_ASSETS/asset project/Struktur NPC untuk forbidden city/Pemerintahan Daerah/Gubernur Jenderal (总督)/富纲/富纲.jpeg"
+ ],
+ "variant_of": null,
+ "rig_version": "qing_voxel-1",
+ "actions": [
+  "ACT_CHR-9F73EB9B_BOW",
+  "ACT_CHR-9F73EB9B_IDLE",
+  "ACT_CHR-9F73EB9B_KOWTOW",
+  "ACT_CHR-9F73EB9B_PRESENT",
+  "ACT_CHR-9F73EB9B_WALK"
+ ],
+ "blend_file": "CHR-9F73EB9B.blend",
+ "glb_file": "exports/CHR-9F73EB9B.glb",
+ "approval": "FINALIZED",
+ "prd": [
+  "SRC-033"
+ ],
+ "blender_version": "5.2.0 LTS",
+ "verification_sources": []
+}

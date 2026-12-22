@@ -1,0 +1,29 @@
+{
+ "character_id": "CHR-53BC4096",
+ "display_name": "Mingliang (Censorate)",
+ "mandarin_name": "明亮",
+ "pinyin": "Mingliang",
+ "role": "Censorate / Menteri Hukum",
+ "category": "GOVERNMENT_OFFICIALS",
+ "historical_status": "NEEDS_VERIFICATION",
+ "source_images": [
+  "SOURCE_ASSETS/asset project/Struktur NPC untuk forbidden city/Lembaga Pengawasan dan Hukum/Menteri Hukum, Manchu/明亮/明亮.jpeg"
+ ],
+ "variant_of": "CHR-98F45FC6",
+ "rig_version": "qing_voxel-1",
+ "actions": [
+  "ACT_CHR-53BC4096_BOW",
+  "ACT_CHR-53BC4096_IDLE",
+  "ACT_CHR-53BC4096_KOWTOW",
+  "ACT_CHR-53BC4096_PRESENT",
+  "ACT_CHR-53BC4096_WALK"
+ ],
+ "blend_file": "CHR-53BC4096.blend",
+ "glb_file": "exports/CHR-53BC4096.glb",
+ "approval": "FINALIZED",
+ "prd": [
+  "SRC-025"
+ ],
+ "blender_version": "5.2.0 LTS",
+ "verification_sources": []
+}

@@ -1,0 +1,44 @@
+{
+ "style": "official",
+ "cap": "court",
+ "feather": 1,
+ "hem": "wave",
+ "slit": 1,
+ "wide": 1,
+ "act": "PRESENT",
+ "robe": "NAVY",
+ "collar": "pointed",
+ "chest": "dragon",
+ "cuff": "NAVY",
+ "under": "STRIPEB",
+ "ustripe": "WAVE_LIGHT",
+ "beads": "BEAD",
+ "beads2": "BLUEBEAD",
+ "belt": "BLACK",
+ "finial": "SAPPHIRE",
+ "left": "tablet",
+ "waist": [
+  [
+   "tassel",
+   2.6,
+   "SAPPHIRE"
+  ]
+ ],
+ "hair": "WHITEHAIR",
+ "elder": 1,
+ "beard": "goatee_l",
+ "glasses": "round",
+ "right": "tube",
+ "dup": 40,
+ "interp": "tabung surat",
+ "id": "CHR-26CCA78A",
+ "name": "Shulin",
+ "zh": "书麟",
+ "pinyin": "Shulin",
+ "cat": "GOVERNMENT_OFFICIALS",
+ "role": "Gubernur provinsi Shanxi",
+ "src": [
+  59
+ ],
+ "kind": "NAMED"
+}

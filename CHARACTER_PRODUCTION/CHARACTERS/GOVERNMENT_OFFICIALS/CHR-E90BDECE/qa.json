@@ -1,0 +1,98 @@
+{
+ "blender": "5.2.0 LTS",
+ "meshes": 41,
+ "bones": 35,
+ "missing_bones": [],
+ "rest_bounds_u": [
+  [
+   -8.5,
+   -5.37,
+   -0.0
+  ],
+  [
+   8.5,
+   8.28,
+   36.87
+  ]
+ ],
+ "faces": 1974,
+ "tris": 3948,
+ "zero_area_faces": 0,
+ "bad_weights": 0,
+ "smooth_faces": 0,
+ "default_names": [],
+ "missing_images": [],
+ "absolute_paths": [],
+ "actions": {
+  "ACT_CHR-E90BDECE_BOW": {
+   "frames": [
+    1,
+    45
+   ],
+   "loops": true,
+   "lowest_point_u": [
+    -0.0,
+    -0.0
+   ]
+  },
+  "ACT_CHR-E90BDECE_IDLE": {
+   "frames": [
+    1,
+    61
+   ],
+   "loops": true,
+   "lowest_point_u": [
+    -0.0,
+    -0.0
+   ]
+  },
+  "ACT_CHR-E90BDECE_KOWTOW": {
+   "frames": [
+    1,
+    81
+   ],
+   "loops": true,
+   "lowest_point_u": [
+    -0.01,
+    0.1
+   ]
+  },
+  "ACT_CHR-E90BDECE_PRESENT": {
+   "frames": [
+    1,
+    49
+   ],
+   "loops": true,
+   "lowest_point_u": [
+    -0.0,
+    -0.0
+   ]
+  },
+  "ACT_CHR-E90BDECE_WALK": {
+   "frames": [
+    1,
+    25
+   ],
+   "loops": true,
+   "lowest_point_u": [
+    -0.0,
+    -0.0
+   ]
+  }
+ },
+ "glb": {
+  "bytes": 492672,
+  "meshes_match": true,
+  "max_bounds_error_u": 0.0,
+  "tris_match": true,
+  "actions": [
+   "ACT_CHR-E90BDECE_BOW",
+   "ACT_CHR-E90BDECE_IDLE",
+   "ACT_CHR-E90BDECE_KOWTOW",
+   "ACT_CHR-E90BDECE_PRESENT",
+   "ACT_CHR-E90BDECE_WALK"
+  ],
+  "images": 1
+ },
+ "issues": []
+}

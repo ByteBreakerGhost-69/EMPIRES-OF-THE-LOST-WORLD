@@ -1,0 +1,46 @@
+{
+ "style": "official",
+ "cap": "court",
+ "feather": 1,
+ "hem": "wave",
+ "slit": 1,
+ "wide": 1,
+ "act": "PRESENT",
+ "robe": "NAVY",
+ "collar": "pointed",
+ "chest": "dragon",
+ "cuff": "NAVY",
+ "under": "STRIPEB",
+ "ustripe": "WAVE_LIGHT",
+ "beads": "BEAD",
+ "beads2": "BLUEBEAD",
+ "belt": "BLACK",
+ "finial": "SAPPHIRE",
+ "left": "censusbook",
+ "waist": [
+  [
+   "pouch",
+   2.6,
+   "BRASS",
+   "GREEN"
+  ]
+ ],
+ "hair": "WHITEHAIR",
+ "elder": 1,
+ "glasses": "round",
+ "beard": "droop",
+ "right": "brush",
+ "interp": "kuas dan buku terbuka",
+ "conflict": "Lembar Shandong menampilkan wajah muda berkumis; wajah Hubei dipakai",
+ "id": "CHR-9B5C6663",
+ "name": "Huiling",
+ "zh": "惠龄",
+ "pinyin": "Huiling",
+ "cat": "GOVERNMENT_OFFICIALS",
+ "role": "Gubernur provinsi Hubei; juga lembar Shandong",
+ "src": [
+  49,
+  57
+ ],
+ "kind": "NAMED"
+}

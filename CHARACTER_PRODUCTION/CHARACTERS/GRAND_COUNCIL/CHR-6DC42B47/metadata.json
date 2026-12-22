@@ -1,0 +1,35 @@
+{
+ "character_id": "CHR-6DC42B47",
+ "display_name": "Agui",
+ "mandarin_name": "阿桂",
+ "pinyin": "Agui",
+ "role": "Dewan Agung dan Sekretaris Agung; juga slot militer kosong",
+ "category": "GRAND_COUNCIL",
+ "historical_status": "NEEDS_VERIFICATION",
+ "source_images": [
+  "SOURCE_ASSETS/asset project/Struktur NPC untuk forbidden city/Penasihat Kekaisaran/Grand Councillors (军机大臣)/阿桂/阿桂.jpeg",
+  "SOURCE_ASSETS/asset project/Struktur NPC untuk forbidden city/Penasihat Kekaisaran/Grand Secretaries (大学士)/阿桂/阿桂.jpeg",
+  "SOURCE_ASSETS/asset project/Struktur NPC untuk forbidden city/Penasihat Kekaisaran/Grand Councillors (军机大臣)/阿桂/sujud 阿桂.jpeg",
+  "SOURCE_ASSETS/asset project/Struktur NPC untuk forbidden city/Penasihat Kekaisaran/Grand Secretaries (大学士)/阿桂/sujud 阿桂.jpeg"
+ ],
+ "variant_of": null,
+ "rig_version": "qing_voxel-1",
+ "actions": [
+  "ACT_CHR-6DC42B47_BOW",
+  "ACT_CHR-6DC42B47_IDLE",
+  "ACT_CHR-6DC42B47_KOWTOW",
+  "ACT_CHR-6DC42B47_PRESENT",
+  "ACT_CHR-6DC42B47_WALK"
+ ],
+ "blend_file": "CHR-6DC42B47.blend",
+ "glb_file": "exports/CHR-6DC42B47.glb",
+ "approval": "FINALIZED",
+ "prd": [
+  "SRC-072",
+  "SRC-078",
+  "SRC-071",
+  "SRC-077"
+ ],
+ "blender_version": "5.2.0 LTS",
+ "verification_sources": []
+}

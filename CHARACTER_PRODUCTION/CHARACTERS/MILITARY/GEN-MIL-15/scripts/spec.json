@@ -1,0 +1,37 @@
+{
+ "style": "soldier",
+ "cap": "turban",
+ "length": "jacket",
+ "lapel": "none",
+ "belt": "LEATHER",
+ "neck": "WHITE",
+ "trouser": "INDIGO",
+ "wrap": "WHITE",
+ "greet": "one_knee",
+ "act": "GUARD",
+ "brow": "flat",
+ "wide": 0,
+ "chest1": 0,
+ "miss": "MISS-021, MISS-044",
+ "robe": "SLATE",
+ "vest": "GREEN",
+ "vestm": [
+  "兵"
+ ],
+ "right": "spear",
+ "back": [
+  [
+   "shield"
+  ]
+ ],
+ "beard": "goatee",
+ "capcol": "BLACK",
+ "id": "GEN-MIL-15",
+ "name": "Prajurit Penjaga Tembok",
+ "zh": "守城兵",
+ "pinyin": "Shoucheng Bing",
+ "cat": "MILITARY",
+ "role": "Penjaga tembok kota",
+ "src": [],
+ "kind": "GENERIC_FICTIONAL"
+}

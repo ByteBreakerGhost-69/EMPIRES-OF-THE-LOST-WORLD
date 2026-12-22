@@ -1,0 +1,43 @@
+{
+ "style": "official",
+ "cap": "court",
+ "feather": 1,
+ "hem": "wave",
+ "slit": 1,
+ "wide": 1,
+ "act": "PRESENT",
+ "robe": "NAVY",
+ "collar": "pointed",
+ "chest": "dragon",
+ "cuff": "NAVY",
+ "under": "STRIPEB",
+ "ustripe": "WAVE_LIGHT",
+ "beads": "BEAD",
+ "beads2": "BLUEBEAD",
+ "belt": "BLACK",
+ "finial": "SAPPHIRE",
+ "left": "tablet",
+ "waist": [
+  [
+   "pouch",
+   2.6,
+   "BRASS",
+   "GREEN"
+  ]
+ ],
+ "beard": "mou",
+ "brow": "angry",
+ "right": "scroll",
+ "conflict": "Pada slot Jiangxi, nama folder dan nama berkas 何裕城/姚棻 tertukar (CHR-F0A322CE)",
+ "id": "CHR-150944A0",
+ "name": "He Yucheng",
+ "zh": "何裕城",
+ "pinyin": "He Yucheng",
+ "cat": "GOVERNMENT_OFFICIALS",
+ "role": "Gubernur provinsi Anhui; juga slot Jiangxi",
+ "src": [
+  38,
+  55
+ ],
+ "kind": "NAMED"
+}

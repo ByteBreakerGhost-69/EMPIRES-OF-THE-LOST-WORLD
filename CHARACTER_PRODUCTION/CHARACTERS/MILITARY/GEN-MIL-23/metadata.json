@@ -1,0 +1,25 @@
+{
+ "character_id": "GEN-MIL-23",
+ "display_name": "Penjaga Gudang Bawah Tanah",
+ "mandarin_name": "地库守卫",
+ "pinyin": "Diku Shouwei",
+ "role": "Penjaga gudang bawah tanah kekaisaran",
+ "category": "MILITARY",
+ "historical_status": "GENERIC_FICTIONAL",
+ "source_images": [],
+ "variant_of": null,
+ "rig_version": "qing_voxel-1",
+ "actions": [
+  "ACT_GEN-MIL-23_BOW",
+  "ACT_GEN-MIL-23_GUARD",
+  "ACT_GEN-MIL-23_IDLE",
+  "ACT_GEN-MIL-23_SALUTE_KNEEL",
+  "ACT_GEN-MIL-23_WALK"
+ ],
+ "blend_file": "GEN-MIL-23.blend",
+ "glb_file": "exports/GEN-MIL-23.glb",
+ "approval": "FINALIZED",
+ "prd": "docs/10 underground vault guardian",
+ "blender_version": "5.2.0 LTS",
+ "verification_sources": []
+}

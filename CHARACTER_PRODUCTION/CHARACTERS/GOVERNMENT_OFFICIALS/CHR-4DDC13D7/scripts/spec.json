@@ -1,0 +1,43 @@
+{
+ "style": "official",
+ "cap": "court",
+ "feather": 1,
+ "hem": "wave",
+ "slit": 1,
+ "wide": 1,
+ "act": "PRESENT",
+ "robe": "NAVY",
+ "collar": "pointed",
+ "chest": "dragon",
+ "cuff": "NAVY",
+ "under": "STRIPEB",
+ "ustripe": "WAVE_LIGHT",
+ "beads": "BEAD",
+ "beads2": "BLUEBEAD",
+ "belt": "BLACK",
+ "finial": "SAPPHIRE",
+ "left": "tablet",
+ "waist": [
+  [
+   "pouch",
+   2.6,
+   "BRASS",
+   "GREEN"
+  ]
+ ],
+ "beard": "mou",
+ "brow": "flat",
+ "scar": 1,
+ "right": "tube",
+ "interp": "tabung surat; bekas luka alis terlihat samar di lembar",
+ "id": "CHR-4DDC13D7",
+ "name": "Sun Yongqing",
+ "zh": "孙永清",
+ "pinyin": "Sun Yongqing",
+ "cat": "GOVERNMENT_OFFICIALS",
+ "role": "Gubernur provinsi Guangxi",
+ "src": [
+  44
+ ],
+ "kind": "NAMED"
+}

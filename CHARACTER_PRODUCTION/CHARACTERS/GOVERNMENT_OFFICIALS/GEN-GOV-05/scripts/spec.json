@@ -1,0 +1,35 @@
+{
+ "style": "civil",
+ "cap": "skull",
+ "robe": "OLIVEC",
+ "lapel": "cross",
+ "edge": "BLACK",
+ "neck": "WHITE",
+ "belt": "BLACK",
+ "cuff": null,
+ "act": "PRESENT",
+ "trouser": "INDIGO",
+ "boot": "BLACK",
+ "miss": "MISS-052; docs/10 administrator",
+ "capcol": "NAVY",
+ "knob": "JADE",
+ "right": "sealbox",
+ "left": "folio",
+ "beard": "goatee",
+ "elder": 1,
+ "hair": "DARKGREY",
+ "waist": [
+  [
+   "keys",
+   2.4
+  ]
+ ],
+ "id": "GEN-GOV-05",
+ "name": "Petugas Loket",
+ "zh": "典吏",
+ "pinyin": "Dianli",
+ "cat": "GOVERNMENT_OFFICIALS",
+ "role": "Petugas loket pemerintahan; memenuhi peran administrator roster induk",
+ "src": [],
+ "kind": "GENERIC_FICTIONAL"
+}

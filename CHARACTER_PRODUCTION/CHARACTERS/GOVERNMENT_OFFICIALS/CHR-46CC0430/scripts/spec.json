@@ -1,0 +1,43 @@
+{
+ "style": "official",
+ "cap": "court",
+ "feather": 1,
+ "hem": "wave",
+ "slit": 1,
+ "wide": 1,
+ "act": "PRESENT",
+ "robe": "NAVY",
+ "collar": "pointed",
+ "chest": "dragon",
+ "cuff": "NAVY",
+ "under": "STRIPEB",
+ "ustripe": "WAVE_LIGHT",
+ "beads": "BEAD",
+ "beads2": "BLUEBEAD",
+ "belt": "BLACK",
+ "finial": "SAPPHIRE",
+ "left": "tablet",
+ "waist": [
+  [
+   "pouch",
+   2.6,
+   "BRASS",
+   "GREEN"
+  ]
+ ],
+ "hair": "WHITEHAIR",
+ "elder": 1,
+ "glasses": "square",
+ "beard": "droop",
+ "right": "books",
+ "id": "CHR-46CC0430",
+ "name": "Zhu Gui",
+ "zh": "朱珪",
+ "pinyin": "Zhu Gui",
+ "cat": "GOVERNMENT_OFFICIALS",
+ "role": "Gubernur provinsi Anhui",
+ "src": [
+  40
+ ],
+ "kind": "NAMED"
+}

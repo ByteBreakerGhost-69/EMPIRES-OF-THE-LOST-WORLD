@@ -1,0 +1,25 @@
+{
+ "character_id": "GEN-OTH-04",
+ "display_name": "Juru Masak",
+ "mandarin_name": "厨师",
+ "pinyin": "Chushi",
+ "role": "Juru masak",
+ "category": "OTHER_NPCS",
+ "historical_status": "GENERIC_FICTIONAL",
+ "source_images": [],
+ "variant_of": null,
+ "rig_version": "qing_voxel-1",
+ "actions": [
+  "ACT_GEN-OTH-04_BOW",
+  "ACT_GEN-OTH-04_IDLE",
+  "ACT_GEN-OTH-04_KOWTOW",
+  "ACT_GEN-OTH-04_WALK",
+  "ACT_GEN-OTH-04_WORK"
+ ],
+ "blend_file": "GEN-OTH-04.blend",
+ "glb_file": "exports/GEN-OTH-04.glb",
+ "approval": "FINALIZED",
+ "prd": "docs/10 cook",
+ "blender_version": "5.2.0 LTS",
+ "verification_sources": []
+}

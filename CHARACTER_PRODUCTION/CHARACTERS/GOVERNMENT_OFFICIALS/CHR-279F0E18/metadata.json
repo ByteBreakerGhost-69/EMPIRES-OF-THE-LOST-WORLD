@@ -1,0 +1,31 @@
+{
+ "character_id": "CHR-279F0E18",
+ "display_name": "Pu Lin",
+ "mandarin_name": "浦霖",
+ "pinyin": "Pu Lin",
+ "role": "Gubernur provinsi Fujian; juga lembar Hunan",
+ "category": "GOVERNMENT_OFFICIALS",
+ "historical_status": "NEEDS_VERIFICATION",
+ "source_images": [
+  "SOURCE_ASSETS/asset project/Struktur NPC untuk forbidden city/Pemerintahan Daerah/Gubernur Provinsi (巡抚)/Fujian (福建) sudah/浦霖/浦霖.jpeg",
+  "SOURCE_ASSETS/asset project/Struktur NPC untuk forbidden city/Pemerintahan Daerah/Gubernur Provinsi (巡抚)/Hunan (湖南) sudah/浦霖/浦霖.jpeg"
+ ],
+ "variant_of": null,
+ "rig_version": "qing_voxel-1",
+ "actions": [
+  "ACT_CHR-279F0E18_BOW",
+  "ACT_CHR-279F0E18_IDLE",
+  "ACT_CHR-279F0E18_KOWTOW",
+  "ACT_CHR-279F0E18_PRESENT",
+  "ACT_CHR-279F0E18_WALK"
+ ],
+ "blend_file": "CHR-279F0E18.blend",
+ "glb_file": "exports/CHR-279F0E18.glb",
+ "approval": "FINALIZED",
+ "prd": [
+  "SRC-042",
+  "SRC-052"
+ ],
+ "blender_version": "5.2.0 LTS",
+ "verification_sources": []
+}

@@ -1,0 +1,45 @@
+{
+ "style": "official",
+ "cap": "court",
+ "feather": 1,
+ "hem": "wave",
+ "slit": 1,
+ "wide": 1,
+ "act": "PRESENT",
+ "robe": "NAVY",
+ "collar": "pointed",
+ "chest": "dragon",
+ "cuff": "NAVY",
+ "under": "STRIPEB",
+ "ustripe": "WAVE_LIGHT",
+ "beads": "BEAD",
+ "beads2": "BLUEBEAD",
+ "belt": "BLACK",
+ "finial": "RUBY",
+ "left": "tablet",
+ "waist": [
+  [
+   "pouch",
+   2.6
+  ],
+  [
+   "fancase",
+   -2.6
+  ]
+ ],
+ "beard": "goatee",
+ "brow": "thick",
+ "variant_of": "CHR-11C5A66A",
+ "right": "scroll",
+ "interp": "kotak kipas",
+ "id": "CHR-11C5A66A-V2",
+ "name": "Ehui (Gubernur Jenderal)",
+ "zh": "鄂辉",
+ "pinyin": "Ehui",
+ "cat": "GOVERNMENT_OFFICIALS",
+ "role": "Gubernur Jenderal",
+ "src": [
+  37
+ ],
+ "kind": "NAMED"
+}

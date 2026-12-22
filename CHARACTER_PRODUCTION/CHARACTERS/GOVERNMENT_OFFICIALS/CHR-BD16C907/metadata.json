@@ -1,0 +1,29 @@
+{
+ "character_id": "CHR-BD16C907",
+ "display_name": "Baoning",
+ "mandarin_name": "保宁",
+ "pinyin": "Baoning",
+ "role": "Gubernur Jenderal",
+ "category": "GOVERNMENT_OFFICIALS",
+ "historical_status": "NEEDS_VERIFICATION",
+ "source_images": [
+  "SOURCE_ASSETS/asset project/Struktur NPC untuk forbidden city/Pemerintahan Daerah/Gubernur Jenderal (总督)/保宁/保宁.jpeg"
+ ],
+ "variant_of": null,
+ "rig_version": "qing_voxel-1",
+ "actions": [
+  "ACT_CHR-BD16C907_BOW",
+  "ACT_CHR-BD16C907_IDLE",
+  "ACT_CHR-BD16C907_KOWTOW",
+  "ACT_CHR-BD16C907_PRESENT",
+  "ACT_CHR-BD16C907_WALK"
+ ],
+ "blend_file": "CHR-BD16C907.blend",
+ "glb_file": "exports/CHR-BD16C907.glb",
+ "approval": "FINALIZED",
+ "prd": [
+  "SRC-030"
+ ],
+ "blender_version": "5.2.0 LTS",
+ "verification_sources": []
+}

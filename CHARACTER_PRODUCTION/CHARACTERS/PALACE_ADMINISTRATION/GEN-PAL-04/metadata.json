@@ -1,0 +1,25 @@
+{
+ "character_id": "GEN-PAL-04",
+ "display_name": "Pelayan Istana",
+ "mandarin_name": "太监",
+ "pinyin": "Taijian",
+ "role": "Kasim pelayan pembawa nampan",
+ "category": "PALACE_ADMINISTRATION",
+ "historical_status": "GENERIC_FICTIONAL",
+ "source_images": [],
+ "variant_of": null,
+ "rig_version": "qing_voxel-1",
+ "actions": [
+  "ACT_GEN-PAL-04_BOW",
+  "ACT_GEN-PAL-04_IDLE",
+  "ACT_GEN-PAL-04_KOWTOW",
+  "ACT_GEN-PAL-04_PRESENT",
+  "ACT_GEN-PAL-04_WALK"
+ ],
+ "blend_file": "GEN-PAL-04.blend",
+ "glb_file": "exports/GEN-PAL-04.glb",
+ "approval": "FINALIZED",
+ "prd": "MISS-001, MISS-004, MISS-031",
+ "blender_version": "5.2.0 LTS",
+ "verification_sources": []
+}

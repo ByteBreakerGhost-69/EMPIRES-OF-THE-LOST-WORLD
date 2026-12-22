@@ -1,0 +1,45 @@
+{
+ "style": "official",
+ "cap": "court",
+ "feather": 1,
+ "hem": "wave",
+ "slit": 1,
+ "wide": 1,
+ "act": "PRESENT",
+ "robe": "NAVY",
+ "collar": "pointed",
+ "chest": "dragon",
+ "cuff": "NAVY",
+ "under": "STRIPEB",
+ "ustripe": "WAVE_LIGHT",
+ "beads": "BEAD",
+ "beads2": "BLUEBEAD",
+ "belt": "BLACK",
+ "finial": "SAPPHIRE",
+ "left": null,
+ "waist": [
+  [
+   "dagger",
+   2.6
+  ],
+  [
+   "pouch",
+   -2.6
+  ]
+ ],
+ "beard": "thin",
+ "brow": "soft",
+ "right": "folio",
+ "dup": 44,
+ "interp": "pisau pinggang",
+ "id": "CHR-D7DFAB16",
+ "name": "Changlin",
+ "zh": "长麟",
+ "pinyin": "Changlin",
+ "cat": "GOVERNMENT_OFFICIALS",
+ "role": "Gubernur provinsi Shandong",
+ "src": [
+  58
+ ],
+ "kind": "NAMED"
+}

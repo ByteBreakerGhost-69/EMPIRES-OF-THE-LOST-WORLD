@@ -1,0 +1,29 @@
+{
+ "character_id": "CHR-B2D3E956",
+ "display_name": "Selir Mulia Ying",
+ "mandarin_name": "穎贵妃",
+ "pinyin": "Ying Guifei",
+ "role": "Selir kaisar",
+ "category": "IMPERIAL_FAMILY",
+ "historical_status": "NEEDS_VERIFICATION",
+ "source_images": [
+  "SOURCE_ASSETS/asset project/Struktur NPC untuk forbidden city/keluarga kekaisaran/selir/穎贵妃 Noble Consort Ying/穎贵妃.jpeg"
+ ],
+ "variant_of": null,
+ "rig_version": "qing_voxel-1",
+ "actions": [
+  "ACT_CHR-B2D3E956_BOW",
+  "ACT_CHR-B2D3E956_CURTSY",
+  "ACT_CHR-B2D3E956_GREET",
+  "ACT_CHR-B2D3E956_IDLE",
+  "ACT_CHR-B2D3E956_WALK"
+ ],
+ "blend_file": "CHR-B2D3E956.blend",
+ "glb_file": "exports/CHR-B2D3E956.glb",
+ "approval": "FINALIZED",
+ "prd": [
+  "SRC-021"
+ ],
+ "blender_version": "5.2.0 LTS",
+ "verification_sources": []
+}

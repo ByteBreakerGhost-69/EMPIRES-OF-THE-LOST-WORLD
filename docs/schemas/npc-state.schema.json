@@ -1,0 +1,84 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://eotlw.invalid/schemas/npc-state.schema.json",
+  "title": "EOTLW NPC Persistent State",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "uuid",
+    "faction",
+    "role_id",
+    "home_node_id",
+    "schedule_id",
+    "last_updated_world_tick",
+    "tier"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "uuid": {
+      "type": "string"
+    },
+    "faction": {
+      "enum": [
+        "qing",
+        "mongol",
+        "neutral"
+      ]
+    },
+    "role_id": {
+      "type": "string"
+    },
+    "home_node_id": {
+      "type": "string"
+    },
+    "work_node_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "schedule_id": {
+      "type": "string"
+    },
+    "last_updated_world_tick": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "tier": {
+      "enum": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "needs": {
+      "type": "object",
+      "properties": {
+        "food": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 100
+        },
+        "rest": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 100
+        },
+        "safety": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 100
+        }
+      }
+    },
+    "schema_migration_version": {
+      "type": "integer",
+      "minimum": 1
+    }
+  },
+  "additionalProperties": false
+}

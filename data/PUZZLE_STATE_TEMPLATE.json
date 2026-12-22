@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "world_quest_id": "eotlw:quest/lost_atlas",
+  "unlock_policy": "first_temple_grants_atlas_world_shared",
+  "second_temple_reward": "unique_relic_or_lore",
+  "map_shards_in_v1": false,
+  "states": [
+    "UNDISCOVERED",
+    "CLUE_FOUND",
+    "TEMPLE_ENTERED",
+    "PUZZLES_PARTIAL",
+    "FINAL_CHAMBER_OPEN",
+    "ATLAS_ACQUIRED"
+  ],
+  "temples": [
+    {
+      "id": "temple:sahara/great_temple",
+      "sequence": [
+        "S0_APPROACH",
+        "S1_ORIENTATION",
+        "S2_SUN_SHADOW",
+        "S3_WATER_CHANNEL",
+        "S4_TOMB_SYMBOL",
+        "S5_GUARDIAN",
+        "S6_ATLAS_CHAMBER"
+      ],
+      "mandatory_puzzles": [
+        "sahara_pillar_alignment",
+        "sahara_sun_shadow",
+        "sahara_water_route",
+        "sahara_symbol_sequence"
+      ]
+    },
+    {
+      "id": "temple:plain/eternal_plain",
+      "sequence": [
+        "P0_APPROACH",
+        "P1_CANAL_GATE",
+        "P2_COURTYARD_SEALS",
+        "P3_SLUICE_CONTROL",
+        "P4_UNDERGROUND_RESONANCE",
+        "P5_RIVER_ARCHIVE",
+        "P6_RELIC_CHAMBER"
+      ],
+      "mandatory_puzzles": [
+        "plain_canal_gate",
+        "plain_courtyard_seals",
+        "plain_sluice_logic",
+        "plain_archive_order"
+      ]
+    }
+  ],
+  "recovery_policy": {
+    "death_does_not_reset_world_quest": true,
+    "mandatory_puzzle_reset": "per-puzzle reset with no unique-key consumption",
+    "reward_idempotency_key": "eotlw:quest/lost_atlas:first_completion"
+  },
+  "temple_order_policy": "either_temple_may_be_completed_first; first_completion_grants_atlas_once; second_grants_unique_relic"
+}

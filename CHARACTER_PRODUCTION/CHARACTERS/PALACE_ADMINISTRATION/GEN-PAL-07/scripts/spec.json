@@ -1,0 +1,39 @@
+{
+ "style": "servant",
+ "cap": "fur",
+ "brim": "BLACK",
+ "finial": "CLEAR",
+ "robe": "OLIVEC",
+ "lapel": "center",
+ "chest": null,
+ "bframe": "SILVER",
+ "chest1": 0,
+ "trim": "SILVER",
+ "cuff": "BLACK",
+ "cuffs": "plain",
+ "belt": "BLACK",
+ "under": null,
+ "act": "DRAW",
+ "wide": 0,
+ "neck": "WHITE",
+ "miss": "MISS-005, MISS-032",
+ "left": "bow",
+ "back": [
+  [
+   "quiver"
+  ]
+ ],
+ "beard": "goatee",
+ "brow": "angry",
+ "length": "jacket",
+ "trouser": "BROWN",
+ "greet": "one_knee",
+ "id": "GEN-PAL-07",
+ "name": "Petugas Departemen Pengawal dan Perburuan",
+ "zh": "都虞司",
+ "pinyin": "Duyu Si",
+ "cat": "PALACE_ADMINISTRATION",
+ "role": "Staf personalia dan perburuan",
+ "src": [],
+ "kind": "GENERIC_FICTIONAL"
+}

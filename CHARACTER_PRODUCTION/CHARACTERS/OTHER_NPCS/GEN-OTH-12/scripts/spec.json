@@ -1,0 +1,38 @@
+{
+ "style": "civil",
+ "cap": "bare",
+ "robe": "GREYBLUE",
+ "lapel": "cross",
+ "edge": "SLATE",
+ "neck": "WHITE",
+ "belt": "TAN",
+ "cuff": null,
+ "act": "WORK",
+ "trouser": "SLATE",
+ "boot": "TAN",
+ "miss": "MISS-054",
+ "length": "jacket",
+ "wrap": "CREAM",
+ "roll": 1,
+ "pattern": [
+  "patch",
+  "TAN"
+ ],
+ "right": "broom",
+ "left": "bucket",
+ "beard": "none",
+ "waist": [
+  [
+   "towel",
+   -2.6
+  ]
+ ],
+ "id": "GEN-OTH-12",
+ "name": "Pekerja Servis",
+ "zh": "杂役",
+ "pinyin": "Zayi",
+ "cat": "OTHER_NPCS",
+ "role": "Pekerja kebersihan dan air",
+ "src": [],
+ "kind": "GENERIC_FICTIONAL"
+}

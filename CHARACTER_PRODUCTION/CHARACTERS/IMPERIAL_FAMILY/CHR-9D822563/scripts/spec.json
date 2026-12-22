@@ -1,0 +1,41 @@
+{
+ "style": "lady",
+ "female": 1,
+ "cap": "liangbatou",
+ "queue": 0,
+ "lapel": "pipa",
+ "collar": "round",
+ "wide": 1,
+ "beads": "PALEBEAD",
+ "hem": null,
+ "right": "handkerchief",
+ "undercuff": "PEARL",
+ "boot": "CREAM",
+ "sole": "PEARL",
+ "act": "GREET",
+ "neck": "SKIN",
+ "robe": "YELLOW",
+ "edge": "TRIMTEAL",
+ "cuff": "TRIMTEAL",
+ "under": "TRIMTEAL",
+ "motif": 16,
+ "crown": [
+  "RED",
+  "peony"
+ ],
+ "sidef": "KING",
+ "backf": "KING",
+ "tassel": "PEARL",
+ "pendant": "RED",
+ "braid": 1,
+ "id": "CHR-9D822563",
+ "name": "Putri Gulun Hexiao",
+ "zh": "固伦和孝公主",
+ "pinyin": "Gulun Hexiao Gongzhu",
+ "cat": "IMPERIAL_FAMILY",
+ "role": "Putri kaisar",
+ "src": [
+  16
+ ],
+ "kind": "NAMED"
+}

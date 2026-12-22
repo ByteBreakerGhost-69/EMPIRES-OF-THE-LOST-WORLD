@@ -1,0 +1,25 @@
+{
+ "character_id": "GEN-OTH-10",
+ "display_name": "Kurator Museum",
+ "mandarin_name": "典藏官",
+ "pinyin": "Diancang Guan",
+ "role": "Kurator Aula Sejarah",
+ "category": "OTHER_NPCS",
+ "historical_status": "GENERIC_FICTIONAL",
+ "source_images": [],
+ "variant_of": null,
+ "rig_version": "qing_voxel-1",
+ "actions": [
+  "ACT_GEN-OTH-10_BOW",
+  "ACT_GEN-OTH-10_IDLE",
+  "ACT_GEN-OTH-10_KOWTOW",
+  "ACT_GEN-OTH-10_PRESENT",
+  "ACT_GEN-OTH-10_WALK"
+ ],
+ "blend_file": "GEN-OTH-10.blend",
+ "glb_file": "exports/GEN-OTH-10.glb",
+ "approval": "FINALIZED",
+ "prd": "docs/10 museum curator",
+ "blender_version": "5.2.0 LTS",
+ "verification_sources": []
+}

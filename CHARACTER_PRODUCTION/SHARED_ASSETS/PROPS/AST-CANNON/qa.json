@@ -1,0 +1,72 @@
+{
+ "blender": "5.2.0 LTS",
+ "meshes": 3,
+ "bones": 4,
+ "missing_bones": [
+  "chest",
+  "clavicle.L",
+  "clavicle.R",
+  "foot.L",
+  "foot.R",
+  "forearm.L",
+  "forearm.R",
+  "hand.L",
+  "hand.R",
+  "head",
+  "neck",
+  "pelvis",
+  "shin.L",
+  "shin.R",
+  "spine",
+  "thigh.L",
+  "thigh.R",
+  "toe.L",
+  "toe.R",
+  "upper_arm.L",
+  "upper_arm.R"
+ ],
+ "rest_bounds_u": [
+  [
+   -5.4,
+   -14.12,
+   0.19
+  ],
+  [
+   5.4,
+   11.2,
+   13.9
+  ]
+ ],
+ "faces": 282,
+ "tris": 564,
+ "zero_area_faces": 0,
+ "bad_weights": 0,
+ "smooth_faces": 0,
+ "default_names": [],
+ "missing_images": [],
+ "absolute_paths": [],
+ "actions": {
+  "ACT_AST-CANNON_RECOIL": {
+   "frames": [
+    1,
+    24
+   ],
+   "loops": true,
+   "lowest_point_u": [
+    0.0,
+    0.0
+   ]
+  }
+ },
+ "glb": {
+  "bytes": 104640,
+  "meshes_match": true,
+  "max_bounds_error_u": 0.0,
+  "tris_match": true,
+  "actions": [
+   "ACT_AST-CANNON_RECOIL"
+  ],
+  "images": 1
+ },
+ "issues": []
+}

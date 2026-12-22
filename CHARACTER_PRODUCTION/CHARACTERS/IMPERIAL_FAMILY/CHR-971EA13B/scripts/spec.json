@@ -1,0 +1,42 @@
+{
+ "style": "lady",
+ "female": 1,
+ "cap": "liangbatou",
+ "queue": 0,
+ "lapel": "pipa",
+ "collar": "round",
+ "wide": 1,
+ "beads": "PALEBEAD",
+ "hem": null,
+ "right": "openfan",
+ "undercuff": "PEARL",
+ "boot": "CREAM",
+ "sole": "PEARL",
+ "act": "GREET",
+ "neck": "SKIN",
+ "robe": "ORANGE",
+ "edge": "TRIMRED",
+ "cuff": "TRIMRED",
+ "under": "TRIMRED",
+ "motif": 17,
+ "crown": [
+  "PINK",
+  "peony"
+ ],
+ "sidef": "ORANGE",
+ "backf": "PINK",
+ "tassel": "ORANGE",
+ "pendant": "JADE",
+ "braid": 1,
+ "interp": "kipas terbuka menggantikan saputangan agar siluetnya berbeda dari Hexiao",
+ "id": "CHR-971EA13B",
+ "name": "Putri Gulun Hejing",
+ "zh": "固伦和敬公主",
+ "pinyin": "Gulun Hejing Gongzhu",
+ "cat": "IMPERIAL_FAMILY",
+ "role": "Putri kaisar",
+ "src": [
+  17
+ ],
+ "kind": "NAMED"
+}

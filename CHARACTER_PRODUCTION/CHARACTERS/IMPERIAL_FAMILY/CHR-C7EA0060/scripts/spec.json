@@ -1,0 +1,40 @@
+{
+ "style": "lady",
+ "female": 1,
+ "cap": "liangbatou",
+ "queue": 0,
+ "lapel": "pipa",
+ "collar": "round",
+ "wide": 1,
+ "beads": "PALEBEAD",
+ "hem": null,
+ "right": "handkerchief",
+ "undercuff": "PEARL",
+ "boot": "CREAM",
+ "sole": "PEARL",
+ "act": "GREET",
+ "neck": "SKIN",
+ "robe": "CORAL",
+ "edge": "TRIMGREEN",
+ "cuff": "TRIMGREEN",
+ "under": "PALETEAL",
+ "motif": 18,
+ "crown": [
+  "RED",
+  "peony"
+ ],
+ "sidef": "CORAL",
+ "backf": "RED",
+ "tassel": "JADE",
+ "pendant": "JADE",
+ "id": "CHR-C7EA0060",
+ "name": "Selir Mulia Wan",
+ "zh": "婉贵妃",
+ "pinyin": "Wan Guifei",
+ "cat": "IMPERIAL_FAMILY",
+ "role": "Selir kaisar",
+ "src": [
+  18
+ ],
+ "kind": "NAMED"
+}

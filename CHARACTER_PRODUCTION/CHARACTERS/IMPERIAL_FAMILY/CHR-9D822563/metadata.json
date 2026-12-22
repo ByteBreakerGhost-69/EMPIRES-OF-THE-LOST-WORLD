@@ -1,0 +1,29 @@
+{
+ "character_id": "CHR-9D822563",
+ "display_name": "Putri Gulun Hexiao",
+ "mandarin_name": "固伦和孝公主",
+ "pinyin": "Gulun Hexiao Gongzhu",
+ "role": "Putri kaisar",
+ "category": "IMPERIAL_FAMILY",
+ "historical_status": "NEEDS_VERIFICATION",
+ "source_images": [
+  "SOURCE_ASSETS/asset project/Struktur NPC untuk forbidden city/keluarga kekaisaran/putri kaisar/固伦和孝公主/固伦和孝公主.jpeg"
+ ],
+ "variant_of": null,
+ "rig_version": "qing_voxel-1",
+ "actions": [
+  "ACT_CHR-9D822563_BOW",
+  "ACT_CHR-9D822563_CURTSY",
+  "ACT_CHR-9D822563_GREET",
+  "ACT_CHR-9D822563_IDLE",
+  "ACT_CHR-9D822563_WALK"
+ ],
+ "blend_file": "CHR-9D822563.blend",
+ "glb_file": "exports/CHR-9D822563.glb",
+ "approval": "FINALIZED",
+ "prd": [
+  "SRC-016"
+ ],
+ "blender_version": "5.2.0 LTS",
+ "verification_sources": []
+}

@@ -1,0 +1,731 @@
+{
+  "schema_version": 1,
+  "project": "EMPIRES OF THE LOST WORLD",
+  "coordinate_convention": "+X east, +Z south; polyline vertices are world block coordinates; corridor width is clear width unless noted.",
+  "vertical_standards": {
+    "nominal_road_surface_y": 64,
+    "maximum_road_grade_ratio": "1:16",
+    "preferred_road_grade_ratio": "1:32 or flatter",
+    "minimum_clear_headroom_blocks": 7,
+    "roadside_drain_required": true,
+    "water_surface_y": 62,
+    "typical_waterway_bed_y": "54..59",
+    "minimum_bridge_clearance_blocks": 5
+  },
+  "roads_and_trails": [
+    {
+      "id": "qing:road/south_ceremonial_approach",
+      "name": "Qing South Ceremonial Approach",
+      "class": "ceremonial_avenue",
+      "clear_width": 21,
+      "surface_y": 64,
+      "polyline": [
+        {
+          "x": 24000,
+          "z": 1600
+        },
+        {
+          "x": 24000,
+          "z": 462
+        }
+      ],
+      "finish": "stone paving with side drainage; approach plaza at south precinct edge",
+      "connects": [
+        "qing:road/south_cross_avenue",
+        "qing:road/meridian_forecourt_connector"
+      ]
+    },
+    {
+      "id": "qing:road/meridian_forecourt_connector",
+      "name": "Meridian Gate Forecourt Connector",
+      "class": "ceremonial_pedestrian",
+      "clear_width": 7,
+      "surface_y": 64,
+      "polyline": [
+        {
+          "x": 24000,
+          "z": 462
+        },
+        {
+          "x": 24000,
+          "z": 399
+        }
+      ],
+      "finish": "stepped paving, 7-wide clear path, flush threshold at gate forecourt",
+      "connects": [
+        "qing:road/south_ceremonial_approach",
+        "qing:palace/meridian_gate"
+      ]
+    },
+    {
+      "id": "qing:road/south_cross_avenue",
+      "name": "South District Cross Avenue",
+      "class": "district_avenue",
+      "clear_width": 13,
+      "surface_y": 64,
+      "polyline": [
+        {
+          "x": 22050,
+          "z": 620
+        },
+        {
+          "x": 25950,
+          "z": 620
+        }
+      ],
+      "finish": "stone road, tree allees, side drains",
+      "connects": [
+        "qing:lane/west_residential_feeder",
+        "qing:lane/market_feeder",
+        "qing:lane/east_residential_feeder",
+        "qing:lane/admin_access"
+      ]
+    },
+    {
+      "id": "qing:road/north_inner_ring",
+      "name": "North Inner Ring Road",
+      "class": "ring_road",
+      "clear_width": 11,
+      "surface_y": 64,
+      "polyline": [
+        {
+          "x": 22060,
+          "z": -1535
+        },
+        {
+          "x": 25940,
+          "z": -1535
+        }
+      ],
+      "finish": "service and patrol road"
+    },
+    {
+      "id": "qing:road/south_inner_ring",
+      "name": "South Inner Ring Road",
+      "class": "ring_road",
+      "clear_width": 11,
+      "surface_y": 64,
+      "polyline": [
+        {
+          "x": 22060,
+          "z": 1535
+        },
+        {
+          "x": 25940,
+          "z": 1535
+        }
+      ],
+      "finish": "service and patrol road"
+    },
+    {
+      "id": "qing:road/west_inner_ring",
+      "name": "West Inner Ring Road",
+      "class": "ring_road",
+      "clear_width": 9,
+      "surface_y": 64,
+      "polyline": [
+        {
+          "x": 22060,
+          "z": -1535
+        },
+        {
+          "x": 22060,
+          "z": 1535
+        }
+      ],
+      "finish": "patrol road with frequent access openings"
+    },
+    {
+      "id": "qing:road/east_inner_ring",
+      "name": "East Inner Ring Road",
+      "class": "ring_road",
+      "clear_width": 9,
+      "surface_y": 64,
+      "polyline": [
+        {
+          "x": 25940,
+          "z": -1535
+        },
+        {
+          "x": 25940,
+          "z": 1535
+        }
+      ],
+      "finish": "patrol road; museum service entrance must remain clear"
+    },
+    {
+      "id": "qing:road/market_street_spine",
+      "name": "Imperial Market Street Spine",
+      "class": "market_street",
+      "clear_width": 9,
+      "surface_y": 64,
+      "polyline": [
+        {
+          "x": 23450,
+          "z": 1050
+        },
+        {
+          "x": 24550,
+          "z": 1050
+        }
+      ],
+      "finish": "arcaded frontage, loading bays behind shops, pedestrian priority"
+    },
+    {
+      "id": "mongol:trail/ordu_northwest",
+      "name": "Ordu to Northwest Ger Village",
+      "class": "steppe_caravan_trail",
+      "clear_width": 7,
+      "surface_y": 64,
+      "polyline": [
+        {
+          "x": -24000,
+          "z": -350
+        },
+        {
+          "x": -25800,
+          "z": -2949
+        }
+      ],
+      "finish": "compacted earth, drainage swales, low markers"
+    },
+    {
+      "id": "mongol:trail/ordu_northeast",
+      "name": "Ordu to Northeast Ger Village",
+      "class": "steppe_caravan_trail",
+      "clear_width": 7,
+      "surface_y": 64,
+      "polyline": [
+        {
+          "x": -24000,
+          "z": -350
+        },
+        {
+          "x": -22800,
+          "z": -2949
+        }
+      ],
+      "finish": "compacted earth, drainage swales, low markers"
+    },
+    {
+      "id": "mongol:trail/ordu_southwest",
+      "name": "Ordu to Southwest Ger Village",
+      "class": "steppe_caravan_trail",
+      "clear_width": 7,
+      "surface_y": 64,
+      "polyline": [
+        {
+          "x": -24000,
+          "z": 350
+        },
+        {
+          "x": -25800,
+          "z": 2949
+        }
+      ],
+      "finish": "compacted earth, drainage swales, low markers"
+    },
+    {
+      "id": "mongol:trail/ordu_southeast",
+      "name": "Ordu to Southeast Ger Village",
+      "class": "steppe_caravan_trail",
+      "clear_width": 7,
+      "surface_y": 64,
+      "polyline": [
+        {
+          "x": -24000,
+          "z": 350
+        },
+        {
+          "x": -22800,
+          "z": 2949
+        }
+      ],
+      "finish": "compacted earth, drainage swales, low markers"
+    },
+    {
+      "id": "mongol:trail/ordu_far_north",
+      "name": "Ordu to Far North Seasonal Ger Village",
+      "class": "seasonal_caravan_trail",
+      "clear_width": 7,
+      "surface_y": 64,
+      "polyline": [
+        {
+          "x": -24000,
+          "z": -350
+        },
+        {
+          "x": -24000,
+          "z": -3949
+        }
+      ],
+      "finish": "seasonal compacted path, water-point markers"
+    },
+    {
+      "id": "mongol:trail/ordu_far_south",
+      "name": "Ordu to Far South Seasonal Ger Village",
+      "class": "seasonal_caravan_trail",
+      "clear_width": 7,
+      "surface_y": 64,
+      "polyline": [
+        {
+          "x": -24000,
+          "z": 350
+        },
+        {
+          "x": -24000,
+          "z": 3949
+        }
+      ],
+      "finish": "seasonal compacted path, hay/rest markers"
+    },
+    {
+      "id": "mongol:trail/ordu_west_camp",
+      "name": "Ordu to West Horse Camp",
+      "class": "messenger_trail",
+      "clear_width": 5,
+      "surface_y": 64,
+      "polyline": [
+        {
+          "x": -24450,
+          "z": 0
+        },
+        {
+          "x": -25849,
+          "z": 0
+        }
+      ],
+      "finish": "hard-packed horse route"
+    },
+    {
+      "id": "mongol:trail/ordu_east_camp",
+      "name": "Ordu to East Messenger Camp",
+      "class": "messenger_trail",
+      "clear_width": 5,
+      "surface_y": 64,
+      "polyline": [
+        {
+          "x": -23549,
+          "z": 0
+        },
+        {
+          "x": -22150,
+          "z": 0
+        }
+      ],
+      "finish": "hard-packed horse route"
+    },
+    {
+      "id": "wilderness:trail/sahara_temple_approach",
+      "name": "Ancient Lowland Trail to Great Temple of Sahara",
+      "class": "ancient_discovery_trail",
+      "clear_width": 5,
+      "surface_y": 64,
+      "polyline": [
+        {
+          "x": 0,
+          "z": 0
+        },
+        {
+          "x": 2500,
+          "z": 800
+        },
+        {
+          "x": 5000,
+          "z": 1600
+        },
+        {
+          "x": 7300,
+          "z": 2300
+        }
+      ],
+      "finish": "weathered stone markers become more frequent near temple"
+    },
+    {
+      "id": "wilderness:trail/eternal_plain_approach",
+      "name": "Ancient Lowland Trail to Temple of the Eternal Plain",
+      "class": "ancient_discovery_trail",
+      "clear_width": 5,
+      "surface_y": 64,
+      "polyline": [
+        {
+          "x": 0,
+          "z": 0
+        },
+        {
+          "x": -2500,
+          "z": -800
+        },
+        {
+          "x": -5000,
+          "z": -1900
+        },
+        {
+          "x": -7800,
+          "z": -2800
+        }
+      ],
+      "finish": "old paving, reed markers and lowland canal clues"
+    },
+    {
+      "id": "qing:lane/admin_access",
+      "name": "Administrative District Access",
+      "class": "service_lane",
+      "clear_width": 5,
+      "surface_y": 64,
+      "polyline": [
+        {
+          "x": 22650,
+          "z": 620
+        },
+        {
+          "x": 22650,
+          "z": 451
+        }
+      ],
+      "finish": "Stone service lane with roadside drains",
+      "connects": [
+        "qing:road/south_cross_avenue",
+        "qing:district/admin"
+      ]
+    },
+    {
+      "id": "qing:lane/military_access",
+      "name": "Military District Access",
+      "class": "service_lane",
+      "clear_width": 5,
+      "surface_y": 64,
+      "polyline": [
+        {
+          "x": 22650,
+          "z": -1535
+        },
+        {
+          "x": 22650,
+          "z": -1253
+        }
+      ],
+      "finish": "Guard-controlled service lane",
+      "connects": [
+        "qing:road/north_inner_ring",
+        "qing:district/military"
+      ]
+    },
+    {
+      "id": "qing:lane/military_spine",
+      "name": "Military District Internal Spine",
+      "class": "service_lane",
+      "clear_width": 5,
+      "surface_y": 64,
+      "polyline": [
+        {
+          "x": 22650,
+          "z": -1253
+        },
+        {
+          "x": 22650,
+          "z": -549
+        }
+      ],
+      "finish": "Compacted stone route to barracks and training court",
+      "connects": [
+        "qing:district/military"
+      ]
+    },
+    {
+      "id": "qing:lane/west_residential_feeder",
+      "name": "West Residential Feeder",
+      "class": "district_lane",
+      "clear_width": 5,
+      "surface_y": 64,
+      "polyline": [
+        {
+          "x": 22750,
+          "z": 620
+        },
+        {
+          "x": 22750,
+          "z": 700
+        }
+      ],
+      "finish": "Stone pedestrian connector from district avenue"
+    },
+    {
+      "id": "qing:lane/west_residential_spine",
+      "name": "West Residential Internal Spine",
+      "class": "residential_lane",
+      "clear_width": 5,
+      "surface_y": 64,
+      "polyline": [
+        {
+          "x": 22750,
+          "z": 700
+        },
+        {
+          "x": 22750,
+          "z": 1400
+        }
+      ],
+      "finish": "Low-speed pedestrian-priority street with service access"
+    },
+    {
+      "id": "qing:lane/market_feeder",
+      "name": "Market Feeder",
+      "class": "district_lane",
+      "clear_width": 5,
+      "surface_y": 64,
+      "polyline": [
+        {
+          "x": 24000,
+          "z": 620
+        },
+        {
+          "x": 24000,
+          "z": 700
+        }
+      ],
+      "finish": "Stone pedestrian connector from district avenue"
+    },
+    {
+      "id": "qing:lane/market_spine",
+      "name": "Market Internal Spine",
+      "class": "market_lane",
+      "clear_width": 5,
+      "surface_y": 64,
+      "polyline": [
+        {
+          "x": 24000,
+          "z": 700
+        },
+        {
+          "x": 24000,
+          "z": 1400
+        }
+      ],
+      "finish": "Low-speed pedestrian-priority street with service access"
+    },
+    {
+      "id": "qing:lane/east_residential_feeder",
+      "name": "East Residential Feeder",
+      "class": "district_lane",
+      "clear_width": 5,
+      "surface_y": 64,
+      "polyline": [
+        {
+          "x": 25250,
+          "z": 620
+        },
+        {
+          "x": 25250,
+          "z": 700
+        }
+      ],
+      "finish": "Stone pedestrian connector from district avenue"
+    },
+    {
+      "id": "qing:lane/east_residential_spine",
+      "name": "East Residential Internal Spine",
+      "class": "residential_lane",
+      "clear_width": 5,
+      "surface_y": 64,
+      "polyline": [
+        {
+          "x": 25250,
+          "z": 700
+        },
+        {
+          "x": 25250,
+          "z": 1400
+        }
+      ],
+      "finish": "Low-speed pedestrian-priority street with service access"
+    },
+    {
+      "id": "qing:lane/garden_access",
+      "name": "Imperial Garden Access",
+      "class": "garden_lane",
+      "clear_width": 5,
+      "surface_y": 64,
+      "polyline": [
+        {
+          "x": 25940,
+          "z": -1000
+        },
+        {
+          "x": 25850,
+          "z": -1000
+        }
+      ],
+      "finish": "Paved footpath to garden gate",
+      "connects": [
+        "qing:road/east_inner_ring",
+        "qing:district/garden"
+      ]
+    },
+    {
+      "id": "qing:lane/museum_service_access",
+      "name": "History Hall Service Access",
+      "class": "service_lane",
+      "clear_width": 5,
+      "surface_y": 64,
+      "polyline": [
+        {
+          "x": 25940,
+          "z": 0
+        },
+        {
+          "x": 25902,
+          "z": 0
+        }
+      ],
+      "finish": "Restricted loading/service approach; public entrance remains on south side",
+      "connects": [
+        "qing:road/east_inner_ring",
+        "qing:museum/great_imperial_history_hall"
+      ]
+    }
+  ],
+  "waterways": [
+    {
+      "id": "qing:water/east_river_corridor",
+      "name": "Qing Eastern Lowland River",
+      "kind": "natural_river_corridor",
+      "channel_width": 31,
+      "floodplain_corridor_width": 91,
+      "water_surface_y": 62,
+      "bed_y": 56,
+      "polyline": [
+        {
+          "x": 26300,
+          "z": -4500
+        },
+        {
+          "x": 26150,
+          "z": -2200
+        },
+        {
+          "x": 26200,
+          "z": 0
+        },
+        {
+          "x": 26150,
+          "z": 2200
+        },
+        {
+          "x": 26300,
+          "z": 4500
+        }
+      ],
+      "notes": "Keep outside the eastern capital wall and within the Bedrock regional envelope; bridge only at surveyed crossings."
+    },
+    {
+      "id": "mongol:water/steppe_stream",
+      "name": "Mongol Steppe Lowland Stream",
+      "kind": "natural_stream_corridor",
+      "channel_width": 21,
+      "floodplain_corridor_width": 81,
+      "water_surface_y": 62,
+      "bed_y": 57,
+      "polyline": [
+        {
+          "x": -24500,
+          "z": -4800
+        },
+        {
+          "x": -24500,
+          "z": -2400
+        },
+        {
+          "x": -24480,
+          "z": 0
+        },
+        {
+          "x": -24500,
+          "z": 2400
+        },
+        {
+          "x": -24500,
+          "z": 4800
+        }
+      ],
+      "notes": "Meandering stream west of Ordu and the six ger settlements; retain low banks and surveyed ford/bridge points."
+    },
+    {
+      "id": "qing:canal/east_garden_loop",
+      "name": "East Imperial Garden Canal Loop",
+      "kind": "lined_canal",
+      "channel_width": 9,
+      "water_surface_y": 62,
+      "bed_y": 57,
+      "polyline": [
+        {
+          "x": 24800,
+          "z": -1250
+        },
+        {
+          "x": 25700,
+          "z": -1250
+        },
+        {
+          "x": 25700,
+          "z": -750
+        },
+        {
+          "x": 24800,
+          "z": -750
+        },
+        {
+          "x": 24800,
+          "z": -1250
+        }
+      ],
+      "notes": "Within the garden parcel; lined channel, controllable inlet/outlet, overflow to retention pond."
+    },
+    {
+      "id": "temple:plain/reflecting_court_canal",
+      "name": "Eternal Plain Reflecting-Court Canal",
+      "kind": "lined_ceremonial_watercourse",
+      "channel_width": 9,
+      "water_surface_y": 62,
+      "bed_y": 57,
+      "polyline": [
+        {
+          "x": -8190,
+          "z": -3190
+        },
+        {
+          "x": -7810,
+          "z": -3190
+        },
+        {
+          "x": -7810,
+          "z": -2810
+        },
+        {
+          "x": -8190,
+          "z": -2810
+        },
+        {
+          "x": -8190,
+          "z": -3190
+        }
+      ],
+      "notes": "Ceremonial reflecting canal within the temple site envelope; independent of basement drainage."
+    }
+  ],
+  "crossing_rules": {
+    "no_unmapped_road_waterway_intersection": true,
+    "bridge_width_minimum": 9,
+    "bridge_deck_headroom_blocks": 5,
+    "culvert_required_at_road_drain_crossings": true,
+    "all_crossings_require_survey_and_build_sheet": true,
+    "do_not_cut_through_major_building_footprints": true
+  },
+  "acceptance": [
+    "All road and waterway polylines resolve to fixed coordinates and widths.",
+    "No major building footprint is cut by a road or waterway unless its blueprint explicitly defines an internal court/canal.",
+    "All routes meet maximum 1:16 grade; preferred design is 1:32 or flatter.",
+    "Roads have drainage and 7-block minimum clear headroom.",
+    "Bridges and culverts are individually dimensioned and tested for NPC/player pathing."
+  ]
+}

@@ -1,0 +1,46 @@
+{
+ "style": "official",
+ "cap": "court",
+ "feather": 1,
+ "hem": "scroll",
+ "slit": 1,
+ "wide": 1,
+ "act": "PRESENT",
+ "collar": "stepped",
+ "chest": "crane",
+ "shoulder": null,
+ "cuff": "NAVY",
+ "under": "STRIPEB",
+ "ustripe": "WAVE_LIGHT",
+ "beads": "BEAD",
+ "right": "sealbox",
+ "left": null,
+ "finial": "GOLD",
+ "neck": "NAVY",
+ "robe": "NAVY",
+ "collarc": [
+  "NAVY",
+  "GOLD_DARK"
+ ],
+ "hair": "GREYHAIR",
+ "beard": "goatee_l",
+ "elder": 1,
+ "glasses": "square",
+ "waist": [
+  [
+   "pouch",
+   2.6
+  ]
+ ],
+ "interp": "kotak segel",
+ "id": "CHR-F514BADF",
+ "name": "Fuchang'an",
+ "zh": "福长安",
+ "pinyin": "Fuchang'an",
+ "cat": "GRAND_COUNCIL",
+ "role": "Dewan Agung",
+ "src": [
+  69
+ ],
+ "kind": "NAMED"
+}

@@ -1,0 +1,37 @@
+{
+ "style": "soldier",
+ "cap": "turban",
+ "length": "jacket",
+ "lapel": "none",
+ "belt": "LEATHER",
+ "neck": "WHITE",
+ "trouser": "INDIGO",
+ "wrap": "WHITE",
+ "greet": "one_knee",
+ "act": "POINT",
+ "brow": "flat",
+ "wide": 0,
+ "chest1": 0,
+ "miss": "MISS-023, MISS-046; docs/10 patrol guard",
+ "robe": "NAVY",
+ "vest": "TRIMTEAL",
+ "vestc": "WHITE",
+ "right": "lantern",
+ "left": "mallet",
+ "waist": [
+  [
+   "sabre",
+   4.9
+  ]
+ ],
+ "beard": "thin",
+ "capcol": "TRIMTEAL",
+ "id": "GEN-MIL-17",
+ "name": "Prajurit Patroli",
+ "zh": "巡逻兵",
+ "pinyin": "Xunluo Bing",
+ "cat": "MILITARY",
+ "role": "Patroli malam; memenuhi patrol guard roster induk",
+ "src": [],
+ "kind": "GENERIC_FICTIONAL"
+}

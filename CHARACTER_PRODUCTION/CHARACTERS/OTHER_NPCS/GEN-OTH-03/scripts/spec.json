@@ -1,0 +1,34 @@
+{
+ "style": "civil",
+ "cap": "straw",
+ "robe": "OLIVEC",
+ "lapel": "cross",
+ "edge": "BROWN",
+ "neck": "WHITE",
+ "belt": "TAN",
+ "cuff": null,
+ "act": "WORK",
+ "trouser": "BROWN",
+ "boot": "TAN",
+ "miss": "docs/10 farmer",
+ "length": "jacket",
+ "wrap": "CREAM",
+ "roll": 1,
+ "right": "hoe",
+ "back": [
+  [
+   "basket"
+  ]
+ ],
+ "skin": "SKIN3",
+ "beard": "stubble",
+ "elder": 1,
+ "id": "GEN-OTH-03",
+ "name": "Petani",
+ "zh": "农民",
+ "pinyin": "Nongmin",
+ "cat": "OTHER_NPCS",
+ "role": "Petani",
+ "src": [],
+ "kind": "GENERIC_FICTIONAL"
+}

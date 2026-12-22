@@ -1,0 +1,29 @@
+{
+ "character_id": "CHR-5B7E4CDE-V2",
+ "display_name": "Fukang'an (Gubernur Jenderal)",
+ "mandarin_name": "福康安",
+ "pinyin": "Fukang'an",
+ "role": "Gubernur Jenderal",
+ "category": "GOVERNMENT_OFFICIALS",
+ "historical_status": "NEEDS_VERIFICATION",
+ "source_images": [
+  "SOURCE_ASSETS/asset project/Struktur NPC untuk forbidden city/Pemerintahan Daerah/Gubernur Jenderal (总督)/福康安/福康安.jpeg"
+ ],
+ "variant_of": "CHR-5B7E4CDE",
+ "rig_version": "qing_voxel-1",
+ "actions": [
+  "ACT_CHR-5B7E4CDE-V2_BOW",
+  "ACT_CHR-5B7E4CDE-V2_IDLE",
+  "ACT_CHR-5B7E4CDE-V2_KOWTOW",
+  "ACT_CHR-5B7E4CDE-V2_PRESENT",
+  "ACT_CHR-5B7E4CDE-V2_WALK"
+ ],
+ "blend_file": "CHR-5B7E4CDE-V2.blend",
+ "glb_file": "exports/CHR-5B7E4CDE-V2.glb",
+ "approval": "FINALIZED",
+ "prd": [
+  "SRC-036"
+ ],
+ "blender_version": "5.2.0 LTS",
+ "verification_sources": []
+}

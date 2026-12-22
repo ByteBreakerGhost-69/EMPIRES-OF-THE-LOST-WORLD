@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "node_id": "mongol:village/example_001",
+  "faction": "mongol",
+  "center": {
+    "x": null,
+    "z": null
+  },
+  "bounds": {
+    "width_x_blocks": 501,
+    "length_z_blocks": 501
+  },
+  "population_capacity": {
+    "households_min": 8,
+    "households_max": 24,
+    "live_entity_budget_mobile": 8,
+    "live_entity_budget_java": 16
+  },
+  "population_ledger": {
+    "herder": 0,
+    "blacksmith": 0,
+    "trader": 0,
+    "guard": 0,
+    "healer": 0,
+    "other": 0
+  },
+  "resource_stocks": {
+    "food": 0,
+    "water": 0,
+    "wood": 0,
+    "stone": 0,
+    "metal": 0,
+    "horse_feed": 0
+  },
+  "production_recipes": [],
+  "schedule_profile": "steppe_village_default",
+  "simulation_tier": "C",
+  "last_simulated_world_tick": 0,
+  "schema_migration_version": 1
+}

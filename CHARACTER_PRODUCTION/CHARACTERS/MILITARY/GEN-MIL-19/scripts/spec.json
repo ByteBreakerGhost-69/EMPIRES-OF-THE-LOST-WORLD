@@ -1,0 +1,42 @@
+{
+ "style": "soldier",
+ "cap": "straw",
+ "length": "jacket",
+ "lapel": "none",
+ "belt": "LEATHER",
+ "neck": "WHITE",
+ "trouser": "WHITE",
+ "wrap": null,
+ "greet": "one_knee",
+ "act": "WORK",
+ "brow": "flat",
+ "wide": 0,
+ "chest1": 0,
+ "miss": "MISS-025, MISS-048",
+ "robe": "SKYBLUE",
+ "vest": "WHITE",
+ "vestc": "SAPPHIRE",
+ "boot": "STRAW",
+ "roll": 1,
+ "right": "oar",
+ "waist": [
+  [
+   "rope",
+   2.4
+  ],
+  [
+   "dagger",
+   -2.4
+  ]
+ ],
+ "skin": "SKIN2",
+ "beard": "stubble",
+ "id": "GEN-MIL-19",
+ "name": "Prajurit Angkatan Air",
+ "zh": "水师兵",
+ "pinyin": "Shuishi Bing",
+ "cat": "MILITARY",
+ "role": "Prajurit angkatan air",
+ "src": [],
+ "kind": "GENERIC_FICTIONAL"
+}

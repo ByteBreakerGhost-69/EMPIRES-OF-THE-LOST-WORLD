@@ -1,0 +1,25 @@
+{
+ "character_id": "GEN-MIL-18",
+ "display_name": "Prajurit Infanteri",
+ "mandarin_name": "步兵",
+ "pinyin": "Bu Bing",
+ "role": "Infanteri",
+ "category": "MILITARY",
+ "historical_status": "GENERIC_FICTIONAL",
+ "source_images": [],
+ "variant_of": null,
+ "rig_version": "qing_voxel-1",
+ "actions": [
+  "ACT_GEN-MIL-18_BOW",
+  "ACT_GEN-MIL-18_GUARD",
+  "ACT_GEN-MIL-18_IDLE",
+  "ACT_GEN-MIL-18_SALUTE_KNEEL",
+  "ACT_GEN-MIL-18_WALK"
+ ],
+ "blend_file": "GEN-MIL-18.blend",
+ "glb_file": "exports/GEN-MIL-18.glb",
+ "approval": "FINALIZED",
+ "prd": "MISS-024, MISS-047; MISS-011, MISS-012",
+ "blender_version": "5.2.0 LTS",
+ "verification_sources": []
+}

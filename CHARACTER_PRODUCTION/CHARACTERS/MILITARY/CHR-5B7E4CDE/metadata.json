@@ -1,0 +1,29 @@
+{
+ "character_id": "CHR-5B7E4CDE",
+ "display_name": "Fukang'an",
+ "mandarin_name": "福康安",
+ "pinyin": "Fukang'an",
+ "role": "Komandan militer senior dan Gubernur Jenderal",
+ "category": "MILITARY",
+ "historical_status": "NEEDS_VERIFICATION",
+ "source_images": [
+  "SOURCE_ASSETS/asset project/Struktur NPC untuk forbidden city/Militer Kekaisaran/Komandan dan pejabat militer senior/福康安/福康安.jpeg"
+ ],
+ "variant_of": null,
+ "rig_version": "qing_voxel-1",
+ "actions": [
+  "ACT_CHR-5B7E4CDE_BOW",
+  "ACT_CHR-5B7E4CDE_IDLE",
+  "ACT_CHR-5B7E4CDE_POINT",
+  "ACT_CHR-5B7E4CDE_SALUTE_KNEEL",
+  "ACT_CHR-5B7E4CDE_WALK"
+ ],
+ "blend_file": "CHR-5B7E4CDE.blend",
+ "glb_file": "exports/CHR-5B7E4CDE.glb",
+ "approval": "FINALIZED",
+ "prd": [
+  "SRC-027"
+ ],
+ "blender_version": "5.2.0 LTS",
+ "verification_sources": []
+}

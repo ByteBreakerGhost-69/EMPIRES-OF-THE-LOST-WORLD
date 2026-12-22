@@ -1,0 +1,348 @@
+{
+  "schema_version": 1,
+  "datum_y": 64,
+  "bounds_convention": "min inclusive / max exclusive",
+  "rules": {
+    "no_overlap_between_independent_parcels": true,
+    "minimum_gap_between_independent_districts": 32,
+    "minimum_gap_between_major_buildings": 32,
+    "all_sites_require_lowland_survey": true,
+    "no_mountain_or_alpine_siting": true
+  },
+  "fixed_placements": [
+    {
+      "placement_id": "qing:district/admin",
+      "name": "Qing Administrative District",
+      "region": "qing",
+      "kind": "district",
+      "center_x": 22650,
+      "center_z": 0,
+      "site_datum_y": 64,
+      "width_x": 901,
+      "length_z": 901,
+      "footprint_area_blocks2": 811801,
+      "bounds": {
+        "x_min": 22200,
+        "x_max_exclusive": 23101,
+        "z_min": -450,
+        "z_max_exclusive": 451
+      },
+      "notes": "Civic offices and public service courtyards."
+    },
+    {
+      "placement_id": "qing:district/military",
+      "name": "Qing Military District",
+      "region": "qing",
+      "kind": "district",
+      "center_x": 22650,
+      "center_z": -900,
+      "site_datum_y": 64,
+      "width_x": 901,
+      "length_z": 701,
+      "footprint_area_blocks2": 631601,
+      "bounds": {
+        "x_min": 22200,
+        "x_max_exclusive": 23101,
+        "z_min": -1250,
+        "z_max_exclusive": -549
+      },
+      "notes": "Barracks, infirmary and training yard."
+    },
+    {
+      "placement_id": "qing:district/west_residential",
+      "name": "West Residential Ward",
+      "region": "qing",
+      "kind": "district",
+      "center_x": 22750,
+      "center_z": 1050,
+      "site_datum_y": 64,
+      "width_x": 1101,
+      "length_z": 701,
+      "footprint_area_blocks2": 771801,
+      "bounds": {
+        "x_min": 22200,
+        "x_max_exclusive": 23301,
+        "z_min": 700,
+        "z_max_exclusive": 1401
+      },
+      "notes": "Courtyard homes, school, wells and lanes."
+    },
+    {
+      "placement_id": "qing:district/market",
+      "name": "Imperial Market Ward",
+      "region": "qing",
+      "kind": "district",
+      "center_x": 24000,
+      "center_z": 1050,
+      "site_datum_y": 64,
+      "width_x": 1201,
+      "length_z": 701,
+      "footprint_area_blocks2": 841901,
+      "bounds": {
+        "x_min": 23400,
+        "x_max_exclusive": 24601,
+        "z_min": 700,
+        "z_max_exclusive": 1401
+      },
+      "notes": "Covered market, guild court, warehouses."
+    },
+    {
+      "placement_id": "qing:district/east_residential",
+      "name": "East Residential Ward",
+      "region": "qing",
+      "kind": "district",
+      "center_x": 25250,
+      "center_z": 1050,
+      "site_datum_y": 64,
+      "width_x": 1201,
+      "length_z": 701,
+      "footprint_area_blocks2": 841901,
+      "bounds": {
+        "x_min": 24650,
+        "x_max_exclusive": 25851,
+        "z_min": 700,
+        "z_max_exclusive": 1401
+      },
+      "notes": "Residential and artisan streets."
+    },
+    {
+      "placement_id": "qing:district/garden",
+      "name": "East Imperial Garden Ward",
+      "region": "qing",
+      "kind": "district",
+      "center_x": 25250,
+      "center_z": -1000,
+      "site_datum_y": 64,
+      "width_x": 1201,
+      "length_z": 701,
+      "footprint_area_blocks2": 841901,
+      "bounds": {
+        "x_min": 24650,
+        "x_max_exclusive": 25851,
+        "z_min": -1350,
+        "z_max_exclusive": -649
+      },
+      "notes": "Ponds, pavilions and canal gardens."
+    },
+    {
+      "placement_id": "mongol:village/northwest",
+      "name": "Northwest Ger Village",
+      "region": "mongol",
+      "kind": "village",
+      "center_x": -25800,
+      "center_z": -3200,
+      "site_datum_y": 64,
+      "width_x": 501,
+      "length_z": 501,
+      "footprint_area_blocks2": 251001,
+      "bounds": {
+        "x_min": -26050,
+        "x_max_exclusive": -25549,
+        "z_min": -3450,
+        "z_max_exclusive": -2949
+      },
+      "notes": "12–18 ger households, pasture and water point."
+    },
+    {
+      "placement_id": "mongol:village/northeast",
+      "name": "Northeast Ger Village",
+      "region": "mongol",
+      "kind": "village",
+      "center_x": -22800,
+      "center_z": -3200,
+      "site_datum_y": 64,
+      "width_x": 501,
+      "length_z": 501,
+      "footprint_area_blocks2": 251001,
+      "bounds": {
+        "x_min": -23050,
+        "x_max_exclusive": -22549,
+        "z_min": -3450,
+        "z_max_exclusive": -2949
+      },
+      "notes": "8–14 ger households and horse route."
+    },
+    {
+      "placement_id": "mongol:village/southwest",
+      "name": "Southwest Ger Village",
+      "region": "mongol",
+      "kind": "village",
+      "center_x": -25800,
+      "center_z": 3200,
+      "site_datum_y": 64,
+      "width_x": 501,
+      "length_z": 501,
+      "footprint_area_blocks2": 251001,
+      "bounds": {
+        "x_min": -26050,
+        "x_max_exclusive": -25549,
+        "z_min": 2950,
+        "z_max_exclusive": 3451
+      },
+      "notes": "10–16 ger households and hay store."
+    },
+    {
+      "placement_id": "mongol:village/southeast",
+      "name": "Southeast Ger Village",
+      "region": "mongol",
+      "kind": "village",
+      "center_x": -22800,
+      "center_z": 3200,
+      "site_datum_y": 64,
+      "width_x": 501,
+      "length_z": 501,
+      "footprint_area_blocks2": 251001,
+      "bounds": {
+        "x_min": -23050,
+        "x_max_exclusive": -22549,
+        "z_min": 2950,
+        "z_max_exclusive": 3451
+      },
+      "notes": "8–12 ger households, low-density edge."
+    },
+    {
+      "placement_id": "mongol:village/far_north",
+      "name": "Far North Ger Village",
+      "region": "mongol",
+      "kind": "village",
+      "center_x": -24000,
+      "center_z": -4200,
+      "site_datum_y": 64,
+      "width_x": 501,
+      "length_z": 501,
+      "footprint_area_blocks2": 251001,
+      "bounds": {
+        "x_min": -24250,
+        "x_max_exclusive": -23749,
+        "z_min": -4450,
+        "z_max_exclusive": -3949
+      },
+      "notes": "Seasonal settlement with pasture buffer."
+    },
+    {
+      "placement_id": "mongol:village/far_south",
+      "name": "Far South Ger Village",
+      "region": "mongol",
+      "kind": "village",
+      "center_x": -24000,
+      "center_z": 4200,
+      "site_datum_y": 64,
+      "width_x": 501,
+      "length_z": 501,
+      "footprint_area_blocks2": 251001,
+      "bounds": {
+        "x_min": -24250,
+        "x_max_exclusive": -23749,
+        "z_min": 3950,
+        "z_max_exclusive": 4451
+      },
+      "notes": "Seasonal settlement with water access."
+    },
+    {
+      "placement_id": "mongol:camp/west",
+      "name": "West Seasonal Camp",
+      "region": "mongol",
+      "kind": "camp",
+      "center_x": -26000,
+      "center_z": 0,
+      "site_datum_y": 64,
+      "width_x": 301,
+      "length_z": 301,
+      "footprint_area_blocks2": 90601,
+      "bounds": {
+        "x_min": -26150,
+        "x_max_exclusive": -25849,
+        "z_min": -150,
+        "z_max_exclusive": 151
+      },
+      "notes": "Horse camp and caravan rest area."
+    },
+    {
+      "placement_id": "mongol:camp/east",
+      "name": "East Seasonal Camp",
+      "region": "mongol",
+      "kind": "camp",
+      "center_x": -22000,
+      "center_z": 0,
+      "site_datum_y": 64,
+      "width_x": 301,
+      "length_z": 301,
+      "footprint_area_blocks2": 90601,
+      "bounds": {
+        "x_min": -22150,
+        "x_max_exclusive": -21849,
+        "z_min": -150,
+        "z_max_exclusive": 151
+      },
+      "notes": "Messenger and horse-care camp."
+    }
+  ],
+  "landmark_checks": [
+    {
+      "id": "qing:capital/outer_wall",
+      "region": "qing",
+      "bounds": {
+        "x_min": 22000,
+        "x_max_exclusive": 26001,
+        "z_min": -1600,
+        "z_max_exclusive": 1601
+      },
+      "parent": "qing_empire"
+    },
+    {
+      "id": "qing:palace/forbidden_city_compound",
+      "region": "qing",
+      "bounds": {
+        "x_min": 23400,
+        "x_max_exclusive": 24601,
+        "z_min": -450,
+        "z_max_exclusive": 451
+      },
+      "contained_within": "qing:capital/outer_wall"
+    },
+    {
+      "id": "qing:museum/great_imperial_history_hall",
+      "region": "qing",
+      "bounds": {
+        "x_min": 24700,
+        "x_max_exclusive": 25901,
+        "z_min": -450,
+        "z_max_exclusive": 451
+      },
+      "contained_within": "qing:capital/outer_wall"
+    },
+    {
+      "id": "mongol:ordu/main_camp",
+      "region": "mongol",
+      "bounds": {
+        "x_min": -24450,
+        "x_max_exclusive": -23549,
+        "z_min": -350,
+        "z_max_exclusive": 351
+      },
+      "parent": "mongol_empire"
+    },
+    {
+      "id": "temple:sahara/great_temple",
+      "region": "wilderness",
+      "bounds": {
+        "x_min": 7300,
+        "x_max_exclusive": 7701,
+        "z_min": 2300,
+        "z_max_exclusive": 2701
+      },
+      "parent": "wilderness"
+    },
+    {
+      "id": "temple:plain/eternal_plain",
+      "region": "wilderness",
+      "bounds": {
+        "x_min": -8200,
+        "x_max_exclusive": -7799,
+        "z_min": -3200,
+        "z_max_exclusive": -2799
+      },
+      "parent": "wilderness"
+    }
+  ]
+}

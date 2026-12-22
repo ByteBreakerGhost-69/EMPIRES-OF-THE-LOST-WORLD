@@ -1,0 +1,31 @@
+{
+ "character_id": "CHR-150944A0",
+ "display_name": "He Yucheng",
+ "mandarin_name": "何裕城",
+ "pinyin": "He Yucheng",
+ "role": "Gubernur provinsi Anhui; juga slot Jiangxi",
+ "category": "GOVERNMENT_OFFICIALS",
+ "historical_status": "NEEDS_VERIFICATION",
+ "source_images": [
+  "SOURCE_ASSETS/asset project/Struktur NPC untuk forbidden city/Pemerintahan Daerah/Gubernur Provinsi (巡抚)/Anhui (安徽) sudah/何裕城/何裕城.jpeg",
+  "SOURCE_ASSETS/asset project/Struktur NPC untuk forbidden city/Pemerintahan Daerah/Gubernur Provinsi (巡抚)/Jiangxi (江西) sudah/姚棻/何裕城.jpeg"
+ ],
+ "variant_of": null,
+ "rig_version": "qing_voxel-1",
+ "actions": [
+  "ACT_CHR-150944A0_BOW",
+  "ACT_CHR-150944A0_IDLE",
+  "ACT_CHR-150944A0_KOWTOW",
+  "ACT_CHR-150944A0_PRESENT",
+  "ACT_CHR-150944A0_WALK"
+ ],
+ "blend_file": "CHR-150944A0.blend",
+ "glb_file": "exports/CHR-150944A0.glb",
+ "approval": "FINALIZED",
+ "prd": [
+  "SRC-038",
+  "SRC-055"
+ ],
+ "blender_version": "5.2.0 LTS",
+ "verification_sources": []
+}

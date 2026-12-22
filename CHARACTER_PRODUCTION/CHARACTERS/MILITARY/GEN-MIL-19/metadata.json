@@ -1,0 +1,25 @@
+{
+ "character_id": "GEN-MIL-19",
+ "display_name": "Prajurit Angkatan Air",
+ "mandarin_name": "水师兵",
+ "pinyin": "Shuishi Bing",
+ "role": "Prajurit angkatan air",
+ "category": "MILITARY",
+ "historical_status": "GENERIC_FICTIONAL",
+ "source_images": [],
+ "variant_of": null,
+ "rig_version": "qing_voxel-1",
+ "actions": [
+  "ACT_GEN-MIL-19_BOW",
+  "ACT_GEN-MIL-19_IDLE",
+  "ACT_GEN-MIL-19_SALUTE_KNEEL",
+  "ACT_GEN-MIL-19_WALK",
+  "ACT_GEN-MIL-19_WORK"
+ ],
+ "blend_file": "GEN-MIL-19.blend",
+ "glb_file": "exports/GEN-MIL-19.glb",
+ "approval": "FINALIZED",
+ "prd": "MISS-025, MISS-048",
+ "blender_version": "5.2.0 LTS",
+ "verification_sources": []
+}

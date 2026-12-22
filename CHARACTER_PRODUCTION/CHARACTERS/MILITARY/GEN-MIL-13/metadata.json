@@ -1,0 +1,25 @@
+{
+ "character_id": "GEN-MIL-13",
+ "display_name": "Prajurit Meriam Panji",
+ "mandarin_name": "炮兵",
+ "pinyin": "Pao Bing",
+ "role": "Awak meriam panji",
+ "category": "MILITARY",
+ "historical_status": "GENERIC_FICTIONAL",
+ "source_images": [],
+ "variant_of": null,
+ "rig_version": "qing_voxel-1",
+ "actions": [
+  "ACT_GEN-MIL-13_BOW",
+  "ACT_GEN-MIL-13_IDLE",
+  "ACT_GEN-MIL-13_SALUTE_KNEEL",
+  "ACT_GEN-MIL-13_WALK",
+  "ACT_GEN-MIL-13_WORK"
+ ],
+ "blend_file": "GEN-MIL-13.blend",
+ "glb_file": "exports/GEN-MIL-13.glb",
+ "approval": "FINALIZED",
+ "prd": "MISS-018, MISS-042",
+ "blender_version": "5.2.0 LTS",
+ "verification_sources": []
+}

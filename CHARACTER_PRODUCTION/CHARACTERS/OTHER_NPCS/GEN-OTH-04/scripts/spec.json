@@ -1,0 +1,36 @@
+{
+ "style": "civil",
+ "cap": "cloth",
+ "robe": "CREAM",
+ "lapel": "cross",
+ "edge": "CORAL",
+ "neck": "WHITE",
+ "belt": "CORAL",
+ "cuff": null,
+ "act": "WORK",
+ "trouser": "SLATE",
+ "boot": "BLACK",
+ "miss": "docs/10 cook",
+ "length": "jacket",
+ "apron": "CORAL",
+ "bib": 1,
+ "roll": 1,
+ "right": "ladle",
+ "left": "cleaver",
+ "girth": 0.8,
+ "beard": "thin",
+ "waist": [
+  [
+   "towel",
+   3.4
+  ]
+ ],
+ "id": "GEN-OTH-04",
+ "name": "Juru Masak",
+ "zh": "厨师",
+ "pinyin": "Chushi",
+ "cat": "OTHER_NPCS",
+ "role": "Juru masak",
+ "src": [],
+ "kind": "GENERIC_FICTIONAL"
+}

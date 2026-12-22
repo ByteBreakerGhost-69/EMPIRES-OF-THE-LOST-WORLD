@@ -1,0 +1,41 @@
+{
+ "style": "armor",
+ "armor": 1,
+ "cap": "helmet",
+ "belt": "LEATHER",
+ "buckle": "GOLD",
+ "slit": 0,
+ "hem": "trim",
+ "length": "long",
+ "zlo": 4.4,
+ "cuff": "LEATHER",
+ "cuffs": "plain",
+ "greet": "one_knee",
+ "act": "GUARD",
+ "trouser": "BLACK",
+ "brow": "angry",
+ "wide": 0,
+ "miss": "MISS-008, MISS-034",
+ "robe": "YELLOW",
+ "trim": "CRIMSON",
+ "helm": "BRASS",
+ "plume": "BLACK",
+ "chest": "beast",
+ "right": "mace",
+ "waist": [
+  [
+   "sabre",
+   4.9
+  ]
+ ],
+ "beard": "goatee",
+ "collar": "scallop",
+ "id": "GEN-MIL-01",
+ "name": "Komandan Delapan Panji",
+ "zh": "八旗都统",
+ "pinyin": "Baqi Dutong",
+ "cat": "MILITARY",
+ "role": "Komandan panji",
+ "src": [],
+ "kind": "GENERIC_FICTIONAL"
+}

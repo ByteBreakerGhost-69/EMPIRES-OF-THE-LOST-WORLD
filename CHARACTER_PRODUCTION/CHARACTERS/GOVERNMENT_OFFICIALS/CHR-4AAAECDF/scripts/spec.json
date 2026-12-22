@@ -1,0 +1,46 @@
+{
+ "style": "official",
+ "cap": "court",
+ "feather": 1,
+ "hem": "wave",
+ "slit": 1,
+ "wide": 1,
+ "act": "PRESENT",
+ "robe": "NAVY",
+ "collar": "pointed",
+ "chest": "dragon",
+ "cuff": "GREYBLUE",
+ "under": "STRIPEB",
+ "ustripe": "WAVE_LIGHT",
+ "beads": "BEAD",
+ "beads2": "BLUEBEAD",
+ "belt": "BLACK",
+ "finial": "SAPPHIRE",
+ "left": "tablet",
+ "waist": [
+  [
+   "pouch",
+   2.6,
+   "BRASS",
+   "GREEN"
+  ]
+ ],
+ "hair": "GREYHAIR",
+ "elder": 1,
+ "glasses": "square",
+ "beard": "goatee",
+ "right": "map",
+ "dup": 40,
+ "interp": "peta",
+ "id": "CHR-4AAAECDF",
+ "name": "Haining",
+ "zh": "海宁",
+ "pinyin": "Haining",
+ "cat": "GOVERNMENT_OFFICIALS",
+ "role": "Gubernur provinsi Shanxi; juga lembar Zhejiang",
+ "src": [
+  60,
+  62
+ ],
+ "kind": "NAMED"
+}

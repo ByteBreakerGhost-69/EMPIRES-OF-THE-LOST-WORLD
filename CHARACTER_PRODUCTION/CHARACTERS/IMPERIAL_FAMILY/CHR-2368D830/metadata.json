@@ -1,0 +1,29 @@
+{
+ "character_id": "CHR-2368D830",
+ "display_name": "Selir Mulia Yu",
+ "mandarin_name": "愉贵妃",
+ "pinyin": "Yu Guifei",
+ "role": "Selir kaisar",
+ "category": "IMPERIAL_FAMILY",
+ "historical_status": "NEEDS_VERIFICATION",
+ "source_images": [
+  "SOURCE_ASSETS/asset project/Struktur NPC untuk forbidden city/keluarga kekaisaran/selir/愉贵妃 Noble Consort Yu/愉贵妃.jpeg"
+ ],
+ "variant_of": null,
+ "rig_version": "qing_voxel-1",
+ "actions": [
+  "ACT_CHR-2368D830_BOW",
+  "ACT_CHR-2368D830_CURTSY",
+  "ACT_CHR-2368D830_GREET",
+  "ACT_CHR-2368D830_IDLE",
+  "ACT_CHR-2368D830_WALK"
+ ],
+ "blend_file": "CHR-2368D830.blend",
+ "glb_file": "exports/CHR-2368D830.glb",
+ "approval": "FINALIZED",
+ "prd": [
+  "SRC-020"
+ ],
+ "blender_version": "5.2.0 LTS",
+ "verification_sources": []
+}

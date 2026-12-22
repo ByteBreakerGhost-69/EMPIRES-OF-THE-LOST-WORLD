@@ -1,0 +1,27 @@
+{
+ "character_id": "CHR-47D84D76",
+ "display_name": "Kaisar Qianlong",
+ "mandarin_name": "乾隆帝",
+ "pinyin": "Qianlong Di",
+ "role": "Kaisar",
+ "category": "IMPERIAL_FAMILY",
+ "historical_status": "NEEDS_VERIFICATION",
+ "source_images": [
+  "SOURCE_ASSETS/asset project/Struktur NPC untuk forbidden city/keluarga kekaisaran/kaisar/Kaisar Qianlong (乾隆帝).jpeg"
+ ],
+ "variant_of": null,
+ "rig_version": "qing_voxel-1",
+ "actions": [
+  "ACT_CHR-47D84D76_COURT_AUDIENCE",
+  "ACT_CHR-47D84D76_IDLE",
+  "ACT_CHR-47D84D76_WALK"
+ ],
+ "blend_file": "CHR-47D84D76.blend",
+ "glb_file": "exports/CHR-47D84D76.glb",
+ "approval": "FINALIZED",
+ "prd": [
+  "SRC-013"
+ ],
+ "blender_version": "5.2.0 LTS",
+ "verification_sources": []
+}

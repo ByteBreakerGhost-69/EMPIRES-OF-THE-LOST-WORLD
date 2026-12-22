@@ -1,0 +1,43 @@
+{
+ "style": "official",
+ "cap": "court",
+ "feather": 1,
+ "hem": "wave",
+ "slit": 1,
+ "wide": 1,
+ "act": "PRESENT",
+ "robe": "NAVY",
+ "collar": "pointed",
+ "chest": "dragon",
+ "cuff": "NAVY",
+ "under": "STRIPEB",
+ "ustripe": "WAVE_LIGHT",
+ "beads": "BEAD",
+ "beads2": "BLUEBEAD",
+ "belt": "BLACK",
+ "finial": "RUBY",
+ "left": "tablet",
+ "waist": [
+  [
+   "tassel",
+   2.6
+  ]
+ ],
+ "beard": "mou",
+ "brow": "angry",
+ "right": "folio",
+ "shoulder": "GOLD",
+ "interp": "folio dan medali lengan",
+ "variant_of": "CHR-98F45FC6",
+ "conflict": "Folder Menteri Hukum, judul lembar Censor-in-Chief",
+ "id": "CHR-53BC4096",
+ "name": "Mingliang (Censorate)",
+ "zh": "明亮",
+ "pinyin": "Mingliang",
+ "cat": "GOVERNMENT_OFFICIALS",
+ "role": "Censorate / Menteri Hukum",
+ "src": [
+  25
+ ],
+ "kind": "NAMED"
+}

@@ -1,0 +1,54 @@
+{
+ "style": "officer",
+ "cap": "court",
+ "brim": "MIDNIGHT",
+ "feather": 1,
+ "robe": "MIDNIGHT",
+ "finial": "AMBER",
+ "chest": "beast",
+ "cuff": "SKYF",
+ "cuffs": "plain",
+ "belt": "LEATHER",
+ "buckle": "STEEL",
+ "hem": "trim",
+ "slit": 1,
+ "under": "STRIPEB",
+ "neck": "STRIPEB",
+ "greet": "one_knee",
+ "act": "POINT",
+ "zlo": 5.4,
+ "zund": 3.2,
+ "beard": "goatee",
+ "brow": "angry",
+ "shoulder": "GOLD",
+ "right": "command",
+ "waist": [
+  [
+   "sabre",
+   4.9
+  ],
+  [
+   "tassel",
+   -2.4,
+   "TAN",
+   "WHITE"
+  ],
+  [
+   "tassel",
+   2.4,
+   "TAN",
+   "WHITE"
+  ]
+ ],
+ "interp": "bendera komando kecil",
+ "id": "CHR-5B7E4CDE",
+ "name": "Fukang'an",
+ "zh": "福康安",
+ "pinyin": "Fukang'an",
+ "cat": "MILITARY",
+ "role": "Komandan militer senior dan Gubernur Jenderal",
+ "src": [
+  27
+ ],
+ "kind": "NAMED"
+}

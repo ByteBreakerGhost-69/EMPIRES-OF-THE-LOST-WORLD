@@ -1,0 +1,42 @@
+{
+ "style": "officer",
+ "cap": "summer",
+ "brim": "MIDNIGHT",
+ "feather": "plain",
+ "robe": "GREEN",
+ "finial": "BRASS",
+ "chest": "beast",
+ "cuff": "LEATHER",
+ "cuffs": "plain",
+ "belt": "LEATHER",
+ "buckle": "STEEL",
+ "hem": "trim",
+ "slit": 1,
+ "under": null,
+ "neck": "STRIPEB",
+ "greet": "one_knee",
+ "act": "POINT",
+ "zlo": 8.6,
+ "zund": 3.2,
+ "miss": "MISS-010, MISS-036; docs/10 captain",
+ "collar": null,
+ "length": "jacket",
+ "trouser": "BLACK",
+ "right": "sabre",
+ "waist": [
+  [
+   "token",
+   -2.4
+  ]
+ ],
+ "beard": "mou",
+ "brow": "thick",
+ "id": "GEN-MIL-05",
+ "name": "Kapten",
+ "zh": "千总",
+ "pinyin": "Qianzong",
+ "cat": "MILITARY",
+ "role": "Kapten; memenuhi captain roster induk",
+ "src": [],
+ "kind": "GENERIC_FICTIONAL"
+}

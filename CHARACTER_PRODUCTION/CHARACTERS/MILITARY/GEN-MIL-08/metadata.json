@@ -1,0 +1,25 @@
+{
+ "character_id": "GEN-MIL-08",
+ "display_name": "Prajurit Garda Depan",
+ "mandarin_name": "前锋兵",
+ "pinyin": "Qianfeng Bing",
+ "role": "Garda depan",
+ "category": "MILITARY",
+ "historical_status": "GENERIC_FICTIONAL",
+ "source_images": [],
+ "variant_of": null,
+ "rig_version": "qing_voxel-1",
+ "actions": [
+  "ACT_GEN-MIL-08_BOW",
+  "ACT_GEN-MIL-08_GUARD",
+  "ACT_GEN-MIL-08_IDLE",
+  "ACT_GEN-MIL-08_SALUTE_KNEEL",
+  "ACT_GEN-MIL-08_WALK"
+ ],
+ "blend_file": "GEN-MIL-08.blend",
+ "glb_file": "exports/GEN-MIL-08.glb",
+ "approval": "FINALIZED",
+ "prd": "MISS-013, MISS-037",
+ "blender_version": "5.2.0 LTS",
+ "verification_sources": []
+}

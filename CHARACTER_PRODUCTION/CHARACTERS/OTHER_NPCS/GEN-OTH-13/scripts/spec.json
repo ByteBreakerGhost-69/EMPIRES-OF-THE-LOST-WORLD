@@ -1,0 +1,35 @@
+{
+ "style": "civil",
+ "cap": "cloth",
+ "robe": "PURPLENAVY",
+ "lapel": "cross",
+ "edge": "AMBER",
+ "neck": "WHITE",
+ "belt": "AMBER",
+ "cuff": null,
+ "act": "WORK",
+ "trouser": "BLACK",
+ "boot": "BLACK",
+ "miss": "MISS-054",
+ "length": "jacket",
+ "capcol": "PURPLENAVY",
+ "right": "oillamp",
+ "left": "keys",
+ "beard": "full",
+ "hair": "GREYHAIR",
+ "elder": 1,
+ "back": [
+  [
+   "pack",
+   "BROWN"
+  ]
+ ],
+ "id": "GEN-OTH-13",
+ "name": "Penjaga Fasilitas",
+ "zh": "看守",
+ "pinyin": "Kanshou",
+ "cat": "OTHER_NPCS",
+ "role": "Penjaga lampu dan fasilitas",
+ "src": [],
+ "kind": "GENERIC_FICTIONAL"
+}

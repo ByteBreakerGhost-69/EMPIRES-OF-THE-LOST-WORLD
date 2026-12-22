@@ -1,0 +1,47 @@
+{
+ "style": "officer",
+ "cap": "court",
+ "brim": "MIDNIGHT",
+ "feather": 1,
+ "robe": "MIDNIGHT",
+ "finial": "AMBER",
+ "chest": "geo",
+ "cuff": "SKYF",
+ "cuffs": "plain",
+ "belt": "LEATHER",
+ "buckle": "STEEL",
+ "hem": "trim",
+ "slit": 1,
+ "under": "STRIPEB",
+ "neck": "STRIPEB",
+ "greet": "one_knee",
+ "act": "POINT",
+ "zlo": 5.4,
+ "zund": 3.2,
+ "beard": "circle",
+ "brow": "angry",
+ "collar": "epaulette",
+ "right": "sabre",
+ "waist": [
+  [
+   "pouch",
+   -2.5,
+   "LEATHER",
+   "BROWN"
+  ],
+  [
+   "dagger",
+   2.6
+  ]
+ ],
+ "id": "CHR-AF91CA02",
+ "name": "Hailancha",
+ "zh": "海兰察",
+ "pinyin": "Hailancha",
+ "cat": "MILITARY",
+ "role": "Komandan militer senior",
+ "src": [
+  26
+ ],
+ "kind": "NAMED"
+}

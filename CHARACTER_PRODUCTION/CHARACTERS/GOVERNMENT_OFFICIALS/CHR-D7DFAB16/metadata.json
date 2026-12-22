@@ -1,0 +1,29 @@
+{
+ "character_id": "CHR-D7DFAB16",
+ "display_name": "Changlin",
+ "mandarin_name": "长麟",
+ "pinyin": "Changlin",
+ "role": "Gubernur provinsi Shandong",
+ "category": "GOVERNMENT_OFFICIALS",
+ "historical_status": "NEEDS_VERIFICATION",
+ "source_images": [
+  "SOURCE_ASSETS/asset project/Struktur NPC untuk forbidden city/Pemerintahan Daerah/Gubernur Provinsi (巡抚)/Shandong (山东)/长麟/长麟.jpeg"
+ ],
+ "variant_of": null,
+ "rig_version": "qing_voxel-1",
+ "actions": [
+  "ACT_CHR-D7DFAB16_BOW",
+  "ACT_CHR-D7DFAB16_IDLE",
+  "ACT_CHR-D7DFAB16_KOWTOW",
+  "ACT_CHR-D7DFAB16_PRESENT",
+  "ACT_CHR-D7DFAB16_WALK"
+ ],
+ "blend_file": "CHR-D7DFAB16.blend",
+ "glb_file": "exports/CHR-D7DFAB16.glb",
+ "approval": "FINALIZED",
+ "prd": [
+  "SRC-058"
+ ],
+ "blender_version": "5.2.0 LTS",
+ "verification_sources": []
+}

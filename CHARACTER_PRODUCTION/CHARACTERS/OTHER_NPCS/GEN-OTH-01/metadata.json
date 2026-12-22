@@ -1,0 +1,25 @@
+{
+ "character_id": "GEN-OTH-01",
+ "display_name": "Warga Pria",
+ "mandarin_name": "居民（男）",
+ "pinyin": "Jumin (Nan)",
+ "role": "Warga kota",
+ "category": "OTHER_NPCS",
+ "historical_status": "GENERIC_FICTIONAL",
+ "source_images": [],
+ "variant_of": null,
+ "rig_version": "qing_voxel-1",
+ "actions": [
+  "ACT_GEN-OTH-01_BOW",
+  "ACT_GEN-OTH-01_GREET",
+  "ACT_GEN-OTH-01_IDLE",
+  "ACT_GEN-OTH-01_KOWTOW",
+  "ACT_GEN-OTH-01_WALK"
+ ],
+ "blend_file": "GEN-OTH-01.blend",
+ "glb_file": "exports/GEN-OTH-01.glb",
+ "approval": "FINALIZED",
+ "prd": "docs/10 resident",
+ "blender_version": "5.2.0 LTS",
+ "verification_sources": []
+}

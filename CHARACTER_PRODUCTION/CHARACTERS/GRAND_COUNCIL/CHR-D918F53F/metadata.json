@@ -1,0 +1,35 @@
+{
+ "character_id": "CHR-D918F53F",
+ "display_name": "Heshen",
+ "mandarin_name": "和珅",
+ "pinyin": "Heshen",
+ "role": "Dewan Agung dan Sekretaris Agung",
+ "category": "GRAND_COUNCIL",
+ "historical_status": "NEEDS_VERIFICATION",
+ "source_images": [
+  "SOURCE_ASSETS/asset project/Struktur NPC untuk forbidden city/Penasihat Kekaisaran/Grand Councillors (军机大臣)/和珅/和珅.jpeg",
+  "SOURCE_ASSETS/asset project/Struktur NPC untuk forbidden city/Penasihat Kekaisaran/Grand Secretaries (大学士)/和珅/和珅.jpeg",
+  "SOURCE_ASSETS/asset project/Struktur NPC untuk forbidden city/Penasihat Kekaisaran/Grand Councillors (军机大臣)/和珅/sujud 和珅.jpeg",
+  "SOURCE_ASSETS/asset project/Struktur NPC untuk forbidden city/Penasihat Kekaisaran/Grand Secretaries (大学士)/和珅/sujud 和珅.jpeg"
+ ],
+ "variant_of": null,
+ "rig_version": "qing_voxel-1",
+ "actions": [
+  "ACT_CHR-D918F53F_BOW",
+  "ACT_CHR-D918F53F_IDLE",
+  "ACT_CHR-D918F53F_KOWTOW",
+  "ACT_CHR-D918F53F_PRESENT",
+  "ACT_CHR-D918F53F_WALK"
+ ],
+ "blend_file": "CHR-D918F53F.blend",
+ "glb_file": "exports/CHR-D918F53F.glb",
+ "approval": "FINALIZED",
+ "prd": [
+  "SRC-066",
+  "SRC-074",
+  "SRC-065",
+  "SRC-073"
+ ],
+ "blender_version": "5.2.0 LTS",
+ "verification_sources": []
+}

@@ -1,0 +1,29 @@
+{
+ "character_id": "CHR-0CFA7660",
+ "display_name": "Wulana",
+ "mandarin_name": "伍拉纳",
+ "pinyin": "Wulana",
+ "role": "Gubernur Jenderal",
+ "category": "GOVERNMENT_OFFICIALS",
+ "historical_status": "NEEDS_VERIFICATION",
+ "source_images": [
+  "SOURCE_ASSETS/asset project/Struktur NPC untuk forbidden city/Pemerintahan Daerah/Gubernur Jenderal (总督)/伍拉纳/伍拉纳.jpeg"
+ ],
+ "variant_of": null,
+ "rig_version": "qing_voxel-1",
+ "actions": [
+  "ACT_CHR-0CFA7660_BOW",
+  "ACT_CHR-0CFA7660_IDLE",
+  "ACT_CHR-0CFA7660_KOWTOW",
+  "ACT_CHR-0CFA7660_PRESENT",
+  "ACT_CHR-0CFA7660_WALK"
+ ],
+ "blend_file": "CHR-0CFA7660.blend",
+ "glb_file": "exports/CHR-0CFA7660.glb",
+ "approval": "FINALIZED",
+ "prd": [
+  "SRC-029"
+ ],
+ "blender_version": "5.2.0 LTS",
+ "verification_sources": []
+}

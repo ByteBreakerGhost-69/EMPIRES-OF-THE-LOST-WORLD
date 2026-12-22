@@ -1,0 +1,45 @@
+{
+ "style": "official",
+ "cap": "court",
+ "feather": 1,
+ "hem": "wave",
+ "slit": 1,
+ "wide": 1,
+ "act": "PRESENT",
+ "robe": "NAVY",
+ "collar": "pointed",
+ "chest": "dragon",
+ "cuff": "MAROON",
+ "under": "STRIPEB",
+ "ustripe": "WAVE_LIGHT",
+ "beads": "BEAD",
+ "beads2": "BLUEBEAD",
+ "belt": "BLACK",
+ "finial": "SAPPHIRE",
+ "left": "tablet",
+ "waist": [
+  [
+   "jade",
+   2.6
+  ],
+  [
+   "fancase",
+   -2.6
+  ]
+ ],
+ "beard": "mou",
+ "brow": "thick",
+ "right": "sealbox",
+ "dup": 44,
+ "interp": "manset merah tua",
+ "id": "CHR-F11A44CC",
+ "name": "Qin Cheng'en",
+ "zh": "秦承恩",
+ "pinyin": "Qin Cheng'en",
+ "cat": "GOVERNMENT_OFFICIALS",
+ "role": "Gubernur provinsi Shaanxi",
+ "src": [
+  56
+ ],
+ "kind": "NAMED"
+}

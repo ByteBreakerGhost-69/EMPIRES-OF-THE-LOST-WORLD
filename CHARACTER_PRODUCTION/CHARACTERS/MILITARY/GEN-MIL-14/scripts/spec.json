@@ -1,0 +1,49 @@
+{
+ "style": "officer",
+ "cap": "fur",
+ "brim": "DARKGREY",
+ "feather": null,
+ "robe": "CRIMSON",
+ "finial": null,
+ "chest": null,
+ "cuff": "FUR",
+ "cuffs": "plain",
+ "belt": "BLACK",
+ "buckle": "STEEL",
+ "hem": null,
+ "slit": 1,
+ "under": null,
+ "neck": "STRIPEB",
+ "greet": "one_knee",
+ "act": "RIDE",
+ "zlo": 8.4,
+ "zund": 3.2,
+ "miss": "MISS-019, MISS-043; docs/10 cavalry rider",
+ "lapel": "center",
+ "edge": "GOLD_CLOTH",
+ "vest": "LEATHER",
+ "vestc": "BRASS",
+ "right": [
+  "pennon",
+  "YELLOW",
+  "CRIMSON"
+ ],
+ "left": "whip",
+ "back": [
+  [
+   "quiver"
+  ]
+ ],
+ "length": "jacket",
+ "trouser": "TAN",
+ "boot": "LEATHER",
+ "beard": "mou",
+ "id": "GEN-MIL-14",
+ "name": "Penunggang Kavaleri",
+ "zh": "骑兵",
+ "pinyin": "Qi Bing (kavaleri)",
+ "cat": "MILITARY",
+ "role": "Penunggang kavaleri; memenuhi cavalry rider roster induk",
+ "src": [],
+ "kind": "GENERIC_FICTIONAL"
+}

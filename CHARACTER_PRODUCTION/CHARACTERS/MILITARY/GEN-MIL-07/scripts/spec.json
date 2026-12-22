@@ -1,0 +1,38 @@
+{
+ "style": "soldier",
+ "cap": "summer",
+ "length": "jacket",
+ "lapel": "center",
+ "belt": "LEATHER",
+ "neck": "WHITE",
+ "trouser": "INDIGO",
+ "wrap": "WHITE",
+ "greet": "one_knee",
+ "act": "STRIKE",
+ "brow": "flat",
+ "wide": 0,
+ "chest1": 0,
+ "miss": "MISS-036",
+ "robe": "PURPLENAVY",
+ "edge": "GOLD_CLOTH",
+ "right": "mallet",
+ "left": "gong",
+ "waist": [
+  [
+   "token",
+   -2.4
+  ]
+ ],
+ "beard": "square",
+ "elder": 1,
+ "hair": "GREYHAIR",
+ "finial": "CLEAR",
+ "id": "GEN-MIL-07",
+ "name": "Pengatur Formasi",
+ "zh": "教习",
+ "pinyin": "Jiaoxi",
+ "cat": "MILITARY",
+ "role": "Pengatur formasi dan pelatih",
+ "src": [],
+ "kind": "GENERIC_FICTIONAL"
+}

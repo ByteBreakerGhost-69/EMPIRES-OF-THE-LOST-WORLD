@@ -1,0 +1,74 @@
+{
+ "blender": "5.2.0 LTS",
+ "meshes": 42,
+ "bones": 33,
+ "missing_bones": [],
+ "rest_bounds_u": [
+  [
+   -8.5,
+   -5.84,
+   -0.0
+  ],
+  [
+   8.5,
+   8.49,
+   37.7
+  ]
+ ],
+ "faces": 2052,
+ "tris": 4104,
+ "zero_area_faces": 0,
+ "bad_weights": 0,
+ "smooth_faces": 0,
+ "default_names": [],
+ "missing_images": [],
+ "absolute_paths": [],
+ "actions": {
+  "ACT_CHR-47D84D76_COURT_AUDIENCE": {
+   "frames": [
+    1,
+    49
+   ],
+   "loops": true,
+   "lowest_point_u": [
+    -0.0,
+    -0.0
+   ]
+  },
+  "ACT_CHR-47D84D76_IDLE": {
+   "frames": [
+    1,
+    61
+   ],
+   "loops": true,
+   "lowest_point_u": [
+    -0.0,
+    -0.0
+   ]
+  },
+  "ACT_CHR-47D84D76_WALK": {
+   "frames": [
+    1,
+    25
+   ],
+   "loops": true,
+   "lowest_point_u": [
+    -0.0,
+    -0.0
+   ]
+  }
+ },
+ "glb": {
+  "bytes": 439200,
+  "meshes_match": true,
+  "max_bounds_error_u": 0.0,
+  "tris_match": true,
+  "actions": [
+   "ACT_CHR-47D84D76_COURT_AUDIENCE",
+   "ACT_CHR-47D84D76_IDLE",
+   "ACT_CHR-47D84D76_WALK"
+  ],
+  "images": 1
+ },
+ "issues": []
+}

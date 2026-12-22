@@ -1,0 +1,45 @@
+{
+ "style": "official",
+ "cap": "court",
+ "feather": 1,
+ "hem": "wave",
+ "slit": 1,
+ "wide": 1,
+ "act": "PRESENT",
+ "robe": "NAVY",
+ "collar": "pointed",
+ "chest": "dragon",
+ "cuff": "NAVY",
+ "under": "STRIPEB",
+ "ustripe": "WAVE_LIGHT",
+ "beads": "BEAD",
+ "beads2": "BLUEBEAD",
+ "belt": "BLACK",
+ "finial": "SAPPHIRE",
+ "left": "tablet",
+ "waist": [
+  [
+   "pouch",
+   2.6
+  ],
+  [
+   "jade",
+   -2.6
+  ]
+ ],
+ "beard": "goatee",
+ "brow": "angry",
+ "right": "sealbox",
+ "interp": "kotak segel dan giok",
+ "id": "CHR-279F0E18",
+ "name": "Pu Lin",
+ "zh": "浦霖",
+ "pinyin": "Pu Lin",
+ "cat": "GOVERNMENT_OFFICIALS",
+ "role": "Gubernur provinsi Fujian; juga lembar Hunan",
+ "src": [
+  42,
+  52
+ ],
+ "kind": "NAMED"
+}

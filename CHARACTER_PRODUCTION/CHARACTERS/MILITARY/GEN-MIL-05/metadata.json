@@ -1,0 +1,25 @@
+{
+ "character_id": "GEN-MIL-05",
+ "display_name": "Kapten",
+ "mandarin_name": "千总",
+ "pinyin": "Qianzong",
+ "role": "Kapten; memenuhi captain roster induk",
+ "category": "MILITARY",
+ "historical_status": "GENERIC_FICTIONAL",
+ "source_images": [],
+ "variant_of": null,
+ "rig_version": "qing_voxel-1",
+ "actions": [
+  "ACT_GEN-MIL-05_BOW",
+  "ACT_GEN-MIL-05_IDLE",
+  "ACT_GEN-MIL-05_POINT",
+  "ACT_GEN-MIL-05_SALUTE_KNEEL",
+  "ACT_GEN-MIL-05_WALK"
+ ],
+ "blend_file": "GEN-MIL-05.blend",
+ "glb_file": "exports/GEN-MIL-05.glb",
+ "approval": "FINALIZED",
+ "prd": "MISS-010, MISS-036; docs/10 captain",
+ "blender_version": "5.2.0 LTS",
+ "verification_sources": []
+}

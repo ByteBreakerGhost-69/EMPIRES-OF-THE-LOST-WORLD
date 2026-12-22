@@ -1,0 +1,42 @@
+{
+ "style": "officer",
+ "cap": "court",
+ "brim": "BLACK",
+ "feather": "plain",
+ "robe": "YELLOW",
+ "finial": "CORAL",
+ "chest": null,
+ "cuff": "BLACK",
+ "cuffs": "plain",
+ "belt": "BLACK",
+ "buckle": "GOLD",
+ "hem": "band",
+ "slit": 1,
+ "under": "NAVY",
+ "neck": "STRIPEB",
+ "greet": "one_knee",
+ "act": "STRIKE",
+ "zlo": 4.6,
+ "zund": 3.2,
+ "miss": "MISS-009, MISS-035; docs/10 bodyguard",
+ "vest": null,
+ "lapel": "center",
+ "edge": "BLACK",
+ "hemc": "BLACK",
+ "right": "sabre",
+ "waist": [
+  [
+   "dagger",
+   2.6
+  ]
+ ],
+ "beard": "thin",
+ "id": "GEN-MIL-03",
+ "name": "Pengawal Kaisar",
+ "zh": "御前侍卫",
+ "pinyin": "Yuqian Shiwei",
+ "cat": "MILITARY",
+ "role": "Pengawal pribadi kaisar; memenuhi bodyguard roster induk",
+ "src": [],
+ "kind": "GENERIC_FICTIONAL"
+}

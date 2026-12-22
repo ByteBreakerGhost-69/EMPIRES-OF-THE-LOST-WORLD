@@ -1,0 +1,25 @@
+{
+ "character_id": "GEN-OTH-03",
+ "display_name": "Petani",
+ "mandarin_name": "农民",
+ "pinyin": "Nongmin",
+ "role": "Petani",
+ "category": "OTHER_NPCS",
+ "historical_status": "GENERIC_FICTIONAL",
+ "source_images": [],
+ "variant_of": null,
+ "rig_version": "qing_voxel-1",
+ "actions": [
+  "ACT_GEN-OTH-03_BOW",
+  "ACT_GEN-OTH-03_IDLE",
+  "ACT_GEN-OTH-03_KOWTOW",
+  "ACT_GEN-OTH-03_WALK",
+  "ACT_GEN-OTH-03_WORK"
+ ],
+ "blend_file": "GEN-OTH-03.blend",
+ "glb_file": "exports/GEN-OTH-03.glb",
+ "approval": "FINALIZED",
+ "prd": "docs/10 farmer",
+ "blender_version": "5.2.0 LTS",
+ "verification_sources": []
+}

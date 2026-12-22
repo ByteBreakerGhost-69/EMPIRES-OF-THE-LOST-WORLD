@@ -1,0 +1,82 @@
+{
+ "blender": "5.2.0 LTS",
+ "meshes": 20,
+ "bones": 18,
+ "missing_bones": [
+  "chest",
+  "clavicle.L",
+  "clavicle.R",
+  "foot.L",
+  "foot.R",
+  "forearm.L",
+  "forearm.R",
+  "hand.L",
+  "hand.R",
+  "pelvis",
+  "shin.L",
+  "shin.R",
+  "spine",
+  "thigh.L",
+  "thigh.R",
+  "toe.L",
+  "toe.R",
+  "upper_arm.L",
+  "upper_arm.R"
+ ],
+ "rest_bounds_u": [
+  [
+   -6.1,
+   -22.33,
+   0.0
+  ],
+  [
+   6.1,
+   14.82,
+   36.46
+  ]
+ ],
+ "faces": 1088,
+ "tris": 2176,
+ "zero_area_faces": 0,
+ "bad_weights": 0,
+ "smooth_faces": 0,
+ "default_names": [],
+ "missing_images": [],
+ "absolute_paths": [],
+ "actions": {
+  "ACT_AST-MOUNT-HORSE_IDLE": {
+   "frames": [
+    1,
+    61
+   ],
+   "loops": true,
+   "lowest_point_u": [
+    0.0,
+    0.0
+   ]
+  },
+  "ACT_AST-MOUNT-HORSE_WALK": {
+   "frames": [
+    1,
+    25
+   ],
+   "loops": true,
+   "lowest_point_u": [
+    0.0,
+    0.0
+   ]
+  }
+ },
+ "glb": {
+  "bytes": 204560,
+  "meshes_match": true,
+  "max_bounds_error_u": 0.0,
+  "tris_match": true,
+  "actions": [
+   "ACT_AST-MOUNT-HORSE_IDLE",
+   "ACT_AST-MOUNT-HORSE_WALK"
+  ],
+  "images": 1
+ },
+ "issues": []
+}

@@ -1,0 +1,29 @@
+{
+ "character_id": "CHR-783647B8",
+ "display_name": "Shuchang",
+ "mandarin_name": "舒常",
+ "pinyin": "Shuchang",
+ "role": "Kepala Censorate (Manchu)",
+ "category": "GOVERNMENT_OFFICIALS",
+ "historical_status": "NEEDS_VERIFICATION",
+ "source_images": [
+  "SOURCE_ASSETS/asset project/Struktur NPC untuk forbidden city/Lembaga Pengawasan dan Hukum/Kepala Censorate, Manchu/舒常/舒常.jpeg"
+ ],
+ "variant_of": null,
+ "rig_version": "qing_voxel-1",
+ "actions": [
+  "ACT_CHR-783647B8_BOW",
+  "ACT_CHR-783647B8_IDLE",
+  "ACT_CHR-783647B8_KOWTOW",
+  "ACT_CHR-783647B8_PRESENT",
+  "ACT_CHR-783647B8_WALK"
+ ],
+ "blend_file": "CHR-783647B8.blend",
+ "glb_file": "exports/CHR-783647B8.glb",
+ "approval": "FINALIZED",
+ "prd": [
+  "SRC-023"
+ ],
+ "blender_version": "5.2.0 LTS",
+ "verification_sources": []
+}

@@ -1,0 +1,38 @@
+QING FORBIDDEN CITY — SCHEMATIC ONLY (NOT TO SCALE)
+Coordinate convention: +Z south / -Z north; X east-west.
+
+                         NORTH (-Z)
+                              ^
+                              |
+       +------------------------------------------+
+       |        Palace of Heavenly Purity         | center Z=-290
+       |        141 x 91 x 51                      |
+       +------------------------------------------+
+                    gap / northern court
+       +------------------------------------------+
+       |        Hall of Preserving Harmony        | center Z=-110
+       |        121 x 81 x 53                      |
+       +------------------------------------------+
+                    gap / ceremonial court
+       +------------------------------------------+
+       |          Hall of Central Harmony         | center Z=+45
+       |          81 x 61 x 39                    |
+       +------------------------------------------+
+                    ceremonial court
+       +------------------------------------------+
+       |          Hall of Supreme Harmony         | center Z=+190
+       |          151 x 111 x 69                  |
+       +------------------------------------------+
+                    south approach plaza
+       +------------------------------------------+
+       |                Meridian Gate             | center Z=+350
+       |                161 x 91 x 47             |
+       +------------------------------------------+
+                              |
+                              v
+                         SOUTH (+Z)
+
+Compound envelope: 1,201 X x 901 Z, center (24,000,0).
+Outer city wall envelope: 4,001 X x 3,201 Z, center (24,000,0).
+Museum envelope: 1,201 X x 901 Z, center (25,300,0), east of palace compound.
+Schematic indicates axial ordering only; use structure_registry.json for exact dimensions/bounds.

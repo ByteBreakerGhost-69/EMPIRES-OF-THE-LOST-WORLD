@@ -1,0 +1,25 @@
+{
+ "character_id": "GEN-OTH-05",
+ "display_name": "Pedagang",
+ "mandarin_name": "商人",
+ "pinyin": "Shangren",
+ "role": "Pedagang kain",
+ "category": "OTHER_NPCS",
+ "historical_status": "GENERIC_FICTIONAL",
+ "source_images": [],
+ "variant_of": null,
+ "rig_version": "qing_voxel-1",
+ "actions": [
+  "ACT_GEN-OTH-05_BOW",
+  "ACT_GEN-OTH-05_IDLE",
+  "ACT_GEN-OTH-05_KOWTOW",
+  "ACT_GEN-OTH-05_PRESENT",
+  "ACT_GEN-OTH-05_WALK"
+ ],
+ "blend_file": "GEN-OTH-05.blend",
+ "glb_file": "exports/GEN-OTH-05.glb",
+ "approval": "FINALIZED",
+ "prd": "docs/10 merchant",
+ "blender_version": "5.2.0 LTS",
+ "verification_sources": []
+}

@@ -1,0 +1,24 @@
+# Upgrade Changelog — v3.0
+
+## Project direction
+Rebuilt the specification as a construction-first world engineering pack. The project is about architecture, lowland terrain, infrastructure, settlements, NPC life, exploration, world generation and platform implementation.
+
+## Lowland setting
+- Established `Temple of the Eternal Plain` as a freestanding lowland monument.
+- Set all authored project regions and corridors to low-relief terrain: plains, steppe, meadow, lowland forest, river plain and desert basin.
+- Added Y=64 nominal datum, ordinary ground range Y=60..68, relief caps, water levels, road-grade targets, site survey and drainage requirements.
+
+## Engineering
+- Added fixed site placements and max-exclusive bounds.
+- Maintained 38 structure archetypes and updated temple dimensions/Y coordinates.
+- Set the Imperial Vault to four underground levels, 120 block-layers deep, ending at Y=-56 with an 8-block nominal safety margin above Y=-64; target-version build height must be verified before excavation.
+- Added lowland route, hydrology, construction sequencing, material take-off, as-built and QA evidence requirements.
+- Replaced obsolete scope documents with infrastructure and construction-delivery PRDs.
+
+## Claude Code workflow
+- Rewrote `CLAUDE.md`, README and start prompt.
+- Added three lowland/voxel construction skills; 16 local skill files are included.
+- Strengthened static validation and acceptance tests.
+
+## Status honesty
+This ZIP is a design/engineering specification, not a built Minecraft world. JSON and geometry checks do not demonstrate successful game import, mod compilation, Script API compatibility, FPS, persistence or visual playtesting. Those must be tested separately.

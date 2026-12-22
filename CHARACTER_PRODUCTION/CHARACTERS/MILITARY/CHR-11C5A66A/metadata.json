@@ -1,0 +1,29 @@
+{
+ "character_id": "CHR-11C5A66A",
+ "display_name": "Ehui",
+ "mandarin_name": "鄂辉",
+ "pinyin": "Ehui",
+ "role": "Komandan militer senior dan Gubernur Jenderal",
+ "category": "MILITARY",
+ "historical_status": "NEEDS_VERIFICATION",
+ "source_images": [
+  "SOURCE_ASSETS/asset project/Struktur NPC untuk forbidden city/Militer Kekaisaran/Komandan dan pejabat militer senior/鄂辉/鄂辉.jpeg"
+ ],
+ "variant_of": null,
+ "rig_version": "qing_voxel-1",
+ "actions": [
+  "ACT_CHR-11C5A66A_BOW",
+  "ACT_CHR-11C5A66A_IDLE",
+  "ACT_CHR-11C5A66A_POINT",
+  "ACT_CHR-11C5A66A_SALUTE_KNEEL",
+  "ACT_CHR-11C5A66A_WALK"
+ ],
+ "blend_file": "CHR-11C5A66A.blend",
+ "glb_file": "exports/CHR-11C5A66A.glb",
+ "approval": "FINALIZED",
+ "prd": [
+  "SRC-028"
+ ],
+ "blender_version": "5.2.0 LTS",
+ "verification_sources": []
+}

@@ -1,0 +1,29 @@
+{
+ "character_id": "CHR-971EA13B",
+ "display_name": "Putri Gulun Hejing",
+ "mandarin_name": "固伦和敬公主",
+ "pinyin": "Gulun Hejing Gongzhu",
+ "role": "Putri kaisar",
+ "category": "IMPERIAL_FAMILY",
+ "historical_status": "NEEDS_VERIFICATION",
+ "source_images": [
+  "SOURCE_ASSETS/asset project/Struktur NPC untuk forbidden city/keluarga kekaisaran/putri kaisar/固伦和敬公主/固伦和敬公主.jpeg"
+ ],
+ "variant_of": null,
+ "rig_version": "qing_voxel-1",
+ "actions": [
+  "ACT_CHR-971EA13B_BOW",
+  "ACT_CHR-971EA13B_CURTSY",
+  "ACT_CHR-971EA13B_GREET",
+  "ACT_CHR-971EA13B_IDLE",
+  "ACT_CHR-971EA13B_WALK"
+ ],
+ "blend_file": "CHR-971EA13B.blend",
+ "glb_file": "exports/CHR-971EA13B.glb",
+ "approval": "FINALIZED",
+ "prd": [
+  "SRC-017"
+ ],
+ "blender_version": "5.2.0 LTS",
+ "verification_sources": []
+}

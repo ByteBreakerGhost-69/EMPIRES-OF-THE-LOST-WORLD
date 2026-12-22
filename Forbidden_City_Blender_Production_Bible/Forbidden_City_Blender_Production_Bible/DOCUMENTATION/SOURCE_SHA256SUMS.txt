@@ -1,0 +1,78 @@
+2126176db8affa8a3e97c5d3362e5cefabd7962dd84275c1fa1840357222bf5b  asset project/Struktur NPC untuk forbidden city/Enam kementrian/Enam kementerian utama (六部)/Kementerian Hukum (刑部)/sujud 明亮.jpeg
+cb327a1495cf95efa3c350d3a67948d3f94dfe09367b576d736bb4fb31e32be6  asset project/Struktur NPC untuk forbidden city/Enam kementrian/Enam kementerian utama (六部)/Kementerian Hukum (刑部)/明亮.jpeg
+21311057ced6c88cca8b9f184acc50f6912ac87f848adb17da5196fa8ef72413  asset project/Struktur NPC untuk forbidden city/Enam kementrian/Enam kementerian utama (六部)/Kementerian Keuangan (户部)/Bayansan (巴延三) — Menteri Keuangan Manchu/Bayansan (巴延三) — Menteri Keuangan Manchu..jpeg
+1b70aa000ca471f1de47cc24af46c5c75949feb02370633d6ff23d8cd994da79  asset project/Struktur NPC untuk forbidden city/Enam kementrian/Enam kementerian utama (六部)/Kementerian Keuangan (户部)/Bayansan (巴延三) — Menteri Keuangan Manchu/sujud Bayansan (巴延三) — Menteri Keuangan Manchu..jpeg
+da3c586f58381325675895f0f5e2684b5b424d46a283b53dcf451113e5f1c3cb  asset project/Struktur NPC untuk forbidden city/Enam kementrian/Enam kementerian utama (六部)/Kementerian Keuangan (户部)/Dong Gao (董诰) — Menteri Keuangan Han/Dong Gao (董诰) — Menteri Keuangan Han..jpeg
+8233cbb3955236ca1d0c69ac77ebf5e68771e1f613af97043c4d1e3b6f9d31f3  asset project/Struktur NPC untuk forbidden city/Enam kementrian/Enam kementerian utama (六部)/Kementerian Keuangan (户部)/Dong Gao (董诰) — Menteri Keuangan Han/sujud Dong Gao (董诰) — Menteri Keuangan Han..jpeg
+ba4041ffe7457b0826ca4d6d11bed4968373b047f8286642a84247006c2a3a68  asset project/Struktur NPC untuk forbidden city/Enam kementrian/Enam kementerian utama (六部)/Kementerian Pekerjaan Umum (工部)/sujud 嵇璜.jpeg
+989a0db8f912a34070dc49f91e5873de081b763972722b2892cb37d4ededdd73  asset project/Struktur NPC untuk forbidden city/Enam kementrian/Enam kementerian utama (六部)/Kementerian Pekerjaan Umum (工部)/嵇璜.jpeg
+8b0dd25bce7e77650b567b3a3e66e2f527c1ac5d2754e6678b9382b91cc2c4ca  asset project/Struktur NPC untuk forbidden city/Enam kementrian/Enam kementerian utama (六部)/Kementerian Perang (兵部)/sujud 刘峨.jpeg
+1a1ff42302eef5f78aec17b015569d9fd7bdb5e3529f43b92a42ca2fb0b55b50  asset project/Struktur NPC untuk forbidden city/Enam kementrian/Enam kementerian utama (六部)/Kementerian Perang (兵部)/刘峨.jpeg
+a17b76ca8fafef1ab2bd57ba0ba9d164f6d19dc9d8e55753c5222cb309e61594  asset project/Struktur NPC untuk forbidden city/Enam kementrian/Enam kementerian utama (六部)/Kementerian Personalia (吏部)/sujud 鄂尔泰.jpeg
+e0118152f65529b9b3286235dd29e8bead8e604f8b9c71a9af8b93533ec0ae41  asset project/Struktur NPC untuk forbidden city/Enam kementrian/Enam kementerian utama (六部)/Kementerian Personalia (吏部)/鄂尔泰.jpeg
+c013955fa63d73c3614739a23a4e555a55333231acc2610750a560b3d2685752  asset project/Struktur NPC untuk forbidden city/keluarga kekaisaran/kaisar/Kaisar Qianlong (乾隆帝).jpeg
+ce5dc7b4d7be8039b84574b66cd3ffbf25d17c5cc003f1d326be31817e6fc137  asset project/Struktur NPC untuk forbidden city/keluarga kekaisaran/putra kaisar/永琰/永琰.jpeg
+a3336363359d428417f77b81cd31e6db9b9612725ee0214ca8f93c77b873e5c1  asset project/Struktur NPC untuk forbidden city/keluarga kekaisaran/putra kaisar/永璘/永璘.jpeg
+142262369e4d9d19246b46b0059fe301d5400727a266ba4dfb6d55c58726b831  asset project/Struktur NPC untuk forbidden city/keluarga kekaisaran/putri kaisar/固伦和孝公主/固伦和孝公主.jpeg
+c0084d2f356fedee77cacbebb8db4eb57e3dc9bc80e6af2d7223bdd746489e92  asset project/Struktur NPC untuk forbidden city/keluarga kekaisaran/putri kaisar/固伦和敬公主/固伦和敬公主.jpeg
+2c583b655b0a5199e82863d141a051dba594558534181fe2c863116f5e051651  asset project/Struktur NPC untuk forbidden city/keluarga kekaisaran/selir/婉贵妃 Noble Consort Wan/婉贵妃.jpeg
+a9c33985991bfca55248a8e39d6adba595ae08e31c91052c1c067e98c2e92c77  asset project/Struktur NPC untuk forbidden city/keluarga kekaisaran/selir/循贵妃 Noble Consort Xun/循贵妃.jpeg
+b29f11ffceb78fabdd7cff074bade5325c7bc529a8d5f800530b3bceae18cf22  asset project/Struktur NPC untuk forbidden city/keluarga kekaisaran/selir/愉贵妃 Noble Consort Yu/愉贵妃.jpeg
+1743c3d99b68fae76358db2ef69f09ee19ec715dd20c28baf7bb58f6c2a608af  asset project/Struktur NPC untuk forbidden city/keluarga kekaisaran/selir/穎贵妃 Noble Consort Ying/穎贵妃.jpeg
+a56a614c078595af5136484b42232afe17e62faf2c54defbc8d25e1fdcdf7e62  asset project/Struktur NPC untuk forbidden city/Lembaga Pengawasan dan Hukum/Kepala Censorate, Han/金士松/舒常.jpeg
+ad2f7c257aa5d1f903150a88896bc8e5aa97dbb34d08ccf0a6d86aeb4900ba13  asset project/Struktur NPC untuk forbidden city/Lembaga Pengawasan dan Hukum/Kepala Censorate, Manchu/舒常/舒常.jpeg
+05169cfdd72ddbfceb49113bc3da181ee7f9286c9d83666336be4b9486393e91  asset project/Struktur NPC untuk forbidden city/Lembaga Pengawasan dan Hukum/Mantan Menteri Hukum, Manchu/喀宁阿/喀宁阿.jpeg
+381d01df8740af8c8c01aa42afb05e24851721da41582071d95f8784919d4ea3  asset project/Struktur NPC untuk forbidden city/Lembaga Pengawasan dan Hukum/Menteri Hukum, Manchu/明亮/明亮.jpeg
+39b1dc4062ce737beecbc3b4bf464b1cb52db78d1c335751cd49370168741f6e  asset project/Struktur NPC untuk forbidden city/Militer Kekaisaran/Komandan dan pejabat militer senior/海兰察/海兰察.jpeg
+09dc20e262c01df76b94a24e71ee87da3fcc82bcbdc5d56fcdf0a467a740f239  asset project/Struktur NPC untuk forbidden city/Militer Kekaisaran/Komandan dan pejabat militer senior/福康安/福康安.jpeg
+bca120efdc051c256f4bb3fbbe1f04685ee37e0cac1803438058429b456fdc2d  asset project/Struktur NPC untuk forbidden city/Militer Kekaisaran/Komandan dan pejabat militer senior/鄂辉/鄂辉.jpeg
+556830607dfb288103fa63a7a8f76db7ca1d935ea5472fe5346944a75fefcba5  asset project/Struktur NPC untuk forbidden city/Pemerintahan Daerah/Gubernur Jenderal (总督)/伍拉纳/伍拉纳.jpeg
+994c4547e289ca571bc79ea419eb4813e2070e1df4d40c1e279667275f3e8328  asset project/Struktur NPC untuk forbidden city/Pemerintahan Daerah/Gubernur Jenderal (总督)/保宁/保宁.jpeg
+6db84a990bab31404ace8427bc1508006b16793053d9f1ae85fde91c21ba3992  asset project/Struktur NPC untuk forbidden city/Pemerintahan Daerah/Gubernur Jenderal (总督)/勒保/勒保.jpeg
+88e6dc7aa0c6b8535a824e5a53a75ae8b437029feb782a757ef650239e83b8dc  asset project/Struktur NPC untuk forbidden city/Pemerintahan Daerah/Gubernur Jenderal (总督)/孙士毅/孙士毅.jpeg
+dd9f10a13137e388ed526d8d7c9877880521ba4191513c42924bee68e6ce0093  asset project/Struktur NPC untuk forbidden city/Pemerintahan Daerah/Gubernur Jenderal (总督)/富纲/富纲.jpeg
+f0691cb13ad894ecf1f0c919a010b3eadb28d17eaaa758417251ac766568c138  asset project/Struktur NPC untuk forbidden city/Pemerintahan Daerah/Gubernur Jenderal (总督)/梁肯堂/梁肯堂.jpeg
+6a0cbc4eb6a65fc58f234a925e2534d8f1916874c1e59ff1922d0cb4496388ce  asset project/Struktur NPC untuk forbidden city/Pemerintahan Daerah/Gubernur Jenderal (总督)/毕沅/毕沅.jpeg
+316878cf32b7cea979325d2521e339b48680b68032d2b0219f6e24f63b45f1b5  asset project/Struktur NPC untuk forbidden city/Pemerintahan Daerah/Gubernur Jenderal (总督)/福康安/福康安.jpeg
+95c57949b8a2a7c23928992cc86744c51723d9d331ab1ccc2a1695c8efc7b801  asset project/Struktur NPC untuk forbidden city/Pemerintahan Daerah/Gubernur Jenderal (总督)/鄂辉/鄂辉.jpeg
+ed810b75c22dba8131987390d954227983e78a7b40d484052195419354d8f831  asset project/Struktur NPC untuk forbidden city/Pemerintahan Daerah/Gubernur Provinsi (巡抚)/Anhui (安徽) sudah/何裕城/何裕城.jpeg
+ec6321a3da5eefc7146eeb7191b3674391abb7e50ef9d6d90cbc9d5578efd16d  asset project/Struktur NPC untuk forbidden city/Pemerintahan Daerah/Gubernur Provinsi (巡抚)/Anhui (安徽) sudah/康基田/康基田.jpeg
+4b7d5ab35cb79af01ec15fb9f9ad0c74f4d7a89232fc1fc6f7f3f3b60bf45c1d  asset project/Struktur NPC untuk forbidden city/Pemerintahan Daerah/Gubernur Provinsi (巡抚)/Anhui (安徽) sudah/朱珪/朱珪.jpeg
+4b7d5ab35cb79af01ec15fb9f9ad0c74f4d7a89232fc1fc6f7f3f3b60bf45c1d  asset project/Struktur NPC untuk forbidden city/Pemerintahan Daerah/Gubernur Provinsi (巡抚)/Fujian (福建) sudah/徐嗣曾/徐嗣曾.jpeg
+e8edbe75b6e11e628ee129ed6b432a45f50a04199572877ac7012c14aa45e3d4  asset project/Struktur NPC untuk forbidden city/Pemerintahan Daerah/Gubernur Provinsi (巡抚)/Fujian (福建) sudah/浦霖/浦霖.jpeg
+ef48dd89ba810d4b63e63a5539fb739b11fed9c583246cba2a1a00b262526ede  asset project/Struktur NPC untuk forbidden city/Pemerintahan Daerah/Gubernur Provinsi (巡抚)/Guangdong (广东) sudah/郭世勋/郭世勋.jpeg
+8b13d4e18a6ec6eddce9e1ba8b47256697048014552f241ae056680be2dee776  asset project/Struktur NPC untuk forbidden city/Pemerintahan Daerah/Gubernur Provinsi (巡抚)/Guangxi (广西) sudah/孙永清/孙永清.jpeg
+a308e235acc39513aeba4e422ea7e86356a4ef7f92c5956f691c7ddd8531cb76  asset project/Struktur NPC untuk forbidden city/Pemerintahan Daerah/Gubernur Provinsi (巡抚)/Guangxi (广西) sudah/陈用敷/陈用敷.jpeg
+e8edbe75b6e11e628ee129ed6b432a45f50a04199572877ac7012c14aa45e3d4  asset project/Struktur NPC untuk forbidden city/Pemerintahan Daerah/Gubernur Provinsi (巡抚)/Guizhou (贵州)sudah/额勒春/额勒春.jpeg
+e8edbe75b6e11e628ee129ed6b432a45f50a04199572877ac7012c14aa45e3d4  asset project/Struktur NPC untuk forbidden city/Pemerintahan Daerah/Gubernur Provinsi (巡抚)/Henan (河南) sudah/梁肯堂/梁肯堂.jpeg
+12587a1e3bfc48e1882cd3bd4c06476586fe80676b956b0701ec5676846c5229  asset project/Struktur NPC untuk forbidden city/Pemerintahan Daerah/Gubernur Provinsi (巡抚)/Henan (河南) sudah/穆和蔺/穆和蔺.jpeg
+77f15d4967461801fc696ad569cc5ad9ad58c790a6dbde33d64919fd26951251  asset project/Struktur NPC untuk forbidden city/Pemerintahan Daerah/Gubernur Provinsi (巡抚)/Hubei (湖北) sudah/惠龄/惠龄.jpeg
+f5fb6ee4aa0de1d786bc655d0918b71d3f31f2ea0861b6c57434fa983ae424cc  asset project/Struktur NPC untuk forbidden city/Pemerintahan Daerah/Gubernur Provinsi (巡抚)/Hubei (湖北) sudah/福宁/福宁.jpeg
+f4224d519aed10554d189c7596e2b4df0e3ec96094066cf2aa34025c7bcb89e3  asset project/Struktur NPC untuk forbidden city/Pemerintahan Daerah/Gubernur Provinsi (巡抚)/Hunan (湖南) sudah/冯光熊/冯光熊.jpeg
+04e10f10b98973c2799288a6d811ab7eba6235db4aa9fbad70c3c5d6af48b9bd  asset project/Struktur NPC untuk forbidden city/Pemerintahan Daerah/Gubernur Provinsi (巡抚)/Hunan (湖南) sudah/浦霖/浦霖.jpeg
+a578287fb1a6398e3cf774347e6372f41f2a764c3ecf48a5b0896f60700af714  asset project/Struktur NPC untuk forbidden city/Pemerintahan Daerah/Gubernur Provinsi (巡抚)/Jiangsu (江苏) sudah/福崧/福崧 jiangsu.jpeg
+a578287fb1a6398e3cf774347e6372f41f2a764c3ecf48a5b0896f60700af714  asset project/Struktur NPC untuk forbidden city/Pemerintahan Daerah/Gubernur Provinsi (巡抚)/Jiangxi (江西) sudah/何裕城/姚棻.jpeg
+e8edbe75b6e11e628ee129ed6b432a45f50a04199572877ac7012c14aa45e3d4  asset project/Struktur NPC untuk forbidden city/Pemerintahan Daerah/Gubernur Provinsi (巡抚)/Jiangxi (江西) sudah/姚棻/何裕城.jpeg
+8b13d4e18a6ec6eddce9e1ba8b47256697048014552f241ae056680be2dee776  asset project/Struktur NPC untuk forbidden city/Pemerintahan Daerah/Gubernur Provinsi (巡抚)/Shaanxi (陕西) sudah/秦承恩/秦承恩.jpeg
+a308e235acc39513aeba4e422ea7e86356a4ef7f92c5956f691c7ddd8531cb76  asset project/Struktur NPC untuk forbidden city/Pemerintahan Daerah/Gubernur Provinsi (巡抚)/Shandong (山东)/惠龄/惠龄.jpeg
+8b13d4e18a6ec6eddce9e1ba8b47256697048014552f241ae056680be2dee776  asset project/Struktur NPC untuk forbidden city/Pemerintahan Daerah/Gubernur Provinsi (巡抚)/Shandong (山东)/长麟/长麟.jpeg
+4b7d5ab35cb79af01ec15fb9f9ad0c74f4d7a89232fc1fc6f7f3f3b60bf45c1d  asset project/Struktur NPC untuk forbidden city/Pemerintahan Daerah/Gubernur Provinsi (巡抚)/Shanxi (山西) sudah/书麟/书麟.jpeg
+4b7d5ab35cb79af01ec15fb9f9ad0c74f4d7a89232fc1fc6f7f3f3b60bf45c1d  asset project/Struktur NPC untuk forbidden city/Pemerintahan Daerah/Gubernur Provinsi (巡抚)/Shanxi (山西) sudah/海宁/海宁.jpeg
+12587a1e3bfc48e1882cd3bd4c06476586fe80676b956b0701ec5676846c5229  asset project/Struktur NPC untuk forbidden city/Pemerintahan Daerah/Gubernur Provinsi (巡抚)/Yunnan (云南) sudah/谭尚忠/谭尚忠.jpeg
+ef48dd89ba810d4b63e63a5539fb739b11fed9c583246cba2a1a00b262526ede  asset project/Struktur NPC untuk forbidden city/Pemerintahan Daerah/Gubernur Provinsi (巡抚)/Zhejiang (浙江) sudah/海宁/海宁.jpeg
+f4224d519aed10554d189c7596e2b4df0e3ec96094066cf2aa34025c7bcb89e3  asset project/Struktur NPC untuk forbidden city/Pemerintahan Daerah/Gubernur Provinsi (巡抚)/Zhejiang (浙江) sudah/琅玕/琅玕.jpeg
+ef48dd89ba810d4b63e63a5539fb739b11fed9c583246cba2a1a00b262526ede  asset project/Struktur NPC untuk forbidden city/Pemerintahan Daerah/Gubernur Provinsi (巡抚)/Zhejiang (浙江) sudah/福崧/福崧.jpeg
+27f208fac27106ba89e96d9a1cc0fb66532eccb2a7f339fa6ad854df9d990179  asset project/Struktur NPC untuk forbidden city/Penasihat Kekaisaran/Grand Councillors (军机大臣)/和珅/sujud 和珅.jpeg
+297f024e2e1fc0b02ae6d938e803f6168bc322e5564e29327f3f90916118fe61  asset project/Struktur NPC untuk forbidden city/Penasihat Kekaisaran/Grand Councillors (军机大臣)/和珅/和珅.jpeg
+c98fb7650141a0edcd450fb5a786d10806950768f3eb9144d7055aa7f188d2aa  asset project/Struktur NPC untuk forbidden city/Penasihat Kekaisaran/Grand Councillors (军机大臣)/庆桂/庆桂.jpeg
+c67d1cb1ffc3f018d891fef6a2c6df05b31494c1fb9666c7ce2098b1c63f5ff2  asset project/Struktur NPC untuk forbidden city/Penasihat Kekaisaran/Grand Councillors (军机大臣)/王杰/王杰.jpeg
+75fe81990c693755a99ae109e2a6bf09a97e16aa1c6f829282af109557b18da3  asset project/Struktur NPC untuk forbidden city/Penasihat Kekaisaran/Grand Councillors (军机大臣)/福长安/福长安.jpeg
+2d9d9eb0ef4d2ebd52e667bd436e36839c51593de09758e0e6c56b19173b1f58  asset project/Struktur NPC untuk forbidden city/Penasihat Kekaisaran/Grand Councillors (军机大臣)/董诰/董诰.jpeg
+bced0b8b24a8ebb1049e51e1e59bcead5e5190acc4853b4244d0fe21d1c5ec37  asset project/Struktur NPC untuk forbidden city/Penasihat Kekaisaran/Grand Councillors (军机大臣)/阿桂/sujud 阿桂.jpeg
+c952cf5c69c4e9106950641cef89fb050727790c0f045acb5c6770133d81c4e6  asset project/Struktur NPC untuk forbidden city/Penasihat Kekaisaran/Grand Councillors (军机大臣)/阿桂/阿桂.jpeg
+27f208fac27106ba89e96d9a1cc0fb66532eccb2a7f339fa6ad854df9d990179  asset project/Struktur NPC untuk forbidden city/Penasihat Kekaisaran/Grand Secretaries (大学士)/和珅/sujud 和珅.jpeg
+297f024e2e1fc0b02ae6d938e803f6168bc322e5564e29327f3f90916118fe61  asset project/Struktur NPC untuk forbidden city/Penasihat Kekaisaran/Grand Secretaries (大学士)/和珅/和珅.jpeg
+9ce4fef25fd8422cf9f3c9b25ce59689b73a688d1d45f79bbd1975fa6f5059c9  asset project/Struktur NPC untuk forbidden city/Penasihat Kekaisaran/Grand Secretaries (大学士)/嵇璜/嵇璜.jpeg
+59a7ed90163f5e48732f7e2ffa290daa43c53119845d790ae4da93e87d62069f  asset project/Struktur NPC untuk forbidden city/Penasihat Kekaisaran/Grand Secretaries (大学士)/王杰/王杰.jpeg
+bced0b8b24a8ebb1049e51e1e59bcead5e5190acc4853b4244d0fe21d1c5ec37  asset project/Struktur NPC untuk forbidden city/Penasihat Kekaisaran/Grand Secretaries (大学士)/阿桂/sujud 阿桂.jpeg
+c952cf5c69c4e9106950641cef89fb050727790c0f045acb5c6770133d81c4e6  asset project/Struktur NPC untuk forbidden city/Penasihat Kekaisaran/Grand Secretaries (大学士)/阿桂/阿桂.jpeg

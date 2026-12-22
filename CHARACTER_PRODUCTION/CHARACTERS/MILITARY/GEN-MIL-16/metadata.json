@@ -1,0 +1,25 @@
+{
+ "character_id": "GEN-MIL-16",
+ "display_name": "Prajurit Penjaga Gerbang",
+ "mandarin_name": "守门兵",
+ "pinyin": "Shoumen Bing",
+ "role": "Penjaga gerbang; memenuhi gate guard roster induk",
+ "category": "MILITARY",
+ "historical_status": "GENERIC_FICTIONAL",
+ "source_images": [],
+ "variant_of": null,
+ "rig_version": "qing_voxel-1",
+ "actions": [
+  "ACT_GEN-MIL-16_BOW",
+  "ACT_GEN-MIL-16_GUARD",
+  "ACT_GEN-MIL-16_IDLE",
+  "ACT_GEN-MIL-16_SALUTE_KNEEL",
+  "ACT_GEN-MIL-16_WALK"
+ ],
+ "blend_file": "GEN-MIL-16.blend",
+ "glb_file": "exports/GEN-MIL-16.glb",
+ "approval": "FINALIZED",
+ "prd": "MISS-022, MISS-045; docs/10 gate guard",
+ "blender_version": "5.2.0 LTS",
+ "verification_sources": []
+}

@@ -1,0 +1,25 @@
+{
+ "character_id": "GEN-MIL-17",
+ "display_name": "Prajurit Patroli",
+ "mandarin_name": "巡逻兵",
+ "pinyin": "Xunluo Bing",
+ "role": "Patroli malam; memenuhi patrol guard roster induk",
+ "category": "MILITARY",
+ "historical_status": "GENERIC_FICTIONAL",
+ "source_images": [],
+ "variant_of": null,
+ "rig_version": "qing_voxel-1",
+ "actions": [
+  "ACT_GEN-MIL-17_BOW",
+  "ACT_GEN-MIL-17_IDLE",
+  "ACT_GEN-MIL-17_POINT",
+  "ACT_GEN-MIL-17_SALUTE_KNEEL",
+  "ACT_GEN-MIL-17_WALK"
+ ],
+ "blend_file": "GEN-MIL-17.blend",
+ "glb_file": "exports/GEN-MIL-17.glb",
+ "approval": "FINALIZED",
+ "prd": "MISS-023, MISS-046; docs/10 patrol guard",
+ "blender_version": "5.2.0 LTS",
+ "verification_sources": []
+}

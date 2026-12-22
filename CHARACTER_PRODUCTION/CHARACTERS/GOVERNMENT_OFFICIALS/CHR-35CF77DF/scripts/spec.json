@@ -1,0 +1,41 @@
+{
+ "style": "official",
+ "cap": "court",
+ "feather": 1,
+ "hem": "scroll",
+ "slit": 1,
+ "wide": 1,
+ "act": "PRESENT",
+ "collar": "stepped",
+ "chest": "bird",
+ "shoulder": "GOLD",
+ "cuff": "GREYBLUE",
+ "under": "STRIPEB",
+ "ustripe": "WAVE_LIGHT",
+ "beads": "CORAL",
+ "right": "scroll",
+ "left": "abacus",
+ "finial": "JADE",
+ "neck": "NAVY",
+ "robe": "MAROON",
+ "beard": "circle",
+ "blong": 1,
+ "waist": [
+  [
+   "pouch",
+   2.6
+  ]
+ ],
+ "interp": "sempoa dan lencana burung emas",
+ "id": "CHR-35CF77DF",
+ "name": "Bayansan",
+ "zh": "巴延三",
+ "pinyin": "Bayansan",
+ "cat": "GOVERNMENT_OFFICIALS",
+ "role": "Menteri Keuangan (Manchu)",
+ "src": [
+  3,
+  4
+ ],
+ "kind": "NAMED"
+}

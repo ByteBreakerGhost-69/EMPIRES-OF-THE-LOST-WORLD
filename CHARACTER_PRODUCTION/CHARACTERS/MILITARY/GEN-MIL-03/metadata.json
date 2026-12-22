@@ -1,0 +1,25 @@
+{
+ "character_id": "GEN-MIL-03",
+ "display_name": "Pengawal Kaisar",
+ "mandarin_name": "御前侍卫",
+ "pinyin": "Yuqian Shiwei",
+ "role": "Pengawal pribadi kaisar; memenuhi bodyguard roster induk",
+ "category": "MILITARY",
+ "historical_status": "GENERIC_FICTIONAL",
+ "source_images": [],
+ "variant_of": null,
+ "rig_version": "qing_voxel-1",
+ "actions": [
+  "ACT_GEN-MIL-03_BOW",
+  "ACT_GEN-MIL-03_IDLE",
+  "ACT_GEN-MIL-03_SALUTE_KNEEL",
+  "ACT_GEN-MIL-03_STRIKE",
+  "ACT_GEN-MIL-03_WALK"
+ ],
+ "blend_file": "GEN-MIL-03.blend",
+ "glb_file": "exports/GEN-MIL-03.glb",
+ "approval": "FINALIZED",
+ "prd": "MISS-009, MISS-035; docs/10 bodyguard",
+ "blender_version": "5.2.0 LTS",
+ "verification_sources": []
+}

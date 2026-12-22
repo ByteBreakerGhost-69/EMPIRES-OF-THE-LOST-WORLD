@@ -1,0 +1,41 @@
+{
+ "style": "official",
+ "cap": "court",
+ "feather": 1,
+ "hem": "wave",
+ "slit": 1,
+ "wide": 1,
+ "act": "PRESENT",
+ "robe": "NAVY",
+ "collar": "pointed",
+ "chest": "dragon",
+ "cuff": "NAVY",
+ "under": "STRIPEB",
+ "ustripe": "WAVE_LIGHT",
+ "beads": "BEAD",
+ "beads2": "BLUEBEAD",
+ "belt": "BLACK",
+ "finial": "RUBY",
+ "left": "tablet",
+ "waist": [
+  [
+   "pouch",
+   2.6
+  ]
+ ],
+ "glasses": "round",
+ "bcol": "GREYHAIR",
+ "beard": "goatee_l",
+ "right": "folio",
+ "interp": "folio",
+ "id": "CHR-9F73EB9B",
+ "name": "Fugang",
+ "zh": "富纲",
+ "pinyin": "Fugang",
+ "cat": "GOVERNMENT_OFFICIALS",
+ "role": "Gubernur Jenderal",
+ "src": [
+  33
+ ],
+ "kind": "NAMED"
+}

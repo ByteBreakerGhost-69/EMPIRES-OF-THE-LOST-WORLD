@@ -1,0 +1,49 @@
+{
+ "style": "official",
+ "cap": "court",
+ "feather": 1,
+ "hem": "wave",
+ "slit": 1,
+ "wide": 1,
+ "act": "PRESENT",
+ "robe": "NAVY",
+ "collar": "pointed",
+ "chest": "dragon",
+ "cuff": "TRIMTEAL",
+ "under": "STRIPEB",
+ "ustripe": "WAVE_LIGHT",
+ "beads": "BEAD",
+ "beads2": "BLUEBEAD",
+ "belt": "BLACK",
+ "finial": "SAPPHIRE",
+ "left": "tablet",
+ "waist": [
+  [
+   "pouch",
+   2.6,
+   "BRASS",
+   "GREEN"
+  ]
+ ],
+ "hair": "GREYHAIR",
+ "elder": 1,
+ "glasses": "round",
+ "beard": "droop",
+ "wavec": [
+  "TEALW_LIGHT",
+  "TEALW",
+  "TEALW_DARK"
+ ],
+ "right": "openfan",
+ "interp": "kipas",
+ "id": "CHR-BF5036C7",
+ "name": "Guo Shixun",
+ "zh": "郭世勋",
+ "pinyin": "Guo Shixun",
+ "cat": "GOVERNMENT_OFFICIALS",
+ "role": "Gubernur provinsi Guangdong",
+ "src": [
+  43
+ ],
+ "kind": "NAMED"
+}

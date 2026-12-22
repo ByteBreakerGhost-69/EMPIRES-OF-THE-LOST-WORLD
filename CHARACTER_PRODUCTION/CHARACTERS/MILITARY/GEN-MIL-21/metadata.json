@@ -1,0 +1,25 @@
+{
+ "character_id": "GEN-MIL-21",
+ "display_name": "Prajurit Meriam Provinsi",
+ "mandarin_name": "炮兵（省）",
+ "pinyin": "Pao Bing (Sheng)",
+ "role": "Awak meriam provinsi",
+ "category": "MILITARY",
+ "historical_status": "GENERIC_FICTIONAL",
+ "source_images": [],
+ "variant_of": null,
+ "rig_version": "qing_voxel-1",
+ "actions": [
+  "ACT_GEN-MIL-21_BOW",
+  "ACT_GEN-MIL-21_IDLE",
+  "ACT_GEN-MIL-21_SALUTE_KNEEL",
+  "ACT_GEN-MIL-21_WALK",
+  "ACT_GEN-MIL-21_WORK"
+ ],
+ "blend_file": "GEN-MIL-21.blend",
+ "glb_file": "exports/GEN-MIL-21.glb",
+ "approval": "FINALIZED",
+ "prd": "MISS-027, MISS-050; MISS-020",
+ "blender_version": "5.2.0 LTS",
+ "verification_sources": []
+}

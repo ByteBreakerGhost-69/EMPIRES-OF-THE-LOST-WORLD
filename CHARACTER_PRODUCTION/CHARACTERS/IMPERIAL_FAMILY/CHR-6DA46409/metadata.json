@@ -1,0 +1,29 @@
+{
+ "character_id": "CHR-6DA46409",
+ "display_name": "Yonglin",
+ "mandarin_name": "永璘",
+ "pinyin": "Yonglin",
+ "role": "Putra kaisar",
+ "category": "IMPERIAL_FAMILY",
+ "historical_status": "NEEDS_VERIFICATION",
+ "source_images": [
+  "SOURCE_ASSETS/asset project/Struktur NPC untuk forbidden city/keluarga kekaisaran/putra kaisar/永璘/永璘.jpeg"
+ ],
+ "variant_of": null,
+ "rig_version": "qing_voxel-1",
+ "actions": [
+  "ACT_CHR-6DA46409_BOW",
+  "ACT_CHR-6DA46409_IDLE",
+  "ACT_CHR-6DA46409_KOWTOW",
+  "ACT_CHR-6DA46409_PRESENT",
+  "ACT_CHR-6DA46409_WALK"
+ ],
+ "blend_file": "CHR-6DA46409.blend",
+ "glb_file": "exports/CHR-6DA46409.glb",
+ "approval": "FINALIZED",
+ "prd": [
+  "SRC-015"
+ ],
+ "blender_version": "5.2.0 LTS",
+ "verification_sources": []
+}

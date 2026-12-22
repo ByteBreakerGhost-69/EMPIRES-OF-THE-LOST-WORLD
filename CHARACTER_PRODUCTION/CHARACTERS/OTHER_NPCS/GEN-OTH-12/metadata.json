@@ -1,0 +1,25 @@
+{
+ "character_id": "GEN-OTH-12",
+ "display_name": "Pekerja Servis",
+ "mandarin_name": "杂役",
+ "pinyin": "Zayi",
+ "role": "Pekerja kebersihan dan air",
+ "category": "OTHER_NPCS",
+ "historical_status": "GENERIC_FICTIONAL",
+ "source_images": [],
+ "variant_of": null,
+ "rig_version": "qing_voxel-1",
+ "actions": [
+  "ACT_GEN-OTH-12_BOW",
+  "ACT_GEN-OTH-12_IDLE",
+  "ACT_GEN-OTH-12_KOWTOW",
+  "ACT_GEN-OTH-12_WALK",
+  "ACT_GEN-OTH-12_WORK"
+ ],
+ "blend_file": "GEN-OTH-12.blend",
+ "glb_file": "exports/GEN-OTH-12.glb",
+ "approval": "FINALIZED",
+ "prd": "MISS-054",
+ "blender_version": "5.2.0 LTS",
+ "verification_sources": []
+}

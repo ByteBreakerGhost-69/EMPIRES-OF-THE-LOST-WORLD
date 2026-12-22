@@ -1,0 +1,35 @@
+{
+ "style": "civil",
+ "cap": "skull",
+ "robe": "GREEN",
+ "lapel": "cross",
+ "edge": "CREAM",
+ "neck": "WHITE",
+ "belt": "CREAM",
+ "cuff": null,
+ "act": "GREET",
+ "trouser": "INDIGO",
+ "boot": "BLACK",
+ "miss": "docs/10 physician/healer",
+ "capcol": "GREEN",
+ "knob": "CREAM",
+ "hair": "WHITEHAIR",
+ "beard": "droop",
+ "elder": 1,
+ "right": "medbox",
+ "waist": [
+  [
+   "gourd",
+   -2.4
+  ]
+ ],
+ "sash": 1,
+ "id": "GEN-OTH-07",
+ "name": "Tabib",
+ "zh": "郎中",
+ "pinyin": "Langzhong",
+ "cat": "OTHER_NPCS",
+ "role": "Tabib",
+ "src": [],
+ "kind": "GENERIC_FICTIONAL"
+}

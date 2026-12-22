@@ -1,0 +1,42 @@
+{
+ "style": "lady",
+ "female": 1,
+ "cap": "liangbatou",
+ "queue": 0,
+ "lapel": "pipa",
+ "collar": "round",
+ "wide": 1,
+ "beads": "PALEBEAD",
+ "hem": null,
+ "right": "handkerchief",
+ "undercuff": "PEARL",
+ "boot": "CREAM",
+ "sole": "PEARL",
+ "act": "GREET",
+ "neck": "SKIN",
+ "robe": "PEACH",
+ "edge": "TRIMGREEN",
+ "cuff": "TRIMGREEN",
+ "under": "PALETEAL",
+ "motif": 20,
+ "crown": [
+  "PINK",
+  "peony"
+ ],
+ "sidef": "KING",
+ "backf": "PINK",
+ "tassel": "PINK",
+ "pendant": "PINK",
+ "left": "sealbox",
+ "interp": "kotak perhiasan di tangan kiri",
+ "id": "CHR-2368D830",
+ "name": "Selir Mulia Yu",
+ "zh": "愉贵妃",
+ "pinyin": "Yu Guifei",
+ "cat": "IMPERIAL_FAMILY",
+ "role": "Selir kaisar",
+ "src": [
+  20
+ ],
+ "kind": "NAMED"
+}

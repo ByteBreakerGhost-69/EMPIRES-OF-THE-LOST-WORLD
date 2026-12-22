@@ -1,0 +1,31 @@
+{
+ "character_id": "CHR-E90BDECE",
+ "display_name": "Ji Huang (Kementerian Pekerjaan Umum)",
+ "mandarin_name": "嵇璜",
+ "pinyin": "Ji Huang",
+ "role": "Menteri Pekerjaan Umum",
+ "category": "GOVERNMENT_OFFICIALS",
+ "historical_status": "NEEDS_VERIFICATION",
+ "source_images": [
+  "SOURCE_ASSETS/asset project/Struktur NPC untuk forbidden city/Enam kementrian/Enam kementerian utama (六部)/Kementerian Pekerjaan Umum (工部)/嵇璜.jpeg",
+  "SOURCE_ASSETS/asset project/Struktur NPC untuk forbidden city/Enam kementrian/Enam kementerian utama (六部)/Kementerian Pekerjaan Umum (工部)/sujud 嵇璜.jpeg"
+ ],
+ "variant_of": "CHR-BD72319C",
+ "rig_version": "qing_voxel-1",
+ "actions": [
+  "ACT_CHR-E90BDECE_BOW",
+  "ACT_CHR-E90BDECE_IDLE",
+  "ACT_CHR-E90BDECE_KOWTOW",
+  "ACT_CHR-E90BDECE_PRESENT",
+  "ACT_CHR-E90BDECE_WALK"
+ ],
+ "blend_file": "CHR-E90BDECE.blend",
+ "glb_file": "exports/CHR-E90BDECE.glb",
+ "approval": "FINALIZED",
+ "prd": [
+  "SRC-008",
+  "SRC-007"
+ ],
+ "blender_version": "5.2.0 LTS",
+ "verification_sources": []
+}

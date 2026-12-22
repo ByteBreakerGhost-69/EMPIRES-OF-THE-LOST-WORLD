@@ -1,0 +1,50 @@
+{
+ "style": "official",
+ "cap": "fur",
+ "feather": 1,
+ "hem": "scroll",
+ "slit": 1,
+ "wide": 1,
+ "act": "PRESENT",
+ "collar": "stepped",
+ "chest": "crane",
+ "shoulder": null,
+ "cuff": "NAVY",
+ "under": "STRIPEB",
+ "ustripe": "WAVE_LIGHT",
+ "beads": "BEAD",
+ "right": "scroll",
+ "left": [
+  "books"
+ ],
+ "finial": "JADE",
+ "neck": "NAVY",
+ "robe": "NAVY",
+ "collarc": [
+  "NAVY",
+  "GOLD_DARK"
+ ],
+ "hair": "GREYHAIR",
+ "beard": "goatee_l",
+ "elder": 1,
+ "waist": [
+  [
+   "sabre",
+   4.9
+  ]
+ ],
+ "interp": "topi berbulu, pedang pinggang (slot militer MISS-007) dan buku",
+ "id": "CHR-6DC42B47",
+ "name": "Agui",
+ "zh": "阿桂",
+ "pinyin": "Agui",
+ "cat": "GRAND_COUNCIL",
+ "role": "Dewan Agung dan Sekretaris Agung; juga slot militer kosong",
+ "src": [
+  72,
+  78,
+  71,
+  77
+ ],
+ "kind": "NAMED"
+}

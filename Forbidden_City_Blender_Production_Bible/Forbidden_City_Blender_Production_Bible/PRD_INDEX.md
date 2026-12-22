@@ -1,0 +1,256 @@
+# Master PRD Index — 237 PRD modular
+
+Jumlah PRD: **237**
+
+PRD dibagi menjadi dokumen kecil agar Claude Code dapat mengerjakan proyek secara bertahap, bukan mencoba membangun seluruh dunia sekaligus. Setiap PRD memiliki objective, source context, deliverables, workflow, technical requirements, acceptance criteria, risk notes, dan evidence requirements.
+
+## Urutan implementasi yang disarankan
+1. Governance dan visual bible.
+2. Audit 78 file sumber serta duplicate/identity registry.
+3. Satu vertical slice: satu pejabat sipil + satu anggota keluarga kekaisaran + satu prajurit generik.
+4. Approve model proportions, materials, rig dan export.
+5. Convert semua source references menjadi 3D.
+6. Build missing category NPCs.
+7. Complete reusable wardrobe/props.
+8. Add animations, then presentation scenes.
+9. Run validation and package final outputs.
+
+## Daftar PRD
+
+- **SRC-001 — Konversi referensi 001 ke model 3D — 明亮** — Konversi file sujud 明亮.jpeg menjadi model 3D; aksi sujud.
+- **SRC-002 — Konversi referensi 002 ke model 3D — 明亮** — Konversi file 明亮.jpeg menjadi model 3D; model karakter multi-view.
+- **SRC-003 — Konversi referensi 003 ke model 3D — Bayansan (巴延三) — Menteri Keuangan Manchu.** — Konversi file Bayansan (巴延三) — Menteri Keuangan Manchu..jpeg menjadi model 3D; model karakter multi-view.
+- **SRC-004 — Konversi referensi 004 ke model 3D — Bayansan (巴延三) — Menteri Keuangan Manchu.** — Konversi file sujud Bayansan (巴延三) — Menteri Keuangan Manchu..jpeg menjadi model 3D; aksi sujud.
+- **SRC-005 — Konversi referensi 005 ke model 3D — Dong Gao (董诰) — Menteri Keuangan Han.** — Konversi file Dong Gao (董诰) — Menteri Keuangan Han..jpeg menjadi model 3D; model karakter multi-view.
+- **SRC-006 — Konversi referensi 006 ke model 3D — Dong Gao (董诰) — Menteri Keuangan Han.** — Konversi file sujud Dong Gao (董诰) — Menteri Keuangan Han..jpeg menjadi model 3D; aksi sujud.
+- **SRC-007 — Konversi referensi 007 ke model 3D — 嵇璜** — Konversi file sujud 嵇璜.jpeg menjadi model 3D; aksi sujud.
+- **SRC-008 — Konversi referensi 008 ke model 3D — 嵇璜** — Konversi file 嵇璜.jpeg menjadi model 3D; model karakter multi-view.
+- **SRC-009 — Konversi referensi 009 ke model 3D — 刘峨** — Konversi file sujud 刘峨.jpeg menjadi model 3D; aksi sujud.
+- **SRC-010 — Konversi referensi 010 ke model 3D — 刘峨** — Konversi file 刘峨.jpeg menjadi model 3D; model karakter multi-view.
+- **SRC-011 — Konversi referensi 011 ke model 3D — 鄂尔泰** — Konversi file sujud 鄂尔泰.jpeg menjadi model 3D; aksi sujud.
+- **SRC-012 — Konversi referensi 012 ke model 3D — 鄂尔泰** — Konversi file 鄂尔泰.jpeg menjadi model 3D; model karakter multi-view.
+- **SRC-013 — Konversi referensi 013 ke model 3D — Kaisar Qianlong (乾隆帝)** — Konversi file Kaisar Qianlong (乾隆帝).jpeg menjadi model 3D; model karakter multi-view.
+- **SRC-014 — Konversi referensi 014 ke model 3D — 永琰** — Konversi file 永琰.jpeg menjadi model 3D; model karakter multi-view.
+- **SRC-015 — Konversi referensi 015 ke model 3D — 永璘** — Konversi file 永璘.jpeg menjadi model 3D; model karakter multi-view.
+- **SRC-016 — Konversi referensi 016 ke model 3D — 固伦和孝公主** — Konversi file 固伦和孝公主.jpeg menjadi model 3D; model karakter multi-view.
+- **SRC-017 — Konversi referensi 017 ke model 3D — 固伦和敬公主** — Konversi file 固伦和敬公主.jpeg menjadi model 3D; model karakter multi-view.
+- **SRC-018 — Konversi referensi 018 ke model 3D — 婉贵妃** — Konversi file 婉贵妃.jpeg menjadi model 3D; model karakter multi-view.
+- **SRC-019 — Konversi referensi 019 ke model 3D — 循贵妃** — Konversi file 循贵妃.jpeg menjadi model 3D; model karakter multi-view.
+- **SRC-020 — Konversi referensi 020 ke model 3D — 愉贵妃** — Konversi file 愉贵妃.jpeg menjadi model 3D; model karakter multi-view.
+- **SRC-021 — Konversi referensi 021 ke model 3D — 穎贵妃** — Konversi file 穎贵妃.jpeg menjadi model 3D; model karakter multi-view.
+- **SRC-022 — Konversi referensi 022 ke model 3D — 舒常** — Konversi file 舒常.jpeg menjadi model 3D; model karakter multi-view.
+- **SRC-023 — Konversi referensi 023 ke model 3D — 舒常** — Konversi file 舒常.jpeg menjadi model 3D; model karakter multi-view.
+- **SRC-024 — Konversi referensi 024 ke model 3D — 喀宁阿** — Konversi file 喀宁阿.jpeg menjadi model 3D; model karakter multi-view.
+- **SRC-025 — Konversi referensi 025 ke model 3D — 明亮** — Konversi file 明亮.jpeg menjadi model 3D; model karakter multi-view.
+- **SRC-026 — Konversi referensi 026 ke model 3D — 海兰察** — Konversi file 海兰察.jpeg menjadi model 3D; model karakter multi-view.
+- **SRC-027 — Konversi referensi 027 ke model 3D — 福康安** — Konversi file 福康安.jpeg menjadi model 3D; model karakter multi-view.
+- **SRC-028 — Konversi referensi 028 ke model 3D — 鄂辉** — Konversi file 鄂辉.jpeg menjadi model 3D; model karakter multi-view.
+- **SRC-029 — Konversi referensi 029 ke model 3D — 伍拉纳** — Konversi file 伍拉纳.jpeg menjadi model 3D; model karakter multi-view.
+- **SRC-030 — Konversi referensi 030 ke model 3D — 保宁** — Konversi file 保宁.jpeg menjadi model 3D; model karakter multi-view.
+- **SRC-031 — Konversi referensi 031 ke model 3D — 勒保** — Konversi file 勒保.jpeg menjadi model 3D; model karakter multi-view.
+- **SRC-032 — Konversi referensi 032 ke model 3D — 孙士毅** — Konversi file 孙士毅.jpeg menjadi model 3D; model karakter multi-view.
+- **SRC-033 — Konversi referensi 033 ke model 3D — 富纲** — Konversi file 富纲.jpeg menjadi model 3D; model karakter multi-view.
+- **SRC-034 — Konversi referensi 034 ke model 3D — 梁肯堂** — Konversi file 梁肯堂.jpeg menjadi model 3D; model karakter multi-view.
+- **SRC-035 — Konversi referensi 035 ke model 3D — 毕沅** — Konversi file 毕沅.jpeg menjadi model 3D; model karakter multi-view.
+- **SRC-036 — Konversi referensi 036 ke model 3D — 福康安** — Konversi file 福康安.jpeg menjadi model 3D; model karakter multi-view.
+- **SRC-037 — Konversi referensi 037 ke model 3D — 鄂辉** — Konversi file 鄂辉.jpeg menjadi model 3D; model karakter multi-view.
+- **SRC-038 — Konversi referensi 038 ke model 3D — 何裕城** — Konversi file 何裕城.jpeg menjadi model 3D; model karakter multi-view.
+- **SRC-039 — Konversi referensi 039 ke model 3D — 康基田** — Konversi file 康基田.jpeg menjadi model 3D; model karakter multi-view.
+- **SRC-040 — Konversi referensi 040 ke model 3D — 朱珪** — Konversi file 朱珪.jpeg menjadi model 3D; model karakter multi-view.
+- **SRC-041 — Konversi referensi 041 ke model 3D — 徐嗣曾** — Konversi file 徐嗣曾.jpeg menjadi model 3D; model karakter multi-view.
+- **SRC-042 — Konversi referensi 042 ke model 3D — 浦霖** — Konversi file 浦霖.jpeg menjadi model 3D; model karakter multi-view.
+- **SRC-043 — Konversi referensi 043 ke model 3D — 郭世勋** — Konversi file 郭世勋.jpeg menjadi model 3D; model karakter multi-view.
+- **SRC-044 — Konversi referensi 044 ke model 3D — 孙永清** — Konversi file 孙永清.jpeg menjadi model 3D; model karakter multi-view.
+- **SRC-045 — Konversi referensi 045 ke model 3D — 陈用敷** — Konversi file 陈用敷.jpeg menjadi model 3D; model karakter multi-view.
+- **SRC-046 — Konversi referensi 046 ke model 3D — 额勒春** — Konversi file 额勒春.jpeg menjadi model 3D; model karakter multi-view.
+- **SRC-047 — Konversi referensi 047 ke model 3D — 梁肯堂** — Konversi file 梁肯堂.jpeg menjadi model 3D; model karakter multi-view.
+- **SRC-048 — Konversi referensi 048 ke model 3D — 穆和蔺** — Konversi file 穆和蔺.jpeg menjadi model 3D; model karakter multi-view.
+- **SRC-049 — Konversi referensi 049 ke model 3D — 惠龄** — Konversi file 惠龄.jpeg menjadi model 3D; model karakter multi-view.
+- **SRC-050 — Konversi referensi 050 ke model 3D — 福宁** — Konversi file 福宁.jpeg menjadi model 3D; model karakter multi-view.
+- **SRC-051 — Konversi referensi 051 ke model 3D — 冯光熊** — Konversi file 冯光熊.jpeg menjadi model 3D; model karakter multi-view.
+- **SRC-052 — Konversi referensi 052 ke model 3D — 浦霖** — Konversi file 浦霖.jpeg menjadi model 3D; model karakter multi-view.
+- **SRC-053 — Konversi referensi 053 ke model 3D — 福崧 jiangsu** — Konversi file 福崧 jiangsu.jpeg menjadi model 3D; model karakter multi-view.
+- **SRC-054 — Konversi referensi 054 ke model 3D — 姚棻** — Konversi file 姚棻.jpeg menjadi model 3D; model karakter multi-view.
+- **SRC-055 — Konversi referensi 055 ke model 3D — 何裕城** — Konversi file 何裕城.jpeg menjadi model 3D; model karakter multi-view.
+- **SRC-056 — Konversi referensi 056 ke model 3D — 秦承恩** — Konversi file 秦承恩.jpeg menjadi model 3D; model karakter multi-view.
+- **SRC-057 — Konversi referensi 057 ke model 3D — 惠龄** — Konversi file 惠龄.jpeg menjadi model 3D; model karakter multi-view.
+- **SRC-058 — Konversi referensi 058 ke model 3D — 长麟** — Konversi file 长麟.jpeg menjadi model 3D; model karakter multi-view.
+- **SRC-059 — Konversi referensi 059 ke model 3D — 书麟** — Konversi file 书麟.jpeg menjadi model 3D; model karakter multi-view.
+- **SRC-060 — Konversi referensi 060 ke model 3D — 海宁** — Konversi file 海宁.jpeg menjadi model 3D; model karakter multi-view.
+- **SRC-061 — Konversi referensi 061 ke model 3D — 谭尚忠** — Konversi file 谭尚忠.jpeg menjadi model 3D; model karakter multi-view.
+- **SRC-062 — Konversi referensi 062 ke model 3D — 海宁** — Konversi file 海宁.jpeg menjadi model 3D; model karakter multi-view.
+- **SRC-063 — Konversi referensi 063 ke model 3D — 琅玕** — Konversi file 琅玕.jpeg menjadi model 3D; model karakter multi-view.
+- **SRC-064 — Konversi referensi 064 ke model 3D — 福崧** — Konversi file 福崧.jpeg menjadi model 3D; model karakter multi-view.
+- **SRC-065 — Konversi referensi 065 ke model 3D — 和珅** — Konversi file sujud 和珅.jpeg menjadi model 3D; aksi sujud.
+- **SRC-066 — Konversi referensi 066 ke model 3D — 和珅** — Konversi file 和珅.jpeg menjadi model 3D; model karakter multi-view.
+- **SRC-067 — Konversi referensi 067 ke model 3D — 庆桂** — Konversi file 庆桂.jpeg menjadi model 3D; model karakter multi-view.
+- **SRC-068 — Konversi referensi 068 ke model 3D — 王杰** — Konversi file 王杰.jpeg menjadi model 3D; model karakter multi-view.
+- **SRC-069 — Konversi referensi 069 ke model 3D — 福长安** — Konversi file 福长安.jpeg menjadi model 3D; model karakter multi-view.
+- **SRC-070 — Konversi referensi 070 ke model 3D — 董诰** — Konversi file 董诰.jpeg menjadi model 3D; model karakter multi-view.
+- **SRC-071 — Konversi referensi 071 ke model 3D — 阿桂** — Konversi file sujud 阿桂.jpeg menjadi model 3D; aksi sujud.
+- **SRC-072 — Konversi referensi 072 ke model 3D — 阿桂** — Konversi file 阿桂.jpeg menjadi model 3D; model karakter multi-view.
+- **SRC-073 — Konversi referensi 073 ke model 3D — 和珅** — Konversi file sujud 和珅.jpeg menjadi model 3D; aksi sujud.
+- **SRC-074 — Konversi referensi 074 ke model 3D — 和珅** — Konversi file 和珅.jpeg menjadi model 3D; model karakter multi-view.
+- **SRC-075 — Konversi referensi 075 ke model 3D — 嵇璜** — Konversi file 嵇璜.jpeg menjadi model 3D; model karakter multi-view.
+- **SRC-076 — Konversi referensi 076 ke model 3D — 王杰** — Konversi file 王杰.jpeg menjadi model 3D; model karakter multi-view.
+- **SRC-077 — Konversi referensi 077 ke model 3D — 阿桂** — Konversi file sujud 阿桂.jpeg menjadi model 3D; aksi sujud.
+- **SRC-078 — Konversi referensi 078 ke model 3D — 阿桂** — Konversi file 阿桂.jpeg menjadi model 3D; model karakter multi-view.
+- **GOV-001 — Project production charter** — Establish the authoritative scope for the Qing-era Forbidden City NPC 3D asset project.
+- **GOV-002 — Reference audit protocol** — Create a reliable audit method for every source reference image.
+- **GOV-003 — Historical evidence register** — Prevent generated content from being mistaken for authenticated historical fact.
+- **GOV-004 — Voxel visual bible** — Lock a coherent visual grammar across every character and asset.
+- **GOV-005 — Scale and coordinate standard** — Define one repeatable size and axis convention for models, rigs, props, and export.
+- **GOV-006 — Object and collection naming** — Make .
+- **GOV-007 — Source preservation and versioning** — Protect the original source ZIP and make iterations reversible.
+- **GOV-008 — Material palette system** — Create reusable pixel-art materials that fit the existing references.
+- **GOV-009 — Character identity and variant policy** — Manage duplicate appearances and office changes without multiplying the same model unnecessarily.
+- **GOV-010 — Quality gates and milestones** — Ensure quality is tested at every production stage instead of at final delivery only.
+- **GOV-011 — Privacy, licensing and attribution** — Track rights and provenance of references, textures, and generated outputs.
+- **GOV-012 — Definition of done and handoff** — Specify the complete standard for a production-ready NPC and project handoff.
+- **MISS-001 — Lengkapi folder kosong — Administrasi Istana** — Membuat NPC administrasi istana untuk slot kosong Administrasi Istana, dengan variasi status yang dapat dibedakan secara visual.
+- **MISS-002 — Lengkapi folder kosong — Kasim senior dan kepala kasim** — Membuat NPC administrasi istana untuk slot kosong Kasim senior dan kepala kasim, dengan variasi status yang dapat dibedakan secara visual.
+- **MISS-003 — Lengkapi folder kosong — Kepala Administrasi Istana (总管内务府大臣)** — Membuat NPC administrasi istana untuk slot kosong Kepala Administrasi Istana (总管内务府大臣), dengan variasi status yang dapat dibedakan secara visual.
+- **MISS-004 — Lengkapi folder kosong — NPC pelayanan istana** — Membuat NPC administrasi istana untuk slot kosong NPC pelayanan istana, dengan variasi status yang dapat dibedakan secara visual.
+- **MISS-005 — Lengkapi folder kosong — Tujuh bagian Administrasi Istana** — Membuat NPC administrasi istana untuk slot kosong Tujuh bagian Administrasi Istana, dengan variasi status yang dapat dibedakan secara visual.
+- **MISS-006 — Lengkapi folder kosong — Kementerian Ritus (礼部)** — Melengkapi slot kosong Kementerian Ritus (礼部) sebagai aset NPC fungsional yang tetap serasi dengan proyek.
+- **MISS-007 — Lengkapi folder kosong — 阿桂** — Melengkapi kategori militer yang kosong: 阿桂.
+- **MISS-008 — Lengkapi folder kosong — Komandan Delapan Panji (八旗)** — Melengkapi kategori militer yang kosong: Komandan Delapan Panji (八旗).
+- **MISS-009 — Lengkapi folder kosong — Pengawal Istana Kekaisaran** — Melengkapi kategori militer yang kosong: Pengawal Istana Kekaisaran.
+- **MISS-010 — Lengkapi folder kosong — Perwira dan komandan pasukan** — Melengkapi kategori militer yang kosong: Perwira dan komandan pasukan.
+- **MISS-011 — Lengkapi folder kosong — Tentara Kekaisaran dan Tentara Provinsi** — Melengkapi kategori militer yang kosong: Tentara Kekaisaran dan Tentara Provinsi.
+- **MISS-012 — Lengkapi folder kosong — tentara kekaisaran** — Melengkapi kategori militer yang kosong: tentara kekaisaran.
+- **MISS-013 — Lengkapi folder kosong — 前锋兵** — Melengkapi kategori militer yang kosong: 前锋兵.
+- **MISS-014 — Lengkapi folder kosong — 弓箭手** — Melengkapi kategori militer yang kosong: 弓箭手.
+- **MISS-015 — Lengkapi folder kosong — 护军兵** — Melengkapi kategori militer yang kosong: 护军兵.
+- **MISS-016 — Lengkapi folder kosong — 旗兵** — Melengkapi kategori militer yang kosong: 旗兵.
+- **MISS-017 — Lengkapi folder kosong — 火枪兵** — Melengkapi kategori militer yang kosong: 火枪兵.
+- **MISS-018 — Lengkapi folder kosong — 炮兵** — Melengkapi kategori militer yang kosong: 炮兵.
+- **MISS-019 — Lengkapi folder kosong — 骑兵** — Melengkapi kategori militer yang kosong: 骑兵.
+- **MISS-020 — Lengkapi folder kosong — tentara provinsi** — Melengkapi kategori militer yang kosong: tentara provinsi.
+- **MISS-021 — Lengkapi folder kosong — 守城兵** — Melengkapi kategori militer yang kosong: 守城兵.
+- **MISS-022 — Lengkapi folder kosong — 守门兵** — Melengkapi kategori militer yang kosong: 守门兵.
+- **MISS-023 — Lengkapi folder kosong — 巡逻兵** — Melengkapi kategori militer yang kosong: 巡逻兵.
+- **MISS-024 — Lengkapi folder kosong — 步兵** — Melengkapi kategori militer yang kosong: 步兵.
+- **MISS-025 — Lengkapi folder kosong — 水师兵** — Melengkapi kategori militer yang kosong: 水师兵.
+- **MISS-026 — Lengkapi folder kosong — 汛兵** — Melengkapi kategori militer yang kosong: 汛兵.
+- **MISS-027 — Lengkapi folder kosong — 炮兵** — Melengkapi kategori militer yang kosong: 炮兵.
+- **MISS-028 — Lengkapi folder kosong — 马兵** — Melengkapi kategori militer yang kosong: 马兵.
+- **MISS-029 — Kepala kasim dan kasim senior** — Desain beberapa tingkat senioritas untuk fungsi pengawasan rumah tangga istana, tanpa menganggap setiap posisi memakai kostum identik.
+- **MISS-030 — Kepala Administrasi Istana** — Model supervisor/pejabat administrasi tinggi dengan identitas jabatan terpisah dari Grand Councillor.
+- **MISS-031 — NPC pelayanan istana** — Arketipe pelayan dan pembawa perlengkapan dengan animasi membawa benda, menunggu, berjalan dan membungkuk.
+- **MISS-032 — Tujuh bagian Administrasi Istana** — Bangun modular role pack untuk unit-unit administrasi; jangan menebak daftar tujuh unit jika belum didokumentasikan.
+- **MISS-033 — Kementerian Ritus — pejabat dan staf** — Buat menteri/staf generik untuk 礼部, lalu verifikasi tokoh bernama yang tepat untuk 1790 secara terpisah.
+- **MISS-034 — Komandan Delapan Panji** — Buat varian komandan bannermen dengan atribut yang sesuai kelompok unit; jangan membuat simbol panji fiktif sebagai fakta.
+- **MISS-035 — Pengawal Istana Kekaisaran** — Desain penjaga gerbang/aula/area istana yang berbeda dari pasukan tempur lapangan.
+- **MISS-036 — Perwira dan komandan lapangan** — Buat arketipe perwira, pembawa perintah, pengatur formasi, dan bawahan sesuai tingkat komando.
+- **MISS-037 — Prajurit depan / 前锋兵** — Arketipe pasukan depan dengan perlengkapan tugas yang terverifikasi atau diberi label interpretasi.
+- **MISS-038 — Pemanah / 弓箭手** — Arketipe pemanah dengan busur, quiver, dan pose menarik busur yang aman untuk rig.
+- **MISS-039 — Penjaga / 护军兵** — Arketipe penjaga unit/kompleks militer dengan kostum yang berbeda dari prajurit barisan.
+- **MISS-040 — Bannerman / 旗兵** — Arketipe prajurit panji, termasuk prop bendera modular dan animasi membawa panji.
+- **MISS-041 — Prajurit senjata api / 火枪兵** — Arketipe prajurit pengguna senjata api periode terkait; model harus menghindari bentuk modern dan menandai interpretasi historis.
+- **MISS-042 — Artileri / 炮兵** — Arketipe awak artileri dengan props meriam modular dan animasi kerja kru tanpa detail taktis berlebihan.
+- **MISS-043 — Kavaleri / 骑兵** — Arketipe prajurit berkuda; siapkan model karakter dan mount sebagai aset terpisah.
+- **MISS-044 — Penjaga kota / 守城兵** — Prajurit pertahanan kota dengan armor/seragam sesuai sumber dan pose berjaga.
+- **MISS-045 — Penjaga gerbang / 守门兵** — NPC pos pemeriksaan/gerbang dengan animasi berdiri, memberi isyarat, dan membuka gerbang sebagai interaksi environment.
+- **MISS-046 — Patroli / 巡逻兵** — Prajurit patroli dengan walk cycle dan idle lookout.
+- **MISS-047 — Infanteri / 步兵** — Arketipe infanteri umum dengan variasi equipment yang tidak meniru semua unit lain.
+- **MISS-048 — Angkatan laut / 水师兵** — Arketipe pelaut/awak kapal dengan kostum dan props maritim yang perlu riset khusus.
+- **MISS-049 — Pasukan pos regional / 汛兵** — Arketipe penjaga wilayah/pos dengan fungsi dan keseragaman ditandai sebagai perlu verifikasi.
+- **MISS-050 — Artileri provinsi / 炮兵** — Varian artileri regional dengan shared base mesh namun material/props yang membedakannya jika ada bukti.
+- **MISS-051 — Pasukan berkuda provinsi / 马兵** — Varian kavaleri lokal dengan mount/gear yang konsisten dengan proyek.
+- **MISS-052 — Petugas sipil generik untuk provinsi** — NPC juru tulis, pembawa dokumen, dan petugas loket untuk scene pemerintahan daerah.
+- **MISS-053 — Variasi etnis/kultural yang terverifikasi** — Buat variasi visual hanya jika didukung referensi dan sumber; jangan memakai stereotip atau menggeneralisasi identitas.
+- **MISS-054 — NPC pekerja dan pendukung lingkungan** — Model pekerja servis/kurir/penjaga fasilitas yang diperlukan agar scene dapat dihuni; label generik.
+- **MISS-055 — Master registry semua NPC** — Daftar induk yang mengikat karakter, gambar sumber, jabatan, status historis, model, rig, animasi, dan export.
+- **MISS-056 — Audit duplicate character and costume variants** — Resolve repeated names and repeated role art by a central character/variant registry before mass duplication.
+- **MISS-057 — Pose honorific / kowtow action library** — Convert the separate sujud sheets into shared Actions on correct rigs; do not make separate models.
+- **WARD-001 — Silhouette and body blockout** — Create the canonical blocky humanoid base mesh shared by adult NPCs.
+- **WARD-002 — Head, face and pixel features** — Create reusable face blocks and facial material tiles while preserving stylized game readability.
+- **WARD-003 — Manchu-style court hat family** — Build modular hat forms matching each visible reference silhouette; verify rank-specific details.
+- **WARD-004 — Crown and imperial headwear** — Create separate imperial headwear assets for emperor and royal family variants from image evidence.
+- **WARD-005 — Civil official robe kit** — Build the long robe layers, sleeves, collar, cuffs and hem as modular voxel garment parts.
+- **WARD-006 — Military uniform and armor kit** — Create military garment modules and armor plates only where supported by military references.
+- **WARD-007 — Female court robe kit** — Create female court clothing layers with silhouette and accessory differences drawn from existing female sheets.
+- **WARD-008 — Outer robe and seasonal layers** — Prepare optional outer garments and lining variants only when supported by references.
+- **WARD-009 — Sleeves and garment deformation** — Design sleeve geometry and rig controls that retain blocky corners during movement.
+- **WARD-010 — Belt, sash and court accessories** — Create belt, sash, pouch and hanging detail props as independent objects.
+- **WARD-011 — Court badge / insignia module** — Build configurable badge planes/voxel patches; do not invent rank insignia if unverified.
+- **WARD-012 — Court beads and neck accessories** — Create bead strand geometry with low polygon/voxel readability and controlled motion.
+- **WARD-013 — Boots and footwear kit** — Build reusable boot forms for civil, military, palace service and female characters.
+- **WARD-014 — Hair, queue and beard kit** — Create stylized queue hair and facial hair accessories where visible in source sheets.
+- **WARD-015 — Sleeve-held document and scroll props** — Create document and scroll props sized to hand grips and office scenes.
+- **WARD-016 — Writing and seal props** — Create brush, inkstone, paper, stamp and seal props for scholar/administrator poses; verify era context.
+- **WARD-017 — Military bow and quiver kit** — Build a stylized bow, arrows and quiver as modular game-scale assets for archer archetypes.
+- **WARD-018 — Period firearm visual kit** — Create a historically researched period-specific firearm prop only for the relevant soldier archetype; do not model modern forms.
+- **WARD-019 — Cannon crew equipment kit** — Build stylized artillery-adjacent props and crew tools, with historical verification notes.
+- **WARD-020 — Banner and flag kit** — Create pole, cloth/blocky banner and attachment variants for bannermen and procession roles.
+- **WARD-021 — Horse and tack kit** — Build a separate voxel horse model, bridle, saddle and reins for cavalry officers/soldiers.
+- **WARD-022 — Palace service tray and container kit** — Create trays, covered containers, boxes and service props for palace staff animations.
+- **WARD-023 — Gate guard equipment kit** — Create staff, lantern, key, signboard or gate-duty props only when justified by scene design.
+- **WARD-024 — Material palette and atlas** — Create shared atlas/palette swatches for robes, metals, skin, leather, wood and fabric.
+- **WARD-025 — Accessory attachment sockets** — Define sockets and parenting helpers for hats, belts, hands, back props, and mount attachments.
+- **ANIM-001 — Canonical humanoid armature** — Build and approve one standard skeleton for most humanoid NPCs.
+- **ANIM-002 — Weighting and block-safe deformation** — Set vertex groups so rectangular limbs move without collapsing or twisting badly.
+- **ANIM-003 — Neutral idle loop** — Create a subtle neutral idle that works for officials, guards and service NPCs.
+- **ANIM-004 — Walk cycle** — Create a looped walk with clear blocky foot planting and no foot sliding.
+- **ANIM-005 — Run cycle** — Create a simple run cycle for NPC movement only where gameplay requires it.
+- **ANIM-006 — Formal bow** — Create a controlled forward bow appropriate for formal court interactions.
+- **ANIM-007 — Kowtow and prostration** — Translate the sujud reference images into a respectful, riggable multi-stage action.
+- **ANIM-008 — Court salute and greeting** — Create a hand/arm greeting or salute variant based on the visual role and source evidence.
+- **ANIM-009 — Reading document** — Create a seated/standing reading action for officials and advisors.
+- **ANIM-010 — Writing at desk** — Create brush/pen writing loop for scholar and administrative NPCs.
+- **ANIM-011 — Receiving and presenting scroll** — Create hand pose and transfer action for court documents.
+- **ANIM-012 — Giving command** — Create authoritative but restrained command gestures for high officials and commanders.
+- **ANIM-013 — Guard stance and watch** — Create idle guard stance with lookout head turns and controlled arm placement.
+- **ANIM-014 — Gate inspection interaction** — Create a short inspect/allow/deny signal action for gate guard NPCs.
+- **ANIM-015 — Patrol loop** — Create patrol path-compatible walk, stop, scan and resume animation.
+- **ANIM-016 — Archer ready and draw** — Create staged bow handling pose for the archer archetype with clean hand contacts.
+- **ANIM-017 — Banner carry and raise** — Create a bannerman animation while preserving pole hand contact.
+- **ANIM-018 — Cavalry mount idle** — Create a minimal seated riding pose and coordinated horse idle.
+- **ANIM-019 — Horse walk cycle** — Create a separate horse walk loop that can be synchronized to rider animations.
+- **ANIM-020 — Artillery crew work cycle** — Create a non-violent loading/maintenance crew work loop for artillery scene ambience.
+- **ANIM-021 — Palace service carry and present** — Create a tray/container carrying action and polite presentation pose.
+- **ANIM-022 — Animation export and clip naming** — Standardize action names, frame ranges, looping flags, and export validation.
+- **PIPE-001 — Blender preflight and version detection** — Check Blender binary, version, Python environment, write access and project paths before generating assets.
+- **PIPE-002 — Project folder scaffolder** — Create standard project folders and README stubs without overwriting existing files.
+- **PIPE-003 — Master scene and collection builder** — Build a clean master scene with reference, character, rig, prop, environment, camera and light collections.
+- **PIPE-004 — Reference image ingestion** — Register source images and expose them to Blender workspaces through safe relative paths.
+- **PIPE-005 — Character metadata schema** — Define JSON metadata for IDs, source files, roles, history status, variants, rig, actions, and exports.
+- **PIPE-006 — Character model generator framework** — Create reusable Blender Python helpers for voxel blocks, material assignment, collection placement and object naming.
+- **PIPE-007 — Material generator and palette import** — Generate consistent material nodes from a shared palette config.
+- **PIPE-008 — Rig setup automation** — Automate standard armature creation, bone naming and collection organization.
+- **PIPE-009 — Animation clip exporter** — Export selected named Actions with deterministic frame ranges and filenames.
+- **PIPE-010 — GLB export automation** — Export a selected character with mesh, armature, materials and animation options validated.
+- **PIPE-011 — FBX export automation** — Provide optional FBX export presets and axis/scale tests for interoperability.
+- **PIPE-012 — Turntable camera rig** — Create standard orthographic cameras for front/back/left/right and turntable preview.
+- **PIPE-013 — White studio render setup** — Create reusable white-background lighting and groundless or shadow-controlled studio scenes.
+- **PIPE-014 — Batch render orchestration** — Render every registered character into four-view and thumbnail outputs in background mode.
+- **PIPE-015 — Asset registry builder** — Scan project folders and rebuild JSON/CSV index from actual .
+- **PIPE-016 — Missing reference detector** — Report broken relative paths, missing JPEGs, missing textures and unresolved character records.
+- **PIPE-017 — Duplicate character detector** — Compare canonical IDs, normalized names and source mappings to detect duplicates before export.
+- **PIPE-018 — Blend-file validator** — Open .
+- **PIPE-019 — Geometry and scale validator** — Check dimensions, applied scale, object origins and extreme mesh anomalies.
+- **PIPE-020 — Rig and action validator** — Check armature presence, expected bone names, action naming, frame ranges and keyframe count.
+- **PIPE-021 — Render comparison contact sheet** — Build contact sheets from character renders for human visual QA and review.
+- **PIPE-022 — Build log and error report** — Record Blender version, command, duration, outputs, warnings, errors and return code.
+- **PIPE-023 — Incremental rebuild and cache policy** — Avoid rebuilding assets that have unchanged inputs; track source hash and script version.
+- **PIPE-024 — Packaging and release assembler** — Assemble a release ZIP with source references, .
+- **STAGE-001 — Character white studio turntable** — Create standardized white studio scenes for every NPC master model.
+- **STAGE-002 — Front/back/left/right camera package** — Create four orthographic cameras with matched scale, framing and neutral pose.
+- **STAGE-003 — Character comparison gallery** — Build a Blender scene that displays characters from one category in consistent rows for proportion review.
+- **STAGE-004 — Royal family presentation scene** — Create a restrained, historically inspired studio group presentation for imperial family models.
+- **STAGE-005 — Civil officials presentation scene** — Create group display for court and ministry officials with consistent height and rank-free camera framing.
+- **STAGE-006 — Military ranks presentation scene** — Present military archetypes in role groups without implying unsupported exact hierarchy.
+- **STAGE-007 — Palace administration presentation scene** — Present attendants and palace service roles as a cohesive functional set.
+- **STAGE-008 — Provincial government presentation scene** — Present regional official variants while avoiding accidental duplication or false province assignments.
+- **STAGE-009 — Forbidden City gate guard vignette** — Create a simple gate-duty presentation environment for guard/entrance NPCs.
+- **STAGE-010 — Court hall audience vignette** — Create a minimal audience hall setup for emperor, advisors and court officials.
+- **STAGE-011 — Administrative desk vignette** — Create writing/reading desk props and staging for scholar/administrative roles.
+- **STAGE-012 — Palace service vignette** — Create tray/service staging and safe interaction positions for service NPCs.
+- **STAGE-013 — Military courtyard vignette** — Create a generic training/courtyard staging area for soldier role previews.
+- **STAGE-014 — Turntable animation render** — Render a 360-degree turntable preview using a consistent frame count and camera path.
+- **STAGE-015 — Material and texture preview board** — Create a preview scene for robe, hat, metal, leather and pixel-art material samples.
+- **STAGE-016 — LOD and game-readability check** — Create distance previews and optional LOD variants without changing master mesh destructively.
+- **STAGE-017 — GLB preview scene validation** — Re-import GLB exports into a clean Blender scene and compare against masters.
+- **STAGE-018 — Final render and image board template** — Create standardized PNG boards with four views, action thumbnails and asset ID labels.
+- **STAGE-019 — Release handoff and archive scene** — Create release-ready folder/scene and summary of completed assets, deferred items and known limitations.

@@ -1,0 +1,36 @@
+{
+ "style": "soldier",
+ "cap": "summer",
+ "length": "long",
+ "lapel": "center",
+ "belt": "LEATHER",
+ "neck": "WHITE",
+ "trouser": "BLACK",
+ "wrap": null,
+ "greet": "one_knee",
+ "act": "GUARD",
+ "brow": "thick",
+ "wide": 0,
+ "chest1": 0,
+ "miss": "MISS-022, MISS-045; docs/10 gate guard",
+ "robe": "CRIMSON",
+ "zlo": 4.0,
+ "edge": "BLACK",
+ "right": "halberd",
+ "waist": [
+  [
+   "keys",
+   2.4
+  ]
+ ],
+ "beard": "square",
+ "girth": 0.5,
+ "id": "GEN-MIL-16",
+ "name": "Prajurit Penjaga Gerbang",
+ "zh": "守门兵",
+ "pinyin": "Shoumen Bing",
+ "cat": "MILITARY",
+ "role": "Penjaga gerbang; memenuhi gate guard roster induk",
+ "src": [],
+ "kind": "GENERIC_FICTIONAL"
+}

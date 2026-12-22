@@ -1,0 +1,29 @@
+{
+ "character_id": "CHR-BF5036C7",
+ "display_name": "Guo Shixun",
+ "mandarin_name": "郭世勋",
+ "pinyin": "Guo Shixun",
+ "role": "Gubernur provinsi Guangdong",
+ "category": "GOVERNMENT_OFFICIALS",
+ "historical_status": "NEEDS_VERIFICATION",
+ "source_images": [
+  "SOURCE_ASSETS/asset project/Struktur NPC untuk forbidden city/Pemerintahan Daerah/Gubernur Provinsi (巡抚)/Guangdong (广东) sudah/郭世勋/郭世勋.jpeg"
+ ],
+ "variant_of": null,
+ "rig_version": "qing_voxel-1",
+ "actions": [
+  "ACT_CHR-BF5036C7_BOW",
+  "ACT_CHR-BF5036C7_IDLE",
+  "ACT_CHR-BF5036C7_KOWTOW",
+  "ACT_CHR-BF5036C7_PRESENT",
+  "ACT_CHR-BF5036C7_WALK"
+ ],
+ "blend_file": "CHR-BF5036C7.blend",
+ "glb_file": "exports/CHR-BF5036C7.glb",
+ "approval": "FINALIZED",
+ "prd": [
+  "SRC-043"
+ ],
+ "blender_version": "5.2.0 LTS",
+ "verification_sources": []
+}

@@ -1,0 +1,29 @@
+{
+ "character_id": "CHR-8CC0EF81",
+ "display_name": "Xu Sizeng",
+ "mandarin_name": "徐嗣曾",
+ "pinyin": "Xu Sizeng",
+ "role": "Gubernur provinsi Fujian",
+ "category": "GOVERNMENT_OFFICIALS",
+ "historical_status": "NEEDS_VERIFICATION",
+ "source_images": [
+  "SOURCE_ASSETS/asset project/Struktur NPC untuk forbidden city/Pemerintahan Daerah/Gubernur Provinsi (巡抚)/Fujian (福建) sudah/徐嗣曾/徐嗣曾.jpeg"
+ ],
+ "variant_of": null,
+ "rig_version": "qing_voxel-1",
+ "actions": [
+  "ACT_CHR-8CC0EF81_BOW",
+  "ACT_CHR-8CC0EF81_IDLE",
+  "ACT_CHR-8CC0EF81_KOWTOW",
+  "ACT_CHR-8CC0EF81_PRESENT",
+  "ACT_CHR-8CC0EF81_WALK"
+ ],
+ "blend_file": "CHR-8CC0EF81.blend",
+ "glb_file": "exports/CHR-8CC0EF81.glb",
+ "approval": "FINALIZED",
+ "prd": [
+  "SRC-041"
+ ],
+ "blender_version": "5.2.0 LTS",
+ "verification_sources": []
+}

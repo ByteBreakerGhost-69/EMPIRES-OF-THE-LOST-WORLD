@@ -1,0 +1,41 @@
+{
+ "style": "official",
+ "cap": "court",
+ "feather": 1,
+ "hem": "wave",
+ "slit": 1,
+ "wide": 1,
+ "act": "PRESENT",
+ "robe": "NAVY",
+ "collar": "pointed",
+ "chest": "dragon",
+ "cuff": "NAVY",
+ "under": "STRIPEB",
+ "ustripe": "WAVE_LIGHT",
+ "beads": "BEAD",
+ "beads2": "BLUEBEAD",
+ "belt": "BLACK",
+ "finial": "RUBY",
+ "left": "tablet",
+ "waist": [
+  [
+   "tassel",
+   2.6
+  ]
+ ],
+ "hair": "GREYHAIR",
+ "beard": "goatee_l",
+ "elder": 1,
+ "right": "scroll",
+ "conflict": "Folder menyebut 金士松, nama berkas 舒常; nama folder dipakai",
+ "id": "CHR-6E231F9F",
+ "name": "Jin Shisong",
+ "zh": "金士松",
+ "pinyin": "Jin Shisong",
+ "cat": "GOVERNMENT_OFFICIALS",
+ "role": "Kepala Censorate (Han)",
+ "src": [
+  22
+ ],
+ "kind": "NAMED"
+}

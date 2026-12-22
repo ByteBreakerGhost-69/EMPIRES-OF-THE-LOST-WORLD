@@ -1,0 +1,33 @@
+{
+ "style": "official",
+ "cap": "court",
+ "feather": 1,
+ "hem": "scroll",
+ "slit": 1,
+ "wide": 1,
+ "act": "PRESENT",
+ "collar": "stepped",
+ "chest": "crane",
+ "shoulder": "GOLD",
+ "cuff": "GREYBLUE",
+ "under": "STRIPEB",
+ "ustripe": "WAVE_LIGHT",
+ "beads": "CORAL",
+ "right": "scroll",
+ "left": "tablet",
+ "finial": "GOLD",
+ "neck": "NAVY",
+ "robe": "MAROON",
+ "beard": "circle",
+ "id": "CHR-98F45FC6",
+ "name": "Mingliang (Kementerian Hukum)",
+ "zh": "明亮",
+ "pinyin": "Mingliang",
+ "cat": "GOVERNMENT_OFFICIALS",
+ "role": "Menteri Hukum",
+ "src": [
+  2,
+  1
+ ],
+ "kind": "NAMED"
+}

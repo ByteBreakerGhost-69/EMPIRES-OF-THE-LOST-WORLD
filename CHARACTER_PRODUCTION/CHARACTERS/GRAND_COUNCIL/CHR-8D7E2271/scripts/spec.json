@@ -1,0 +1,38 @@
+{
+ "style": "official",
+ "cap": "court",
+ "feather": 1,
+ "hem": "scroll",
+ "slit": 1,
+ "wide": 1,
+ "act": "PRESENT",
+ "collar": "stepped",
+ "chest": "crane",
+ "shoulder": null,
+ "cuff": "NAVY",
+ "under": "STRIPEB",
+ "ustripe": "WAVE_LIGHT",
+ "beads": "BEAD",
+ "right": "tube",
+ "left": "tablet",
+ "finial": "GOLD",
+ "neck": "NAVY",
+ "robe": "NAVY",
+ "collarc": [
+  "NAVY",
+  "GOLD_DARK"
+ ],
+ "hair": "WHITEHAIR",
+ "beard": "droop",
+ "elder": 1,
+ "id": "CHR-8D7E2271",
+ "name": "Qinggui",
+ "zh": "庆桂",
+ "pinyin": "Qinggui",
+ "cat": "GRAND_COUNCIL",
+ "role": "Dewan Agung",
+ "src": [
+  67
+ ],
+ "kind": "NAMED"
+}

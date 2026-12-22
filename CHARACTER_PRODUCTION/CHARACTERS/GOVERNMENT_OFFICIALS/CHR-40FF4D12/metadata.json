@@ -1,0 +1,29 @@
+{
+ "character_id": "CHR-40FF4D12",
+ "display_name": "Kaning'a",
+ "mandarin_name": "喀宁阿",
+ "pinyin": "Kaning'a",
+ "role": "Mantan Menteri Hukum (Manchu)",
+ "category": "GOVERNMENT_OFFICIALS",
+ "historical_status": "NEEDS_VERIFICATION",
+ "source_images": [
+  "SOURCE_ASSETS/asset project/Struktur NPC untuk forbidden city/Lembaga Pengawasan dan Hukum/Mantan Menteri Hukum, Manchu/喀宁阿/喀宁阿.jpeg"
+ ],
+ "variant_of": null,
+ "rig_version": "qing_voxel-1",
+ "actions": [
+  "ACT_CHR-40FF4D12_BOW",
+  "ACT_CHR-40FF4D12_IDLE",
+  "ACT_CHR-40FF4D12_KOWTOW",
+  "ACT_CHR-40FF4D12_PRESENT",
+  "ACT_CHR-40FF4D12_WALK"
+ ],
+ "blend_file": "CHR-40FF4D12.blend",
+ "glb_file": "exports/CHR-40FF4D12.glb",
+ "approval": "FINALIZED",
+ "prd": [
+  "SRC-024"
+ ],
+ "blender_version": "5.2.0 LTS",
+ "verification_sources": []
+}

@@ -1,0 +1,44 @@
+{
+ "style": "official",
+ "cap": "court",
+ "feather": 1,
+ "hem": "wave",
+ "slit": 1,
+ "wide": 1,
+ "act": "PRESENT",
+ "robe": "NAVY",
+ "collar": "pointed",
+ "chest": "dragon",
+ "cuff": "NAVY",
+ "under": "STRIPEB",
+ "ustripe": "WAVE_LIGHT",
+ "beads": "BEAD",
+ "beads2": "BLUEBEAD",
+ "belt": "BLACK",
+ "finial": "SAPPHIRE",
+ "left": "tablet",
+ "waist": [
+  [
+   "pouch",
+   2.6,
+   "BRASS",
+   "GREEN"
+  ]
+ ],
+ "hair": "WHITEHAIR",
+ "elder": 1,
+ "beard": "full",
+ "right": "crook",
+ "dup": 48,
+ "interp": "tongkat jalan dan jenggot penuh",
+ "id": "CHR-4A1E16A2",
+ "name": "Tan Shangzhong",
+ "zh": "谭尚忠",
+ "pinyin": "Tan Shangzhong",
+ "cat": "GOVERNMENT_OFFICIALS",
+ "role": "Gubernur provinsi Yunnan",
+ "src": [
+  61
+ ],
+ "kind": "NAMED"
+}

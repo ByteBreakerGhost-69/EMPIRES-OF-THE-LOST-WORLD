@@ -1,0 +1,40 @@
+{
+ "style": "armor",
+ "armor": 1,
+ "cap": "helmet",
+ "belt": "LEATHER",
+ "buckle": "GOLD",
+ "slit": 0,
+ "hem": "trim",
+ "length": "long",
+ "zlo": 4.4,
+ "cuff": "LEATHER",
+ "cuffs": "plain",
+ "greet": "one_knee",
+ "act": "GUARD",
+ "trouser": "BLACK",
+ "brow": "thick",
+ "wide": 0,
+ "miss": "MISS-015, MISS-039; docs/10 elite palace guard",
+ "robe": "NAVY",
+ "trim": "SILVER",
+ "right": "axe",
+ "waist": [
+  [
+   "sabre",
+   4.9
+  ]
+ ],
+ "helm": "STEEL",
+ "plume": "SAPPHIRE",
+ "beard": "none",
+ "chest": "geo",
+ "id": "GEN-MIL-10",
+ "name": "Garda Elite Istana",
+ "zh": "护军兵",
+ "pinyin": "Hujun Bing",
+ "cat": "MILITARY",
+ "role": "Garda elite istana",
+ "src": [],
+ "kind": "GENERIC_FICTIONAL"
+}

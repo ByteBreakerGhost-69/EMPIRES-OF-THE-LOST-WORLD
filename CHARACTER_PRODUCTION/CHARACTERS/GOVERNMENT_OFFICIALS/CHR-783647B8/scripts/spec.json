@@ -1,0 +1,40 @@
+{
+ "style": "official",
+ "cap": "court",
+ "feather": 1,
+ "hem": "wave",
+ "slit": 1,
+ "wide": 1,
+ "act": "PRESENT",
+ "robe": "NAVY",
+ "collar": "pointed",
+ "chest": "dragon",
+ "cuff": "NAVY",
+ "under": "STRIPEB",
+ "ustripe": "WAVE_LIGHT",
+ "beads": "BEAD",
+ "beads2": "BLUEBEAD",
+ "belt": "BLACK",
+ "finial": "RUBY",
+ "left": "tablet",
+ "waist": [
+  [
+   "tassel",
+   2.6
+  ]
+ ],
+ "beard": "goatee_s",
+ "brow": "angry",
+ "right": "fan",
+ "interp": "kipas lipat",
+ "id": "CHR-783647B8",
+ "name": "Shuchang",
+ "zh": "舒常",
+ "pinyin": "Shuchang",
+ "cat": "GOVERNMENT_OFFICIALS",
+ "role": "Kepala Censorate (Manchu)",
+ "src": [
+  23
+ ],
+ "kind": "NAMED"
+}

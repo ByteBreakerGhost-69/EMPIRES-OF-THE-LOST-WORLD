@@ -1,0 +1,25 @@
+{
+ "character_id": "GEN-MIL-09",
+ "display_name": "Pemanah",
+ "mandarin_name": "弓箭手",
+ "pinyin": "Gongjian Shou",
+ "role": "Pemanah; memenuhi archer roster induk",
+ "category": "MILITARY",
+ "historical_status": "GENERIC_FICTIONAL",
+ "source_images": [],
+ "variant_of": null,
+ "rig_version": "qing_voxel-1",
+ "actions": [
+  "ACT_GEN-MIL-09_BOW",
+  "ACT_GEN-MIL-09_DRAW",
+  "ACT_GEN-MIL-09_IDLE",
+  "ACT_GEN-MIL-09_SALUTE_KNEEL",
+  "ACT_GEN-MIL-09_WALK"
+ ],
+ "blend_file": "GEN-MIL-09.blend",
+ "glb_file": "exports/GEN-MIL-09.glb",
+ "approval": "FINALIZED",
+ "prd": "MISS-014, MISS-038; docs/10 archer",
+ "blender_version": "5.2.0 LTS",
+ "verification_sources": []
+}

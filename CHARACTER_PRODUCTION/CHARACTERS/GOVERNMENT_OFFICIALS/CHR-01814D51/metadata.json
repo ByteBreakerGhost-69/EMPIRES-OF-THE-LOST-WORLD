@@ -1,0 +1,31 @@
+{
+ "character_id": "CHR-01814D51",
+ "display_name": "E'ertai",
+ "mandarin_name": "鄂尔泰",
+ "pinyin": "E'ertai",
+ "role": "Menteri Personalia",
+ "category": "GOVERNMENT_OFFICIALS",
+ "historical_status": "OUT_OF_PERIOD_SUSPECTED",
+ "source_images": [
+  "SOURCE_ASSETS/asset project/Struktur NPC untuk forbidden city/Enam kementrian/Enam kementerian utama (六部)/Kementerian Personalia (吏部)/鄂尔泰.jpeg",
+  "SOURCE_ASSETS/asset project/Struktur NPC untuk forbidden city/Enam kementrian/Enam kementerian utama (六部)/Kementerian Personalia (吏部)/sujud 鄂尔泰.jpeg"
+ ],
+ "variant_of": null,
+ "rig_version": "qing_voxel-1",
+ "actions": [
+  "ACT_CHR-01814D51_BOW",
+  "ACT_CHR-01814D51_IDLE",
+  "ACT_CHR-01814D51_KOWTOW",
+  "ACT_CHR-01814D51_PRESENT",
+  "ACT_CHR-01814D51_WALK"
+ ],
+ "blend_file": "CHR-01814D51.blend",
+ "glb_file": "exports/CHR-01814D51.glb",
+ "approval": "FINALIZED",
+ "prd": [
+  "SRC-012",
+  "SRC-011"
+ ],
+ "blender_version": "5.2.0 LTS",
+ "verification_sources": []
+}

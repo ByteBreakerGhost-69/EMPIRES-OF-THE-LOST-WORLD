@@ -1,0 +1,35 @@
+{
+ "style": "soldier",
+ "cap": "summer",
+ "length": "jacket",
+ "lapel": "center",
+ "belt": "LEATHER",
+ "neck": "WHITE",
+ "trouser": "INDIGO",
+ "wrap": "WHITE",
+ "greet": "one_knee",
+ "act": "DRAW",
+ "brow": "flat",
+ "wide": 0,
+ "chest1": 0,
+ "miss": "MISS-014, MISS-038; docs/10 archer",
+ "robe": "TEALBLUE",
+ "edge": "WHITE",
+ "cuff": "LEATHER",
+ "cuffs": "plain",
+ "left": "bow",
+ "back": [
+  [
+   "quiver"
+  ]
+ ],
+ "beard": "none",
+ "id": "GEN-MIL-09",
+ "name": "Pemanah",
+ "zh": "弓箭手",
+ "pinyin": "Gongjian Shou",
+ "cat": "MILITARY",
+ "role": "Pemanah; memenuhi archer roster induk",
+ "src": [],
+ "kind": "GENERIC_FICTIONAL"
+}

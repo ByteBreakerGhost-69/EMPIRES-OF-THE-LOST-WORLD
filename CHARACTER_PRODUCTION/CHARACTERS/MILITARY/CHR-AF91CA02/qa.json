@@ -1,0 +1,98 @@
+{
+ "blender": "5.2.0 LTS",
+ "meshes": 43,
+ "bones": 35,
+ "missing_bones": [],
+ "rest_bounds_u": [
+  [
+   -8.2,
+   -5.37,
+   -0.0
+  ],
+  [
+   8.2,
+   8.28,
+   36.87
+  ]
+ ],
+ "faces": 1712,
+ "tris": 3424,
+ "zero_area_faces": 0,
+ "bad_weights": 0,
+ "smooth_faces": 0,
+ "default_names": [],
+ "missing_images": [],
+ "absolute_paths": [],
+ "actions": {
+  "ACT_CHR-AF91CA02_BOW": {
+   "frames": [
+    1,
+    45
+   ],
+   "loops": true,
+   "lowest_point_u": [
+    -0.0,
+    -0.0
+   ]
+  },
+  "ACT_CHR-AF91CA02_IDLE": {
+   "frames": [
+    1,
+    61
+   ],
+   "loops": true,
+   "lowest_point_u": [
+    -0.0,
+    -0.0
+   ]
+  },
+  "ACT_CHR-AF91CA02_POINT": {
+   "frames": [
+    1,
+    45
+   ],
+   "loops": true,
+   "lowest_point_u": [
+    -0.0,
+    -0.0
+   ]
+  },
+  "ACT_CHR-AF91CA02_SALUTE_KNEEL": {
+   "frames": [
+    1,
+    49
+   ],
+   "loops": true,
+   "lowest_point_u": [
+    -0.0,
+    -0.0
+   ]
+  },
+  "ACT_CHR-AF91CA02_WALK": {
+   "frames": [
+    1,
+    25
+   ],
+   "loops": true,
+   "lowest_point_u": [
+    -0.0,
+    -0.0
+   ]
+  }
+ },
+ "glb": {
+  "bytes": 433500,
+  "meshes_match": true,
+  "max_bounds_error_u": 0.0,
+  "tris_match": true,
+  "actions": [
+   "ACT_CHR-AF91CA02_BOW",
+   "ACT_CHR-AF91CA02_IDLE",
+   "ACT_CHR-AF91CA02_POINT",
+   "ACT_CHR-AF91CA02_SALUTE_KNEEL",
+   "ACT_CHR-AF91CA02_WALK"
+  ],
+  "images": 1
+ },
+ "issues": []
+}

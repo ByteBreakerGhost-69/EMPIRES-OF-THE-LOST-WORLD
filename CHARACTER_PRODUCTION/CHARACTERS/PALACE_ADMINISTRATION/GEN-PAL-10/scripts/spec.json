@@ -1,0 +1,40 @@
+{
+ "style": "servant",
+ "cap": "summer",
+ "brim": "BLACK",
+ "finial": null,
+ "robe": "TAN",
+ "lapel": "center",
+ "chest": null,
+ "bframe": "SILVER",
+ "chest1": 0,
+ "trim": "SILVER",
+ "cuff": "BROWN",
+ "cuffs": "plain",
+ "belt": "BLACK",
+ "under": null,
+ "act": "WORK",
+ "wide": 0,
+ "neck": "WHITE",
+ "miss": "MISS-005, MISS-032",
+ "length": "jacket",
+ "trouser": "INDIGO",
+ "right": "ruler",
+ "left": "map",
+ "waist": [
+  [
+   "tools",
+   -2.2
+  ]
+ ],
+ "beard": "square",
+ "brow": "thick",
+ "id": "GEN-PAL-10",
+ "name": "Petugas Departemen Konstruksi",
+ "zh": "营造司",
+ "pinyin": "Yingzao Si",
+ "cat": "PALACE_ADMINISTRATION",
+ "role": "Pengawas bangunan istana",
+ "src": [],
+ "kind": "GENERIC_FICTIONAL"
+}

@@ -1,0 +1,40 @@
+{
+ "style": "official",
+ "cap": "court",
+ "feather": 1,
+ "hem": "wave",
+ "slit": 1,
+ "wide": 1,
+ "act": "PRESENT",
+ "robe": "NAVY",
+ "collar": "pointed",
+ "chest": "dragon",
+ "cuff": "NAVY",
+ "under": "STRIPEB",
+ "ustripe": "WAVE_LIGHT",
+ "beads": "BEAD",
+ "beads2": "BLUEBEAD",
+ "belt": "BLACK",
+ "finial": "RUBY",
+ "left": "tablet",
+ "waist": [
+  [
+   "pouch",
+   2.6
+  ]
+ ],
+ "hair": "WHITEHAIR",
+ "elder": 1,
+ "beard": "droop",
+ "right": "scroll",
+ "id": "CHR-BD16C907",
+ "name": "Baoning",
+ "zh": "保宁",
+ "pinyin": "Baoning",
+ "cat": "GOVERNMENT_OFFICIALS",
+ "role": "Gubernur Jenderal",
+ "src": [
+  30
+ ],
+ "kind": "NAMED"
+}

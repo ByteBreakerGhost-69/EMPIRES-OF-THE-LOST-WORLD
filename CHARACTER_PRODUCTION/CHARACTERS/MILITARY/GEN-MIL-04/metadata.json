@@ -1,0 +1,25 @@
+{
+ "character_id": "GEN-MIL-04",
+ "display_name": "Komandan Lapangan",
+ "mandarin_name": "将领",
+ "pinyin": "Jiangling",
+ "role": "Komandan lapangan; memenuhi commander roster induk",
+ "category": "MILITARY",
+ "historical_status": "GENERIC_FICTIONAL",
+ "source_images": [],
+ "variant_of": null,
+ "rig_version": "qing_voxel-1",
+ "actions": [
+  "ACT_GEN-MIL-04_BOW",
+  "ACT_GEN-MIL-04_IDLE",
+  "ACT_GEN-MIL-04_POINT",
+  "ACT_GEN-MIL-04_SALUTE_KNEEL",
+  "ACT_GEN-MIL-04_WALK"
+ ],
+ "blend_file": "GEN-MIL-04.blend",
+ "glb_file": "exports/GEN-MIL-04.glb",
+ "approval": "FINALIZED",
+ "prd": "MISS-010, MISS-036; docs/10 commander",
+ "blender_version": "5.2.0 LTS",
+ "verification_sources": []
+}

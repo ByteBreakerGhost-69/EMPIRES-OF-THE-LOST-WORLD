@@ -1,0 +1,29 @@
+{
+ "character_id": "CHR-DB82E96B",
+ "display_name": "Bi Yuan",
+ "mandarin_name": "毕沅",
+ "pinyin": "Bi Yuan",
+ "role": "Gubernur Jenderal",
+ "category": "GOVERNMENT_OFFICIALS",
+ "historical_status": "NEEDS_VERIFICATION",
+ "source_images": [
+  "SOURCE_ASSETS/asset project/Struktur NPC untuk forbidden city/Pemerintahan Daerah/Gubernur Jenderal (总督)/毕沅/毕沅.jpeg"
+ ],
+ "variant_of": null,
+ "rig_version": "qing_voxel-1",
+ "actions": [
+  "ACT_CHR-DB82E96B_BOW",
+  "ACT_CHR-DB82E96B_IDLE",
+  "ACT_CHR-DB82E96B_KOWTOW",
+  "ACT_CHR-DB82E96B_PRESENT",
+  "ACT_CHR-DB82E96B_WALK"
+ ],
+ "blend_file": "CHR-DB82E96B.blend",
+ "glb_file": "exports/CHR-DB82E96B.glb",
+ "approval": "FINALIZED",
+ "prd": [
+  "SRC-035"
+ ],
+ "blender_version": "5.2.0 LTS",
+ "verification_sources": []
+}

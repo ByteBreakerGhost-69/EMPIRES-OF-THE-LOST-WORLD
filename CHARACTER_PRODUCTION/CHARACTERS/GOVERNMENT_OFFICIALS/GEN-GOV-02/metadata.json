@@ -1,0 +1,25 @@
+{
+ "character_id": "GEN-GOV-02",
+ "display_name": "Staf Kementerian Ritus",
+ "mandarin_name": "礼部司官",
+ "pinyin": "Libu Siguan",
+ "role": "Petugas upacara",
+ "category": "GOVERNMENT_OFFICIALS",
+ "historical_status": "GENERIC_FICTIONAL",
+ "source_images": [],
+ "variant_of": null,
+ "rig_version": "qing_voxel-1",
+ "actions": [
+  "ACT_GEN-GOV-02_BOW",
+  "ACT_GEN-GOV-02_IDLE",
+  "ACT_GEN-GOV-02_KOWTOW",
+  "ACT_GEN-GOV-02_PRESENT",
+  "ACT_GEN-GOV-02_WALK"
+ ],
+ "blend_file": "GEN-GOV-02.blend",
+ "glb_file": "exports/GEN-GOV-02.glb",
+ "approval": "FINALIZED",
+ "prd": "MISS-006, MISS-033",
+ "blender_version": "5.2.0 LTS",
+ "verification_sources": []
+}

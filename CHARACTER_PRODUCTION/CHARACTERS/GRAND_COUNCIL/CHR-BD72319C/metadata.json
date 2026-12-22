@@ -1,0 +1,29 @@
+{
+ "character_id": "CHR-BD72319C",
+ "display_name": "Ji Huang (Sekretaris Agung)",
+ "mandarin_name": "嵇璜",
+ "pinyin": "Ji Huang",
+ "role": "Sekretaris Agung",
+ "category": "GRAND_COUNCIL",
+ "historical_status": "NEEDS_VERIFICATION",
+ "source_images": [
+  "SOURCE_ASSETS/asset project/Struktur NPC untuk forbidden city/Penasihat Kekaisaran/Grand Secretaries (大学士)/嵇璜/嵇璜.jpeg"
+ ],
+ "variant_of": null,
+ "rig_version": "qing_voxel-1",
+ "actions": [
+  "ACT_CHR-BD72319C_BOW",
+  "ACT_CHR-BD72319C_IDLE",
+  "ACT_CHR-BD72319C_KOWTOW",
+  "ACT_CHR-BD72319C_PRESENT",
+  "ACT_CHR-BD72319C_WALK"
+ ],
+ "blend_file": "CHR-BD72319C.blend",
+ "glb_file": "exports/CHR-BD72319C.glb",
+ "approval": "FINALIZED",
+ "prd": [
+  "SRC-075"
+ ],
+ "blender_version": "5.2.0 LTS",
+ "verification_sources": []
+}

@@ -1,0 +1,29 @@
+{
+ "character_id": "CHR-FD37A392",
+ "display_name": "Langgan",
+ "mandarin_name": "琅玕",
+ "pinyin": "Langgan",
+ "role": "Gubernur provinsi Zhejiang",
+ "category": "GOVERNMENT_OFFICIALS",
+ "historical_status": "NEEDS_VERIFICATION",
+ "source_images": [
+  "SOURCE_ASSETS/asset project/Struktur NPC untuk forbidden city/Pemerintahan Daerah/Gubernur Provinsi (巡抚)/Zhejiang (浙江) sudah/琅玕/琅玕.jpeg"
+ ],
+ "variant_of": null,
+ "rig_version": "qing_voxel-1",
+ "actions": [
+  "ACT_CHR-FD37A392_BOW",
+  "ACT_CHR-FD37A392_IDLE",
+  "ACT_CHR-FD37A392_KOWTOW",
+  "ACT_CHR-FD37A392_PRESENT",
+  "ACT_CHR-FD37A392_WALK"
+ ],
+ "blend_file": "CHR-FD37A392.blend",
+ "glb_file": "exports/CHR-FD37A392.glb",
+ "approval": "FINALIZED",
+ "prd": [
+  "SRC-063"
+ ],
+ "blender_version": "5.2.0 LTS",
+ "verification_sources": []
+}

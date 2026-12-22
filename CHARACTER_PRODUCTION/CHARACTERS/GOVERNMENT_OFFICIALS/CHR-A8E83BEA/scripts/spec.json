@@ -1,0 +1,46 @@
+{
+ "style": "official",
+ "cap": "court",
+ "feather": 1,
+ "hem": "wave",
+ "slit": 1,
+ "wide": 1,
+ "act": "PRESENT",
+ "robe": "NAVY",
+ "collar": "pointed",
+ "chest": "dragon",
+ "cuff": "NAVY",
+ "under": "STRIPEB",
+ "ustripe": "WAVE_LIGHT",
+ "beads": "BEAD",
+ "beads2": "BLUEBEAD",
+ "belt": "BLACK",
+ "finial": "SAPPHIRE",
+ "left": "tablet",
+ "waist": [
+  [
+   "pouch",
+   2.6,
+   "BRASS",
+   "GREEN"
+  ]
+ ],
+ "beard": "circle",
+ "blong": 1,
+ "bcol": "GREYHAIR",
+ "elder": 1,
+ "cheek": 1,
+ "right": "ruler",
+ "undercuff": "TRIMTEAL",
+ "interp": "tongkat ukur air",
+ "id": "CHR-A8E83BEA",
+ "name": "Kang Jitian",
+ "zh": "康基田",
+ "pinyin": "Kang Jitian",
+ "cat": "GOVERNMENT_OFFICIALS",
+ "role": "Gubernur provinsi Anhui",
+ "src": [
+  39
+ ],
+ "kind": "NAMED"
+}

@@ -1,0 +1,212 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://eotlw.invalid/schemas/structure-blueprint.schema.json",
+  "title": "EOTLW Structure Blueprint",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "id",
+    "name",
+    "width_x_blocks",
+    "length_z_blocks",
+    "height_blocks",
+    "footprint_area_blocks2",
+    "datum",
+    "levels",
+    "origin",
+    "rooms",
+    "entrances",
+    "materials"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9_:-]+$"
+    },
+    "name": {
+      "type": "string",
+      "minLength": 2
+    },
+    "width_x_blocks": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "length_z_blocks": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "height_blocks": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "footprint_area_blocks2": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "gross_floor_area_blocks2": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0
+    },
+    "datum": {
+      "type": "string"
+    },
+    "levels": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "wall_thickness_blocks": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "origin": {
+      "type": "object",
+      "required": [
+        "local_x",
+        "local_y",
+        "local_z"
+      ],
+      "properties": {
+        "local_x": {
+          "const": 0
+        },
+        "local_y": {
+          "const": 0
+        },
+        "local_z": {
+          "const": 0
+        }
+      },
+      "additionalProperties": false
+    },
+    "rooms": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "room_id",
+          "floor_id",
+          "purpose",
+          "width_clear",
+          "length_clear",
+          "clear_height"
+        ],
+        "properties": {
+          "room_id": {
+            "type": "string"
+          },
+          "floor_id": {
+            "type": "string"
+          },
+          "purpose": {
+            "type": "string"
+          },
+          "width_clear": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "length_clear": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "clear_height": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "access_class": {
+            "enum": [
+              "public",
+              "staff",
+              "restricted",
+              "service"
+            ]
+          },
+          "doors": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "windows": {
+            "type": "integer",
+            "minimum": 0
+          }
+        }
+      }
+    },
+    "entrances": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "side",
+          "width_clear",
+          "height_clear"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "side": {
+            "enum": [
+              "north",
+              "south",
+              "east",
+              "west",
+              "roof",
+              "underground"
+            ]
+          },
+          "width_clear": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "height_clear": {
+            "type": "integer",
+            "minimum": 1
+          }
+        }
+      }
+    },
+    "materials": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "material_role",
+          "block_family"
+        ],
+        "properties": {
+          "material_role": {
+            "type": "string"
+          },
+          "block_family": {
+            "type": "string"
+          },
+          "estimated_quantity": {
+            "type": [
+              "integer",
+              "null"
+            ],
+            "minimum": 0
+          }
+        }
+      }
+    },
+    "drawings": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "notes": {
+      "type": "string"
+    }
+  },
+  "additionalProperties": false
+}

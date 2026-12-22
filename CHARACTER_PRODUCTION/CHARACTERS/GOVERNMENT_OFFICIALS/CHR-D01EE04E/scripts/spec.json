@@ -1,0 +1,42 @@
+{
+ "style": "official",
+ "cap": "court",
+ "feather": 1,
+ "hem": "scroll",
+ "slit": 1,
+ "wide": 1,
+ "act": "PRESENT",
+ "collar": "stepped",
+ "chest": "beast",
+ "shoulder": "GOLD",
+ "cuff": "GREYBLUE",
+ "under": "STRIPEB",
+ "ustripe": "WAVE_LIGHT",
+ "beads": "YELLOW",
+ "right": "scroll",
+ "left": "tablet",
+ "finial": "JADE",
+ "neck": "NAVY",
+ "robe": "CRIMSON",
+ "beard": "circle",
+ "brow": "angry",
+ "waist": [
+  [
+   "sabre",
+   4.9
+  ]
+ ],
+ "belt": "LEATHER",
+ "buckle": "GOLD",
+ "id": "CHR-D01EE04E",
+ "name": "Liu E",
+ "zh": "刘峨",
+ "pinyin": "Liu E",
+ "cat": "GOVERNMENT_OFFICIALS",
+ "role": "Menteri Perang",
+ "src": [
+  10,
+  9
+ ],
+ "kind": "NAMED"
+}

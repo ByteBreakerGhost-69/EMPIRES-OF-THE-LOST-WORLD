@@ -1,0 +1,29 @@
+{
+ "character_id": "CHR-5A323708",
+ "display_name": "Chen Yongfu",
+ "mandarin_name": "陈用敷",
+ "pinyin": "Chen Yongfu",
+ "role": "Gubernur provinsi Guangxi",
+ "category": "GOVERNMENT_OFFICIALS",
+ "historical_status": "NEEDS_VERIFICATION",
+ "source_images": [
+  "SOURCE_ASSETS/asset project/Struktur NPC untuk forbidden city/Pemerintahan Daerah/Gubernur Provinsi (巡抚)/Guangxi (广西) sudah/陈用敷/陈用敷.jpeg"
+ ],
+ "variant_of": null,
+ "rig_version": "qing_voxel-1",
+ "actions": [
+  "ACT_CHR-5A323708_BOW",
+  "ACT_CHR-5A323708_IDLE",
+  "ACT_CHR-5A323708_KOWTOW",
+  "ACT_CHR-5A323708_PRESENT",
+  "ACT_CHR-5A323708_WALK"
+ ],
+ "blend_file": "CHR-5A323708.blend",
+ "glb_file": "exports/CHR-5A323708.glb",
+ "approval": "FINALIZED",
+ "prd": [
+  "SRC-045"
+ ],
+ "blender_version": "5.2.0 LTS",
+ "verification_sources": []
+}

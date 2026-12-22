@@ -1,0 +1,29 @@
+{
+ "character_id": "CHR-E3EE828B",
+ "display_name": "Dong Gao (Dewan Agung)",
+ "mandarin_name": "董诰",
+ "pinyin": "Dong Gao",
+ "role": "Dewan Agung",
+ "category": "GRAND_COUNCIL",
+ "historical_status": "NEEDS_VERIFICATION",
+ "source_images": [
+  "SOURCE_ASSETS/asset project/Struktur NPC untuk forbidden city/Penasihat Kekaisaran/Grand Councillors (军机大臣)/董诰/董诰.jpeg"
+ ],
+ "variant_of": null,
+ "rig_version": "qing_voxel-1",
+ "actions": [
+  "ACT_CHR-E3EE828B_BOW",
+  "ACT_CHR-E3EE828B_IDLE",
+  "ACT_CHR-E3EE828B_KOWTOW",
+  "ACT_CHR-E3EE828B_PRESENT",
+  "ACT_CHR-E3EE828B_WALK"
+ ],
+ "blend_file": "CHR-E3EE828B.blend",
+ "glb_file": "exports/CHR-E3EE828B.glb",
+ "approval": "FINALIZED",
+ "prd": [
+  "SRC-070"
+ ],
+ "blender_version": "5.2.0 LTS",
+ "verification_sources": []
+}

@@ -1,0 +1,25 @@
+{
+ "character_id": "GEN-GOV-03",
+ "display_name": "Juru Tulis Provinsi",
+ "mandarin_name": "书吏",
+ "pinyin": "Shuli",
+ "role": "Juru tulis kantor provinsi",
+ "category": "GOVERNMENT_OFFICIALS",
+ "historical_status": "GENERIC_FICTIONAL",
+ "source_images": [],
+ "variant_of": null,
+ "rig_version": "qing_voxel-1",
+ "actions": [
+  "ACT_GEN-GOV-03_BOW",
+  "ACT_GEN-GOV-03_IDLE",
+  "ACT_GEN-GOV-03_KOWTOW",
+  "ACT_GEN-GOV-03_WALK",
+  "ACT_GEN-GOV-03_WORK"
+ ],
+ "blend_file": "GEN-GOV-03.blend",
+ "glb_file": "exports/GEN-GOV-03.glb",
+ "approval": "FINALIZED",
+ "prd": "MISS-052",
+ "blender_version": "5.2.0 LTS",
+ "verification_sources": []
+}

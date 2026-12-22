@@ -1,0 +1,29 @@
+{
+ "character_id": "CHR-7EF7C89B",
+ "display_name": "Lebao",
+ "mandarin_name": "勒保",
+ "pinyin": "Lebao",
+ "role": "Gubernur Jenderal",
+ "category": "GOVERNMENT_OFFICIALS",
+ "historical_status": "NEEDS_VERIFICATION",
+ "source_images": [
+  "SOURCE_ASSETS/asset project/Struktur NPC untuk forbidden city/Pemerintahan Daerah/Gubernur Jenderal (总督)/勒保/勒保.jpeg"
+ ],
+ "variant_of": null,
+ "rig_version": "qing_voxel-1",
+ "actions": [
+  "ACT_CHR-7EF7C89B_BOW",
+  "ACT_CHR-7EF7C89B_IDLE",
+  "ACT_CHR-7EF7C89B_KOWTOW",
+  "ACT_CHR-7EF7C89B_PRESENT",
+  "ACT_CHR-7EF7C89B_WALK"
+ ],
+ "blend_file": "CHR-7EF7C89B.blend",
+ "glb_file": "exports/CHR-7EF7C89B.glb",
+ "approval": "FINALIZED",
+ "prd": [
+  "SRC-031"
+ ],
+ "blender_version": "5.2.0 LTS",
+ "verification_sources": []
+}

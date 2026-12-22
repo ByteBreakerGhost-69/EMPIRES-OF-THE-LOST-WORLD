@@ -1,0 +1,39 @@
+structure_id,name,center_x,center_z,width_x,length_z,declared_height_blocks,peak_height_blocks,vertical_span_blocks,footprint_area_blocks2,min_y_inclusive,max_y_exclusive,datum
+qing:capital/outer_wall,Qing Capital Outer Wall,24000,0,4001,3201,37,49,49,12807201,64,113,surveyed_capital_surface_y
+qing:palace/forbidden_city_compound,Forbidden City Compound,24000,0,1201,901,73,73,73,1082101,64,137,surveyed_palace_plaza_y
+qing:palace/meridian_gate,Meridian Gate,24000,350,161,91,47,47,47,14651,64,111,palace_plaza_y
+qing:palace/hall_supreme_harmony,Hall of Supreme Harmony,24000,190,151,111,69,69,69,16761,64,133,terrace_base_y
+qing:palace/hall_central_harmony,Hall of Central Harmony,24000,45,81,61,39,39,39,4941,64,103,plaza_y
+qing:palace/hall_preserving_harmony,Hall of Preserving Harmony,24000,-110,121,81,53,53,53,9801,64,117,plaza_y
+qing:palace/palace_heavenly_purity,Palace of Heavenly Purity,24000,-290,141,91,51,51,51,12831,64,115,garden_court_y
+qing:museum/great_imperial_history_hall,Great Imperial History Hall,25300,0,1201,901,45,45,57,1082101,52,109,museum_plaza_y
+qing:vault/imperial_treasure_vault,Imperial Treasure Vault,24000,-900,301,241,120,0,120,72541,-56,64,vault_roof_surface_y
+mongol:ordu/main_camp,Khan Ordu Main Camp,-24000,0,901,701,18,18,18,631601,64,82,steppe_surface_y
+mongol:ger/standard,Standard Ger,,,13,13,8,8,,169,,,local_surface_y
+mongol:ger/noble,Noble Ger,,,21,21,11,11,,441,,,local_surface_y
+mongol:ger/khan,Khan's Ger,,,41,41,18,18,,1681,,,local_surface_y
+mongol:village/standard,Standard Mongol Village,,,501,501,31,31,,251001,,,local_surface_y
+mongol:smithy/standard,Mongol Smithy,,,31,25,13,13,,775,,,local_surface_y
+mongol:stable/horse,Horse Stable,,,101,41,13,13,,4141,,,local_surface_y
+mongol:market/ring,Steppe Market Ring,,,151,101,17,17,,15251,,,local_surface_y
+mongol:watchtower/steppe,Steppe Watchtower,,,17,17,31,31,,289,,,local_surface_y
+temple:sahara/great_temple,Great Temple of Sahara,7500,2500,401,401,141,63,141,160801,-14,127,desert_surface_y
+temple:plain/eternal_plain,Temple of the Eternal Plain,-8000,-3000,401,401,91,54,91,160801,27,118,lowland_ground_y_64
+qing:civic/admin_compound,Qing Administrative Compound,,,101,81,29,29,,8181,,,local_surface_y
+qing:military/barracks,Qing Barracks Compound,,,121,91,25,25,,11011,,,local_surface_y
+qing:residential/courtyard_house,Qing Courtyard Residence,,,33,41,17,17,,1353,,,local_surface_y
+qing:market/urban_shop,Qing Urban Shop,,,17,25,11,11,,425,,,local_surface_y
+qing:archive/records_hall,Qing Records Archive,,,61,41,25,25,,2501,,,local_surface_y
+qing:defense/watchtower,Qing District Watchtower,,,17,17,31,31,,289,,,local_surface_y
+qing:garden/pavilion,Qing Garden Pavilion,,,25,25,19,19,,625,,,local_surface_y
+qing:infrastructure/stone_bridge,Qing Stone Bridge,,,41,9,13,13,,369,,,local_surface_y
+qing:religious/pagoda,Qing Multi-tier Pagoda,,,41,41,53,53,,1681,,,local_surface_y
+qing:logistics/warehouse,Qing Supply Warehouse,,,41,33,15,15,,1353,,,local_surface_y
+qing:military/infirmary,Qing Military Infirmary,,,61,41,19,19,,2501,,,local_surface_y
+mongol:camp/seasonal,Mongol Seasonal Camp,,,201,201,18,18,,40401,,,local_surface_y
+mongol:camp/military,Mongol Military Camp,,,301,301,31,31,,90601,,,local_surface_y
+mongol:horse/exercise_yard,Mongol Horse Exercise Yard,,,151,101,9,9,,15251,,,local_surface_y
+mongol:religious/steppe_shrine,Mongol Steppe Shrine,,,25,25,15,15,,625,,,local_surface_y
+mongol:logistics/messenger_post,Mongol Messenger Post,,,21,21,17,17,,441,,,local_surface_y
+qing:defense/gatehouse,Qing Secondary Gatehouse,,,41,31,23,23,,1271,,,local_surface_y
+qing:palace/imperial_bell_tower,Imperial Bell and Signal Tower,24000,-395,33,33,73,73,73,1089,64,137,palace_plaza_y

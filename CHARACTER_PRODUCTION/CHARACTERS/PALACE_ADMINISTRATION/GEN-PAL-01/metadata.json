@@ -1,0 +1,25 @@
+{
+ "character_id": "GEN-PAL-01",
+ "display_name": "Kepala Kasim",
+ "mandarin_name": "总管太监",
+ "pinyin": "Zongguan Taijian",
+ "role": "Kepala kasim",
+ "category": "PALACE_ADMINISTRATION",
+ "historical_status": "GENERIC_FICTIONAL",
+ "source_images": [],
+ "variant_of": null,
+ "rig_version": "qing_voxel-1",
+ "actions": [
+  "ACT_GEN-PAL-01_BOW",
+  "ACT_GEN-PAL-01_IDLE",
+  "ACT_GEN-PAL-01_KOWTOW",
+  "ACT_GEN-PAL-01_PRESENT",
+  "ACT_GEN-PAL-01_WALK"
+ ],
+ "blend_file": "GEN-PAL-01.blend",
+ "glb_file": "exports/GEN-PAL-01.glb",
+ "approval": "FINALIZED",
+ "prd": "MISS-002, MISS-029",
+ "blender_version": "5.2.0 LTS",
+ "verification_sources": []
+}

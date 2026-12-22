@@ -1,0 +1,37 @@
+{
+ "style": "soldier",
+ "cap": "turban",
+ "length": "jacket",
+ "lapel": "none",
+ "belt": "LEATHER",
+ "neck": "WHITE",
+ "trouser": "INDIGO",
+ "wrap": "WHITE",
+ "greet": "one_knee",
+ "act": "POINT",
+ "brow": "flat",
+ "wide": 0,
+ "chest1": 0,
+ "miss": "MISS-036",
+ "robe": "ORANGE",
+ "vest": "NAVY",
+ "vestc": "YELLOW",
+ "right": "flag",
+ "left": "horn",
+ "back": [
+  [
+   "flags",
+   "YELLOW"
+  ]
+ ],
+ "beard": "none",
+ "capcol": "CRIMSON",
+ "id": "GEN-MIL-06",
+ "name": "Pembawa Perintah",
+ "zh": "传令兵",
+ "pinyin": "Chuanling Bing",
+ "cat": "MILITARY",
+ "role": "Pembawa perintah lapangan",
+ "src": [],
+ "kind": "GENERIC_FICTIONAL"
+}

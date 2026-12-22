@@ -1,0 +1,43 @@
+{
+ "style": "official",
+ "cap": "court",
+ "feather": 1,
+ "hem": "wave",
+ "slit": 1,
+ "wide": 1,
+ "act": "PRESENT",
+ "robe": "NAVY",
+ "collar": "pointed",
+ "chest": "dragon",
+ "cuff": "NAVY",
+ "under": "STRIPEB",
+ "ustripe": "WAVE_LIGHT",
+ "beads": "BEAD",
+ "beads2": "BLUEBEAD",
+ "belt": "BLACK",
+ "finial": "SAPPHIRE",
+ "left": "tablet",
+ "waist": [
+  [
+   "pouch",
+   2.6,
+   "BRASS",
+   "GREEN"
+  ]
+ ],
+ "beard": "goatee_s",
+ "brow": "soft",
+ "right": "fan",
+ "conflict": "Slot Zhejiang (CHR-5C2FCE52) memakai gambar yang identik dengan 郭世勋; wajah Jiangsu dipakai",
+ "id": "CHR-F4DD3C86",
+ "name": "Fusong",
+ "zh": "福崧",
+ "pinyin": "Fusong",
+ "cat": "GOVERNMENT_OFFICIALS",
+ "role": "Gubernur provinsi Jiangsu; juga slot Zhejiang",
+ "src": [
+  53,
+  64
+ ],
+ "kind": "NAMED"
+}
