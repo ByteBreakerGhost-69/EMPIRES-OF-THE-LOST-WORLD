@@ -7,6 +7,7 @@ import com.mojang.blaze3d.platform.NativeImage;
 import empires.lostworld.character.CharacterDefinition;
 import empires.lostworld.character.CharacterRegistry;
 import empires.lostworld.entity.QingNpcEntity;
+import empires.lostworld.render.QingNpcRenderer;
 import java.io.IOException;
 import java.nio.file.Files;
 import java.nio.file.Path;
@@ -20,6 +21,7 @@ import java.util.UUID;
 import java.util.function.BooleanSupplier;
 import net.fabricmc.api.ClientModInitializer;
 import net.fabricmc.fabric.api.client.event.lifecycle.v1.ClientTickEvents;
+import net.fabricmc.fabric.api.client.rendering.v1.WorldRenderEvents;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.Screenshot;
 import net.minecraft.client.gui.screens.TitleScreen;
@@ -41,16 +43,16 @@ import software.bernie.geckolib.cache.GeckoLibCache;
 
 /** Drives a real client through a scripted check: opens a world, places characters, moves the camera, saves screenshots and a JSON record, then quits. */
 public class QaClient implements ClientModInitializer {
-    private static final String WORLD = "empires_qa";
-    private static final double Y = -60;
+    static final String WORLD = "empires_qa";
+    static final double Y = -60;
     /** Outside the spawn chunks, which Minecraft never unloads. */
-    private static final double FAR = 1000;
-    private final Minecraft mc = Minecraft.getInstance();
+    static final double FAR = 1000;
+    final Minecraft mc = Minecraft.getInstance();
     private final String phase = System.getProperty("empires.qa.phase", "slice");
-    private final Path out = Path.of(System.getProperty("empires.qa.out", "."), phase);
-    private final JsonObject report = new JsonObject();
+    final Path out = Path.of(System.getProperty("empires.qa.out", "."), phase);
+    final JsonObject report = new JsonObject();
     private final Deque<Step> steps = new ArrayDeque<>();
-    private final List<QingNpcEntity> placed = new ArrayList<>();
+    final List<QingNpcEntity> placed = new ArrayList<>();
     private int wait;
     private int ticks;
     private boolean started;
@@ -63,13 +65,14 @@ public class QaClient implements ClientModInitializer {
     @Override
     public void onInitializeClient() {
         ClientTickEvents.END_CLIENT_TICK.register(c -> tick());
+        WorldRenderEvents.END.register(c -> frame());
     }
 
-    private void step(int waitAfter, Runnable run) {
+    void step(int waitAfter, Runnable run) {
         steps.add(new Step(() -> true, run, waitAfter, 0));
     }
 
-    private void until(int timeout, BooleanSupplier ready) {
+    void until(int timeout, BooleanSupplier ready) {
         steps.add(new Step(ready, () -> {}, 0, timeout));
     }
 
@@ -118,14 +121,14 @@ public class QaClient implements ClientModInitializer {
     }
 
     // ------------------------------------------------------------ world and camera
-    private void createWorld() {
+    void createWorld() {
         step(0, () -> mc.createWorldOpenFlows().createFreshLevel(WORLD,
                 new LevelSettings(WORLD, GameType.CREATIVE, false, Difficulty.PEACEFUL, true, new GameRules(), WorldDataConfiguration.DEFAULT),
                 new WorldOptions(1, false, false),
                 r -> r.registryOrThrow(Registries.WORLD_PRESET).getHolderOrThrow(WorldPresets.FLAT).value().createWorldDimensions(), mc.screen));
     }
 
-    private void enter() {
+    void enter() {
         until(2400, () -> mc.level != null && mc.player != null && mc.screen == null && mc.getSingleplayerServer() != null);
         step(40, () -> {
             for (String c : List.of("time set noon", "weather clear", "gamerule doDaylightCycle false", "gamerule doWeatherCycle false", "gamerule doMobSpawning false", "gamerule sendCommandFeedback false", "gamerule spawnChunkRadius 0")) command(c);
@@ -135,16 +138,16 @@ public class QaClient implements ClientModInitializer {
         });
     }
 
-    private ServerLevel level() {
+    ServerLevel level() {
         return Objects.requireNonNull(mc.getSingleplayerServer()).overworld();
     }
 
-    private void command(String c) {
+    void command(String c) {
         var server = Objects.requireNonNull(mc.getSingleplayerServer());
         server.executeBlocking(() -> server.getCommands().performPrefixedCommand(server.createCommandSourceStack(), c));
     }
 
-    private void place(String id, double x, double z, float yaw, boolean still) {
+    void place(String id, double x, double z, float yaw, boolean still) {
         var server = Objects.requireNonNull(mc.getSingleplayerServer());
         server.executeBlocking(() -> {
             CharacterDefinition c = CharacterRegistry.get(id).orElseThrow();
@@ -160,11 +163,15 @@ public class QaClient implements ClientModInitializer {
         placed.clear();
     }
 
-    private void camera(Vec3 from, Vec3 at) {
+    void aim(float yaw, float pitch) {
+        lockYaw = yaw; lockPitch = pitch; locked = true;
+    }
+
+    void camera(Vec3 from, Vec3 at) {
         Vec3 d = at.subtract(from);
         float yaw = (float) Math.toDegrees(Math.atan2(-d.x, d.z));
         float pitch = (float) -Math.toDegrees(Math.atan2(d.y, Math.hypot(d.x, d.z)));
-        lockYaw = yaw; lockPitch = pitch; locked = true;
+        aim(yaw, pitch);
         double eye = mc.player.getEyeHeight();
         var server = Objects.requireNonNull(mc.getSingleplayerServer());
         server.executeBlocking(() -> {
@@ -179,7 +186,7 @@ public class QaClient implements ClientModInitializer {
         camera(new Vec3(x + Math.sin(a) * distance, Y + camHeight, z + Math.cos(a) * distance), new Vec3(x, Y + lookHeight, z));
     }
 
-    private void shot(String name) {
+    void shot(String name) {
         try (NativeImage image = Screenshot.takeScreenshot(mc.getMainRenderTarget())) {
             image.writeToFile(out.resolve(name + ".png"));
         } catch (IOException e) {
@@ -192,7 +199,7 @@ public class QaClient implements ClientModInitializer {
         step(0, () -> shot(name));
     }
 
-    private QingNpcEntity clientSide(QingNpcEntity npc) {
+    QingNpcEntity clientSide(QingNpcEntity npc) {
         return mc.level.getEntity(npc.getId()) instanceof QingNpcEntity e ? e : null;
     }
 
@@ -214,7 +221,7 @@ public class QaClient implements ClientModInitializer {
         return o;
     }
 
-    private List<String> ids() {
+    List<String> ids() {
         String s = System.getProperty("empires.qa.ids", "");
         return s.isBlank() ? CharacterRegistry.all().stream().map(CharacterDefinition::id).toList() : Arrays.asList(s.split(","));
     }
@@ -227,6 +234,10 @@ public class QaClient implements ClientModInitializer {
             case "persist1" -> persistWrite();
             case "persist2" -> persistRead();
             case "perf" -> perf();
+            case "lod" -> lod();
+            case "animations" -> animations();
+            case "host" -> new QaMultiplayer(this).host();
+            case "guest" -> new QaMultiplayer(this).guest();
             default -> throw new IllegalStateException("Unknown phase " + phase);
         }
         step(0, this::finish);
@@ -294,6 +305,9 @@ public class QaClient implements ClientModInitializer {
         until(1200, () -> placed.stream().allMatch(p -> level().getEntity(p.getUUID()) == null));
         step(20, () -> camera(new Vec3(FAR + 11, Y + 14, FAR + 34), new Vec3(FAR + 11, Y, FAR + 8)));
         until(1200, () -> placed.stream().allMatch(p -> level().getEntity(p.getUUID()) != null));
+        // the server has them again; now the client must receive every one of them, or this times out
+        until(200, () -> placed.stream().allMatch(p -> level().getEntity(p.getUUID()) instanceof QingNpcEntity n && clientSide(n) != null));
+        step(0, () -> report.addProperty("client_received_all_after_reload", true));
         step(20, () -> { verify(); shot("after_chunk_reload"); });
         step(0, () -> mc.level.disconnect());
         step(0, () -> { mc.disconnect(); mc.setScreen(new TitleScreen()); });
@@ -308,7 +322,7 @@ public class QaClient implements ClientModInitializer {
             String id = e.getValue().getAsString();
             if (!(server instanceof QingNpcEntity n) || !n.getCharacterId().equals(id)) throw new IllegalStateException("identity lost: " + id);
             QingNpcEntity client = clientSide(n);
-            if (client == null || !client.getCharacterId().equals(id)) throw new IllegalStateException("client disagrees: " + id);
+            if (client == null || !client.getCharacterId().equals(id)) throw new IllegalStateException("client " + (client == null ? "has not received " : "shows " + client.getCharacterId() + " instead of ") + id);
             good++;
         }
         report.addProperty("verified", good);
@@ -329,26 +343,134 @@ public class QaClient implements ClientModInitializer {
         step(20, () -> { verify(); shot("after_game_restart"); });
     }
 
+    // ------------------------------------------------------------ frame timing
+    private final List<Long> frames = new ArrayList<>();
+    private long lastFrame;
+    private boolean timing;
+
+    private void frame() {
+        long now = System.nanoTime();
+        if (timing && lastFrame != 0) frames.add(now - lastFrame);
+        lastFrame = now;
+    }
+
+    /** Measures GeckoLib's own drawing and the mod's drawing in turn on the same NPCs: A B A B. */
+    private void measure(String name, int seconds) {
+        List<List<Long>> kept = List.of(new ArrayList<>(), new ArrayList<>());
+        for (int k = 0; k < 4; k++) {
+            int mode = k % 2;
+            step(15, () -> QingNpcRenderer.classic = mode == 0);
+            step(seconds * 20, () -> { frames.clear(); timing = true; });
+            step(0, () -> { timing = false; kept.get(mode).addAll(frames); });
+        }
+        step(0, () -> {
+            JsonObject o = new JsonObject();
+            for (int mode = 0; mode < 2; mode++) {
+                List<Long> f = kept.get(mode).stream().sorted().toList();
+                double mean = f.stream().mapToLong(x -> x).average().orElseThrow() / 1e6;
+                JsonObject m = new JsonObject();
+                m.addProperty("fps", Math.round(10000 / mean) / 10.0);
+                m.addProperty("frame_ms_mean", Math.round(mean * 100) / 100.0);
+                m.addProperty("frame_ms_p95", Math.round(f.get((int) (f.size() * 0.95)) / 1e4) / 100.0);
+                m.addProperty("frames", f.size());
+                o.add(mode == 0 ? "geckolib" : "optimised", m);
+            }
+            o.addProperty("entities", mc.levelRenderer.getEntityStatistics());
+            o.addProperty("server_tick_ms", mc.getSingleplayerServer().getAverageTickTimeNanos() / 1e6);
+            System.gc();
+            Runtime rt = Runtime.getRuntime();
+            o.addProperty("heap_used_mb", (rt.totalMemory() - rt.freeMemory()) >> 20);
+            report.add(name, o);
+            shot(name);
+        });
+    }
+
     private void perf() {
         createWorld();
         enter();
-        step(0, () -> { mc.options.enableVsync().set(false); mc.options.framerateLimit().set(260); mc.options.fov().set(70); });
-        step(60, () -> camera(new Vec3(9, Y + 9, 30), new Vec3(9, Y, 8)));
+        step(0, () -> {
+            mc.options.enableVsync().set(false); mc.options.framerateLimit().set(260); mc.options.fov().set(70);
+            report.addProperty("window", mc.getWindow().getWidth() + "x" + mc.getWindow().getHeight());
+        });
+        step(100, () -> camera(new Vec3(9, Y + 9, 30), new Vec3(9, Y, 8)));
         List<String> ids = ids();
         for (int count : new int[] {0, 10, 25, 50, 100}) {
-            step(60, () -> { while (placed.size() < count) { int n = placed.size(); place(ids.get(n % ids.size()), (n % 10) * 2, (n / 10) * 2, 0, false); } });
-            int[] sum = {0};
-            for (int k = 0; k < 8; k++) step(20, () -> sum[0] += mc.getFps());
-            step(0, () -> {
-                JsonObject o = new JsonObject();
-                o.addProperty("fps", sum[0] / 8.0);
-                System.gc();
-                Runtime r = Runtime.getRuntime();
-                o.addProperty("heap_used_mb", (r.totalMemory() - r.freeMemory()) >> 20);
-                o.addProperty("server_tick_ms", mc.getSingleplayerServer().getAverageTickTimeNanos() / 1e6);
-                report.add("npcs_" + count, o);
-                shot("npcs_" + count);
-            });
+            step(40, () -> { while (placed.size() < count) { int n = placed.size(); place(ids.get(n % ids.size()), (n % 10) * 2, (n / 10) * 2, 0, false); } });
+            measure("npcs_" + count, 4);
         }
+        // the two ends of the detail range, standing still
+        step(40, () -> { clear(); for (int n = 0; n < 25; n++) place(ids.get(n * 4), (n % 9) * 1.2, -(n / 9) * 1.6, 0, true); });
+        step(20, () -> camera(new Vec3(4.8, Y + 2.4, 6), new Vec3(4.8, Y + 1, -1)));
+        measure("near_25", 4);
+        step(40, () -> { clear(); for (int n = 0; n < 100; n++) place(ids.get(n), (n % 20) * 1.5, -(n / 20) * 2, 0, true); });
+        step(20, () -> camera(new Vec3(14, Y + 6, 42), new Vec3(14, Y, -4)));
+        measure("far_100", 4);
+    }
+
+    // ------------------------------------------------------------ detail levels, side by side with GeckoLib's own picture
+    private void lod() {
+        createWorld();
+        enter();
+        step(0, () -> mc.options.fov().set(70));
+        for (String id : ids()) {
+            step(20, () -> { clear(); command("tick unfreeze"); place(id, 0, 0, 0, true); });
+            until(100, () -> clientSide(placed.getFirst()) != null);
+            step(10, () -> orbit(0, 0, 30, 5, 1.9, 1.1));
+            step(10, () -> command("tick freeze"));
+            for (int distance : new int[] {5, 20, 40}) for (boolean old : new boolean[] {true, false}) {
+                step(8, () -> { QingNpcRenderer.classic = old; orbit(0, 0, 30, distance, 1.9 + distance * 0.1, 1.1); });
+                step(0, () -> shot(id + "_" + distance + (old ? "_geckolib" : "_mod")));
+            }
+        }
+        step(0, () -> command("tick unfreeze"));
+    }
+
+    // ------------------------------------------------------------ every action of every character, in groups
+    private static final int COLUMNS = 7, GROUP = 14;
+
+    private void animations() {
+        createWorld();
+        enter();
+        step(20, () -> camera(new Vec3(6.6, Y + 5.2, 17), new Vec3(6.6, Y + 0.7, -1.6)));
+        List<CharacterDefinition> all = ids().stream().map(i -> CharacterRegistry.get(i).orElseThrow()).toList();
+        for (CharacterDefinition c : all) report.add(c.id(), new JsonObject());
+        List<String> names = new ArrayList<>(List.of("walk"));
+        all.stream().flatMap(c -> c.actions().stream()).distinct().sorted().forEach(names::add);
+        for (String name : names) {
+            List<CharacterDefinition> owners = all.stream().filter(c -> name.equals("walk") || c.actions().contains(name)).toList();
+            for (int from = 0; from < owners.size(); from += GROUP) group(name, from / GROUP, owners.subList(from, Math.min(owners.size(), from + GROUP)));
+        }
+    }
+
+    private void group(String name, int number, List<CharacterDefinition> group) {
+        boolean walk = name.equals("walk");
+        step(4, () -> { clear(); for (int n = 0; n < group.size(); n++) place(group.get(n).id(), n % COLUMNS * 2.2 - (walk ? 1.5 : 0), -(n / COLUMNS) * 3.4, walk ? -90 : 15, !walk); });
+        until(200, () -> placed.stream().allMatch(p -> clientSide(p) != null));
+        String file = name + "_" + number;
+        if (walk) {
+            List<Double> start = new ArrayList<>();
+            step(0, () -> placed.forEach(p -> start.add(p.getX())));
+            for (int k = 0; k < 9; k++) {
+                int f = k;
+                step(5, () -> { stride(); if (f == 5 || f == 7) shot(file + "_" + (f == 5 ? 1 : 2)); });
+            }
+            step(0, () -> { for (int n = 0; n < group.size(); n++) report.getAsJsonObject(group.get(n).id()).addProperty("walk", Math.round((placed.get(n).getX() - start.get(n)) * 100) / 100.0); });
+        } else {
+            step(14, () -> placed.forEach(p -> { if (!p.playAction(name)) throw new IllegalStateException("refused " + name + " " + p.getCharacterId()); }));
+            step(0, () -> {
+                for (QingNpcEntity p : placed) {
+                    var action = clientSide(p).getAnimatableInstanceCache().getManagerForId(p.getId()).getAnimationControllers().get(QingNpcEntity.ACTION);
+                    var current = action.getCurrentAnimation();
+                    report.getAsJsonObject(p.getCharacterId()).addProperty(name, action.isPlayingTriggeredAnimation() && current != null && current.animation().name().equals(name));
+                }
+                shot(file + "_1");
+            });
+            step(name.equals("kowtow") ? 24 : 10, () -> {});
+            step(0, () -> shot(file + "_2"));
+        }
+    }
+
+    private void stride() {
+        Objects.requireNonNull(mc.getSingleplayerServer()).executeBlocking(() -> placed.forEach(p -> p.getNavigation().moveTo(p.getX() + 6, Y, p.getZ(), 0.68)));
     }
 }

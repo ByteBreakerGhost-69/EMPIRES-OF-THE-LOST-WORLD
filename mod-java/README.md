@@ -24,7 +24,7 @@ Buat dunia baru dengan cheat aktif, lalu di chat:
 ## Memasang di Minecraft biasa
 
 1. Pasang Fabric Loader untuk 1.21.1.
-2. Masukkan ke folder `mods`: Fabric API 0.116.19+1.21.1, GeckoLib 4.9.3 untuk Fabric 1.21.1, dan `build/libs/empires-lost-world-0.2.0+1.21.1.jar`.
+2. Masukkan ke folder `mods`: Fabric API 0.116.19+1.21.1, GeckoLib 4.9.3 untuk Fabric 1.21.1, dan `release/empires-lost-world-0.3.0+1.21.1.jar`.
 
 Server juga memerlukan ketiga berkas itu.
 
@@ -39,6 +39,8 @@ Server juga memerlukan ketiga berkas itu.
 
 Uji klien otomatis (Git Bash): `tools/run_qa.sh slice|all|actions|persist1|persist2|perf`. Jendela Minecraft terbuka, berjalan sendiri, lalu tertutup.
 
+Uji jar rilis di Minecraft produksi: lihat `QA/RELEASE_BUILD_REPORT.md`.
+
 ## Dokumen
 
-`TECHNICAL_ARCHITECTURE.md`, `ASSET_CONVERSION_PIPELINE.md`, `CHARACTER_RESOURCE_SPECIFICATION.md`, `DEPENDENCY_VERSIONS.md`, `PRODUCTION_PROGRESS.md`, dan laporan di `QA/`.
+`TECHNICAL_ARCHITECTURE.md`, `ASSET_CONVERSION_PIPELINE.md`, `CHARACTER_RESOURCE_SPECIFICATION.md`, `DEPENDENCY_VERSIONS.md`, `PRODUCTION_PROGRESS.md`, dan laporan di `QA/`, mulai dari `QA/FINAL_ACCEPTANCE_REPORT.md`.

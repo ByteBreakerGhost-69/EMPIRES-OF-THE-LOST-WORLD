@@ -1,0 +1,675 @@
+{
+  "CHR-47D84D76": {
+    "walk": 3.12,
+    "court_audience": true
+  },
+  "CHR-19ED1319": {
+    "walk": 3.09,
+    "bow": true,
+    "kowtow": true,
+    "present": true
+  },
+  "CHR-6DA46409": {
+    "walk": 3.11,
+    "bow": true,
+    "kowtow": true,
+    "present": true
+  },
+  "CHR-9D822563": {
+    "walk": 3.2,
+    "bow": true,
+    "curtsy": true,
+    "greet": true
+  },
+  "CHR-971EA13B": {
+    "walk": 2.61,
+    "bow": true,
+    "curtsy": true,
+    "greet": true
+  },
+  "CHR-C7EA0060": {
+    "walk": 3.12,
+    "bow": true,
+    "curtsy": true,
+    "greet": true
+  },
+  "CHR-7738BB95": {
+    "walk": 3.09,
+    "bow": true,
+    "curtsy": true,
+    "greet": true
+  },
+  "CHR-2368D830": {
+    "walk": 3.29,
+    "bow": true,
+    "curtsy": true,
+    "greet": true
+  },
+  "CHR-B2D3E956": {
+    "walk": 3.29,
+    "bow": true,
+    "curtsy": true,
+    "greet": true
+  },
+  "CHR-D918F53F": {
+    "walk": 3.29,
+    "bow": true,
+    "kowtow": true,
+    "present": true
+  },
+  "CHR-6DC42B47": {
+    "walk": 3.06,
+    "bow": true,
+    "kowtow": true,
+    "present": true
+  },
+  "CHR-8D7E2271": {
+    "walk": 3.29,
+    "bow": true,
+    "kowtow": true,
+    "present": true
+  },
+  "CHR-E11654D7": {
+    "walk": 3.29,
+    "bow": true,
+    "kowtow": true,
+    "present": true
+  },
+  "CHR-F514BADF": {
+    "walk": 3.29,
+    "bow": true,
+    "kowtow": true,
+    "present": true
+  },
+  "CHR-E3EE828B": {
+    "walk": 3.12,
+    "bow": true,
+    "kowtow": true,
+    "present": true
+  },
+  "CHR-BD72319C": {
+    "walk": 2.75,
+    "bow": true,
+    "kowtow": true,
+    "present": true
+  },
+  "CHR-98F45FC6": {
+    "walk": 2.67,
+    "bow": true,
+    "kowtow": true,
+    "present": true
+  },
+  "CHR-35CF77DF": {
+    "walk": 3.2,
+    "bow": true,
+    "kowtow": true,
+    "present": true
+  },
+  "CHR-B106CB0F": {
+    "walk": 3.16,
+    "bow": true,
+    "kowtow": true,
+    "present": true
+  },
+  "CHR-E90BDECE": {
+    "walk": 2.85,
+    "bow": true,
+    "kowtow": true,
+    "present": true
+  },
+  "CHR-D01EE04E": {
+    "walk": 3.09,
+    "bow": true,
+    "kowtow": true,
+    "present": true
+  },
+  "CHR-01814D51": {
+    "walk": 3.29,
+    "bow": true,
+    "kowtow": true,
+    "present": true
+  },
+  "CHR-6E231F9F": {
+    "walk": 2.99,
+    "bow": true,
+    "kowtow": true,
+    "present": true
+  },
+  "CHR-783647B8": {
+    "walk": 3.29,
+    "bow": true,
+    "kowtow": true,
+    "present": true
+  },
+  "CHR-40FF4D12": {
+    "walk": 3.23,
+    "bow": true,
+    "kowtow": true,
+    "present": true
+  },
+  "CHR-53BC4096": {
+    "walk": 3.29,
+    "bow": true,
+    "kowtow": true,
+    "present": true
+  },
+  "CHR-AF91CA02": {
+    "walk": 3.29,
+    "bow": true,
+    "point": true,
+    "salute_kneel": true
+  },
+  "CHR-5B7E4CDE": {
+    "walk": 3.23,
+    "bow": true,
+    "point": true,
+    "salute_kneel": true
+  },
+  "CHR-11C5A66A": {
+    "walk": 3.12,
+    "bow": true,
+    "point": true,
+    "salute_kneel": true
+  },
+  "CHR-0CFA7660": {
+    "walk": 2.92,
+    "bow": true,
+    "kowtow": true,
+    "present": true
+  },
+  "CHR-BD16C907": {
+    "walk": 3.15,
+    "bow": true,
+    "kowtow": true,
+    "present": true
+  },
+  "CHR-7EF7C89B": {
+    "walk": 3.2,
+    "bow": true,
+    "kowtow": true,
+    "present": true
+  },
+  "CHR-D82303D7": {
+    "walk": 3.16,
+    "bow": true,
+    "kowtow": true,
+    "present": true
+  },
+  "CHR-9F73EB9B": {
+    "walk": 2.48,
+    "bow": true,
+    "kowtow": true,
+    "present": true
+  },
+  "CHR-D762BF32": {
+    "walk": 3.07,
+    "bow": true,
+    "kowtow": true,
+    "present": true
+  },
+  "CHR-DB82E96B": {
+    "walk": 3.29,
+    "bow": true,
+    "kowtow": true,
+    "present": true
+  },
+  "CHR-5B7E4CDE-V2": {
+    "walk": 3.29,
+    "bow": true,
+    "kowtow": true,
+    "present": true
+  },
+  "CHR-11C5A66A-V2": {
+    "walk": 3.29,
+    "bow": true,
+    "kowtow": true,
+    "present": true
+  },
+  "CHR-150944A0": {
+    "walk": 3.22,
+    "bow": true,
+    "kowtow": true,
+    "present": true
+  },
+  "CHR-A8E83BEA": {
+    "walk": 3.29,
+    "bow": true,
+    "kowtow": true,
+    "present": true
+  },
+  "CHR-46CC0430": {
+    "walk": 2.91,
+    "bow": true,
+    "kowtow": true,
+    "present": true
+  },
+  "CHR-8CC0EF81": {
+    "walk": 3.34,
+    "bow": true,
+    "kowtow": true,
+    "present": true
+  },
+  "CHR-279F0E18": {
+    "walk": 2.81,
+    "bow": true,
+    "kowtow": true,
+    "present": true
+  },
+  "CHR-BF5036C7": {
+    "walk": 3.11,
+    "bow": true,
+    "kowtow": true,
+    "present": true
+  },
+  "CHR-4DDC13D7": {
+    "walk": 3.15,
+    "bow": true,
+    "kowtow": true,
+    "present": true
+  },
+  "CHR-5A323708": {
+    "walk": 2.95,
+    "bow": true,
+    "kowtow": true,
+    "present": true
+  },
+  "CHR-4CDDC0A5": {
+    "walk": 3.16,
+    "bow": true,
+    "kowtow": true,
+    "present": true
+  },
+  "CHR-67C17EFF": {
+    "walk": 3.12,
+    "bow": true,
+    "kowtow": true,
+    "present": true
+  },
+  "CHR-9B5C6663": {
+    "walk": 3.06,
+    "bow": true,
+    "kowtow": true,
+    "present": true
+  },
+  "CHR-385CB5F0": {
+    "walk": 2.84,
+    "bow": true,
+    "kowtow": true,
+    "present": true
+  },
+  "CHR-261E2720": {
+    "walk": 3.29,
+    "bow": true,
+    "kowtow": true,
+    "present": true
+  },
+  "CHR-F4DD3C86": {
+    "walk": 3.2,
+    "bow": true,
+    "kowtow": true,
+    "present": true
+  },
+  "CHR-422762F5": {
+    "walk": 3.29,
+    "bow": true,
+    "kowtow": true,
+    "present": true
+  },
+  "CHR-F11A44CC": {
+    "walk": 3.29,
+    "bow": true,
+    "kowtow": true,
+    "present": true
+  },
+  "CHR-D7DFAB16": {
+    "walk": 3.29,
+    "bow": true,
+    "kowtow": true,
+    "present": true
+  },
+  "CHR-26CCA78A": {
+    "walk": 3.29,
+    "bow": true,
+    "kowtow": true,
+    "present": true
+  },
+  "CHR-4AAAECDF": {
+    "walk": 3.12,
+    "bow": true,
+    "kowtow": true,
+    "present": true
+  },
+  "CHR-4A1E16A2": {
+    "walk": 3.09,
+    "bow": true,
+    "kowtow": true,
+    "present": true
+  },
+  "CHR-FD37A392": {
+    "walk": 3.15,
+    "bow": true,
+    "kowtow": true,
+    "present": true
+  },
+  "GEN-PAL-01": {
+    "walk": 2.78,
+    "bow": true,
+    "kowtow": true,
+    "present": true
+  },
+  "GEN-PAL-02": {
+    "walk": 3.16,
+    "bow": true,
+    "kowtow": true,
+    "present": true
+  },
+  "GEN-PAL-03": {
+    "walk": 3.12,
+    "bow": true,
+    "kowtow": true,
+    "present": true
+  },
+  "GEN-PAL-04": {
+    "walk": 3.07,
+    "bow": true,
+    "kowtow": true,
+    "present": true
+  },
+  "GEN-PAL-05": {
+    "walk": 3.27,
+    "bow": true,
+    "curtsy": true,
+    "present": true
+  },
+  "GEN-PAL-06": {
+    "walk": 3.29,
+    "bow": true,
+    "kowtow": true,
+    "work": true
+  },
+  "GEN-PAL-07": {
+    "walk": 3.29,
+    "bow": true,
+    "draw": true,
+    "salute_kneel": true
+  },
+  "GEN-PAL-08": {
+    "walk": 3.29,
+    "bow": true,
+    "kowtow": true,
+    "present": true
+  },
+  "GEN-PAL-09": {
+    "walk": 3.29,
+    "bow": true,
+    "kowtow": true,
+    "work": true
+  },
+  "GEN-PAL-10": {
+    "walk": 3.29,
+    "bow": true,
+    "kowtow": true,
+    "work": true
+  },
+  "GEN-PAL-11": {
+    "walk": 3.29,
+    "bow": true,
+    "guard": true,
+    "kowtow": true
+  },
+  "GEN-PAL-12": {
+    "walk": 3.06,
+    "bow": true,
+    "kowtow": true,
+    "work": true
+  },
+  "GEN-GOV-01": {
+    "walk": 2.98,
+    "bow": true,
+    "kowtow": true,
+    "present": true
+  },
+  "GEN-GOV-02": {
+    "walk": 3.15,
+    "bow": true,
+    "kowtow": true,
+    "present": true
+  },
+  "GEN-GOV-03": {
+    "walk": 3.15,
+    "bow": true,
+    "kowtow": true,
+    "work": true
+  },
+  "GEN-GOV-04": {
+    "walk": 3.16,
+    "bow": true,
+    "greet": true,
+    "kowtow": true
+  },
+  "GEN-GOV-05": {
+    "walk": 2.87,
+    "bow": true,
+    "kowtow": true,
+    "present": true
+  },
+  "GEN-MIL-01": {
+    "walk": 2.93,
+    "bow": true,
+    "guard": true,
+    "salute_kneel": true
+  },
+  "GEN-MIL-02": {
+    "walk": 3.29,
+    "bow": true,
+    "guard": true,
+    "salute_kneel": true
+  },
+  "GEN-MIL-03": {
+    "walk": 3.19,
+    "bow": true,
+    "salute_kneel": true,
+    "strike": true
+  },
+  "GEN-MIL-04": {
+    "walk": 3.29,
+    "bow": true,
+    "point": true,
+    "salute_kneel": true
+  },
+  "GEN-MIL-05": {
+    "walk": 3.29,
+    "bow": true,
+    "point": true,
+    "salute_kneel": true
+  },
+  "GEN-MIL-06": {
+    "walk": 3.29,
+    "bow": true,
+    "point": true,
+    "salute_kneel": true
+  },
+  "GEN-MIL-07": {
+    "walk": 3.06,
+    "bow": true,
+    "salute_kneel": true,
+    "strike": true
+  },
+  "GEN-MIL-08": {
+    "walk": 3.29,
+    "bow": true,
+    "guard": true,
+    "salute_kneel": true
+  },
+  "GEN-MIL-09": {
+    "walk": 2.8,
+    "bow": true,
+    "draw": true,
+    "salute_kneel": true
+  },
+  "GEN-MIL-10": {
+    "walk": 3.09,
+    "bow": true,
+    "guard": true,
+    "salute_kneel": true
+  },
+  "GEN-MIL-11": {
+    "walk": 2.62,
+    "bow": true,
+    "guard": true,
+    "salute_kneel": true
+  },
+  "GEN-MIL-12": {
+    "walk": 3.2,
+    "aim": true,
+    "bow": true,
+    "salute_kneel": true
+  },
+  "GEN-MIL-13": {
+    "walk": 3.16,
+    "bow": true,
+    "salute_kneel": true,
+    "work": true
+  },
+  "GEN-MIL-14": {
+    "walk": 3.12,
+    "bow": true,
+    "ride": true,
+    "salute_kneel": true
+  },
+  "GEN-MIL-15": {
+    "walk": 3.09,
+    "bow": true,
+    "guard": true,
+    "salute_kneel": true
+  },
+  "GEN-MIL-16": {
+    "walk": 3.15,
+    "bow": true,
+    "guard": true,
+    "salute_kneel": true
+  },
+  "GEN-MIL-17": {
+    "walk": 3.29,
+    "bow": true,
+    "point": true,
+    "salute_kneel": true
+  },
+  "GEN-MIL-18": {
+    "walk": 3.29,
+    "bow": true,
+    "guard": true,
+    "salute_kneel": true
+  },
+  "GEN-MIL-19": {
+    "walk": 3.29,
+    "bow": true,
+    "salute_kneel": true,
+    "work": true
+  },
+  "GEN-MIL-20": {
+    "walk": 3.29,
+    "bow": true,
+    "point": true,
+    "salute_kneel": true
+  },
+  "GEN-MIL-21": {
+    "walk": 3.0,
+    "bow": true,
+    "salute_kneel": true,
+    "work": true
+  },
+  "GEN-MIL-22": {
+    "walk": 3.19,
+    "bow": true,
+    "ride": true,
+    "salute_kneel": true
+  },
+  "GEN-MIL-23": {
+    "walk": 3.12,
+    "bow": true,
+    "guard": true,
+    "salute_kneel": true
+  },
+  "GEN-OTH-01": {
+    "walk": 3.09,
+    "bow": true,
+    "greet": true,
+    "kowtow": true
+  },
+  "GEN-OTH-02": {
+    "walk": 3.15,
+    "bow": true,
+    "curtsy": true,
+    "greet": true
+  },
+  "GEN-OTH-03": {
+    "walk": 3.2,
+    "bow": true,
+    "kowtow": true,
+    "work": true
+  },
+  "GEN-OTH-04": {
+    "walk": 3.16,
+    "bow": true,
+    "kowtow": true,
+    "work": true
+  },
+  "GEN-OTH-05": {
+    "walk": 3.12,
+    "bow": true,
+    "kowtow": true,
+    "present": true
+  },
+  "GEN-OTH-06": {
+    "walk": 3.09,
+    "bow": true,
+    "kowtow": true,
+    "work": true
+  },
+  "GEN-OTH-07": {
+    "walk": 3.29,
+    "bow": true,
+    "greet": true,
+    "kowtow": true
+  },
+  "GEN-OTH-08": {
+    "walk": 3.29,
+    "bow": true,
+    "kowtow": true,
+    "present": true
+  },
+  "GEN-OTH-09": {
+    "walk": 3.29,
+    "bow": true,
+    "point": true,
+    "salute_kneel": true
+  },
+  "GEN-OTH-10": {
+    "walk": 3.29,
+    "bow": true,
+    "kowtow": true,
+    "present": true
+  },
+  "GEN-OTH-11": {
+    "walk": 3.29,
+    "bow": true,
+    "kowtow": true,
+    "work": true
+  },
+  "GEN-OTH-12": {
+    "walk": 3.23,
+    "bow": true,
+    "kowtow": true,
+    "work": true
+  },
+  "GEN-OTH-13": {
+    "walk": 3.29,
+    "bow": true,
+    "kowtow": true,
+    "work": true
+  },
+  "phase": "animations",
+  "minecraft": "1.21.1",
+  "renderer": "Intel(R) Graphics"
+}

@@ -1,0 +1,23 @@
+{
+  "first_join": {
+    "same": 117,
+    "different_or_missing": 0
+  },
+  "guest_action_ticks": 41,
+  "npcs_while_away": 0,
+  "after_chunk_unload": {
+    "same": 117,
+    "different_or_missing": 0
+  },
+  "after_rejoin": {
+    "same": 117,
+    "different_or_missing": 0
+  },
+  "after_server_restart": {
+    "same": 117,
+    "different_or_missing": 0
+  },
+  "phase": "guest",
+  "minecraft": "1.21.1",
+  "renderer": "Intel(R) Graphics"
+}

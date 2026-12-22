@@ -1,0 +1,125 @@
+{
+  "window": "1920x974",
+  "npcs_0": {
+    "geckolib": {
+      "fps": 303.5,
+      "frame_ms_mean": 3.29,
+      "frame_ms_p95": 8.1,
+      "frames": 2458
+    },
+    "optimised": {
+      "fps": 317.8,
+      "frame_ms_mean": 3.15,
+      "frame_ms_p95": 7.82,
+      "frames": 2575
+    },
+    "entities": "E: 0/1, B: 0, SD: 5",
+    "server_tick_ms": 1.756784,
+    "heap_used_mb": 358
+  },
+  "npcs_10": {
+    "geckolib": {
+      "fps": 178.2,
+      "frame_ms_mean": 5.61,
+      "frame_ms_p95": 9.96,
+      "frames": 1443
+    },
+    "optimised": {
+      "fps": 264.0,
+      "frame_ms_mean": 3.79,
+      "frame_ms_p95": 8.21,
+      "frames": 2139
+    },
+    "entities": "E: 10/11, B: 0, SD: 5",
+    "server_tick_ms": 2.369013,
+    "heap_used_mb": 358
+  },
+  "npcs_25": {
+    "geckolib": {
+      "fps": 119.0,
+      "frame_ms_mean": 8.4,
+      "frame_ms_p95": 12.29,
+      "frames": 965
+    },
+    "optimised": {
+      "fps": 204.7,
+      "frame_ms_mean": 4.88,
+      "frame_ms_p95": 9.23,
+      "frames": 1658
+    },
+    "entities": "E: 25/26, B: 0, SD: 5",
+    "server_tick_ms": 2.183388,
+    "heap_used_mb": 360
+  },
+  "npcs_50": {
+    "geckolib": {
+      "fps": 73.3,
+      "frame_ms_mean": 13.64,
+      "frame_ms_p95": 18.03,
+      "frames": 592
+    },
+    "optimised": {
+      "fps": 160.1,
+      "frame_ms_mean": 6.24,
+      "frame_ms_p95": 10.42,
+      "frames": 1297
+    },
+    "entities": "E: 50/51, B: 0, SD: 5",
+    "server_tick_ms": 2.661472,
+    "heap_used_mb": 364
+  },
+  "npcs_100": {
+    "geckolib": {
+      "fps": 47.0,
+      "frame_ms_mean": 21.28,
+      "frame_ms_p95": 26.71,
+      "frames": 381
+    },
+    "optimised": {
+      "fps": 101.5,
+      "frame_ms_mean": 9.86,
+      "frame_ms_p95": 14.53,
+      "frames": 822
+    },
+    "entities": "E: 97/101, B: 0, SD: 5",
+    "server_tick_ms": 3.852859,
+    "heap_used_mb": 369
+  },
+  "near_25": {
+    "geckolib": {
+      "fps": 120.5,
+      "frame_ms_mean": 8.3,
+      "frame_ms_p95": 12.45,
+      "frames": 976
+    },
+    "optimised": {
+      "fps": 179.0,
+      "frame_ms_mean": 5.59,
+      "frame_ms_p95": 9.08,
+      "frames": 1449
+    },
+    "entities": "E: 25/26, B: 0, SD: 5",
+    "server_tick_ms": 1.078166,
+    "heap_used_mb": 366
+  },
+  "far_100": {
+    "geckolib": {
+      "fps": 51.9,
+      "frame_ms_mean": 19.28,
+      "frame_ms_p95": 23.21,
+      "frames": 420
+    },
+    "optimised": {
+      "fps": 119.1,
+      "frame_ms_mean": 8.39,
+      "frame_ms_p95": 12.17,
+      "frames": 965
+    },
+    "entities": "E: 100/101, B: 0, SD: 5",
+    "server_tick_ms": 1.617973,
+    "heap_used_mb": 370
+  },
+  "phase": "perf",
+  "minecraft": "1.21.1",
+  "renderer": "Intel(R) Graphics"
+}

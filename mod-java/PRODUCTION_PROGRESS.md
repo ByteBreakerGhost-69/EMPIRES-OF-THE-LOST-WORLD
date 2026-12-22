@@ -1,6 +1,6 @@
 # PRODUCTION_PROGRESS
 
-22 Desember 2026. Setiap status dihitung sendiri; jangan digabung menjadi satu persentase.
+23 Desember 2026, versi 0.3.0. Setiap status dihitung sendiri; jangan digabung menjadi satu persentase.
 
 | Status | Karakter |
 |---|---|
@@ -8,8 +8,8 @@
 | Dikonversi | 112 |
 | Terintegrasi (registry valid, muncul lewat server) | 112 |
 | Diuji di Minecraft: tampil, diam, identitas | 112 |
-| Diuji di Minecraft: berjalan dan semua aksinya | 12 |
-| Disetujui pemilik proyek | 0 |
+| Diuji di Minecraft: berjalan dan semua aksinya | 112 |
+| Tampilan disetujui pemilik proyek | 112 |
 
 | Milestone | Status |
 |---|---|
@@ -20,9 +20,9 @@
 | 2.5 Arsitektur NPC | Selesai |
 | 2.6 Konversi seluruh koleksi | Selesai |
 | 2.7 Validasi seluruh koleksi | Selesai |
-| 2.8 QA akhir | Sebagian: jar rilis di launcher biasa dan multiplayer belum diuji |
+| 2.8 QA akhir | Sebagian: launcher resmi dan server khusus terhalang; lihat `QA/FINAL_ACCEPTANCE_REPORT.md` |
 
-Sisa pekerjaan ada di `QA/KNOWN_ISSUES.md`.
+Sisa pekerjaan ada di `QA/REMAINING_ISSUES.md`.
 
 Mengulang uji aksi (membuka jendela Minecraft, Git Bash):
 

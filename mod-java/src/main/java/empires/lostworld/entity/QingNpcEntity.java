@@ -120,9 +120,10 @@ public class QingNpcEntity extends PathfinderMob implements GeoEntity {
         goalSelector.addGoal(7, new RandomLookAroundGoal(this));
     }
 
+    /** Counted here and not in the AI step, which does not run for an NPC that was placed with NoAI. */
     @Override
-    protected void customServerAiStep() {
-        super.customServerAiStep();
+    public void tick() {
+        super.tick();
         if (busyTicks > 0) busyTicks--;
     }
 
@@ -144,13 +145,14 @@ public class QingNpcEntity extends PathfinderMob implements GeoEntity {
     @Override
     protected InteractionResult mobInteract(Player player, InteractionHand hand) {
         if (hand != InteractionHand.MAIN_HAND) return InteractionResult.PASS;
-        if (!level().isClientSide && busyTicks == 0) {
-            getLookControl().setLookAt(player, 30, 30);
-            getCharacter().ifPresent(c -> {
-                player.displayClientMessage(Component.translatable("message.empires.introduce", c.name(), c.nameZh(), c.role()), true);
+        if (!level().isClientSide) getCharacter().ifPresent(c -> {
+            // Everybody who asks gets an answer; a greeting already under way is not started again.
+            player.displayClientMessage(Component.translatable("message.empires.introduce", c.name(), c.nameZh(), c.role()), true);
+            if (busyTicks == 0) {
+                getLookControl().setLookAt(player, 30, 30);
                 playAction(c.greeting());
-            });
-        }
+            }
+        });
         return InteractionResult.sidedSuccess(level().isClientSide);
     }
 

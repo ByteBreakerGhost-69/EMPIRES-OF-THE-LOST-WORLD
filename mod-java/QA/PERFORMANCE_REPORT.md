@@ -1,5 +1,7 @@
 # PERFORMANCE_REPORT
 
+> Catatan 22 Desember 2026 untuk versi 0.2.0. Keadaan terbaru ada di `NPC_PERFORMANCE_FINAL_REPORT.md`.
+
 Diukur di dalam game, 22 Desember 2026: Intel Core 3 N355 dengan grafis Intel terintegrasi, RAM 7,7 GB, heap Minecraft 2 GB, jendela 1920×974, jarak pandang 6 chunk, dunia datar, tanpa shader, vsync mati. Semua NPC aktif dan terlihat di layar. FPS adalah rata-rata 8 sampel selama 8 detik.
 
 | NPC terlihat | FPS | Heap terpakai (MB) | Tick server (ms) |

@@ -1,5 +1,7 @@
 # INTEGRATION_TEST_REPORT
 
+> Catatan 22 Desember 2026 untuk versi 0.2.0. Keadaan terbaru ada di `FINAL_ACCEPTANCE_REPORT.md`.
+
 22 Desember 2026. Minecraft 1.21.1, Fabric Loader 0.20.1, GeckoLib 4.9.3, Java 21, Intel Graphics, mode pengembangan Gradle.
 
 | Uji | Hasil | Bukti |

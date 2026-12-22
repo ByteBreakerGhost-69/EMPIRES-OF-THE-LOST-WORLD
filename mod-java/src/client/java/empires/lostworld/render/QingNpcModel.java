@@ -40,6 +40,12 @@ public class QingNpcModel extends GeoModel<QingNpcEntity> {
         return RenderType.entityCutoutNoCull(texture);
     }
 
+    /** Distant NPCs keep their last pose for a few frames instead of being animated again. */
+    @Override
+    public void handleAnimations(QingNpcEntity npc, long instanceId, AnimationState<QingNpcEntity> state, float partialTick) {
+        if (NpcPose.of(npc).due) super.handleAnimations(npc, instanceId, state, partialTick);
+    }
+
     @Override
     public void setCustomAnimations(QingNpcEntity npc, long instanceId, AnimationState<QingNpcEntity> state) {
         GeoBone head = getAnimationProcessor().getBone("head");

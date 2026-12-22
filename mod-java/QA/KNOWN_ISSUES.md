@@ -1,5 +1,7 @@
 # KNOWN_ISSUES
 
+> Catatan 22 Desember 2026 untuk versi 0.2.0. Keadaan terbaru ada di `REMAINING_ISSUES.md`.
+
 ## Belum diuji
 
 - Jar rilis di Minecraft biasa (launcher). Semua uji memakai mode pengembangan.

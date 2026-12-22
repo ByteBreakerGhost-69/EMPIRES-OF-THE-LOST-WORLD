@@ -59,6 +59,32 @@ dependencies {
     modImplementation "software.bernie.geckolib:geckolib-fabric-${project.minecraft_version}:${project.geckolib_version}"
 }
 
+// ---- production check: the released jar in an ordinary Minecraft (no development classes, intermediary names), see tools/run_prod.py
+dependencies {
+    productionRuntimeMods "net.fabricmc.fabric-api:fabric-api:${project.fabric_version}@jar"
+    productionRuntimeMods "software.bernie.geckolib:geckolib-fabric-${project.minecraft_version}:${project.geckolib_version}@jar"
+}
+tasks.register('qaJar', Jar) {
+    from sourceSets.qa.output
+    archiveBaseName = 'empires-qa'
+    destinationDirectory = layout.buildDirectory.dir('devlibs')
+}
+tasks.register('remapQaJar', net.fabricmc.loom.task.RemapJarTask) {
+    inputFile = tasks.named('qaJar').flatMap { it.archiveFile }
+    classpath.from sourceSets.qa.compileClasspath
+    archiveBaseName = 'empires-qa'
+    destinationDirectory = layout.buildDirectory.dir('prod')
+}
+tasks.register('prodMods', Sync) {
+    from configurations.productionRuntimeMods
+    from tasks.named('remapJar')
+    into layout.buildDirectory.dir('prod/mods')
+}
+tasks.register('prodClient', net.fabricmc.loom.task.prod.ClientProductionRunTask) {
+    dependsOn 'prodMods', 'remapQaJar'
+    runDir = layout.buildDirectory.dir('prod/probe')
+}
+
 processResources {
     from('CHARACTER_REGISTRY.json') { into 'data/empires'; rename { 'character_registry.json' } }
     inputs.property 'version', project.version

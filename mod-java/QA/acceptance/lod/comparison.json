@@ -1,0 +1,62 @@
+{
+ "CHR-47D84D76_20": {
+  "changed_pixels_percent_of_crop": 0.005,
+  "largest_difference": 108,
+  "changed_pixels": 2
+ },
+ "CHR-47D84D76_40": {
+  "changed_pixels_percent_of_crop": 0.089,
+  "largest_difference": 126,
+  "changed_pixels": 12
+ },
+ "CHR-47D84D76_5": {
+  "changed_pixels_percent_of_crop": 0.0,
+  "largest_difference": 0,
+  "changed_pixels": 0
+ },
+ "CHR-9D822563_20": {
+  "changed_pixels_percent_of_crop": 0.011,
+  "largest_difference": 105,
+  "changed_pixels": 5
+ },
+ "CHR-9D822563_40": {
+  "changed_pixels_percent_of_crop": 0.097,
+  "largest_difference": 161,
+  "changed_pixels": 13
+ },
+ "CHR-9D822563_5": {
+  "changed_pixels_percent_of_crop": 0.0,
+  "largest_difference": 55,
+  "changed_pixels": 2
+ },
+ "GEN-MIL-02_20": {
+  "changed_pixels_percent_of_crop": 0.0,
+  "largest_difference": 0,
+  "changed_pixels": 0
+ },
+ "GEN-MIL-02_40": {
+  "changed_pixels_percent_of_crop": 0.007,
+  "largest_difference": 136,
+  "changed_pixels": 1
+ },
+ "GEN-MIL-02_5": {
+  "changed_pixels_percent_of_crop": 0.0,
+  "largest_difference": 63,
+  "changed_pixels": 2
+ },
+ "GEN-OTH-03_20": {
+  "changed_pixels_percent_of_crop": 0.005,
+  "largest_difference": 29,
+  "changed_pixels": 2
+ },
+ "GEN-OTH-03_40": {
+  "changed_pixels_percent_of_crop": 0.0,
+  "largest_difference": 1,
+  "changed_pixels": 0
+ },
+ "GEN-OTH-03_5": {
+  "changed_pixels_percent_of_crop": 0.0,
+  "largest_difference": 40,
+  "changed_pixels": 2
+ }
+}

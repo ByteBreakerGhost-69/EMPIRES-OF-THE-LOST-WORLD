@@ -106,6 +106,23 @@ public class NpcGameTests implements FabricGameTest {
         });
     }
 
+    /** An NPC placed with NoAI once answered a single greeting and then stayed busy for ever. */
+    @GameTest(template = EMPTY_STRUCTURE, timeoutTicks = 160)
+    public void npcWithoutAiCanBeGreetedAgain(GameTestHelper t) {
+        CharacterDefinition c = CharacterRegistry.all().iterator().next();
+        QingNpcEntity npc = spawn(t, c);
+        Player first = t.makeMockPlayer(GameType.SURVIVAL), second = t.makeMockPlayer(GameType.SURVIVAL);
+        npc.interact(first, InteractionHand.MAIN_HAND);
+        npc.interact(second, InteractionHand.MAIN_HAND);
+        t.assertTrue(npc.isBusy(), "greeting did not start");
+        t.runAfterDelay(c.actionTicks().get(c.greeting()) + 12, () -> {
+            t.assertFalse(npc.isBusy(), "still busy after the greeting");
+            npc.interact(second, InteractionHand.MAIN_HAND);
+            t.assertTrue(npc.isBusy(), "second greeting refused");
+            t.succeed();
+        });
+    }
+
     @GameTest(template = EMPTY_STRUCTURE)
     public void playerCanGreet(GameTestHelper t) {
         QingNpcEntity npc = spawn(t, CharacterRegistry.all().iterator().next());

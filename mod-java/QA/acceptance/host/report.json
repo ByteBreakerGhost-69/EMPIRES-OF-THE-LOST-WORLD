@@ -1,0 +1,9 @@
+{
+  "host_action_ticks": 42,
+  "busy_after_two_greetings": true,
+  "free_afterwards": true,
+  "star_id_unchanged": true,
+  "phase": "host",
+  "minecraft": "1.21.1",
+  "renderer": "Intel(R) Graphics"
+}

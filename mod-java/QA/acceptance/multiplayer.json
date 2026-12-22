@@ -1,0 +1,71 @@
+{
+ "host": {
+  "host_action_ticks": 42,
+  "busy_after_two_greetings": true,
+  "free_afterwards": true,
+  "star_id_unchanged": true,
+  "phase": "host",
+  "minecraft": "1.21.1",
+  "renderer": "Intel(R) Graphics"
+ },
+ "guest": {
+  "first_join": {
+   "same": 117,
+   "different_or_missing": 0
+  },
+  "guest_action_ticks": 41,
+  "npcs_while_away": 0,
+  "after_chunk_unload": {
+   "same": 117,
+   "different_or_missing": 0
+  },
+  "after_rejoin": {
+   "same": 117,
+   "different_or_missing": 0
+  },
+  "after_server_restart": {
+   "same": 117,
+   "different_or_missing": 0
+  },
+  "phase": "guest",
+  "minecraft": "1.21.1",
+  "renderer": "Intel(R) Graphics"
+ },
+ "movement": {
+  "748136fa-13ab-4623-9d3e-43e8455464a3": {
+   "walked_blocks_on_server": 6.69,
+   "delay_ticks": 3,
+   "mean_difference_blocks": 0.033,
+   "largest_difference_blocks": 0.125,
+   "samples": 119
+  },
+  "a117949e-01c9-4d8b-88ce-00f1e4f37485": {
+   "walked_blocks_on_server": 6.55,
+   "delay_ticks": 3,
+   "mean_difference_blocks": 0.032,
+   "largest_difference_blocks": 0.187,
+   "samples": 119
+  },
+  "1dddc986-200e-446f-9c9c-53b45ddb3eb6": {
+   "walked_blocks_on_server": 6.98,
+   "delay_ticks": 3,
+   "mean_difference_blocks": 0.027,
+   "largest_difference_blocks": 0.125,
+   "samples": 119
+  },
+  "9c880f37-949d-41ab-a95f-052443dd3a25": {
+   "walked_blocks_on_server": 6.99,
+   "delay_ticks": 3,
+   "mean_difference_blocks": 0.028,
+   "largest_difference_blocks": 0.125,
+   "samples": 119
+  },
+  "25cd14d6-f166-443c-b2a0-ff05dbf7accf": {
+   "walked_blocks_on_server": 6.99,
+   "delay_ticks": 3,
+   "mean_difference_blocks": 0.031,
+   "largest_difference_blocks": 0.187,
+   "samples": 119
+  }
+ }
+}
