@@ -609,3 +609,10 @@ Pemilik memilih (2380, 3050) sebagai kandidat utama, belum sebagai jangkar resmi
 - Koreksi: jarak Wumen ke Vault 18 blok, bukan minimal 32. Usulan koreksi titik: (2378, 3033).
 - Ukuran aula kini memakai angka resmi Museum Istana. ADR-002 dan ADR-014 tetap `Proposed`.
 - Nama Taiji Dian baru dipakai pada akhir Qing; untuk 1790 dipakai Qixiang Gong.
+
+### 23 Desember 2026: koreksi Kandidat C disetujui, tetap PROVISIONAL
+
+- Kandidat C berpindah dari (2380, 3050) ke (2378, 3033). Status tetap `PROVISIONAL`; koordinat kanonis tidak berubah.
+- Vault lama tetap di tempat. Batas Inner City Z 5483 tetap usulan dan belum disetujui.
+- Belum ada izin konstruksi Minecraft.
+- Jarak minimum 32 blok terpenuhi pada semua pasangan struktur yang diperiksa. Konflik yang tersisa ada di `11_MAP_GEOREFERENCE/CANDIDATE_C_FINAL_AUDIT.md`, bagian 8.

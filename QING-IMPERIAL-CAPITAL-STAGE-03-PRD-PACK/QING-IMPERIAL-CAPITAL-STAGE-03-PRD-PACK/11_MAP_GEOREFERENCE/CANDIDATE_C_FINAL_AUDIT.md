@@ -1,7 +1,7 @@
 # Audit Kandidat C: Posisi Sementara Forbidden City
 
 **Tanggal:** 23 Desember 2026
-**Status Kandidat C:** `PROVISIONAL`. Kandidat utama pilihan pemilik, belum menjadi titik jangkar resmi.
+**Status Kandidat C:** `PROVISIONAL` di **(2378, 3033)**. Pemilik menyetujui koreksi dari (2380, 3050) pada 23 Desember 2026. Ini belum menjadi titik jangkar resmi.
 **Batas pekerjaan:** tidak ada konstruksi, tidak ada perubahan data kanonis, dan Imperial Vault tetap di lokasi lama.
 **Hitung ulang:** `python candidate_c_audit.py` dan `python candidate_c_audit.py --theta 2.2`
 
@@ -11,17 +11,17 @@
 |---|---|
 | Transformasi koordinat, 2,5° dan 2,2° | Lolos |
 | Tabrakan dengan Vault dan Taman Timur | Tidak ada tabrakan |
-| Jarak 32 blok dari Vault | **Tidak terpenuhi: 18 blok** |
+| Jarak minimum 32 blok | Terpenuhi untuk semua pasangan struktur yang diperiksa; pengecualian garis tembok di bagian 7 |
 | Proporsi terhadap peta Qing | Sebagian sesuai; istana terlalu ke utara dan terlalu besar terhadap kota |
 | Jalur upacara dengan batas kota di Z=4550 | **Gagal** |
 | Jalur upacara dengan batas kota di Z=5483 | Masuk akal, dengan akibat pada proporsi kota |
 | Ukuran aula | Dikoreksi memakai angka resmi Museum Istana |
 | Situs lama yang masih dilewati | Tembok luar, jalan lingkar utara, dan Forbidden City lama pada poros |
 
-**Rekomendasi:** pertahankan C sebagai kandidat, dengan koreksi kecil ke **(2378, 3033)**, yaitu 2 blok ke barat dan 17 blok ke utara. Koreksi ini memulihkan jarak 32 blok. C belum siap menjadi jangkar resmi sebelum keputusan di bagian 9.
+**Rekomendasi:** C layak dipertahankan sebagai kandidat, tetapi belum siap menjadi jangkar resmi sebelum konflik di bagian 8 dan keputusan di bagian 9 selesai.
 
 ### Koreksi atas laporan sebelumnya
-1. Jarak Wumen ke Vault dilaporkan 32 blok atau lebih. **Itu salah.** Titik berat bentuk U Wumen dipakai sebagai pusat kotaknya. Sayap Wumen sebenarnya menjorok lebih jauh ke selatan, dan jaraknya 18 blok.
+1. Jarak Wumen ke Vault dilaporkan 32 blok atau lebih. **Itu salah.** Titik berat bentuk U Wumen dipakai sebagai pusat kotaknya. Sayap Wumen sebenarnya menjorok lebih jauh ke selatan, dan jaraknya 18 blok pada titik lama. Pada titik baru jaraknya sekitar 36 blok.
 2. Ukuran aula sebelumnya memakai garis OpenStreetMap, yang mencakup tepi atap atau lantai dasar. Badan bangunan lebih kecil.
 3. Ruang untuk Duanmen dan Tian'anmen pernah disebut "layak tetapi padat". Hitungan itu belum memasukkan Zhengyangmen.
 
@@ -35,22 +35,22 @@ Lembar 1 memuat 1.152 garis bangunan. Itu kondisi **masa kini** yang diskalakan,
 
 ## 3. Koordinat dan transformasi
 
-Rumus: `X = 2380 + (u−600)·cos θ + (v−775)·sin θ`, `Z = 3050 − (u−600)·sin θ + (v−775)·cos θ`. Dunia: `X + 21500`, `Z − 5000`. Translasi dunia masih berupa usulan.
+Rumus: `X = 2378 + (u−600)·cos θ + (v−775)·sin θ`, `Z = 3033 − (u−600)·sin θ + (v−775)·cos θ`. Dunia: `X + 21500`, `Z − 5000`. Translasi dunia masih berupa usulan.
 
 | Titik | Lokal, 2,5° | Dunia, 2,5° | Dunia, 2,2° |
 |---|---|---|---|
-| Pusat | (2380,00; 3050,00) | (23880,00; −1950,00) | sama |
-| Sudut barat laut | (1746,77; 2301,91) | (23246,77; −2698,09) | (23250,69; −2701,40) |
-| Sudut timur laut | (2945,62; 2249,57) | (24445,62; −2750,43) | (24449,81; −2747,46) |
-| Sudut tenggara | (3013,23; 3798,09) | (24513,23; −1201,91) | (24509,31; −1198,60) |
-| Sudut barat daya | (1814,38; 3850,43) | (23314,38; −1149,57) | (23310,19; −1152,54) |
-| Shenwumen, garis tembok | (2346,19; 2275,74) | (23846,19; −2724,26) | (23850,25; −2724,43) |
-| Wumen, garis tembok | (2413,81; 3824,26) | (23913,81; −1175,74) | (23909,75; −1175,57) |
-| Donghuamen | (3004,03; 3587,29) | (24504,03; −1412,71) | (24501,21; −1409,45) |
-| Xihuamen | (1804,95; 3634,64) | (23304,95; −1365,36) | (23301,90; −1368,38) |
-| Taihe Dian | (2384,28; 3193,95) | (23884,28; −1806,05) | (23883,53; −1806,03) |
+| Pusat | (2378,00; 3033,00) | (23878,00; −1967,00) | sama |
+| Sudut barat laut | (1744,77; 2284,91) | (23244,77; −2715,09) | (23248,69; −2718,40) |
+| Sudut timur laut | (2943,62; 2232,57) | (24443,62; −2767,43) | (24447,81; −2764,46) |
+| Sudut tenggara | (3011,23; 3781,09) | (24511,23; −1218,91) | (24507,31; −1215,60) |
+| Sudut barat daya | (1812,38; 3833,43) | (23312,38; −1166,57) | (23308,19; −1169,54) |
+| Shenwumen, garis tembok | (2344,19; 2258,74) | (23844,19; −2741,26) | (23848,25; −2741,43) |
+| Wumen, garis tembok | (2411,81; 3807,26) | (23911,81; −1192,74) | (23907,75; −1192,57) |
+| Donghuamen | (3002,03; 3570,29) | (24502,03; −1429,71) | (24499,21; −1426,45) |
+| Xihuamen | (1802,95; 3617,64) | (23302,95; −1382,36) | (23299,90; −1385,38) |
+| Taihe Dian | (2382,28; 3176,95) | (23882,28; −1823,05) | (23881,53; −1823,03) |
 
-Pemeriksaan: determinan 1, transformasi bolak-balik kembali ke titik awal, utara istana condong ke barat pada kedua sudut, dan rumusnya sama dengan skrip paket. Beda 2,5° dan 2,2° paling besar sekitar 5 blok, di sudut istana.
+Pemeriksaan: determinan 1, transformasi bolak-balik kembali ke titik awal, dan utara istana condong ke barat pada kedua sudut. Beda 2,5° dan 2,2° paling besar sekitar 5 blok, di sudut istana.
 
 **Dua catatan teknis:**
 - Skrip paket `transform_palace_coordinates.py` masih memakai jangkar lama (2600, 3275) secara tetap. Jangan dipakai untuk C.
@@ -120,43 +120,49 @@ Garis luar masing-masing 189 × 63 blok. Vault menempati Z 3980–4221, dan kedu
 
 | | Jarak asli | S1: tembok kota di Z 4550 | S2: tembok kota di Z 5483 |
 |---|---:|---:|---:|
-| Wumen – Duanmen | 288 m | 289 blok | 289 blok |
+| Wumen – Duanmen | 288 m | 306 blok | 306 blok |
 | Duanmen – Tian'anmen | 146 m | 63 blok | 99 blok |
 | Tian'anmen – Zhengyangmen | 875 m | **39 blok** | 1.003 blok |
 | Duanmen, Z | | 4253–4317 | 4253–4317 |
 | Tian'anmen, Z | | 4380–4444 | 4416–4480 |
 
 - **S1 tidak masuk akal.** Alun-alun Tian'anmen praktis hilang.
-- **S2 masuk akal.** Jaraknya sekitar 0,7–1,15 blok/m, cukup seragam. Pusat X mengikuti poros: Duanmen 2434, Tian'anmen 2441, Zhengyangmen 2486.
+- **S2 masuk akal.** Jaraknya sekitar 0,7–1,15 blok/m, cukup seragam. Pusat X mengikuti poros: Duanmen 2433, Tian'anmen 2440, Zhengyangmen 2485.
 - **Harga S2:** Inner City memanjang ke Z 1400–5483, dan istana menjadi jauh di sisi utara kota (0,40, sedangkan peta 0,61–0,64). Outer City juga harus digeser ke selatan.
 - **Penghalang S2:** Forbidden City lama yang masih kanonis berada tepat di antara Tian'anmen dan Zhengyangmen.
 
-Alternatif S3, yang **tidak** kuambil karena kamu sudah memilih C: menggeser istana 223 blok lagi ke utara. Duanmen lalu berada di utara Vault dan Vault berada di bawah halaman terbuka. Jaraknya 143, 305, dan 166 blok, dengan tembok kota tetap di Z 4550.
+Alternatif S3, yang **tidak** kuambil karena kamu sudah memilih C: menggeser istana 206 blok lagi ke utara. Duanmen lalu berada di utara Vault dan Vault berada di bawah halaman terbuka. Jaraknya 143, 305, dan 166 blok, dengan tembok kota tetap di Z 4550.
 
-**Rekomendasi: S2**, sebagai usulan.
+**Rekomendasi auditor: S2.** Pemilik menegaskan bahwa Z 5483 **belum disetujui** dan tetap berupa usulan.
 
 ## 7. Pemeriksaan konflik
 
-Pita istana memakai parit yang dikoreksi. Parit asli lebarnya 52 m dan dipisahkan dari tembok oleh jalur tanah sekitar 22 m. Pada C ruangnya cukup untuk jalur tanah 20 blok ditambah air 80 blok. Skala penuh (sekitar 115 blok) akan menyisakan hanya 16 blok dari Taman Timur.
+Pita istana memakai parit yang dikoreksi. Parit asli lebarnya 52 m dan dipisahkan dari tembok oleh jalur tanah sekitar 22 m. Di sini dipakai jalur tanah 20 blok ditambah air 80 blok.
 
-| Objek | C (2380, 3050) | Koreksi (2378, 3033) | Status |
-|---|---:|---:|---|
-| Imperial Vault | **18** | 34 | Tidak bertabrakan; C di bawah aturan 32 |
-| Taman Timur | 32 | 33 | Tepat di batas |
-| Distrik militer | 104 | sekitar 102 | Aman |
-| Forbidden City lama | 586 | lebih dari 586 | Tidak bertabrakan dengan istana, tetapi berada di poros |
-| History Hall lama | 627 | lebih dari 627 | Aman |
-| Distrik lainnya | 595 atau lebih | 595 atau lebih | Aman |
+Sebanyak 134 pasangan struktur usulan dan situs lama diperiksa pada 2,5° dan 2,2°. **Tidak ada yang kurang dari 32 blok.** Yang paling dekat:
 
-Angka kolom koreksi memakai ukuran ganjil 1.201 × 1.551. Dengan ukuran itu, C asli berjarak 31 blok dari Taman Timur.
+| Pasangan | 2,5° | 2,2° |
+|---|---:|---:|
+| Duanmen – Vault lama | 32 | 32 |
+| Zhengyangmen (bila S2) – Forbidden City lama | 32 | 32 |
+| Istana dan parit – Taman Timur | 34 | 38 |
+| Wumen – Vault lama | 36 | 37 |
+| Nanhai – zona Shejitan | 40 | 40 |
+
+Dengan ukuran 1.201 × 1.551, jarak ke Vault 34 blok dan ke Taman Timur 33 blok. Duanmen tepat di batas, jadi tidak boleh digeser ke utara.
+
+**Dua pengecualian yang harus diketahui:**
+- **Garis tembok timur Imperial City** hanya 14–19 blok dari parit dan 20 blok dari Taman Timur. Ini garis batas usulan, bukan bangunan yang disetujui, dan masih menjadi konflik nomor 5.
+- **Aula di dalam istana** memang lebih rapat dari 32 blok. Contohnya Kunning Gong – Jiaotai Dian sekitar 14 blok dan Jiaotai Dian – Qianqing Gong sekitar 20 blok. Aslinya ketiganya berdiri di satu teras. Aturan 32 blok berlaku untuk bangunan independen, jadi kompleks bersarang ini perlu dinyatakan sebagai satu kesatuan.
+
+Zona Shejitan disempitkan 10 blok karena jaraknya ke Duanmen sempat 31,9 blok pada sudut 2,2°.
 
 | Jaringan | Hasil |
 |---|---|
 | Tembok luar lama | **Melewati istana**, 1.401 blok di sisi utaranya |
 | Jalan lingkar utara lama | **Melewati istana** |
 | Jalan, kanal, dan sungai Qing lama lainnya | Tidak menyentuh istana, parit, atau Wumen |
-| Tembok timur Imperial City | Terjepit di ruang sekitar 32 blok antara parit dan Taman Timur |
-| Tembok timur Inner City (S2) | Bersinggungan dengan History Hall lama, yang mencapai X 4401 |
+| Tembok timur Inner City (bila S2) | Bersinggungan dengan History Hall lama, yang mencapai X 4401 |
 
 ### Bawah tanah
 - **Vault lama:** Y −56 sampai 64, tidak berada di bawah istana, parit, atau gerbang. Letaknya di bawah alun-alun Wumen, dan atapnya sejajar permukaan. Fondasi Wumen dan parit harus dirancang bersama dinding Vault.
@@ -167,25 +173,30 @@ Angka kolom koreksi memakai ukuran ganjil 1.201 × 1.551. Dengan ukuran itu, C a
 
 | No. | Konflik | Tingkat | Usulan |
 |---:|---|---|---|
-| 1 | Jarak Wumen ke Vault 18 blok | Tinggi | Koreksi ke (2378, 3033) |
-| 2 | Forbidden City lama di jalur upacara S2 | Tinggi | Status `LEGACY / MIGRATION_PENDING`; jalur tidak dibangun sebelum diputuskan |
-| 3 | Tembok luar lama melewati istana | Tinggi | Sama seperti nomor 2 |
-| 4 | Jalan lingkar utara lama melewati istana | Sedang | Rute pengganti pada denah jalan |
-| 5 | Batas selatan Inner City | Tinggi | S2 |
-| 6 | Tembok timur Imperial City terjepit | Sedang | Atur batas bersama Taman Timur |
-| 7 | Tembok Inner City bersinggungan dengan History Hall lama | Sedang | Geser garis tembok timur pada S2 |
-| 8 | Kompleks bawah tanah baru belum punya amplop | Tinggi | ADR-004 sebelum denah dibekukan |
-| 9 | Drainase alun-alun di atas atap Vault | Sedang | Desain bersama ADR-007 |
+| 1 | Tembok luar lama melewati istana, 1.401 blok | Tinggi | Tandai `LEGACY / MIGRATION_PENDING` |
+| 2 | Forbidden City lama berada di jalur poros di selatan Tian'anmen | Tinggi | Sama seperti nomor 1; jalur tidak dibangun sebelum diputuskan |
+| 3 | Batas selatan Inner City belum disetujui. Z 4550 merusak alun-alun Tian'anmen; Z 5483 merusak proporsi kota | Tinggi | Pemilik memilih S1, S2, atau alternatif lain |
+| 4 | Kompleks bawah tanah baru belum punya ukuran | Tinggi | ADR-004 sebelum denah dibekukan |
+| 5 | Tembok timur Imperial City terjepit antara parit dan Taman Timur | Sedang | Atur batas bersama Taman Timur |
+| 6 | Jalan lingkar utara lama melewati istana | Sedang | Rute pengganti pada denah jalan |
+| 7 | Tembok timur Inner City bersinggungan dengan History Hall lama bila S2 | Sedang | Geser garis tembok ke timur |
+| 8 | Atap Vault sejajar dengan alun-alun Wumen; drainase belum dirancang | Sedang | Desain bersama ADR-007 |
+| 9 | Ukuran aula lama tidak cocok dengan skala monumental | Sedang | ADR-014 |
+| 10 | Istana lebih ke utara daripada di peta Qing | Rendah | Catat sebagai penyesuaian permainan |
+
+**Selesai:** jarak Wumen ke Vault, dengan koreksi titik yang disetujui pemilik.
 
 ## 9. Keputusan yang menunggu pemilik
 
-1. Koreksi C menjadi (2378, 3033), atau tetap (2380, 3050) dengan jarak 18 blok dari Vault.
-2. Batas selatan Inner City: S2 atau S1.
-3. Status tembok luar, jalan lingkar utara, dan Forbidden City lama.
-4. Ukuran badan aula pada ADR-014.
-5. Tinggi Taihe Dian: 56 blok sesuai skala, atau tetap 69.
-6. Sudut poros 2,5° atau 2,2° (ADR-005), dan ukuran ganjil (ADR-012).
+1. Batas selatan Inner City.
+2. Status tembok luar, jalan lingkar utara, dan Forbidden City lama.
+3. Batas timur Imperial City terhadap Taman Timur.
+4. Ukuran badan aula pada ADR-014, dan tinggi Taihe Dian: 56 atau 69 blok.
+5. Sudut poros 2,5° atau 2,2° (ADR-005), dan ukuran ganjil (ADR-012).
+6. Ukuran dan letak kompleks bawah tanah baru (ADR-004).
 7. Setelah semua itu: apakah C menjadi titik jangkar resmi.
+
+**Belum ada izin konstruksi Minecraft.**
 
 ## 10. Sumber
 

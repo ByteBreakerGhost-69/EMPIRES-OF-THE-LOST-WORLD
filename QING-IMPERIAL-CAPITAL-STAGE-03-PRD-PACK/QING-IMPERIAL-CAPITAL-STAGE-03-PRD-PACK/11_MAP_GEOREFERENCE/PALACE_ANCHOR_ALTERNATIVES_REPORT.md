@@ -4,7 +4,7 @@
 **Status:** rekomendasi, belum disetujui. Data kanonis tidak berubah dan tidak ada konstruksi.
 **Hitung ulang:** `python palace_anchor_alternatives.py --search` (hanya membaca data)
 
-> **Dikoreksi oleh `CANDIDATE_C_FINAL_AUDIT.md`.** Kotak Wumen di laporan ini terlalu pendek. Jarak Wumen ke Vault pada posisi C adalah 18 blok, bukan minimal 32. Panjang terbuka jalur upacara yang benar adalah 386 (A), 199 (B), dan 461 (C). Ukuran aula di bagian 7 adalah garis luar, bukan badan bangunan. Teks di bawah dibiarkan sebagai riwayat.
+> **Dikoreksi oleh `CANDIDATE_C_FINAL_AUDIT.md`.** Kotak Wumen di laporan ini terlalu pendek. Jarak Wumen ke Vault pada posisi C adalah 18 blok, bukan minimal 32. Panjang terbuka jalur upacara yang benar adalah 386 (A), 199 (B), dan 461 (C). Ukuran aula di bagian 7 adalah garis luar, bukan badan bangunan. Titik C kini dikoreksi menjadi (2378, 3033) dan diagram di bawah sudah memakai titik itu. Teks lainnya dibiarkan sebagai riwayat.
 
 ## 1. Rekomendasi
 

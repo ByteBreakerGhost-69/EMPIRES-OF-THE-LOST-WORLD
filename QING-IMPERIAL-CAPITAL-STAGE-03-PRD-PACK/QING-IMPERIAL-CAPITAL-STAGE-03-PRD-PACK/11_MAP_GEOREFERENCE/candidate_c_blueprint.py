@@ -31,7 +31,7 @@ def palace(s, buildings=True):
 def north(s, x, y): s.o.append(f'<path d="M{x} {y+34} L{x} {y} M{x-6} {y+10} L{x} {y} L{x+6} {y+10}" stroke="#222" stroke-width="2" fill="none"/>'); s.raw(x, y-6, 'U', 13, '#222', 'middle', True)
 
 def sheet1(path):
-    s = Sheet(1600, 2110, 3160, 4000, .62, 330, 'Forbidden City: Kandidat C (PROVISIONAL), lembar 1', 'Pusat lokal (2380, 3050) = dunia (23880, −1950) · 1.200 × 1.550 blok · poros 2,5° ke barat · angka tepi = koordinat lokal kota')
+    s = Sheet(1600, 2110, 3160, 4000, .62, 330, 'Forbidden City: Kandidat C (PROVISIONAL), lembar 1', f'Pusat lokal ({C[0]}, {C[1]}) = dunia ({C[0]+e.OX}, −{-(C[1]+e.OZ)}) · 1.200 × 1.550 blok · poros 2,5° ke barat · angka tepi = koordinat lokal kota')
     s.grid(250); palace(s); s.line([(m.axis_x(C, 2120), 2120), (m.axis_x(C, 3995), 3995)], '#b8860b', 1.2, '8 5'); s.box(m.LEG[m.VAULT], fill='#7a2fa0', stroke='#7a2fa0', op=.2); big = {}
     for o in D['outlines']:
         a = [max(q[i] for q in o['uv'])-min(q[i] for q in o['uv']) for i in (0, 1)]
@@ -47,30 +47,29 @@ def sheet1(path):
     for t in ('Skema dari garis bangunan masa kini, bukan', 'denah 1790 dan bukan gambar siap bangun.', '© kontributor OpenStreetMap, ODbL 1.0'): y += 15; s.raw(x0, y, t, 10, '#666')
     north(s, x0+270, 95); s.save(path)
 
-IMPERIAL = [(1325, 1890), (3271, 1890), (3271, 3618), (3130, 3618), (3130, 4448), (1640, 4448), (1640, 3700), (1325, 3700)]
+IMPERIAL, Z = c.IMPERIAL, c.ZONES
 def sheet2(path):
     s = Sheet(1000, 1750, 4450, 5700, .27, 330, 'Kandidat C dan Imperial City (PROVISIONAL), lembar 2', 'Batas Imperial City dan zona adalah usulan kerja; situs lama tetap di koordinat kanonisnya'); s.grid(500); L = m.LEG
     s.poly(IMPERIAL, '#efe0bd', '#8a6a2a', 2.5, '', .55)
-    for b, t in (((1360, 1600, 1960, 3660), 'Danau Xiyuan'), ((1665, 1890, 4000, 4400), 'Nanhai')): s.box(b, fill='#a9cbdc', stroke='#4b7f98', op=.8); s.text((b[0]+b[1])/2, (b[2]+b[3])/2, t, 10, '#1f5068')
-    s.box((2140, 2540, 1930, 2120), fill='#a9c39a', stroke='#54764a', op=.9); s.text(2340, 2040, 'Jingshan (rendah)', 10, '#2f4d27')
+    for b, t in ((Z['Xiyuan lakes'], 'Danau Xiyuan'), (Z['Nanhai'], 'Nanhai')): s.box(b, fill='#a9cbdc', stroke='#4b7f98', op=.8); s.text((b[0]+b[1])/2, (b[2]+b[3])/2, t, 10, '#1f5068')
+    s.box(Z['Jingshan'], fill='#a9c39a', stroke='#54764a', op=.9); s.text(2340, 2020, 'Jingshan (rendah)', 10, '#2f4d27')
     palace(s, False); s.text(2080, 3020, 'FORBIDDEN CITY', 13, '#5c2117', bold=True)
-    for b, t in (((1930, 2310, 4000, 4370), 'Zona Shejitan'), ((2695, 3090, 4000, 4370), 'Zona Taimiao')): s.box(b, fill='#e3cfa0', stroke='#8a6a2a', dash='4 3', op=.8); s.text((b[0]+b[1])/2, 4200, t, 10, '#5b431a')
+    for b, t in ((Z['Shejitan zone'], 'Zona Shejitan'), (Z['Taimiao zone'], 'Zona Taimiao')): s.box(b, fill='#e3cfa0', stroke='#8a6a2a', dash='4 3', op=.8); s.text((b[0]+b[1])/2, 4200, t, 10, '#5b431a')
     for k, b in L.items():
         if b[2] > 5600: continue
         col = {m.VAULT: '#7a2fa0', m.GARDEN: '#2f7d3b'}.get(k, '#777'); s.box(b, fill=col, stroke=col, w=1.4, dash='' if k in (m.VAULT, m.GARDEN) else '6 3', op=.2 if k in (m.VAULT, m.GARDEN) else .06)
         t = {m.VAULT: 'Vault lama', m.GARDEN: 'Taman Timur lama', 'great_imperial_history_hall': 'History Hall lama', 'legacy_forbidden_city': 'Forbidden City lama (kanonis)', 'district_military': 'Militer', 'district_admin': 'Administrasi'}[k]; s.text(max(1300, (b[0]+b[1])/2), (b[2]+b[3])/2+15, t, 10, col)
-    w = 118.2*c.SX; d = 39.4*c.SZ
-    for z, n in ((4253, 'Duanmen'), (4416, "Tian'anmen")): x = m.axis_x(C, z+d/2); s.box((x-w/2, x+w/2, z, z+d), fill='#a5442f', stroke='#5c2117'); s.text(x, z+d/2+12, n, 9, '#fff', 'middle', True)
+    for z, n in ((c.DUAN_Z, 'Duanmen'), (c.TIAN_Z, "Tian'anmen")): b = c.gate(z); s.box(b, fill='#a5442f', stroke='#5c2117'); s.text((b[0]+b[1])/2, (b[2]+b[3])/2+12, n, 9, '#fff', 'middle', True)
     s.line([(1650, 4500), (3120, 4500)], '#4b7f98', 3); s.text(3140, 4512, 'Sungai Air Emas Luar', 9, '#1f5068', 'start')
-    x = m.axis_x(C, 5500); s.box((x-88, x+88, 5483, 5519), fill='#a5442f', stroke='#5c2117'); s.text(x+110, 5560, 'Zhengyangmen (opsi S2)', 10, '#5c2117', 'start', True)
+    x = m.axis_x(C, 5500); s.box((x-88, x+88, 5483, 5519), fill='#a5442f', stroke='#5c2117'); s.text(x+110, 5560, 'Zhengyangmen (hanya bila S2 disetujui)', 10, '#5c2117', 'start', True)
     s.line([(1000, 5501), (4400, 5501)], '#6b5836', 2, '10 4'); s.line([(1000, 4550), (4400, 4550)], '#6b5836', 1.2, '3 4'); s.line([(4400, 1750), (4400, 5501)], '#6b5836', 2)
-    s.text(4380, 5480, 'Tembok selatan Inner City, S2', 9, '#6b5836', 'end'); s.text(4380, 4535, 'Batas selatan Inner City, S1', 9, '#6b5836', 'end')
+    s.text(4380, 5480, 'Batas S2, Z 5483: USULAN, belum disetujui', 9, '#6b5836', 'end'); s.text(4380, 4535, 'Batas S1, Z 4550: usulan sebelumnya', 9, '#6b5836', 'end')
     s.line([(1000, 3405), (4450, 3405)], '#444', 3); s.text(3300, 3385, 'Tembok luar lama', 9, '#444', 'start'); s.line([(1000, 3465), (4440, 3465)], '#c98a00', 1.5, '5 3'); s.text(3300, 3510, 'Jalan lingkar utara lama', 9, '#8a5f00', 'start')
     s.line([(m.axis_x(C, 1760), 1760), (m.axis_x(C, 5690), 5690)], '#b8860b', 1.4, '9 5'); y0 = [uv((1200, 1339)), uv((0, 1334))]; s.line([y0[0], (3271, y0[0][1])], '#b8860b', 2.5); s.line([y0[1], (1325, y0[1][1])], '#b8860b', 2.5)
     lx = 50+(s.x1-s.x0)*s.f+20; y = 95; s.raw(lx, y, 'Konflik yang tersisa', 13, bold=True)
-    for t in ('1. Tembok luar lama melewati istana', '2. Jalan lingkar utara lama melewati istana', '3. Forbidden City lama berada di poros,', '    antara Tian’anmen dan Zhengyangmen', '4. Vault di bawah alun-alun Wumen (jarak 18)', '5. Tembok timur Imperial City terjepit', '    antara parit dan Taman Timur', '6. Batas selatan Inner City: S1 atau S2'): y += 19; s.raw(lx, y, t, 11)
-    y += 34; s.raw(lx, y, 'Jarak upacara (S2)', 13, bold=True)
-    for t in ('Wumen – Duanmen: 289 blok', 'Duanmen – Tian’anmen: 99 blok', 'Tian’anmen – Zhengyangmen: 1.003 blok'): y += 19; s.raw(lx, y, t, 11)
+    for t in ('1. Tembok luar lama melewati istana', '2. Jalan lingkar utara lama melewati istana', '3. Forbidden City lama berada di poros,', '    antara Tian’anmen dan Zhengyangmen', '4. Vault di bawah alun-alun Wumen', '5. Tembok timur Imperial City terjepit', '    antara parit dan Taman Timur', '6. Batas selatan Inner City belum disetujui', '7. Kompleks bawah tanah baru belum berukuran'): y += 19; s.raw(lx, y, t, 11)
+    y += 34; s.raw(lx, y, 'Jarak upacara (bila S2)', 13, bold=True)
+    for t in (f'Wumen – Duanmen: {c.DUAN_Z-e.box(m.rect(C, *m.WUMEN))[3]:.0f} blok', 'Duanmen – Tian’anmen: 99 blok', 'Tian’anmen – Zhengyangmen: 1.003 blok'): y += 19; s.raw(lx, y, t, 11)
     for t in ('', 'Zona danau, Jingshan, Taimiao, dan Shejitan', 'hanya menunjukkan urutan dan ruang.', 'Bukan denah bersejarah atau gambar bangun.'): y += 15; s.raw(lx, y, t, 10, '#666')
     north(s, lx+275, 95); s.save(path)
 if __name__ == '__main__':
