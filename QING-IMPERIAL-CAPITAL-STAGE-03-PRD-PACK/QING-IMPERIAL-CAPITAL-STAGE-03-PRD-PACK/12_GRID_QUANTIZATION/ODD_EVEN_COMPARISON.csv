@@ -1,0 +1,35 @@
+﻿measure,1200x1550,1201x1551
+Luas nominal (blok²),1860000,1862751
+Blok terisi setelah diputar,1860060,1862703
+Pusat geometris (titik lokal),(2378.0; 3033.0),(2378.5; 3033.5)
+Pusat berupa,pertemuan empat blok,"satu blok, (2378, 3033)"
+Kotak pembatas X,1749..3007,1749..3008
+Kotak pembatas Z,2236..3830,2236..3831
+Titik sudut barat laut,(1748.66; 2281.63),(1748.64; 2281.65)
+Titik sudut timur laut,(2947.77; 2235.51),(2948.75; 2235.49)
+Titik sudut tenggara,(3007.34; 3784.37),(3008.36; 3785.35)
+Titik sudut barat daya,(1808.23; 3830.49),(1808.25; 3831.51)
+"Blok tanpa pasangan, putar 180°",0,0
+"Blok tanpa pasangan, cermin kiri–kanan",932,960
+"Blok tanpa pasangan, cermin depan–belakang",932,960
+Blok di kiri / kanan kolom sumbu,929256 / 929256,930607 / 930547
+Lebar baris di tengah istana,"[1200, 1201]","[1201, 1202]"
+Panjang anak tangga sisi barat,"{14: 1, 26: 54}","{14: 1, 26: 54}"
+"Blok tembok uji, tebal 9, per lapis",49252,49168
+Blok jalur tanah parit,111526,111698
+Blok air parit,478376,478722
+Bukaan ganjil 17 tepat di tengah tembok,"tidak, selisih 1",ya
+Lolos aturan pusat validator kanonis,tidak,ya
+Jarak Wumen – Duanmen,307,305
+Jarak Duanmen – Tian'anmen,99,100
+Jarak Tian'anmen – Daqingmen,692,693
+Jarak Daqingmen – Zhengyangmen,291,290
+Jarak Zhengyangmen – Yongdingmen,1731,1730
+Jarak terdekat ke imperial_treasure_vault,32.0,32.0
+Jarak terdekat ke district_garden,39.0,38.0
+Jarak terdekat ke district_military,104.0,103.9
+Jarak terdekat ke great_imperial_history_hall,639.8,638.8
+Jarak terdekat ke district_admin,625.9,624.9
+Pasangan dengan situs lama yang bertumpuk,0,0
+Pasangan berjarak di bawah 32 blok,0,0
+Gerbang terjauh dari sumbu (blok),0.42,0.38

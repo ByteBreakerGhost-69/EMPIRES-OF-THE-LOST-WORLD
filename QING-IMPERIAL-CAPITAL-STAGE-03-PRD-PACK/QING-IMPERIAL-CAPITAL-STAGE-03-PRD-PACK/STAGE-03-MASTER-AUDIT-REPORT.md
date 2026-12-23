@@ -659,3 +659,7 @@ Batas selatan Inner City Z 5483 diaudit pada sumbu 2,2° dan dibandingkan dengan
 ### 23 Desember 2026: ADR-015 disetujui
 
 Pemilik menetapkan batas selatan Inner City di Z lokal 5483 (dunia 483), sebagai muka dalam tembok selatan. Dasarnya parcel Administrasi dan History Hall yang dipertahankan ditambah margin 32 blok; bila salah satunya berubah, ADR-015 dibuka kembali. Z 4550 tercatat sebagai alternatif yang ditolak. Tembok, gerbang, jalan, distrik, dan batas zona lain belum disetujui. Data kanonis tidak berubah.
+
+### 23 Desember 2026: draf ADR-012 disusun
+
+ADR-012 mengusulkan istana 1.201 × 1.551 blok, jangkar berupa blok, dan satu aturan pembulatan. Statusnya `PROPOSED`. Hasilnya ada di folder `12_GRID_QUANTIZATION/`. Kandidat C tetap `PROVISIONAL`, dan data kanonis tidak berubah.
