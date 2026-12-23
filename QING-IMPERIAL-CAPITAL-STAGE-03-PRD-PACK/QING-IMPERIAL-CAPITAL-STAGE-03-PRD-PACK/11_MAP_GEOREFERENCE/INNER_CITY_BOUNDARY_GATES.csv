@@ -1,0 +1,14 @@
+﻿alternative,gate,local_x,local_z,world_x,world_z,width_x,depth_z,placement,status
+Z 5483,Duanmen,2426,4285,23926,-715,188,64,on axis,PROPOSED
+Z 5483,Tian'anmen,2432,4448,23932,-552,188,64,on axis,PROPOSED
+Z 5483,Zhengyangmen,2473,5501,23973,501,176,36,on axis,PROPOSED
+Z 5483,Xuanwumen,1466,5501,22966,501,120,36,city grid,PROPOSED
+Z 5483,Chongwenmen,3584,5501,25084,501,120,36,city grid,PROPOSED
+Z 5483,Yongdingmen,2541,7265,24041,2265,100,30,on axis,PROPOSED
+Z 5483,Daqingmen,2461,5182,23961,182,60,20,on axis,PROPOSED
+Z 4550,Duanmen,2426,4285,23926,-715,188,64,on axis,PROPOSED
+Z 4550,Tian'anmen,2431,4412,23931,-588,188,64,on axis,PROPOSED
+Z 4550,Zhengyangmen,2437,4568,23937,-432,176,36,on axis,PROPOSED
+Z 4550,Xuanwumen,1466,4568,22966,-432,120,36,city grid,PROPOSED
+Z 4550,Chongwenmen,3584,4568,25084,-432,120,36,city grid,PROPOSED
+Z 4550,Yongdingmen,2505,6332,24005,1332,100,30,on axis,PROPOSED

@@ -651,3 +651,7 @@ Kedua makalah dibaca lengkap. Tabel 2 Baratta & Magli mencantumkan 2,33°, bukan
 ### 23 Desember 2026: ADR-005 disetujui
 
 Pemilik menetapkan 2,2° ke barat dari utara geografis sebagai standar sumbu utama Forbidden City dan poros upacara. Ini keputusan desain, bukan kepastian historis untuk 1790. Untuk sumbu utama, D-007 (2,5°) digantikan. Arah badan bangunan, bentuk tembok istana, Duanmen terhadap Vault, dan jalan utara Z 1640 tetap terbuka. Data kanonis tidak berubah.
+
+### 23 Desember 2026: draf ADR-015 direvisi setelah audit
+
+Batas selatan Inner City Z 5483 diaudit pada sumbu 2,2° dan dibandingkan dengan Z 4550 memakai aturan yang sama. ADR-015 tetap `PROPOSED`. Angka 39 blok untuk plaza Z 4550 dikoreksi menjadi 106. Laporan: `11_MAP_GEOREFERENCE/INNER_CITY_BOUNDARY_AUDIT_REPORT.md`.
