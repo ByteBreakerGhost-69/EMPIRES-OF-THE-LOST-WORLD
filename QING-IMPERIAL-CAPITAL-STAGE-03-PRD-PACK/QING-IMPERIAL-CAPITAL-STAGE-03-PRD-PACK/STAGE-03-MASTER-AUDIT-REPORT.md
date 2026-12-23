@@ -593,3 +593,11 @@ ADR-002 tetap `DEFER`. Penghalang yang tersisa adalah skala permainan (ADR-001).
 ADR-002 tentang posisi istana kini berstatus `Proposed` di `docs/decisions/ADR-002-FORBIDDEN-CITY-ANCHOR.md` dan menunggu persetujuan.
 
 **Koreksi:** bagian 5.5 dan tabel pilihan di atas menyebut pergeseran 167 blok ke utara membebaskan istana dari vault. Itu hanya benar untuk garis tembok dan parit. Badan Wumen menjorok sekitar 107 blok ke selatan garis tembok, sehingga tetap mengenai vault.
+
+### 23 Desember 2026: analisis tambahan posisi istana
+
+Pemilik meminta jangkar (2600, 3275) tidak difinalkan. Analisis tambahan ada di `11_MAP_GEOREFERENCE/PALACE_ANCHOR_ALTERNATIVES_REPORT.md`.
+
+- ADR-002 tetap `Proposed`. Usulannya berubah menjadi (2380, 3050), yang bebas dari Vault dan Taman Timur.
+- ADR-003 (`Proposed`): Vault bisa dipindahkan tanpa kehilangan data, tetapi tidak perlu bila ADR-002 memakai posisi tersebut.
+- ADR-014 (`Proposed`): ukuran aula lama tidak cocok dengan skala monumental.
