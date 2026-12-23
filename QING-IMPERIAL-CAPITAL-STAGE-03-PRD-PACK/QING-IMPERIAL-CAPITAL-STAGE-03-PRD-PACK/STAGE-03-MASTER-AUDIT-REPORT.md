@@ -639,3 +639,7 @@ Pemilik menyetujui pengarsipan di tempat dan pemanfaatan ulang desain untuk Forb
 - Tabrakan denah turun dari 12 menjadi 1, yaitu jalan Qianmen dengan Pasar.
 - Studi konflik terbuka ada di `11_MAP_GEOREFERENCE/CAPITAL_OPEN_CONFLICTS_REPORT.md`. Semua sketsanya `PROPOSED`.
 - Kandidat C tetap `PROVISIONAL`, dan Z 5483 tetap `PROPOSED`.
+
+### 23 Desember 2026: draf ADR-005, sudut poros
+
+Pemilik memilih 2,2° ke barat dari utara geografis sebagai dasar draf ADR-005. Statusnya `PROPOSED`, dan D-007 (2,5°) belum diganti. Perbandingan koordinat ada di `11_MAP_GEOREFERENCE/AXIS_ANGLE_COORDINATES.csv`. Data kanonis dan blueprint lama tidak berubah.
