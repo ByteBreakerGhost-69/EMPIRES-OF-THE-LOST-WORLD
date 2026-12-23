@@ -1,6 +1,6 @@
 # ADR-005 — Sudut poros istana dan orientasi grid kota
 
-- Status: **Proposed**. Pemilik memilih 2,2° sebagai dasar draf pada 23 Desember 2026; belum disetujui sebagai keputusan
+- Status: **Proposed**. Pemilik memilih 2,2° sebagai dasar draf pada 23 Desember 2026; belum disetujui sebagai keputusan. Direvisi pada hari yang sama setelah rekonsiliasi bukti
 - Tanggal: 2026-12-23
 - Pemilik keputusan: pemilik proyek
 - PRD terkait: Stage 03 PRD 00 (D-007), 02, 03, 14; ADR-002, ADR-012, ADR-015
@@ -10,15 +10,16 @@ D-007 memakai sekitar 2,5° ke barat dari utara geografis sebagai arah desain, "
 
 ## Pilihan yang dipertimbangkan
 
-| | A. 2,2° (dasar draf) | B. 2,5° |
-|---|---|---|
-| Dasar | 19 titik kontrol proyek; pengukuran citra Sparavigna (2017) | Makalah Baratta & Magli (2021); arah desain D-007 |
-| Simpangan terhadap 19 titik, RMS / terbesar | 2,95 m / 6,92 m | 9,54 m / 22,57 m |
-| Simpangan terhadap 11 titik istana, RMS / terbesar | 0,94 m / 1,63 m | 1,89 m / 3,65 m |
-| Garis miring bergeser satu blok setiap | 26 blok | 23 blok |
-| Jarak istana dan parit ke Taman Timur | 38,9 blok | 34,5 blok |
-| Jarak Wumen ke Vault lama | 37,0 blok | 36,6 blok |
-| Tumpang tindih dengan situs lama yang dipertahankan | 1: Qianmen dengan Pasar | 1: sama |
+| | A. 2,2° (dasar draf) | B. 2,5° | C. 2,33° |
+|---|---|---|---|
+| Dasar | Garis lewat titik tengah gerbang dan aula | Angka di teks Baratta & Magli (2021); arah desain D-007 | Tabel 2 makalah yang sama, azimut 177°40′ |
+| Kecocokan dengan garis sumbu yang diukur (2,08–2,25°) | Di dalam rentang | Di luar rentang | Sedikit di luar rentang |
+| Kecocokan dengan rata-rata tembok istana (2,38°) | Selisih 0,18° | Selisih 0,12° | Selisih 0,05° |
+| Yongdingmen dibanding pilihan A | – | 22 blok ke timur | 9 blok ke timur |
+| Jarak istana dan parit ke Taman Timur | 38,9 blok | 34,5 blok | 37,0 blok |
+| Tumpang tindih dengan situs lama yang dipertahankan | 1: Qianmen dengan Pasar | 1: sama | 1: sama |
+
+Pilihan C ditambahkan setelah rekonsiliasi. Pilihan ini lebih cocok bila yang ditiru adalah tembok, bukan garis poros.
 
 ## Usulan keputusan
 1. Istana dan poros upacara memakai **2,2° ke barat dari utara geografis**, dengan titik putar di pusat Kandidat C, lokal (2378, 3033).
@@ -35,40 +36,57 @@ D-007 memakai sekitar 2,5° ke barat dari utara geografis sebagai arah desain, "
 
 - Zhengyangmen dan Yongdingmen memadukan dua kerangka: **letaknya** di poros, **badannya** sejajar tembok kota 0°.
 - Delapan elemen grid diperiksa pada kedua sudut. Semuanya tetap di koordinat yang sama.
-- Menurut catatan proyek atas R-010, grid jalan yang diukur di makalah itu mendekati mata angin, dalam 40 menit busur.
+- **Grid 0° adalah keputusan desain, bukan fakta historis.** Jalan utama utara–selatan modern miring sekitar 1,65° ke barat; hanya sebagian jalan timur–barat yang mendekati mata angin. Teks permainan tidak boleh menyebut grid 0° sebagai grid Beijing yang asli.
 
 ## Bukti
 
-### Titik kontrol
-- **Data:** 19 bangunan di poros, dari Yongdingmen sampai Menara Lonceng, sepanjang 7.768 m. Sumbernya garis bangunan OpenStreetMap, tersimpan di `CONTROL_POINTS.csv`.
-- **Acuan:** meter terhadap 39,9168° LU dan 116,3908° BT. Koordinat berbasis WGS84, jadi utaranya geografis, bukan magnetik.
-- **Metode:** garis lurus dengan kuadrat terkecil ortogonal; galat baku dari residual; uji keluarkan satu titik.
+Rincian, metode, dan data mentah ada di `11_MAP_GEOREFERENCE/AXIS_EVIDENCE_RECONCILIATION_REPORT.md`.
 
-| Kelompok | Titik | Panjang | Sudut | Galat baku | Keluarkan satu titik | RMS | Terbesar |
-|---|---:|---:|---:|---:|---|---:|---:|
-| **Seluruh poros** | 19 | 7.768 m | **2,170°** | 0,025° | 2,079–2,192° | 2,83 m | 6,34 m |
-| Dalam istana | 11 | 962 m | 2,166° | 0,063° | 2,076–2,213° | 0,93 m | 1,40 m |
-| Wumen ke selatan | 5 | 4.575 m | 2,250° | 0,042° | 2,032–2,258° | 2,12 m | 4,21 m |
-| Shenwumen ke utara | 5 | 2.232 m | 2,071° | 0,041° | 2,032–2,105° | 1,13 m | 1,50 m |
-| Di luar istana saja | 8 | 7.768 m | 2,163° | 0,028° | 2,088–2,177° | 2,86 m | 5,45 m |
+![Rekonsiliasi sudut poros](../../QING-IMPERIAL-CAPITAL-STAGE-03-PRD-PACK/QING-IMPERIAL-CAPITAL-STAGE-03-PRD-PACK/11_MAP_GEOREFERENCE/AXIS-EVIDENCE-RECONCILIATION.svg)
 
-Hasil terbaik adalah **2,17°**. Angka 2,2° adalah pembulatannya. Residual setiap titik pada 2,17°, 2,2°, dan 2,5° ada di `AXIS_ANGLE_RESIDUALS.csv`. Pada 2,5°, simpangan membesar ke kedua ujung poros: −22,6 m di Yongdingmen dan +20,4 m di Menara Genderang.
+### Publikasi, dibaca lengkap
 
-### Sumber terpublikasi
-
-| Sumber | Nilai | Cara ukur | Status baca |
+| Sumber | Nilai istana | Metode | Garis yang diukur |
 |---|---|---|---|
-| Sparavigna (2017), arXiv 1709.07056 | Istana 2 ± 0,15° ke barat; Temple of Heaven sekitar 2° | Citra Google Earth | Dibaca lewat ekstraksi teks; pracetak |
-| Baratta & Magli (2021), R-010 | Istana dan sisa tembok Ming 2,5° ke barat | Citra satelit, menurut ringkasan pencarian | **Tidak bisa dibuka ulang**; angka dari catatan proyek |
+| Sparavigna (2017) | 2 ± 0,15° | Google Earth, utara geografis | Tidak disebutkan |
+| Baratta & Magli (2021), teks | 2,5° | Google Earth, utara geografis | Tidak disebutkan |
+| Baratta & Magli (2021), Tabel 2 | **177°40′ = 2,33°** | Sama | Gambar 6 menampilkan persegi panjang tembok dan garis tengah pendek |
+
+### Pengukuran proyek dengan satu metode
+
+| Definisi | Sudut |
+|---|---:|
+| Garis sumbu 19 titik, 7,8 km | 2,17° |
+| Garis sumbu tanpa Yongdingmen, bangunan 2004 | 2,08° |
+| Garis sumbu di dalam istana | 2,17° |
+| Ruas selatan / ruas utara | 2,25° / 2,07° |
+| Dinding istana timur dan barat | 2,08° |
+| Dinding istana utara dan selatan | 2,67° |
+| Rata-rata keempat dinding | 2,38° |
+| Sisa tembok Ming | 2,40° |
+
+- **Data:** titik berat garis bangunan OpenStreetMap, WGS84, utara geografis. Ke-19 titik dihitung ulang dari koordinat mentah dan cocok dalam 0,18 m.
+- **Uji tanpa kuadrat terkecil:** median 121 pasangan titik memberi 2,11°.
+- **Proyeksi:** Web Mercator dan GCJ-02 tidak mengubah sudut secara berarti. Utara grid UTM akan memberi 1,78°, jadi tidak boleh dipakai.
 
 ### Mengapa kedua angka berbeda
-Penyebabnya **belum terverifikasi**. Pengukuran proyek sebelumnya memberi sisi utara dan selatan istana 2,7°, sedangkan sisi timur dan barat 2,1°. Istana tidak persis siku, jadi hasilnya bergantung pada sisi yang diukur. Itu mungkin menjelaskan 2,5°, tetapi metode makalah perlu dibaca dulu.
+1. Teks makalah menulis 2,5°, sedangkan tabelnya 2,33°. Selisih yang perlu dijelaskan tinggal 0,16°.
+2. Istana tidak siku. Mengukur tembok memberi sekitar 2,4°; mengukur garis sumbu memberi sekitar 2,2°. Tabel makalah cocok dengan tembok, tetapi penulis tidak menyebut garisnya. **Penjelasan ini berkeyakinan sedang.**
+3. Untuk bangunan yang sama, kedua makalah berselisih 0,3–1,2°. Beda sebesar itu wajar untuk pengukuran di layar.
+
+### Alasan memilih 2,2°
+1. Yang dibangun adalah garis lewat titik tengah gerbang dan aula. Semua pengukuran garis itu memberi 2,08–2,25°.
+2. Nilainya berada di antara Sparavigna dan tabel Baratta & Magli.
+3. Garis 7,8 km lebih tahan terhadap kesalahan posisi daripada istana 962 m.
+4. Angka 2,5° tidak didukung data untuk garis sumbu, termasuk di makalah asalnya.
+
+Simpangan RMS yang lebih kecil **bukan** dasar tunggal, karena semua titik berasal dari satu basis data.
 
 ## Ketidakpastian
-- **Perkiraan kerja: 2,17° ± 0,1°.** Rentang ini mencakup beda antar-ruas (2,07–2,25°) dan lebih jujur daripada galat baku 0,025°. Nilai 2,2° masuk; 2,5° tidak.
-- **Istana saja tidak cukup untuk memutuskan.** Bila setiap titik ujung meleset 2 m, sudut dari 962 m bisa bergeser 0,24°. Yang membedakan kedua pilihan adalah panjang poros kota. Angka 2 m ini asumsi, bukan ketelitian resmi OpenStreetMap.
-- **Bangunannya bangunan masa kini.** Beberapa dibangun ulang setelah 1790, jadi ini bukan bukti langsung kondisi 1790.
-- **Kedua peta periode tidak membantu.** Peta itu menggambar poros tegak lurus.
+- **Perkiraan kerja: 2,17° ± 0,1°.** Rentang wajar dengan semua sumber: 2,0–2,35°.
+- **Keyakinan:** tinggi bahwa 2,5° terlalu besar untuk garis poros; sedang bahwa nilai terbaiknya tepat 2,2° dan bukan 2,1° atau 2,3°.
+- **Yongdingmen paling berpengaruh** dan merupakan bangunan 2004 di fondasi lama.
+- **Bangunannya bangunan masa kini**, jadi ini bukan bukti langsung kondisi 1790. Kedua peta periode menggambar poros tegak lurus dan tidak membantu.
 - **2,2° tidak boleh ditulis sebagai angka historis resmi** di teks permainan atau museum.
 
 ## Dampak koordinat
@@ -108,9 +126,10 @@ Koordinat lokal kota (X, Z). Dunia = X + 21500, Z − 5000. Daftar lengkap beser
 - **Menara Genderang dan Lonceng** `UNPLACED`. Indikasinya di sekitar X 2325, Z 1624–1676. Jalan utara usulan (Z 1640) jatuh di antaranya, jadi jalan itu perlu ditinjau.
 
 ## Hal yang masih terbuka
-1. **Arah badan Duanmen dan Tian'anmen.** Denah sekarang menggambarnya sejajar grid. Bila diputar 2,2° mengikuti istana, jarak Duanmen ke Vault lama turun dari 32,0 menjadi 28,4 blok dan melanggar batas 32. Pada 2,5° menjadi 27,9.
-2. Makalah R-010 perlu dibaca ulang untuk mengetahui sisi mana yang diukur.
-3. Pembulatan dan ukuran ganjil atau genap (ADR-012).
+1. **Arah badan Duanmen dan Tian'anmen, `UNRESOLVED`.** Denah sekarang menggambarnya sejajar grid. Bila diputar 2,2° mengikuti istana, jarak Duanmen ke Vault lama turun dari 32,0 menjadi 28,4 blok dan melanggar batas 32. Badan bangunan modern miring sekitar 1,8°, jadi bukti lebih mendukung versi yang diputar.
+2. **Jalan utara usulan Z 1640, `UNRESOLVED`.** Jalan ini jatuh di antara perkiraan letak Menara Genderang (Z 1676) dan Menara Lonceng (Z 1624).
+3. **Bentuk tembok istana, `UNRESOLVED`.** Rencana memakai persegi panjang siku; tembok aslinya tidak siku, dengan selisih sekitar 0,6°.
+4. Pembulatan dan ukuran ganjil atau genap (ADR-012).
 
 ## Migrasi dan rollback
 **Belum ada yang diubah.** Data kanonis, blueprint lama, D-007, dan file usulan paket masih memakai nilai semula.
@@ -130,7 +149,8 @@ Kandidat C tetap `PROVISIONAL` sampai ADR-002 disetujui. Rollback: `git revert` 
 
 ## Rujukan
 - `11_MAP_GEOREFERENCE/axis_angle_comparison.py`, `AXIS_ANGLE_COORDINATES.csv`, `AXIS_ANGLE_RESIDUALS.csv`, `AXIS-ANGLE-COMPARISON.svg`
+- `11_MAP_GEOREFERENCE/AXIS_EVIDENCE_RECONCILIATION_REPORT.md`, `axis_evidence_audit.py`, `AXIS_EVIDENCE_RAW.json`, `AXIS_CONTROL_POINTS_AUDIT.csv`, `AXIS_DEFINITIONS_COMPARISON.csv`
 - `11_MAP_GEOREFERENCE/HISTORIC_TO_GAME_COORDINATE_REPORT.md`, bagian 5
 - Sparavigna, A. C. (2017), *Magnetic Compasses and Chinese Architectures*, https://arxiv.org/abs/1709.07056
 - Baratta, N. C. & Magli, G. (2021), https://doi.org/10.1007/s00004-021-00555-y
-- OpenStreetMap © kontributor OpenStreetMap, ODbL 1.0. Kedua CSV memuat data turunannya.
+- OpenStreetMap © kontributor OpenStreetMap, ODbL 1.0. Berkas CSV dan JSON memuat data turunannya.

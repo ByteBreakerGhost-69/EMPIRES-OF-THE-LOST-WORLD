@@ -643,3 +643,7 @@ Pemilik menyetujui pengarsipan di tempat dan pemanfaatan ulang desain untuk Forb
 ### 23 Desember 2026: draf ADR-005, sudut poros
 
 Pemilik memilih 2,2° ke barat dari utara geografis sebagai dasar draf ADR-005. Statusnya `PROPOSED`, dan D-007 (2,5°) belum diganti. Perbandingan koordinat ada di `11_MAP_GEOREFERENCE/AXIS_ANGLE_COORDINATES.csv`. Data kanonis dan blueprint lama tidak berubah.
+
+### 23 Desember 2026: rekonsiliasi bukti ADR-005
+
+Kedua makalah dibaca lengkap. Tabel 2 Baratta & Magli mencantumkan 2,33°, bukan 2,5° seperti di teksnya. Draf ADR-005 direvisi dan tetap `PROPOSED` dengan rekomendasi 2,2°. Laporan: `11_MAP_GEOREFERENCE/AXIS_EVIDENCE_RECONCILIATION_REPORT.md`.
