@@ -1,5 +1,7 @@
 # 04 — Qing Capital Masterplan PRD
 
+> **Partly archived (ADR-016 and ADR-017, 2026-12-23).** The old Forbidden City and outer wall described here are ARCHIVED_LEGACY and must not be built. Other sections stay in force until the Stage 03 masterplan is approved.
+
 **Status:** Proposed engineering baseline v2.0 · **Scope:** shared world design, Java and Bedrock profiles · **Units:** Minecraft blocks (1 block is a game-space unit, not a claim of historical metres).
 
 ## 1. Purpose and experience

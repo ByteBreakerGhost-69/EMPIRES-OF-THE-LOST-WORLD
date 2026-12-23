@@ -20,5 +20,9 @@ Rebuilt the specification as a construction-first world engineering pack. The pr
 - Added three lowland/voxel construction skills; 16 local skill files are included.
 - Strengthened static validation and acceptance tests.
 
+## Legacy archive, 2026-12-23
+- ADR-016 and ADR-017: the old Forbidden City compound with its six structures and the old outer wall are marked `ARCHIVED_LEGACY` and not buildable. No coordinate, dimension or blueprint text was changed or removed.
+- The validator now checks that archived records keep their original values.
+
 ## Status honesty
 This ZIP is a design/engineering specification, not a built Minecraft world. JSON and geometry checks do not demonstrate successful game import, mod compilation, Script API compatibility, FPS, persistence or visual playtesting. Those must be tested separately.

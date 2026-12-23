@@ -1,5 +1,7 @@
 # Blueprint 01 — Qing Capital Outer Wall
 
+> **ARCHIVED_LEGACY (ADR-017, 2026-12-23).** Kept unchanged as a design reference; do not build at this location. Content below is the original text.
+
 **ID:** `qing:capital/outer_wall` · **Centre:** (24,000, 0) · **Outer envelope:** 4,001 X × 3,201 Z · **Footprint envelope area:** 12,807,201 blocks² · **Wall height:** 37 · **Tower peak:** 49 · **Nominal wall thickness:** 11.
 
 ## Plan geometry

@@ -1,5 +1,7 @@
 # 05 — Forbidden City Building System PRD
 
+> **ARCHIVED_LEGACY (ADR-016, 2026-12-23).** Kept unchanged as a design reference; do not build at this location. Content below is the original text.
+
 ## 1. Design intent
 Create an immersive, fully walkable imperial palace compound with nested courtyards, halls, gates, service buildings, gardens, drainage and vertical layers. No single flat façade or hollow stage set may be labelled complete. Room sizes and construction modules below are an engineering design language for Minecraft, not historic measured dimensions.
 

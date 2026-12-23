@@ -1,5 +1,7 @@
 # Blueprint 04 — Hall of Supreme Harmony
 
+> **ARCHIVED_LEGACY (ADR-016, 2026-12-23).** Kept unchanged as a design reference; do not build at this location. Content below is the original text.
+
 **ID:** `qing:palace/hall_supreme_harmony` · **Centre:** (24,000,190) · **Envelope:** 151×111 · **Area:** 16,761 blocks² · **Max height:** 69 · **Terrace rise:** 13.
 
 ## Site and terrace
