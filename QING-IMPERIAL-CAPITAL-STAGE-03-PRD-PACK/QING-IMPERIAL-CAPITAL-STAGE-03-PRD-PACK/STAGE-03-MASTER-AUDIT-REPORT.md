@@ -628,3 +628,7 @@ Pemilik memakai Z 5483 sebagai batas selatan Inner City untuk perencanaan, denga
 ### 23 Desember 2026: usulan ADR migrasi
 
 ADR-016 (Forbidden City lama) dan ADR-017 (tembok luar lama) disusun dengan status `PROPOSED`. Keduanya mengusulkan pengarsipan di tempat dan pemanfaatan ulang desain. Snapshot dan daftar checksum pelestarian ada di `08_DATA/`. Data kanonis, blueprint, dan aset lama tidak berubah.
+
+### 23 Desember 2026: ADR-016 dan ADR-017 disetujui
+
+Pemilik menyetujui pengarsipan di tempat dan pemanfaatan ulang desain untuk Forbidden City lama dan tembok luar lama. Tanda arsip disiapkan di branch terpisah `migration/adr-016-017` dan baru diterapkan setelah pemilik meninjau perbedaannya.

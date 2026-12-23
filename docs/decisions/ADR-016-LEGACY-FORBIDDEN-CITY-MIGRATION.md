@@ -1,6 +1,6 @@
 # ADR-016 — Migrasi Forbidden City lama
 
-- Status: **PROPOSED**, menunggu persetujuan pemilik proyek
+- Status: **Accepted**, pilihan A, disetujui pemilik pada 23 Desember 2026. Perubahan data kanonis belum diterapkan; menunggu tinjauan perbedaan
 - Tanggal: 2026-12-23
 - Pemilik keputusan: pemilik proyek
 - PRD terkait: `docs/05`; blueprint 02, 03, 04, 13; Stage 03 PRD 01, 10; ADR-001, 002, 003, 015, 017
@@ -33,7 +33,7 @@ Forbidden City lama `qing:palace/forbidden_city_compound` tetap kanonis di dunia
 
 **Pemanfaatan ulang desain** bisa digabung dengan A: aula lama menjadi pustaka modul untuk balai pemerintahan, kuil, atau kediaman bangsawan. Ukurannya tidak dipakai untuk aula istana baru (ADR-014).
 
-## Usulan keputusan
+## Keputusan
 **Pilihan A, ditambah pemanfaatan ulang desain.**
 
 Setelah disetujui, catatan lama hanya **ditambah** kolom: `lifecycle_status: ARCHIVED_LEGACY`, `buildable: false`, `geometry_revision: 1`, dan `archived_by: ADR-016`. Tidak ada nilai lama yang diubah. Istana baru memakai ID Stage 03 `qing:forbidden_city/*`, dengan tautan ke ID lama.

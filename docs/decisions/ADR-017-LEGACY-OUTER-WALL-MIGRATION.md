@@ -1,6 +1,6 @@
 # ADR-017 — Migrasi tembok luar lama
 
-- Status: **PROPOSED**, menunggu persetujuan pemilik proyek
+- Status: **Accepted**, pilihan A, disetujui pemilik pada 23 Desember 2026. Perubahan data kanonis belum diterapkan; menunggu tinjauan perbedaan
 - Tanggal: 2026-12-23
 - Pemilik keputusan: pemilik proyek
 - PRD terkait: `docs/04`; blueprint 01; Stage 03 PRD 02, 08; ADR-002, 015, 016
@@ -21,7 +21,7 @@ Tembok `qing:capital/outer_wall` mengelilingi 4.001 × 3.201 blok dengan pusat d
 
 **Catatan untuk C:** gerbang selatan lama berpusat di X 2500 dengan bukaan 17 blok, sedangkan poros baru di sana berada di sekitar X 2534. Gerbang itu tidak lurus dengan jalan 41 blok.
 
-## Usulan keputusan
+## Keputusan
 **Pilihan A.** Catatan lama ditambah kolom arsip yang sama seperti ADR-016, dengan `archived_by: ADR-017`. Profil blueprint 01 menjadi kandidat standar untuk tembok Inner City dan Outer City.
 
 ## Kebutuhan ruang

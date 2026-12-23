@@ -173,8 +173,8 @@ Zona Shejitan disempitkan 10 blok karena jaraknya ke Duanmen sempat 31,9 blok pa
 
 | No. | Konflik | Tingkat | Usulan |
 |---:|---|---|---|
-| 1 | Tembok luar lama melewati istana, 1.401 blok | Tinggi | `LEGACY / MIGRATION_PENDING`; ADR-017 `PROPOSED` |
-| 2 | Forbidden City lama berada di jalur poros di selatan Tian'anmen | Tinggi | `LEGACY / MIGRATION_PENDING`; ADR-016 `PROPOSED` |
+| 1 | Tembok luar lama melewati istana, 1.401 blok | Tinggi | `LEGACY / MIGRATION_PENDING`; ADR-017 disetujui, belum diterapkan |
+| 2 | Forbidden City lama berada di jalur poros di selatan Tian'anmen | Tinggi | `LEGACY / MIGRATION_PENDING`; ADR-016 disetujui, belum diterapkan |
 | 3 | Batas selatan Inner City Z 5483 masih `PROPOSED` dan mengubah proporsi kota | Tinggi | ADR-015; proporsi ditandai `EXPANDED_CANON` |
 | 4 | Kompleks bawah tanah baru belum punya ukuran | Tinggi | ADR-004 sebelum denah dibekukan |
 | 5 | Tembok timur Imperial City terjepit antara parit dan Taman Timur | Sedang | Atur batas bersama Taman Timur |
