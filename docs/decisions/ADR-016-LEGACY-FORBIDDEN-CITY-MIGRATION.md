@@ -1,6 +1,6 @@
 # ADR-016 — Migrasi Forbidden City lama
 
-- Status: **Accepted**, pilihan A, disetujui pemilik pada 23 Desember 2026. Perubahan data kanonis belum diterapkan; menunggu tinjauan perbedaan
+- Status: **Accepted**, pilihan A, disetujui pemilik pada 23 Desember 2026. Tanda arsip diterapkan di `stage-03-docs` pada 23 Desember 2026 (commit `b801741`, merge `2212de2`); `main` belum berubah
 - Tanggal: 2026-12-23
 - Pemilik keputusan: pemilik proyek
 - PRD terkait: `docs/05`; blueprint 02, 03, 04, 13; Stage 03 PRD 01, 10; ADR-001, 002, 003, 015, 017
@@ -57,7 +57,7 @@ Setelah disetujui, catatan lama hanya **ditambah** kolom: `lifecycle_status: ARC
 **Prosedur, hanya setelah pemilik menyetujui:**
 1. Pastikan Git bersih, lalu catat commit asal.
 2. Buat cadangan lengkap dengan `git bundle create <file> --all`, periksa dengan `git bundle verify`, dan simpan di luar folder proyek. Ukurannya sekitar 573 MB. Simpan minimal dua salinan, sebaiknya satu di disk lain.
-3. Uji pemulihan bundle ke folder baru dan cocokkan commit serta jumlah file.
+3. Uji pemulihan bundle ke folder baru dan cocokkan commit serta jumlah file. Di Windows pakai `git clone -c core.longpaths=true <bundle> <folder>`; tanpa itu checkout gagal karena path terlalu panjang.
 4. Kerjakan di branch terpisah.
 5. Tambahkan kolom arsip dalam satu commit: registri, `WORLD_LAYOUT_MASTER.json`, blueprint, PRD terkait, validator, dan changelog.
 6. Jalankan validator dan bandingkan dengan snapshot. Hanya kolom arsip yang boleh berbeda.

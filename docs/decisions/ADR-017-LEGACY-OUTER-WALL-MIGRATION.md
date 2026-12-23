@@ -1,6 +1,6 @@
 # ADR-017 — Migrasi tembok luar lama
 
-- Status: **Accepted**, pilihan A, disetujui pemilik pada 23 Desember 2026. Perubahan data kanonis belum diterapkan; menunggu tinjauan perbedaan
+- Status: **Accepted**, pilihan A, disetujui pemilik pada 23 Desember 2026. Tanda arsip diterapkan di `stage-03-docs` pada 23 Desember 2026 (commit `b801741`, merge `2212de2`); `main` belum berubah
 - Tanggal: 2026-12-23
 - Pemilik keputusan: pemilik proyek
 - PRD terkait: `docs/04`; blueprint 01; Stage 03 PRD 02, 08; ADR-002, 015, 016

@@ -632,3 +632,10 @@ ADR-016 (Forbidden City lama) dan ADR-017 (tembok luar lama) disusun dengan stat
 ### 23 Desember 2026: ADR-016 dan ADR-017 disetujui
 
 Pemilik menyetujui pengarsipan di tempat dan pemanfaatan ulang desain untuk Forbidden City lama dan tembok luar lama. Tanda arsip disiapkan di branch terpisah `migration/adr-016-017` dan baru diterapkan setelah pemilik meninjau perbedaannya.
+
+### 23 Desember 2026: tanda arsip diterapkan dan konflik terbuka dipelajari
+
+- Tanda arsip ADR-016 dan ADR-017 diterapkan di `stage-03-docs` setelah cadangan kedua terlihat utuh di OneDrive. Nilai lama tidak berubah, dan `main` tidak disentuh.
+- Tabrakan denah turun dari 12 menjadi 1, yaitu jalan Qianmen dengan Pasar.
+- Studi konflik terbuka ada di `11_MAP_GEOREFERENCE/CAPITAL_OPEN_CONFLICTS_REPORT.md`. Semua sketsanya `PROPOSED`.
+- Kandidat C tetap `PROVISIONAL`, dan Z 5483 tetap `PROPOSED`.
