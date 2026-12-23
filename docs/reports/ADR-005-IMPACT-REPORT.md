@@ -44,7 +44,7 @@ File berikut memuat 2,5° **bersama** titik istana lama (2600, 3275) atau aturan
 | `[S3]/09_BLUEPRINTS/FORBIDDEN-CITY-TOP-DOWN-BLUEPRINT-LEGEND.md` | Gambar ulang setelah ADR-002 |
 | `[S3]/09_BLUEPRINTS/FORBIDDEN-CITY-TOP-DOWN-SCHEMATIC.svg` | Sama |
 | `[S3]/09_BLUEPRINTS/CAPITAL-OVERALL-MASTERPLAN-SCHEMATIC.svg` | Sama |
-| `[S3]/11_MAP_GEOREFERENCE/evaluate_palace_anchor.py` (nilai bawaan `THETA`) | Izin mengubah skrip. Dipakai enam skrip lain; sementara ini jalankan dengan `--theta 2.2` |
+| `[S3]/11_MAP_GEOREFERENCE/evaluate_palace_anchor.py` (nilai bawaan `THETA`) | Izin mengubah skrip. Dipakai tujuh skrip lain; sementara ini jalankan dengan `--theta 2.2` |
 | Tulisan 2,5° yang tetap di `candidate_c_blueprint.py` dan `palace_anchor_alternatives.py` | Bersama skrip di atas |
 | Gambar di `[S3]/11_MAP_GEOREFERENCE/`: `CANDIDATE-C-*`, `CAPITAL-CONCEPT-S2-*`, `CAPITAL-ROUTES-AND-WATER-PROPOSED.svg` | Digambar ulang setelah nilai bawaan diubah |
 | `[S3]/11_MAP_GEOREFERENCE/CANDIDATE_C_FINAL_AUDIT.md`, `CAPITAL_S2_IMPACT_REPORT.md`, `CAPITAL_OPEN_CONFLICTS_REPORT.md` | Angka utamanya memakai 2,5°. Diperbarui bersama gambar |
