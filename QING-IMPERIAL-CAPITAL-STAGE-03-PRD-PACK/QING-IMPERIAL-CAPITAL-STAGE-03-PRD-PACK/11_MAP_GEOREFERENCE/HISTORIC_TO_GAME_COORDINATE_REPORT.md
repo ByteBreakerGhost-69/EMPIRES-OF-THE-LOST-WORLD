@@ -9,7 +9,7 @@
 1. **Letak bangunan di dalam istana kini punya acuan terukur** untuk hampir semua bangunan bernama di registri, termasuk gerbang samping.
 2. **Seluruh poros tengah kota miring, bukan hanya istana.** 19 landmark dari Yongdingmen sampai Menara Lonceng berada pada satu garis, 2,17° ke barat dari utara, dengan selisih terbesar 6,3 m di jarak 7,8 km.
 3. **Kedua peta periode membenarkan susunan umum**, tetapi terlalu skematis untuk menentukan posisi bangunan satu per satu.
-4. **Penghalang berikutnya adalah skala (ADR-001), bukan peta.** Imperial City asli jauh lebih besar terhadap istana daripada di masterplan.
+4. **Skala harus dipilih secara sadar (ADR-001).** Imperial City asli jauh lebih besar terhadap istana daripada di masterplan.
 
 ## 2. Sumber
 
@@ -124,9 +124,9 @@ Pilihan untuk ADR-001:
 | Minimal dua peta periode dibandingkan | Terpenuhi, dengan catatan mutu di bagian 2 |
 | Titik kontrol dan residual tercatat | Terpenuhi |
 | Gerbang samping punya sumber | Terpenuhi |
-| Skala permainan dipilih (ADR-001) | **Belum** |
+| Skala permainan dipilih (ADR-001) | Terpenuhi: istana monumental, 23 Desember 2026 |
 
-Peta memberi letak relatif. Koordinat game baru bisa dihitung setelah skala dan titik jangkar dipilih.
+Peta memberi letak relatif. Koordinat game baru bisa dihitung setelah titik jangkar dipilih; usulannya ada di `docs/decisions/ADR-002-FORBIDDEN-CITY-ANCHOR.md`.
 
 ## 8. Yang belum terverifikasi
 
@@ -142,6 +142,7 @@ Peta memberi letak relatif. Koordinat game baru bisa dihitung setelah skala dan 
 | `CONTROL_POINTS.csv` | 30 titik kontrol, dalam meter terhadap 39,9168° LU, 116,3908° BT |
 | `MAP_GEOREFERENCE_RESIDUALS.csv` | Simpangan tiap titik |
 | `PALACE_MODERN_POSITIONS.csv` | Letak relatif bangunan |
+| `evaluate_palace_anchor.py` | Membandingkan kandidat jangkar istana; tidak menulis file |
 | `fit_control_points.py` | Menghitung ulang hasil; hanya menulis file bila diberi `--write` |
 
 Koordinat modern berasal dari **OpenStreetMap © kontributor OpenStreetMap**, lisensi ODbL 1.0 (https://www.openstreetmap.org/copyright). Ketiga CSV memuat data turunannya, sehingga tunduk pada ODbL.

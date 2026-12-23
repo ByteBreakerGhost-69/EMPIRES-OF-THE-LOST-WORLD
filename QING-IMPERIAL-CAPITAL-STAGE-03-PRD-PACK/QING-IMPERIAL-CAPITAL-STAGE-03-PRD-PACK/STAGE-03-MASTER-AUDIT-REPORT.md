@@ -585,3 +585,11 @@ Hasil lengkap ada di `11_MAP_GEOREFERENCE/HISTORIC_TO_GAME_COORDINATE_REPORT.md`
 | Bagian 5.7, gerbang samping | Letak sekitar 86% panjang tembok dari utara, didukung dua sumber |
 
 ADR-002 tetap `DEFER`. Penghalang yang tersisa adalah skala permainan (ADR-001).
+
+### 23 Desember 2026: skala istana dipilih
+
+**Keputusan pemilik:** "Istana monumental". Dicatat sebagai ADR-001 (`Accepted`) di `docs/decisions/ADR-001-MONUMENTAL-PALACE-SCALE.md`.
+
+ADR-002 tentang posisi istana kini berstatus `Proposed` di `docs/decisions/ADR-002-FORBIDDEN-CITY-ANCHOR.md` dan menunggu persetujuan.
+
+**Koreksi:** bagian 5.5 dan tabel pilihan di atas menyebut pergeseran 167 blok ke utara membebaskan istana dari vault. Itu hanya benar untuk garis tembok dan parit. Badan Wumen menjorok sekitar 107 blok ke selatan garis tembok, sehingga tetap mengenai vault.
