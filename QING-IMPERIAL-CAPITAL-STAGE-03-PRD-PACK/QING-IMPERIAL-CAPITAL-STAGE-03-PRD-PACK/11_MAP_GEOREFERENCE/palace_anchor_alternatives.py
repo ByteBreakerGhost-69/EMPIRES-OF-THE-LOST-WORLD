@@ -6,7 +6,7 @@ import json, math, sys
 import evaluate_palace_anchor as e
 GAP, MOAT, K = 32, e.MOAT, 1.6                                   # GAP: SITE_PLACEMENT_MASTER minimum between districts
 VAULT, GARDEN = 'imperial_treasure_vault', 'district_garden'
-WUMEN = (600, 1.013*e.L, 191*K, 109*K); DEPTH = 39*K             # modern outline of Wumen; Duanmen and Tian'anmen depth
+WUMEN = (601.0, 1594.8, 304.3, 176.9); DEPTH = 39*K     # bounding box of the U-shaped Wumen outline; Duanmen and Tian'anmen depth
 CAND = {'A': dict(a=(2600, 3275), z=(1750, 4700)), 'B': dict(a=(2583, 3462), z=(1750, 4700)), 'C': dict(a=(2380, 3050), z=(1400, 4550))}
 AX = ((-1, -1), (1, -1), (1, 1), (-1, 1))
 
@@ -69,7 +69,7 @@ def search():
 
 def svg(path):
     X0, Z0, X1, Z1, F, G = 450, 1250, 4650, 5600, .13, 30; PW, PH = (X1-X0)*F, (Z1-Z0)*F; o = []
-    T = {'A': 'A · paket (2600, 3275)', 'B': 'B · proporsi peta (2583, 3462)', 'C': 'C · bebas konflik (2380, 3050)'}
+    T = {'A': 'A · paket (2600, 3275)', 'B': 'B · proporsi peta (2583, 3462)', 'C': 'C · PROVISIONAL (2380, 3050)'}
     def clipped(poly, b):
         for ax, lim, sg in ((0, b[0], 1), (0, b[1], -1), (1, b[2], 1), (1, b[3], -1)):
             out = []

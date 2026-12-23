@@ -601,3 +601,11 @@ Pemilik meminta jangkar (2600, 3275) tidak difinalkan. Analisis tambahan ada di 
 - ADR-002 tetap `Proposed`. Usulannya berubah menjadi (2380, 3050), yang bebas dari Vault dan Taman Timur.
 - ADR-003 (`Proposed`): Vault bisa dipindahkan tanpa kehilangan data, tetapi tidak perlu bila ADR-002 memakai posisi tersebut.
 - ADR-014 (`Proposed`): ukuran aula lama tidak cocok dengan skala monumental.
+
+### 23 Desember 2026: Kandidat C dipilih sebagai PROVISIONAL
+
+Pemilik memilih (2380, 3050) sebagai kandidat utama, belum sebagai jangkar resmi, dan menegaskan Vault tetap di lokasi lama. Audit lengkap ada di `11_MAP_GEOREFERENCE/CANDIDATE_C_FINAL_AUDIT.md`.
+
+- Koreksi: jarak Wumen ke Vault 18 blok, bukan minimal 32. Usulan koreksi titik: (2378, 3033).
+- Ukuran aula kini memakai angka resmi Museum Istana. ADR-002 dan ADR-014 tetap `Proposed`.
+- Nama Taiji Dian baru dipakai pada akhir Qing; untuk 1790 dipakai Qixiang Gong.

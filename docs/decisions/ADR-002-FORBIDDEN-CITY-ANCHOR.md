@@ -1,6 +1,6 @@
 # ADR-002 — Titik jangkar Forbidden City
 
-- Status: Proposed, menunggu persetujuan pemilik proyek
+- Status: Proposed. Kandidat C `PROVISIONAL`, menunggu persetujuan pemilik proyek
 - Tanggal: 2026-12-23
 - Pemilik keputusan: pemilik proyek
 - PRD terkait: Stage 03 PRD 01, 02, 03, 14; ADR-001; ADR-003
@@ -13,34 +13,41 @@ Aturan yang berlaku: istana tidak digeser ke utara secara spekulatif; vault dan 
 ## Pilihan yang dipertimbangkan
 Angka lengkap dan diagram ada di `11_MAP_GEOREFERENCE/PALACE_ANCHOR_ALTERNATIVES_REPORT.md`.
 
-| | A. Jangkar paket | B. Proporsi peta | C. Bebas konflik |
+| | A. Jangkar paket | B. Proporsi peta | C. Kandidat utama |
 |---|---|---|---|
 | Pusat lokal | (2600, 3275) | (2583, 3462) | (2380, 3050) |
 | Pusat dunia, bila translasi usulan disetujui | (24100, −1725) | (24083, −1538) | (23880, −1950) |
 | Batas Inner City (Z) | 1750–4700 | 1750–4700 | 1400–4550 |
 | Vault di bawah istana dan parit | 66% | 100% | 0% |
 | Taman Timur tertutup | 9% | 11% | 0% |
-| Panjang terbuka jalur upacara | 412 | 225 | 487 |
+| Panjang terbuka jalur upacara | 386 | 199 | 461 |
 | Bagian ruang di utara (peta: 0,68) | 0,54 | 0,68 | 0,55 |
 
 Pergeseran murni ke utara, (2600, 3108), ditolak pemilik dan tetap mengenai Vault dengan badan Wumen.
 
 ## Usulan keputusan
-**Pilihan C, (2380, 3050).** Usulan awal, yaitu pilihan A, tidak difinalkan atas permintaan pemilik.
+**Kandidat C, status `PROVISIONAL`.** Pemilik memilih (2380, 3050) sebagai kandidat utama pada 23 Desember 2026, tetapi belum menyetujuinya sebagai titik jangkar resmi.
 
-C berada 220 blok ke barat dan 225 blok ke utara dari A. Karena ada larangan menggeser istana ke utara secara spekulatif, C hanya berlaku bila pemilik menyetujui pergeseran ini secara tegas.
+Audit mengusulkan koreksi kecil ke **(2378, 3033)**, dunia (23878, −1967), agar Wumen berjarak minimal 32 blok dari Vault.
 
 ## Alasan dan bukti
-- C adalah posisi terdekat dengan A yang menjaga jarak 32 blok dari semua parcel Qing lama, dengan sedikit kelonggaran. Hasil ini berlaku untuk sudut 2,5° dan 2,2°.
-- Vault dan Taman Timur bisa dipertahankan di tempat, sesuai status `LEGACY / MIGRATION_PENDING`.
-- Jalur upacara C paling panjang, dan bentuk Inner City-nya paling dekat dengan peta.
-- Kelemahan C: pembagian ruang utara–selatan masih jauh dari peta, sama seperti A. Batas zona usulan juga harus digeser.
+Rinciannya di `11_MAP_GEOREFERENCE/CANDIDATE_C_FINAL_AUDIT.md`.
+- C tidak bertabrakan dengan Vault, Taman Timur, atau parcel lama lainnya. Jaraknya 18 blok dari Vault dan 32 blok dari Taman Timur.
+- Titik koreksi menjaga minimal 32 blok pada sudut 2,5° dan 2,2°, termasuk untuk ukuran 1.201 × 1.551.
+- Transformasi lokal ke dunia lolos pada kedua sudut.
+- Kelemahan: istana lebih ke utara daripada di semua peta yang diperiksa.
 
 ## Akibat
-- Duanmen dan Tian'anmen tidak boleh berdiri di atas Vault selama Vault belum dipindahkan.
-- Tembok timur Imperial City perlu rancangan khusus karena parit hanya sekitar 48 blok dari Taman Timur.
-- Tembok luar lama dan jalan lingkar utara lama melewati istana pada semua pilihan, jadi tetap perlu keputusan migrasi.
-- Area cadangan harus mencakup badan Wumen yang menjorok ke selatan.
+- Parit memakai jalur tanah 20 blok dan air 80 blok.
+- Vault tetap di lokasi lama. Duanmen dan Tian'anmen berada di selatannya, Z 4253–4317 dan 4416–4480.
+- Jalur upacara hanya masuk akal bila tembok selatan Inner City berada di sekitar Z 5483 (opsi S2). Batas usulan sebelumnya, Z 4550, menyisakan 39 blok untuk alun-alun Tian'anmen.
+- Tembok luar lama, jalan lingkar utara lama, dan Forbidden City lama masih menghalangi.
+
+## Syarat sebelum status `Accepted`
+1. Pemilik memilih (2380, 3050) atau (2378, 3033).
+2. Pemilik memilih batas selatan Inner City.
+3. Status situs lama yang menghalangi sudah diputuskan.
+4. Persetujuan tegas dari pemilik bahwa titik ini menjadi jangkar resmi.
 
 ## Migrasi dan rollback
 Bila disetujui, nilai ini masuk ke file usulan lebih dulu, bukan ke master JSON. Data kanonis tetap memakai (24000, 0) sampai paket migrasi disetujui. Rollback: status `Superseded`.
@@ -51,5 +58,6 @@ Bila disetujui, nilai ini masuk ke file usulan lebih dulu, bukan ke master JSON.
 - Skrip menghasilkan angka yang sama dari data yang sama.
 
 ## Rujukan
+- `11_MAP_GEOREFERENCE/CANDIDATE_C_FINAL_AUDIT.md`, `candidate_c_audit.py`
 - `11_MAP_GEOREFERENCE/palace_anchor_alternatives.py`, `CONTROL_POINTS.csv`, `PALACE_MODERN_POSITIONS.csv`
 - `STAGE-03-MASTER-AUDIT-REPORT.md`, bagian 5 dan 16

@@ -14,24 +14,27 @@ ADR-001 menetapkan sekitar 1,6 blok per meter di dalam istana. Ukuran registri V
 3. Skala 1,6 dengan pembesaran khusus untuk Taihe Dian. Mengurangi ruang teras bersama tiga aula.
 
 ## Usulan keputusan
-Pilihan 1, dengan denah berikut sebagai dasar gambar:
+Pilihan 1, dengan **badan bangunan** sebagai dasar denah dan **garis luar** sebagai ruang cadangan. Faktor skala 1,594 (timur–barat) dan 1,613 (utara–selatan) blok/m.
 
-| Bangunan | Denah usulan (X × Z) | Registri V3 |
-|---|---:|---:|
-| Wumen | 305 × 175, berbentuk U | 161 × 91 |
-| Taihemen | 115 × 85 | belum ada |
-| Taihe Dian | 107 × 65 | 151 × 111 |
-| Zhonghe Dian | 41 × 41 | 81 × 61 |
-| Baohe Dian | 85 × 45 | 121 × 81 |
-| Qianqing Gong | 83 × 45 | 141 × 91 |
-| Jiaotai Dian | 35 × 35 | belum ada |
-| Kunning Gong | 81 × 39 | belum ada |
+| Bangunan | Badan (X × Z) | Garis luar (X × Z) | Registri V3 | Sumber badan |
+|---|---:|---:|---:|---|
+| Wumen, menara gerbang | 95 × 41 | 303 × 175, bentuk U | 161 × 91 | Ukuran resmi |
+| Taihemen | belum ditetapkan | 115 × 85 | belum ada | Hanya luas resmi |
+| Taihe Dian | 103 × 59 | 107 × 65 | 151 × 111 | Luas resmi 2.377 m² |
+| Zhonghe Dian | 39 × 39 | 43 × 43 | 81 × 61 | Luas resmi 580 m² |
+| Baohe Dian | 79 × 41 | 85 × 45 | 121 × 81 | Luas resmi 1.240 m² |
+| Qianqing Gong | 81 × 45 | 83 × 45 | 141 × 91 | Luas resmi 1.400 m² |
+| Jiaotai Dian | belum ditetapkan | 35 × 35 | belum ada | Garis luar saja |
+| Kunning Gong | belum ditetapkan | 79 × 39 | belum ada | Garis luar saja |
+| Shenwumen | belum ditetapkan | 183 × 41 | belum ada | Garis luar saja |
 
-Tinggi **belum diusulkan sebagai angka final**. Perkiraan untuk Taihe Dian sekitar 56 blok termasuk teras 13, tetapi sumbernya sekunder.
+Tinggi usulan dari angka resmi: Taihe Dian 43 blok di atas teras 13 blok, total 56; Shenwumen 50; menara sudut 44; lantai gerbang Wumen 19. Tinggi 69 untuk Taihe Dian di registri lama tetap berlaku sampai pemilik memutuskan.
+
+Versi awal ADR ini memakai garis luar sebagai denah. Angka itu dikoreksi pada 23 Desember 2026 setelah data resmi Museum Istana diperiksa.
 
 ## Akibat
 - Registri, CSV, blueprint, dan tes V3 tidak berubah sampai paket migrasi disetujui.
-- Program ruang di blueprint 04 perlu digambar ulang dan dicek agar muat di 107 × 65.
+- Program ruang di blueprint 04 perlu digambar ulang dan dicek agar muat di badan 103 × 59.
 - Wumen menjadi jauh lebih besar dan memerlukan blueprint baru.
 
 ## Migrasi dan rollback
@@ -43,4 +46,4 @@ Nilai ditulis dulu di registri usulan Stage 03. Rollback: status `Superseded`.
 - Setiap tinggi punya sumber atau dilabeli keputusan desain.
 
 ## Rujukan
-`11_MAP_GEOREFERENCE/PALACE_ANCHOR_ALTERNATIVES_REPORT.md`, bagian 7
+`11_MAP_GEOREFERENCE/CANDIDATE_C_FINAL_AUDIT.md`, bagian 5

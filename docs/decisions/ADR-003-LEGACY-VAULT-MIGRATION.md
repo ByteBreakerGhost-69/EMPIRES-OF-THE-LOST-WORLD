@@ -14,7 +14,7 @@ Vault `qing:vault/imperial_treasure_vault` berada di (24000, −900), 301 × 241
 3. Rancang ulang atau gabungkan dengan kompleks baru. Mengubah desain lama, jadi tidak disarankan sekarang.
 
 ## Usulan keputusan
-Pilihan 1 selama ADR-002 memakai posisi C. Pilihan 2 disiapkan sebagai prosedur cadangan.
+Pilihan 1. Pemilik menegaskan pada 23 Desember 2026 bahwa Vault tetap di lokasi lama. Pilihan 2 disiapkan sebagai prosedur cadangan.
 
 ## Alasan dan bukti
 Uji di salinan terpisah: hanya 3 dari 23 kolom registri berubah (pusat X, pusat Z, bounds). Validator tetap lolos dengan 463 pemeriksaan, dan pengembalian menghasilkan file yang identik. Belum ada Vault yang dibangun, jadi tidak ada dunia yang harus dimigrasi.

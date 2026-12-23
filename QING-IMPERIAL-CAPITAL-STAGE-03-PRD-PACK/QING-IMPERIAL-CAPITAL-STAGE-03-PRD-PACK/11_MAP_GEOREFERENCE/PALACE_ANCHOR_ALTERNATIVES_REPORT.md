@@ -4,6 +4,8 @@
 **Status:** rekomendasi, belum disetujui. Data kanonis tidak berubah dan tidak ada konstruksi.
 **Hitung ulang:** `python palace_anchor_alternatives.py --search` (hanya membaca data)
 
+> **Dikoreksi oleh `CANDIDATE_C_FINAL_AUDIT.md`.** Kotak Wumen di laporan ini terlalu pendek. Jarak Wumen ke Vault pada posisi C adalah 18 blok, bukan minimal 32. Panjang terbuka jalur upacara yang benar adalah 386 (A), 199 (B), dan 461 (C). Ukuran aula di bagian 7 adalah garis luar, bukan badan bangunan. Teks di bawah dibiarkan sebagai riwayat.
+
 ## 1. Rekomendasi
 
 **Alternatif C: pusat istana lokal (2380, 3050), dunia (23880, −1950).** Istana, parit, dan Wumen berjarak minimal 32 blok dari Vault, Taman Timur, dan semua parcel Qing lama lainnya. Vault tidak perlu dipindahkan sekarang.
