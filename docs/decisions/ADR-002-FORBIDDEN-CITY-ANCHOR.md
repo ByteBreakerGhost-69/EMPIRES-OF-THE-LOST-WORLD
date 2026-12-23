@@ -50,7 +50,7 @@ Rinciannya di `11_MAP_GEOREFERENCE/CANDIDATE_C_FINAL_AUDIT.md`.
 ## Syarat sebelum status `Accepted`
 1. ~~Pemilik memilih titik kandidat.~~ Selesai: (2378, 3033), `PROVISIONAL`.
 2. Pemilik memilih batas selatan Inner City.
-3. Status situs lama yang menghalangi sudah diputuskan.
+3. ADR migrasi untuk tembok luar, jalan lingkar utara, dan Forbidden City lama disetujui. Ketiganya sudah berstatus `LEGACY / MIGRATION_PENDING` sejak 23 Desember 2026.
 4. Persetujuan tegas dari pemilik bahwa titik ini menjadi jangkar resmi.
 
 ## Migrasi dan rollback

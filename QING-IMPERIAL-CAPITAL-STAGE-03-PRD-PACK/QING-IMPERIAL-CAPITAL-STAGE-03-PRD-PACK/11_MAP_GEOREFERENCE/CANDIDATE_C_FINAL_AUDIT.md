@@ -173,12 +173,12 @@ Zona Shejitan disempitkan 10 blok karena jaraknya ke Duanmen sempat 31,9 blok pa
 
 | No. | Konflik | Tingkat | Usulan |
 |---:|---|---|---|
-| 1 | Tembok luar lama melewati istana, 1.401 blok | Tinggi | Tandai `LEGACY / MIGRATION_PENDING` |
-| 2 | Forbidden City lama berada di jalur poros di selatan Tian'anmen | Tinggi | Sama seperti nomor 1; jalur tidak dibangun sebelum diputuskan |
+| 1 | Tembok luar lama melewati istana, 1.401 blok | Tinggi | `LEGACY / MIGRATION_PENDING`; perlu ADR migrasi |
+| 2 | Forbidden City lama berada di jalur poros di selatan Tian'anmen | Tinggi | `LEGACY / MIGRATION_PENDING`; jalur tidak dibangun sebelum ADR migrasi disetujui |
 | 3 | Batas selatan Inner City belum disetujui. Z 4550 merusak alun-alun Tian'anmen; Z 5483 merusak proporsi kota | Tinggi | Pemilik memilih S1, S2, atau alternatif lain |
 | 4 | Kompleks bawah tanah baru belum punya ukuran | Tinggi | ADR-004 sebelum denah dibekukan |
 | 5 | Tembok timur Imperial City terjepit antara parit dan Taman Timur | Sedang | Atur batas bersama Taman Timur |
-| 6 | Jalan lingkar utara lama melewati istana | Sedang | Rute pengganti pada denah jalan |
+| 6 | Jalan lingkar utara lama melewati istana | Sedang | `LEGACY / MIGRATION_PENDING`; rute pengganti pada denah jalan |
 | 7 | Tembok timur Inner City bersinggungan dengan History Hall lama bila S2 | Sedang | Geser garis tembok ke timur |
 | 8 | Atap Vault sejajar dengan alun-alun Wumen; drainase belum dirancang | Sedang | Desain bersama ADR-007 |
 | 9 | Ukuran aula lama tidak cocok dengan skala monumental | Sedang | ADR-014 |
@@ -186,10 +186,12 @@ Zona Shejitan disempitkan 10 blok karena jaraknya ke Duanmen sempat 31,9 blok pa
 
 **Selesai:** jarak Wumen ke Vault, dengan koreksi titik yang disetujui pemilik.
 
+**Status ditetapkan, konfliknya belum selesai:** nomor 1, 2, dan 6 ditandai `LEGACY / MIGRATION_PENDING` oleh pemilik pada 23 Desember 2026. Catatannya ada di `08_DATA/LEGACY_STATUS_REGISTER.csv`. Data kanonis tidak diubah.
+
 ## 9. Keputusan yang menunggu pemilik
 
 1. Batas selatan Inner City.
-2. Status tembok luar, jalan lingkar utara, dan Forbidden City lama.
+2. ADR migrasi untuk tembok luar, jalan lingkar utara, dan Forbidden City lama. Statusnya sudah ditetapkan; nasib akhirnya belum.
 3. Batas timur Imperial City terhadap Taman Timur.
 4. Ukuran badan aula pada ADR-014, dan tinggi Taihe Dian: 56 atau 69 blok.
 5. Sudut poros 2,5° atau 2,2° (ADR-005), dan ukuran ganjil (ADR-012).

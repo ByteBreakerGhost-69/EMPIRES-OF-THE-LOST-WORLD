@@ -616,3 +616,7 @@ Pemilik memilih (2380, 3050) sebagai kandidat utama, belum sebagai jangkar resmi
 - Vault lama tetap di tempat. Batas Inner City Z 5483 tetap usulan dan belum disetujui.
 - Belum ada izin konstruksi Minecraft.
 - Jarak minimum 32 blok terpenuhi pada semua pasangan struktur yang diperiksa. Konflik yang tersisa ada di `11_MAP_GEOREFERENCE/CANDIDATE_C_FINAL_AUDIT.md`, bagian 8.
+
+### 23 Desember 2026: status tiga situs lama
+
+Pemilik menandai tembok luar lama, jalan lingkar utara lama, dan Forbidden City lama sebagai `LEGACY / MIGRATION_PENDING`. Bersama Vault dan History Hall lama, kelimanya tercatat di `08_DATA/LEGACY_STATUS_REGISTER.csv`. Data kanonis tidak diubah dan tidak ada situs yang dipindahkan atau dihapus.
