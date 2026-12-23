@@ -93,8 +93,8 @@ def rotation():
 def proportions():
     # read from map A (1747-76) and map B (1830-70) pixels, modern outlines, and candidate C
     print('\n== proportions')
-    rows = [('palace centre in Inner City, from west', .496, .498, 3543/6692, (C[0]-600)/3800, (C[0]-600)/3800), ('palace centre in Inner City, from north', .615, .609, 3530/5476, (C[1]-1400)/3150, (C[1]-1400)/(5483-1400)),
-            ('Inner City width / depth', 7471/6323, 5157/5305, 6684/5482, 3800/3150, 3800/4083), ('palace width / length', .733, 120/142, 753/961, 1200/1550, 1200/1550), ('palace width / Inner City width', 798/7471, 120*5.49/5157, 751/6692, 1200/3800, 1200/3800)]
+    rows = [('palace centre in Inner City, from west', .496, .498, 3543/6692, (C[0]-600)/3800, (C[0]-600)/3850), ('palace centre in Inner City, from north', .615, .609, 3530/5476, (C[1]-1400)/3150, (C[1]-1400)/(5483-1400)),
+            ('Inner City width / depth', 7471/6323, 5157/5305, 6684/5482, 3800/3150, 3850/4083), ('palace width / length', .733, 120/142, 753/961, 1200/1550, 1200/1550), ('palace width / Inner City width', 798/7471, 120*5.49/5157, 751/6692, 1200/3800, 1200/3850)]
     print(f'  {"measure":44}{"map A":>8}{"map B":>8}{"modern":>8}{"C, S1":>8}{"C, S2":>8}')
     for r in rows: print(f'  {r[0]:44}' + ''.join(f'{x:8.2f}' for x in r[1:]))
 if __name__ == '__main__':

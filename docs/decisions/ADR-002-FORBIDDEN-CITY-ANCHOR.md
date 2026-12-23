@@ -44,7 +44,7 @@ Rinciannya di `11_MAP_GEOREFERENCE/CANDIDATE_C_FINAL_AUDIT.md`.
 ## Akibat
 - Parit memakai jalur tanah 20 blok dan air 80 blok.
 - Vault tetap di lokasi lama. Duanmen dan Tian'anmen berada di selatannya, Z 4253–4317 dan 4416–4480.
-- Jalur upacara hanya masuk akal bila tembok selatan Inner City berada di sekitar Z 5483 (opsi S2). **Batas ini belum disetujui pemilik.** Batas usulan sebelumnya, Z 4550, menyisakan 39 blok untuk alun-alun Tian'anmen.
+- Jalur upacara hanya masuk akal bila tembok selatan Inner City berada di sekitar Z 5483 (opsi S2). **Batas ini `PROPOSED` sebagai dasar perencanaan; lihat ADR-015.** Batas usulan sebelumnya, Z 4550, menyisakan 39 blok untuk alun-alun Tian'anmen.
 - Tembok luar lama, jalan lingkar utara lama, dan Forbidden City lama masih menghalangi.
 
 ## Syarat sebelum status `Accepted`

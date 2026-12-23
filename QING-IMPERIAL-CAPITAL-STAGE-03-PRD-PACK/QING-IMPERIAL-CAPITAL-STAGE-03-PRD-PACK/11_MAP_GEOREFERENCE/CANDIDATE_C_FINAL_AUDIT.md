@@ -62,11 +62,11 @@ Peta A: 精繪北京圖, 1747–1776. Peta B: 京城全圖, 1830–1870. S1 dan 
 
 | Ukuran | Peta A | Peta B | Modern | C, S1 | C, S2 |
 |---|---:|---:|---:|---:|---:|
-| Pusat istana dari barat, bagian lebar Inner City | 0,50 | 0,50 | 0,53 | 0,47 | 0,47 |
+| Pusat istana dari barat, bagian lebar Inner City | 0,50 | 0,50 | 0,53 | 0,47 | 0,46 |
 | Pusat istana dari utara, bagian kedalaman Inner City | 0,61 | 0,61 | 0,64 | 0,52 | **0,40** |
-| Lebar dibanding kedalaman Inner City | 1,18 | 0,97 | 1,22 | 1,21 | 0,93 |
+| Lebar dibanding kedalaman Inner City | 1,18 | 0,97 | 1,22 | 1,21 | 0,94 |
 | Lebar dibanding panjang istana | 0,73 | 0,85 | 0,78 | 0,77 | 0,77 |
-| Lebar istana dibanding lebar Inner City | 0,11 | 0,13 | 0,11 | 0,32 | 0,32 |
+| Lebar istana dibanding lebar Inner City | 0,11 | 0,13 | 0,11 | 0,32 | 0,31 |
 
 - **Sesuai:** bentuk istana, urutan poros, sisi barat dengan danau, dan sudut barat daya Imperial City yang terpotong.
 - **Menyimpang:** istana sekitar tiga kali lebih besar terhadap kota (akibat ADR-001) dan terletak lebih ke utara daripada di semua peta.
@@ -133,7 +133,7 @@ Garis luar masing-masing 189 × 63 blok. Vault menempati Z 3980–4221, dan kedu
 
 Alternatif S3, yang **tidak** kuambil karena kamu sudah memilih C: menggeser istana 206 blok lagi ke utara. Duanmen lalu berada di utara Vault dan Vault berada di bawah halaman terbuka. Jaraknya 143, 305, dan 166 blok, dengan tembok kota tetap di Z 4550.
 
-**Rekomendasi auditor: S2.** Pemilik menegaskan bahwa Z 5483 **belum disetujui** dan tetap berupa usulan.
+**Rekomendasi auditor: S2.** Pemilik memakai Z 5483 sebagai dasar perencanaan dengan status `PROPOSED`, belum kanonis. Antara Tian'anmen dan Zhengyangmen kini ditempatkan Daqingmen; rinciannya di `CAPITAL_S2_IMPACT_REPORT.md`.
 
 ## 7. Pemeriksaan konflik
 
@@ -162,7 +162,7 @@ Zona Shejitan disempitkan 10 blok karena jaraknya ke Duanmen sempat 31,9 blok pa
 | Tembok luar lama | **Melewati istana**, 1.401 blok di sisi utaranya |
 | Jalan lingkar utara lama | **Melewati istana** |
 | Jalan, kanal, dan sungai Qing lama lainnya | Tidak menyentuh istana, parit, atau Wumen |
-| Tembok timur Inner City (bila S2) | Bersinggungan dengan History Hall lama, yang mencapai X 4401 |
+| Tembok timur Inner City | Berjarak 49 blok dari History Hall lama setelah batas usulan digeser ke X 4450 |
 
 ### Bawah tanah
 - **Vault lama:** Y −56 sampai 64, tidak berada di bawah istana, parit, atau gerbang. Letaknya di bawah alun-alun Wumen, dan atapnya sejajar permukaan. Fondasi Wumen dan parit harus dirancang bersama dinding Vault.
@@ -175,11 +175,11 @@ Zona Shejitan disempitkan 10 blok karena jaraknya ke Duanmen sempat 31,9 blok pa
 |---:|---|---|---|
 | 1 | Tembok luar lama melewati istana, 1.401 blok | Tinggi | `LEGACY / MIGRATION_PENDING`; perlu ADR migrasi |
 | 2 | Forbidden City lama berada di jalur poros di selatan Tian'anmen | Tinggi | `LEGACY / MIGRATION_PENDING`; jalur tidak dibangun sebelum ADR migrasi disetujui |
-| 3 | Batas selatan Inner City belum disetujui. Z 4550 merusak alun-alun Tian'anmen; Z 5483 merusak proporsi kota | Tinggi | Pemilik memilih S1, S2, atau alternatif lain |
+| 3 | Batas selatan Inner City Z 5483 masih `PROPOSED` dan mengubah proporsi kota | Tinggi | ADR-015; proporsi ditandai `EXPANDED_CANON` |
 | 4 | Kompleks bawah tanah baru belum punya ukuran | Tinggi | ADR-004 sebelum denah dibekukan |
 | 5 | Tembok timur Imperial City terjepit antara parit dan Taman Timur | Sedang | Atur batas bersama Taman Timur |
 | 6 | Jalan lingkar utara lama melewati istana | Sedang | `LEGACY / MIGRATION_PENDING`; rute pengganti pada denah jalan |
-| 7 | Tembok timur Inner City bersinggungan dengan History Hall lama bila S2 | Sedang | Geser garis tembok ke timur |
+| 7 | Tembok timur Inner City bersinggungan dengan History Hall lama | Selesai di denah usulan | Batas digeser ke X 4450 |
 | 8 | Atap Vault sejajar dengan alun-alun Wumen; drainase belum dirancang | Sedang | Desain bersama ADR-007 |
 | 9 | Ukuran aula lama tidak cocok dengan skala monumental | Sedang | ADR-014 |
 | 10 | Istana lebih ke utara daripada di peta Qing | Rendah | Catat sebagai penyesuaian permainan |
@@ -190,7 +190,7 @@ Zona Shejitan disempitkan 10 blok karena jaraknya ke Duanmen sempat 31,9 blok pa
 
 ## 9. Keputusan yang menunggu pemilik
 
-1. Batas selatan Inner City.
+1. Pengesahan batas selatan Inner City Z 5483 (ADR-015), yang kini `PROPOSED`.
 2. ADR migrasi untuk tembok luar, jalan lingkar utara, dan Forbidden City lama. Statusnya sudah ditetapkan; nasib akhirnya belum.
 3. Batas timur Imperial City terhadap Taman Timur.
 4. Ukuran badan aula pada ADR-014, dan tinggi Taihe Dian: 56 atau 69 blok.

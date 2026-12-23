@@ -620,3 +620,7 @@ Pemilik memilih (2380, 3050) sebagai kandidat utama, belum sebagai jangkar resmi
 ### 23 Desember 2026: status tiga situs lama
 
 Pemilik menandai tembok luar lama, jalan lingkar utara lama, dan Forbidden City lama sebagai `LEGACY / MIGRATION_PENDING`. Bersama Vault dan History Hall lama, kelimanya tercatat di `08_DATA/LEGACY_STATUS_REGISTER.csv`. Data kanonis tidak diubah dan tidak ada situs yang dipindahkan atau dihapus.
+
+### 23 Desember 2026: Z 5483 menjadi dasar perencanaan
+
+Pemilik memakai Z 5483 sebagai batas selatan Inner City untuk perencanaan, dengan status `PROPOSED`. Dampaknya ada di `11_MAP_GEOREFERENCE/CAPITAL_S2_IMPACT_REPORT.md` dan ADR-015. Target 5.000 × 10.000 blok tetap terpenuhi, dan perubahan proporsi ditandai `EXPANDED_CANON`. Data kanonis dan `ZONE_LAYOUT.csv` asli tidak diubah.

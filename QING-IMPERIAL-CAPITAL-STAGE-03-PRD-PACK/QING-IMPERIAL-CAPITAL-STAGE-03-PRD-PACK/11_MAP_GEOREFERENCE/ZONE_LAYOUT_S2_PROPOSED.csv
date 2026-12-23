@@ -1,0 +1,9 @@
+﻿zone_id,status,classification,x_min,x_max_exclusive,z_min,z_max_exclusive,area_blocks2
+qing:zone/northern_expansion,PROPOSED,EXPANDED_CANON,100,4900,100,1400,6240000
+qing:zone/inner_city,PROPOSED,HISTORICAL_CORE; proportions EXPANDED_CANON,600,4450,1400,5483,15719550
+qing:zone/western_expansion,PROPOSED,EXPANDED_CANON,100,600,1400,5483,2041500
+qing:zone/eastern_expansion,PROPOSED,EXPANDED_CANON,4450,4900,1400,5483,1837350
+qing:zone/outer_city,PROPOSED,HISTORICAL_CORE; proportions EXPANDED_CANON,400,4540,5483,7250,7315380
+qing:zone/outer_west_connector,PROPOSED,EXPANDED_CANON,100,400,5483,7250,530100
+qing:zone/outer_east_connector,PROPOSED,EXPANDED_CANON,4540,4900,5483,7250,636120
+qing:zone/southern_expansion,PROPOSED,EXPANDED_CANON,100,4900,7250,9900,12720000
