@@ -1,0 +1,78 @@
+# Hidrologi ibu kota Qing: panduan membaca dan menjalankan ulang
+
+Status: **PROPOSED**. Folder ini mendukung [ADR-007](../../../docs/decisions/ADR-007-CAPITAL-HYDROLOGY.md). Semua hasil adalah hitungan dengan asumsi dan belum diuji di Minecraft.
+
+## Mulai membaca
+1. [Cadangan banjir yang diperbesar](SYSTEM_C_RESERVE/FLOOD-RESERVE-REPORT.md), versi terbaru
+2. [Rancangan Sistem C](SYSTEM_C_FLOOD_RELIEF/SYSTEM-C-DESIGN-REPORT.md)
+3. [Perbandingan Sistem C dan D](SYSTEM_C_VS_D/C-VS-D-COMPARATIVE-REPORT.md)
+4. [Rencana induk](CAPITAL-HYDROLOGY-MASTERPLAN.md), dengan daftar dokumen lainnya
+
+## Yang diperlukan skrip
+Semuanya ada di repository. Tidak ada file dari luar.
+
+| Masukan | Letak |
+|---|---|
+| Situs, struktur, jalan, dan sungai kanonis; hanya dibaca | `SITE_PLACEMENT_MASTER.json`, `blueprints/json/structure_registry.json`, `INFRASTRUCTURE_NETWORK_MASTER.json` |
+| Aturan validator; hanya dibaca | `scripts/validate_pack.py` |
+| Sumbu dan titik ukur istana | [`11_MAP_GEOREFERENCE`](../11_MAP_GEOREFERENCE) |
+| Pembulatan ke grid | [`12_GRID_QUANTIZATION`](../12_GRID_QUANTIZATION) |
+| Geometri Jingshan, Shouhuang, dan ruang utara | [`14_NORTH_AXIS`](../14_NORTH_AXIS/README.md) |
+| Curah hujan, limpasan, tanah, dan debit | Ditulis di dalam skrip dan di README setiap subfolder |
+
+## Persiapan
+Diuji dengan Python 3.14.6 dan numpy 2.5.2 di Windows 11. Nama file di repository ini panjang, jadi Git di Windows memerlukan `core.longpaths`.
+
+```powershell
+git clone -c core.longpaths=true --branch stage-03-docs https://github.com/ByteBreakerGhost-69/EMPIRES-OF-THE-LOST-WORLD.git
+```
+
+```powershell
+python -m pip install -r requirements.txt
+```
+
+## Menjalankan ulang studi dasar
+Jalankan dari folder ini. `D:\hasil-dasar` hanya contoh; pakai folder kosong mana pun di luar repository.
+
+```powershell
+python flood_ground.py --cache D:\hasil-dasar
+```
+
+```powershell
+python water_network.py --out .
+```
+
+```powershell
+python jingshan_hydrology.py --out .
+```
+
+```powershell
+python reconciliation.py --cache D:\hasil-dasar --out .
+```
+
+```powershell
+python water_maps.py --cache D:\hasil-dasar --out .
+```
+
+Simulasi badai adalah langkah yang paling lama, beberapa menit pada komputer dengan 8 inti. Folder hasilnya tidak disimpan di Git karena bisa dibuat ulang; ringkasannya ada di `FLOOD_SCENARIOS.csv`.
+
+Studi lanjutan punya perintahnya sendiri: [C dan D](SYSTEM_C_VS_D/README.md), [Sistem C](SYSTEM_C_FLOOD_RELIEF/README.md), dan [cadangan banjir](SYSTEM_C_RESERVE/README.md).
+
+## Tes
+| Folder | Berkas tes | Jumlah |
+|---|---|---|
+| `12_GRID_QUANTIZATION` | `test_grid_quantization.py` | 23 |
+| `14_NORTH_AXIS` | empat berkas | 64 |
+| `15_HYDROLOGY` | `test_hydrology.py` | 33 |
+| `15_HYDROLOGY/SYSTEM_C_VS_D` | `test_comparison.py` | 15 |
+| `15_HYDROLOGY/SYSTEM_C_FLOOD_RELIEF` | `test_relief.py` | 16 |
+| `15_HYDROLOGY/SYSTEM_C_RESERVE` | `test_reserve.py` | 18 |
+| **Jumlah** | | **169** |
+
+Setiap berkas dijalankan dengan `python nama_berkas.py` dari foldernya. Validator proyek dijalankan dari akar repository:
+
+```powershell
+python scripts/validate_pack.py
+```
+
+Pada klon baru hasilnya 466 pemeriksaan lulus.

@@ -1,0 +1,13 @@
+﻿item,value
+maintenance_west,9
+maintenance_east,9
+stairs_reached,"{'barat laut': True, 'barat daya': True, 'timur laut': True, 'timur daya': True}"
+side_gate,"(4, 10)"
+side_qiwang,"(14, 10)"
+drain_cells,2520
+drain_broken,0
+drain_longest,265
+drain_in_buildings,0
+water_pits,0
+south_least,30
+reserve,6

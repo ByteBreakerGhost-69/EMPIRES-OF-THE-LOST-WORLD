@@ -1,0 +1,16 @@
+﻿group,scenario,"+18, 1:2","+16, 1:2","+20, 1:2","+24, 1:2","+24, 1:1,5","+46, 1:2",extra_blocks_needed_at_18,highest_at_1_to_2
+program,"Aula Shouhuang saja, tanpa Qiwang Lou",51,59,43,27,51,-61,0,30
+program,Ditambah gerbang dan halaman dalam Shouhuang,28,36,20,4,28,-84,0,25
+program,Program lengkap: ditambah Qiwang Lou,8,16,0,-16,8,-104,0,20
+satu perubahan,Moat melebar 3 blok,5,13,-3,-19,5,-107,0,19
+satu perubahan,Moat melebar 6 blok (batas dari Taman Timur),2,10,-6,-22,2,-110,0,18
+satu perubahan,"Akses pemeliharaan 9 blok, jalan selatan 21",0,8,-8,-24,0,-112,0,18
+satu perubahan,Halaman Shouhuang 24 blok,0,8,-8,-24,0,-112,0,18
+satu perubahan,Aula Shouhuang diputar mengikuti sumbu,5,13,-3,-19,5,-107,0,19
+satu perubahan,Halaman Shouhuang 32 blok,-8,0,-16,-32,-8,-120,8,16
+satu perubahan,"Moat dan jalur tanah skala penuh, melebar 18",-10,-2,-18,-34,-10,-122,10,15
+gabungan,Moat 6 + akses 9,-6,2,-14,-30,-6,-118,6,16
+gabungan,Moat 6 + halaman 24,-6,2,-14,-30,-6,-118,6,16
+gabungan,Akses 9 + halaman 24,-8,0,-16,-32,-8,-120,8,16
+gabungan,Moat 6 + akses 9 + halaman 24,-14,-6,-22,-38,-14,-126,14,14
+gabungan,Ketiganya + aula diputar,-17,-9,-25,-41,-17,-129,17,13

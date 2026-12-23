@@ -1,0 +1,51 @@
+diff --git a/CLAUDE.md b/CLAUDE.md
+--- a/CLAUDE.md
++++ b/CLAUDE.md
+@@ -20,6 +20,7 @@
+ - No mountain ranges, alpine or high-relief biomes, mountain temple, cliff monastery, mountain-backed monument or mountain-dependent build.
+ - Nominal finished ground datum Y=64; ordinary terrain Y=60..68; surveyed local pads may range Y=58..72 only with documented cut/fill.
+ - Natural relief ≤6 blocks per 128×128 window and ≤12 blocks per 512×512 window.
++- Named exception, Jingshan only (ADR-008): the historic man-made hill Jingshan (景山) may rise to Y=82 (+18, slope 1:2 except two retaining walls of at most 7 and 5 blocks) inside world X=[23718,23965), Z=[-2985,-2890). +18 is a compressed design height, not a 1:1 (45.7 m) or 1.6 blocks/m reconstruction. It is not a precedent: the relief and Y=58..72 pad limits above still apply to all other terrain.
+ - Default excavation margin is 16 blocks above verified world bottom. The Imperial Vault 8-block margin is a named exception requiring approved ADR and a tested excavation/rollback prototype.
+ - Water surface Y=62; typical riverbed Y=54..59; canal bed Y=57. Every basement requires drainage, sump and an outfall plan.
+ - Road grade ≤1:16, preferred ≤1:32.
+diff --git a/WORLD_LAYOUT_MASTER.json b/WORLD_LAYOUT_MASTER.json
+--- a/WORLD_LAYOUT_MASTER.json
++++ b/WORLD_LAYOUT_MASTER.json
+@@ -147,6 +147,36 @@
+     "water_table_design_reference_y": 58,
+     "site_survey_required": true,
+     "do_not_flatten_by_truncating_world_height": true,
++    "approved_site_specific_relief_exceptions": {
++      "qing:landscape/jingshan": {
++        "name": "Jingshan (景山), historic man-made hill",
++        "decision": "ADR-008",
++        "applies_only_to_bounds_world": {
++          "x_min": 23718,
++          "x_max_exclusive": 23965,
++          "z_min": -2985,
++          "z_max_exclusive": -2890
++        },
++        "maximum_terrain_surface_y": 82,
++        "maximum_height_above_nominal_ground": 18,
++        "steepest_slope": "1:2",
++        "retaining_walls": {
++          "north_maximum_height": 7,
++          "south_maximum_height": 5,
++          "note": "Only at the two notches of ADR-008 layout option 2, with drainage behind the wall."
++        },
++        "summits": 5,
++        "scale_note": "Compressed design height, not a 1:1 (45.7 m) or 1.6 blocks/m reconstruction.",
++        "general_limits_unchanged": "The natural relief limits (6 per 128, 12 per 512) and the local pad range Y=58..72 still apply to all other terrain. Not a precedent.",
++        "approval_required_before_build": true,
++        "required_evidence": [
++          "ADR-008 accepted by the project owner",
++          "site survey with documented fill and drainage outfall",
++          "slope, stair and drainage prototype in a test world",
++          "successful backup and rollback test"
++        ]
++      }
++    },
+     "terrain_generation_policy": "Select a low-relief world preset/seed or use a pre-authored lowland world. Cut/fill only surveyed building pads and road corridors. Do not reduce world height as a terrain-flattening shortcut."
+   },
+   "vertical_build_limits": {

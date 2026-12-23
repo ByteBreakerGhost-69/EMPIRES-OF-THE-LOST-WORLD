@@ -34,7 +34,7 @@ python reserve_figures.py --cache D:\hasil --out .
 python test_reserve.py
 ```
 
-**Ketergantungan:** semua skrip hidrologi membaca geometri Jingshan dari `14_NORTH_AXIS`, yaitu studi ADR-008. Tanpa folder itu, dokumen dan tabel tetap terbaca, tetapi skripnya tidak bisa dijalankan.
+**Ketergantungan:** semua skrip hidrologi membaca geometri Jingshan dari [`14_NORTH_AXIS`](../../14_NORTH_AXIS/README.md), yaitu studi ADR-008. Panduan dari klon baru ada di [README hidrologi](../README.md).
 
 ## Asumsi tambahan
 Asumsi dasar sama dengan [Sistem C](../SYSTEM_C_FLOOD_RELIEF/README.md) dan [perbandingan C dan D](../SYSTEM_C_VS_D/README.md).

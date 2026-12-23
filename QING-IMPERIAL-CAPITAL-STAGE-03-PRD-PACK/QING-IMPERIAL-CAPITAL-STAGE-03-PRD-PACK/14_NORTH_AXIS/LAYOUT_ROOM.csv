@@ -1,0 +1,25 @@
+﻿option,demand,court,north_path,behind_qiwang,south_street,least,fits
+0,sekarang,0,0,0,8,0,ya
+0,moat 6,0,0,0,2,0,ya
+0,"akses 9, jalan 21",0,-4,0,4,-4,TIDAK
+0,halaman 24,-8,0,0,8,-8,TIDAK
+0,ketiganya,-8,-4,0,-2,-8,TIDAK
+0,"ketiganya, halaman 32",-16,-4,0,-2,-16,TIDAK
+1,sekarang,8,4,0,12,0,ya
+1,moat 6,8,4,0,6,0,ya
+1,"akses 9, jalan 21",8,0,0,8,0,ya
+1,halaman 24,0,4,0,12,0,ya
+1,ketiganya,0,0,0,2,0,ya
+1,"ketiganya, halaman 32",-8,0,0,2,-8,TIDAK
+2,sekarang,8,4,0,16,0,ya
+2,moat 6,8,4,0,10,0,ya
+2,"akses 9, jalan 21",8,0,0,12,0,ya
+2,halaman 24,0,4,0,16,0,ya
+2,ketiganya,0,0,0,6,0,ya
+2,"ketiganya, halaman 32",-8,0,0,6,-8,TIDAK
+3,sekarang,16,4,0,12,0,ya
+3,moat 6,16,4,0,6,0,ya
+3,"akses 9, jalan 21",16,0,0,8,0,ya
+3,halaman 24,8,4,0,12,0,ya
+3,ketiganya,8,0,0,2,0,ya
+3,"ketiganya, halaman 32",0,0,0,2,0,ya

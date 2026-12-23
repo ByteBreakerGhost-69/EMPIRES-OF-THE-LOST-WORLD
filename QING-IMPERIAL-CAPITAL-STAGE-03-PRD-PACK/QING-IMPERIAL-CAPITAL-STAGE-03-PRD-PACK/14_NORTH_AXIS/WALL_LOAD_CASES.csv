@@ -1,0 +1,15 @@
+﻿wall,stem,base,case,phi,sliding,overturning,toe_pressure_kPa,target_sliding,target_overturning,passes
+utara,3,11,"Pengering bekerja, tanah lembap",30,1.72,5.05,291,1.5,2.0,ya
+utara,3,11,"Pengering bekerja, tanah lembap",35,2.32,6.6,261,1.5,2.0,ya
+utara,3,11,"Pengering tersumbat sebagian, air setengah tinggi",30,1.47,3.31,300,1.3,1.5,ya
+utara,3,11,"Pengering tersumbat sebagian, air setengah tinggi",35,1.88,3.78,270,1.3,1.5,ya
+utara,3,11,"Pengering tersumbat penuh, air sampai bibir dinding",30,1.1,2.25,342,1.1,1.3,ya
+utara,3,11,"Pengering tersumbat penuh, air sampai bibir dinding",35,1.28,2.39,315,1.1,1.3,ya
+utara (rancangan sebelumnya),4,4,"Pengering bekerja, tanah lembap",30,1.31,2.02,567,1.5,2.0,TIDAK
+selatan,2,9,"Pengering bekerja, tanah lembap",30,1.71,5.12,226,1.5,2.0,ya
+selatan,2,9,"Pengering bekerja, tanah lembap",35,2.3,6.68,202,1.5,2.0,ya
+selatan,2,9,"Pengering tersumbat sebagian, air setengah tinggi",30,1.47,3.38,232,1.3,1.5,ya
+selatan,2,9,"Pengering tersumbat sebagian, air setengah tinggi",35,1.89,3.87,209,1.3,1.5,ya
+selatan,2,9,"Pengering tersumbat penuh, air sampai bibir dinding",30,1.12,2.34,263,1.1,1.3,ya
+selatan,2,9,"Pengering tersumbat penuh, air sampai bibir dinding",35,1.32,2.49,242,1.1,1.3,ya
+selatan (rancangan sebelumnya),3,3,"Pengering bekerja, tanah lembap",30,1.26,1.87,480,1.5,2.0,TIDAK

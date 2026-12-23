@@ -1,0 +1,9 @@
+﻿wall,phi,cohesion_kPa,pore_pressure_ratio,factor
+utara,30,0,0,1.62
+utara,30,5,0,1.72
+utara,30,5,0.3,1.17
+utara,35,5,0.3,1.39
+selatan,30,0,0,1.53
+selatan,30,5,0,1.64
+selatan,30,5,0.3,1.11
+selatan,35,5,0.3,1.32
