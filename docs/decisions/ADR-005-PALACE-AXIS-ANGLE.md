@@ -1,6 +1,7 @@
 # ADR-005 — Sudut poros istana dan orientasi grid kota
 
-- Status: **Proposed**. Pemilik memilih 2,2° sebagai dasar draf pada 23 Desember 2026; belum disetujui sebagai keputusan. Direvisi pada hari yang sama setelah rekonsiliasi bukti
+- Status: **Accepted**, pilihan A (2,2°), disetujui pemilik pada 23 Desember 2026 dengan batasan di bagian Keputusan
+- Riwayat: Proposed, direvisi setelah rekonsiliasi bukti, lalu Accepted; semuanya 23 Desember 2026
 - Tanggal: 2026-12-23
 - Pemilik keputusan: pemilik proyek
 - PRD terkait: Stage 03 PRD 00 (D-007), 02, 03, 14; ADR-002, ADR-012, ADR-015
@@ -10,10 +11,10 @@ D-007 memakai sekitar 2,5° ke barat dari utara geografis sebagai arah desain, "
 
 ## Pilihan yang dipertimbangkan
 
-| | A. 2,2° (dasar draf) | B. 2,5° | C. 2,33° |
+| | **A. 2,2° (dipilih)** | B. 2,5° | C. 2,33° |
 |---|---|---|---|
 | Dasar | Garis lewat titik tengah gerbang dan aula | Angka di teks Baratta & Magli (2021); arah desain D-007 | Tabel 2 makalah yang sama, azimut 177°40′ |
-| Kecocokan dengan garis sumbu yang diukur (2,08–2,25°) | Di dalam rentang | Di luar rentang | Sedikit di luar rentang |
+| Kecocokan dengan garis sumbu yang diukur (2,07–2,25°) | Di dalam rentang | Di luar rentang | Sedikit di luar rentang |
 | Kecocokan dengan rata-rata tembok istana (2,38°) | Selisih 0,18° | Selisih 0,12° | Selisih 0,05° |
 | Yongdingmen dibanding pilihan A | – | 22 blok ke timur | 9 blok ke timur |
 | Jarak istana dan parit ke Taman Timur | 38,9 blok | 34,5 blok | 37,0 blok |
@@ -21,22 +22,40 @@ D-007 memakai sekitar 2,5° ke barat dari utara geografis sebagai arah desain, "
 
 Pilihan C ditambahkan setelah rekonsiliasi. Pilihan ini lebih cocok bila yang ditiru adalah tembok, bukan garis poros.
 
-## Usulan keputusan
-1. Istana dan poros upacara memakai **2,2° ke barat dari utara geografis**, dengan titik putar di pusat Kandidat C, lokal (2378, 3033).
-2. Grid jalan kota tetap **0°**.
-3. Garis miring dirasterkan dengan perbandingan 1:26, setara 2,203°. Selisihnya 0,07 blok sepanjang 1.550 blok. Aturan pembulatan disahkan di ADR-012.
+## Keputusan
+1. **2,2° ke barat dari utara geografis menjadi standar orientasi sumbu utama Forbidden City dan poros upacara kekaisaran** di proyek ini.
+2. Sumbu itu melewati pusat Kandidat C, lokal (2378, 3033). Titik ini tetap `PROVISIONAL` menurut ADR-002; bila bergeser, sumbu ikut bergeser dengan sudut yang sama.
+3. **Ini keputusan desain** berdasarkan rekonsiliasi pengukuran modern. Ini bukan kepastian historis untuk tahun 1790.
+4. Sudut ini **tidak** otomatis memutar badan bangunan atau gerbang mana pun.
+5. Koordinat kanonis, blueprint lama, dan `CLAUDE.md` tidak berubah karena keputusan ini.
 
-## Tiga kerangka orientasi
+### Yang diputuskan dan yang tidak
 
-| Kerangka | Sudut | Berlaku untuk | Tidak berlaku untuk |
-|---|---:|---|---|
-| `PALACE` | 2,2° | Tembok istana, parit, empat gerbang istana, dan semua bangunan di dalamnya | Apa pun di luar parit |
-| `AXIS` | Garis 2,2° | Titik pusat Duanmen, Tian'anmen, Daqingmen, Zhengyangmen, Yongdingmen, plaza T, dan jalan Qianmen | Jalan kota lain |
-| `CITY_GRID` | 0° | Tembok Inner City dan Outer City, garis Imperial City, Xuanwumen, Chongwenmen, jalan distrik, dan parcel | Istana dan poros |
+| Orientasi | Isi | Status |
+|---|---|---|
+| **Sumbu utama** | Garis 2,2° yang menentukan letak titik tengah gerbang dan aula di poros, plaza T, dan jalan Qianmen | `ACCEPTED` |
+| **Badan bangunan** | Arah hadap setiap gerbang dan aula, dicatat satu per satu | `UNRESOLVED`; tidak boleh diisi 2,2° secara otomatis |
+| **Bentuk tembok istana dan parit** | Persegi panjang siku, atau mengikuti kemiringan asli yang tidak siku | `UNRESOLVED` |
+| **Tembok kota** | Inner City, Outer City, dan garis Imperial City; pada rencana sekarang 0° | `PROPOSED`, mengikuti ADR-015 |
+| **Grid jalan kota** | Jalan selain poros upacara; 0° sebagai pilihan desain | Tetap seperti D-007; lebar dan rute menunggu ADR-006 |
 
-- Zhengyangmen dan Yongdingmen memadukan dua kerangka: **letaknya** di poros, **badannya** sejajar tembok kota 0°.
-- Delapan elemen grid diperiksa pada kedua sudut. Semuanya tetap di koordinat yang sama.
-- **Grid 0° adalah keputusan desain, bukan fakta historis.** Jalan utama utara–selatan modern miring sekitar 1,65° ke barat; hanya sebagian jalan timur–barat yang mendekati mata angin. Teks permainan tidak boleh menyebut grid 0° sebagai grid Beijing yang asli.
+- **Letak tidak sama dengan arah badan.** Titik tengah gerbang harus berada di sumbu. Arah badannya diputuskan terpisah.
+- Zhengyangmen dan Yongdingmen terletak di sumbu, tetapi menembus tembok kota. Arah badannya tetap perlu dicatat sendiri.
+- **Grid 0° bukan fakta historis.** Jalan utama utara–selatan modern miring sekitar 1,65° ke barat; hanya sebagian jalan timur–barat yang mendekati mata angin.
+- Label `PALACE`, `AXIS`, dan `CITY_GRID` di tabel dan CSV menunjukkan cara menghitung **letak**, bukan arah badan.
+- Perbandingan 1:26 (2,203°) menjadi acuan uji untuk garis miring. Aturan rasternya disahkan di ADR-012.
+
+### Nilai pembanding yang dipertahankan
+
+| Sudut | Asal | X Yongdingmen | Status |
+|---:|---|---:|---|
+| 2,0° | Sparavigna (2017), ±0,15° | 2526 | Catatan penelitian |
+| 2,17° | 19 titik kontrol proyek, ±0,1° | 2538 | Catatan penelitian |
+| **2,2°** | **Keputusan desain** | **2541** | **`ACCEPTED`** |
+| 2,33° | Baratta & Magli (2021), Tabel 2 | 2550 | Catatan penelitian |
+| 2,5° | Baratta & Magli (2021), teks; arahan awal D-007 | 2563 | Digantikan untuk sumbu utama |
+
+Data mentah, residual, dan ketidakpastiannya disimpan di file pada bagian Rujukan dan tidak boleh dihapus.
 
 ## Bukti
 
@@ -75,7 +94,7 @@ Rincian, metode, dan data mentah ada di `11_MAP_GEOREFERENCE/AXIS_EVIDENCE_RECON
 3. Untuk bangunan yang sama, kedua makalah berselisih 0,3–1,2°. Beda sebesar itu wajar untuk pengukuran di layar.
 
 ### Alasan memilih 2,2°
-1. Yang dibangun adalah garis lewat titik tengah gerbang dan aula. Semua pengukuran garis itu memberi 2,08–2,25°.
+1. Yang dibangun adalah garis lewat titik tengah gerbang dan aula. Semua pengukuran garis itu memberi 2,07–2,25°.
 2. Nilainya berada di antara Sparavigna dan tabel Baratta & Magli.
 3. Garis 7,8 km lebih tahan terhadap kesalahan posisi daripada istana 962 m.
 4. Angka 2,5° tidak didukung data untuk garis sumbu, termasuk di makalah asalnya.
@@ -93,7 +112,7 @@ Simpangan RMS yang lebih kecil **bukan** dasar tunggal, karena semua titik beras
 
 ![Perbandingan poros 2,2° dan 2,5°](../../QING-IMPERIAL-CAPITAL-STAGE-03-PRD-PACK/QING-IMPERIAL-CAPITAL-STAGE-03-PRD-PACK/11_MAP_GEOREFERENCE/AXIS-ANGLE-COMPARISON.svg)
 
-Koordinat lokal kota (X, Z). Dunia = X + 21500, Z − 5000. Daftar lengkap beserta koordinat dunia ada di `AXIS_ANGLE_COORDINATES.csv`.
+**Koordinat kerja, bukan kanonis.** Lokal kota (X, Z). Dunia = X + 21500, Z − 5000. Baris tembok dan parit mengandaikan persegi panjang siku yang diputar 2,2°; bentuk itu belum diputuskan. Daftar lengkap beserta koordinat dunia ada di `AXIS_ANGLE_COORDINATES.csv`.
 
 | Titik | 2,2° | 2,5° | Perubahan | Kerangka |
 |---|---|---|---|---|
@@ -126,25 +145,27 @@ Koordinat lokal kota (X, Z). Dunia = X + 21500, Z − 5000. Daftar lengkap beser
 - **Menara Genderang dan Lonceng** `UNPLACED`. Indikasinya di sekitar X 2325, Z 1624–1676. Jalan utara usulan (Z 1640) jatuh di antaranya, jadi jalan itu perlu ditinjau.
 
 ## Hal yang masih terbuka
+Persetujuan ADR ini tidak menyelesaikan satu pun hal berikut. Masing-masing menjadi pekerjaan tersendiri.
+
 1. **Arah badan Duanmen dan Tian'anmen, `UNRESOLVED`.** Denah sekarang menggambarnya sejajar grid. Bila diputar 2,2° mengikuti istana, jarak Duanmen ke Vault lama turun dari 32,0 menjadi 28,4 blok dan melanggar batas 32. Badan bangunan modern miring sekitar 1,8°, jadi bukti lebih mendukung versi yang diputar.
 2. **Jalan utara usulan Z 1640, `UNRESOLVED`.** Jalan ini jatuh di antara perkiraan letak Menara Genderang (Z 1676) dan Menara Lonceng (Z 1624).
 3. **Bentuk tembok istana, `UNRESOLVED`.** Rencana memakai persegi panjang siku; tembok aslinya tidak siku, dengan selisih sekitar 0,6°.
 4. Pembulatan dan ukuran ganjil atau genap (ADR-012).
 
-## Migrasi dan rollback
-**Belum ada yang diubah.** Data kanonis, blueprint lama, D-007, dan file usulan paket masih memakai nilai semula.
+## Penerapan dan rollback
+**Yang berubah saat diterima:** hanya ADR ini, catatan riwayat di laporan audit Stage 03, dan daftar dampak.
 
-Bila disetujui, perubahan ini dibuat dalam satu commit terpisah:
-- `CAPITAL_MASTERPLAN_PROPOSAL.json`, `PALACE_GATE_COORDINATE_EXAMPLE.json`, dan `transform_palace_coordinates.py`
-- PRD 03 dan 14, legenda blueprint, serta catatan D-007
-- nilai bawaan `--theta` di skrip `11_MAP_GEOREFERENCE`, lalu gambar Kandidat C dan denah ibu kota dibuat ulang
+**Yang menunggu persetujuan:** penyelarasan dokumen paket. Daftar file ada di `docs/reports/ADR-005-IMPACT-REPORT.md`, dan diff yang belum diterapkan ada di `docs/reports/ADR-005-PROPOSED-ALIGNMENT.patch`.
 
-Kandidat C tetap `PROVISIONAL` sampai ADR-002 disetujui. Rollback: `git revert` commit tersebut dan status ADR ini menjadi `Rejected` atau `Superseded`.
+**Yang menunggu ADR lain:** data, skrip, dan gambar yang juga memuat titik istana lama (2600, 3275). Mengubah sudutnya saja akan mencampur dua rancangan, jadi keduanya diubah bersama setelah ADR-002 dan ADR-012.
+
+Rollback: `git revert` commit penerimaan, lalu ubah status ADR ini menjadi `Superseded` dengan rujukan ke penggantinya.
 
 ## Kriteria penerimaan
 - Pusat semua gerbang di poros berjarak paling jauh 1 blok dari garis 2,2°.
-- Tidak ada elemen `CITY_GRID` yang bergeser.
-- Jarak minimal 32 blok terpenuhi, termasuk untuk arah badan Duanmen yang dipilih.
+- Tidak ada elemen tembok kota atau grid jalan yang bergeser karena sudut ini.
+- Setiap bangunan punya catatan arah badan sendiri sebelum blueprint dibuat; tidak ada nilai bawaan 2,2°.
+- Jarak minimal 32 blok terpenuhi untuk arah badan Duanmen yang dipilih.
 - Segmen tembok miring 1:26 lolos uji di game: tanpa celah, dan parit tidak bocor.
 
 ## Rujukan
