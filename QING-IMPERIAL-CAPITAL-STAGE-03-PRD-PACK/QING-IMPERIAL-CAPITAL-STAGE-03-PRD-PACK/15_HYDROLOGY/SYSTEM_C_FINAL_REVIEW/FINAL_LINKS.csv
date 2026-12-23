@@ -1,0 +1,47 @@
+﻿link,from,to,width,length,crest,level_up,level_down,flow_l_s,gate,use,normal_flow
+W02,Reservoir Barat Laut,Pintu air barat laut,13,90,63.84,64.0,63.0,1420,dua arah,normal,searah
+W03,Pintu air barat laut,Jishuitan,13,220,,63.0,63.0,916,dua arah,normal,searah
+W04,Jishuitan,Houhai,13,70,,63.0,63.0,910,dua arah,normal,searah
+W05,Houhai,Qianhai,13,90,,63.0,63.0,901,dua arah,normal,searah
+W06,Qianhai,Beihai,13,420,62.91,63.0,62.5,575,dua arah,normal,searah
+W07,Beihai,Zhonghai,13,40,,62.5,62.5,293,dua arah,normal,searah
+W08,Zhonghai,Nanhai,9,450,,62.5,62.5,275,dua arah,normal,searah
+W09,Beihai,"Moat istana, sisi barat",13,47,62.45,62.5,62.3,267,dua arah,normal,searah
+W10,"Moat istana, sisi barat",Air Emas Dalam,9,1494,62.27,62.3,62.21,92,dua arah,normal,searah
+W10b,Air Emas Dalam,"Moat istana, sisi timur",9,1494,,62.21,62.21,90,dua arah,normal,searah
+X1,"Moat istana, sisi barat","Moat istana, sisi timur",13,30,62.28,62.3,62.21,64,dua arah,normal,searah
+W11,"Moat istana, sisi barat","Air Emas Luar, hulu",9,575,62.27,62.3,62.11,92,dua arah,normal,searah
+W12,"Moat istana, sisi timur","Air Emas Luar, hilir",13,621,62.17,62.21,62.11,134,dua arah,normal,searah
+W13,Nanhai,"Air Emas Luar, hulu",13,173,62.45,62.5,62.11,267,dua arah,normal,searah
+W14,"Air Emas Luar, hulu","Air Emas Luar, hilir",21,1195,,62.11,62.11,359,dua arah,normal,searah
+W15,Qianhai,"Yuhe, hulu",13,3449,62.94,63.0,62.2,320,dua arah,normal,searah
+W15b,"Yuhe, hulu",Yuhe hilir dan kanal buangan utama,13,1558,62.16,62.2,62.11,227,dua arah,normal,searah
+W16,"Air Emas Luar, hilir",Yuhe hilir dan kanal buangan utama,21,1290,,62.11,62.11,490,dua arah,normal,searah
+W17,Yuhe hilir dan kanal buangan utama,Sungai Timur,29,294,62.04,62.11,62.0,800,satu arah,normal,searah
+G01,"Yuhe, hulu",Lingkar Taman Timur,9,650,,62.2,62.2,88,dua arah,normal,searah
+G02,Lingkar Taman Timur,Yuhe hilir dan kanal buangan utama,9,595,62.17,62.2,62.11,85,dua arah,normal,searah
+W18,Pintu air barat laut,Moat kota barat dan selatan,21,3960,62.97,63.0,62.11,226,dua arah,normal,searah
+W19,Pintu air barat laut,Moat kota utara,21,4216,62.96,63.0,62.11,278,dua arah,normal,searah
+W20,Moat kota barat dan selatan,Moat kota timur,21,3968,,62.11,62.11,213,dua arah,normal,searah
+W21,Moat kota timur,Sungai Timur,29,179,62.06,62.11,62.0,476,satu arah,normal,searah
+D03,"Drainase selatan, barat","Drainase selatan, timur",21,2545,,62.09,62.09,97,dua arah,normal,searah
+D04,"Drainase selatan, timur",Kolam pengendap selatan,21,415,,62.09,62.09,191,dua arah,normal,searah
+D05,Kolam pengendap selatan,Sungai Timur,29,277,62.07,62.09,62.0,128,satu arah,normal,searah
+I01,Reservoir Barat Laut,Irigasi utara,9,740,63.94,64.0,62.1,208,dua arah,normal,searah
+I1b,Irigasi utara,Sungai Timur,9,4487,62.05,62.1,62.0,205,satu arah,normal,searah
+I02,Reservoir Barat Laut,Irigasi selatan,9,8400,63.92,64.0,62.11,360,dua arah,normal,searah
+I03,Irigasi selatan,Sungai Timur,9,3593,62.03,62.11,62.0,351,satu arah,normal,searah
+W22,Moat kota timur,"Drainase selatan, timur",21,1853,62.2,62.11,62.09,0,satu arah,hanya saat banjir,kering
+X2,Yuhe hilir dan kanal buangan utama,Moat kota timur,21,60,,62.11,62.11,0,dua arah,hanya saat banjir,kering
+W25,Moat kota barat dan selatan,"Drainase selatan, barat",21,3170,62.2,62.11,62.09,0,satu arah,hanya saat banjir,kering
+I04,Irigasi selatan,Padang tahan banjir selatan,21,60,62.4,62.11,60.0,0,satu arah,hanya saat banjir,kering
+W23,"Drainase selatan, barat",Padang tahan banjir selatan,61,120,62.2,62.09,60.0,0,satu arah,hanya saat banjir,kering
+W24,Padang tahan banjir selatan,Sungai Timur,21,2350,62.02,60.0,62.0,0,satu arah,hanya saat banjir,kering
+O1,Yuhe hilir dan kanal buangan utama,Sungai Timur,101,40,62.45,62.11,62.0,0,satu arah,hanya saat banjir,kering
+O2,Moat kota timur,Sungai Timur,61,40,62.45,62.11,62.0,0,satu arah,hanya saat banjir,kering
+O3,Kolam pengendap selatan,Sungai Timur,61,40,62.45,62.09,62.0,0,satu arah,hanya saat banjir,kering
+W19b,Moat kota utara,Moat kota timur,21,4208,,62.11,62.11,271,dua arah,normal,searah
+W26,Moat kota utara,Padang tahan banjir utara,101,40,62.2,62.11,60.0,0,satu arah,hanya saat banjir,kering
+I05,Irigasi utara,Padang tahan banjir utara,21,40,62.4,62.1,60.0,0,satu arah,hanya saat banjir,kering
+W27,Padang tahan banjir utara,Sungai Timur,21,700,62.02,60.0,62.0,0,satu arah,hanya saat banjir,kering
+O4,Reservoir Barat Laut,Irigasi utara,9,740,64.5,64.0,62.1,0,dua arah,hanya saat banjir,kering

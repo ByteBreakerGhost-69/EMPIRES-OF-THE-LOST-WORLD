@@ -7,7 +7,8 @@ Air masuk di barat laut dan turun bertahap ke Sungai Timur. Kota tidak memakai s
 ![Peta](CAPITAL-WATER-MAP.svg)
 
 ## Dokumen
-- **[Cadangan banjir yang diperbesar](SYSTEM_C_RESERVE/FLOOD-RESERVE-REPORT.md)**, versi terbaru
+- **[Audit akhir dan kesiapan ADR-007](SYSTEM_C_FINAL_REVIEW/ADR-007-DECISION-READINESS-REPORT.md): REQUIRES REVISION**
+- [Cadangan banjir yang diperbesar](SYSTEM_C_RESERVE/FLOOD-RESERVE-REPORT.md), rancangan yang diaudit
 - [Rancangan Sistem C dan pengaman banjir pertama](SYSTEM_C_FLOOD_RELIEF/SYSTEM-C-DESIGN-REPORT.md)
 - [Perbandingan Sistem C dan D](SYSTEM_C_VS_D/C-VS-D-COMPARATIVE-REPORT.md)
 - [Sistem muka air, arah sungai, dan bukti aliran](WATER-LEVEL-COMPARISON.md)
@@ -28,9 +29,9 @@ Air masuk di barat laut dan turun bertahap ke Sungai Timur. Kota tidak memakai s
 | Tingkat bawah, Y 62 | Danau istana, moat, Air Emas, Yuhe, moat kota | Air upacara, pertahanan, dan pembuangan hujan |
 | Ladang | I01, I02, I03 | Pengairan Perluasan Utara dan Selatan |
 | Air kotor | D01–D06 dan kolam selatan 900 × 850 | Diendapkan sebelum ke sungai |
-| Banjir | W22, pelimpah darurat | Memindahkan air moat kota ke kolam selatan |
+| Banjir | X2, W22, W25, W26, tiga padang kering, dan pelimpah | Daftar akhirnya di [FINAL_LINKS.csv](SYSTEM_C_FINAL_REVIEW/FINAL_LINKS.csv) |
 
-Rincian setiap bagian ada di [WATER_REGISTER.csv](WATER_REGISTER.csv).
+Rincian jaringan normal ada di [WATER_REGISTER.csv](WATER_REGISTER.csv). Untuk pengaman banjir, pakai daftar akhir; register itu masih memuat W22 yang lama.
 
 ## Fakta, asumsi, dan usulan
 

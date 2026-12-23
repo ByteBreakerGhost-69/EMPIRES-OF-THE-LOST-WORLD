@@ -1,6 +1,6 @@
 # Konflik dan risiko yang belum selesai
 
-Status: **PROPOSED**. 23 Desember 2026, versi rekonsiliasi. Pemilik sudah memilih Sistem C sebagai dasar. Daftar terbaru ada di [laporan cadangan banjir](SYSTEM_C_RESERVE/FLOOD-RESERVE-REPORT.md) dan [laporan rancangan Sistem C](SYSTEM_C_FLOOD_RELIEF/SYSTEM-C-DESIGN-REPORT.md).
+Status: **PROPOSED**. 23 Desember 2026, versi rekonsiliasi. Pemilik sudah memilih Sistem C sebagai dasar. **Yang terbaru: [audit akhir ADR-007](SYSTEM_C_FINAL_REVIEW/ADR-007-DECISION-READINESS-REPORT.md), hasilnya REQUIRES REVISION.** Daftar sebelumnya ada di [laporan cadangan banjir](SYSTEM_C_RESERVE/FLOOD-RESERVE-REPORT.md) dan [laporan rancangan Sistem C](SYSTEM_C_FLOOD_RELIEF/SYSTEM-C-DESIGN-REPORT.md).
 
 ## Perlu keputusan pemilik
 
@@ -8,7 +8,8 @@ Status: **PROPOSED**. 23 Desember 2026, versi rekonsiliasi. Pemilik sudah memili
 |---|---|---|
 | 1 | Sistem muka air | Sistem C. Sistem D hanya bila sungai kanonis dan air di hilir peta boleh turun ke Y 61. Lihat [perbandingan](SYSTEM_C_VS_D/C-VS-D-COMPARATIVE-REPORT.md) |
 | 2 | Sungai Timur tidak punya arah, dan garisnya berhenti di dalam batas kota | Utara ke selatan; sambungkan kedua ujungnya lewat diff terpisah |
-| 3 | Standar banjir | 100 mm dengan pintu tertutup; 200 mm hanya dengan pintu terbuka |
+| 3 | Standar banjir | **200 mm dalam 24 jam**, juga dengan semua pintu tertutup, menurut arahan pemilik setelah perbandingan C dan D. Saran lama, 100 mm dengan pintu tertutup, tidak berlaku lagi. Durasi 6 jam dan jarak antarbadai belum diputuskan |
+| 3b | Tujuh BLOCKER ADR-007: X2, klep O1–O3, W24/W27/W28, hujan 6 jam, badai kedua, katup ganda, debit sungai | Lihat audit akhir, bagian 13 |
 | 4 | Lima jembatan tidak bisa memenuhi ruang bebas 5 blok | Pengecualian untuk lantai rendah tanpa perahu |
 | 5 | Dinding Jingshan di ADR-008 gagal pada daya dukung | Sudah direvisi menjadi dinding bertangga; penurunan dan survei tanah masih **BLOCKER** |
 | 6 | Halaman Shouhuang belum punya drainase di ADR-008 | Tambahkan dua saluran tertutup |
@@ -34,7 +35,10 @@ Status: **PROPOSED**. 23 Desember 2026, versi rekonsiliasi. Pemilik sudah memili
 | Risiko | Akibat | Penanganan |
 |---|---|---|
 | Pintu satu arah macet terbuka saat sungai Y 64 | 2,3 juta m³ air sungai masuk, kota tergenang sampai setinggi tanah | Pintu sorong cadangan di belakang setiap pintu |
-| Hujan 200 mm saat pintu tertutup | Moat Y 64,02 dan genangan tipis di seluruh kota | Lantai dan ambang pintu masuk di Y 65 |
+| Hujan 200 mm saat pintu tertutup | Tanpa pengaman: moat Y 64,02. Dengan pengaman: 62,62 | Pengaman banjir; lantai dan ambang pintu masuk di Y 65 |
+| Pintu X2 tidak terbuka saat badai | Moat 63,50 | Sambungan terbuka tanpa pintu, diusulkan |
+| Klep pelimpah O1–O3 macet atau bocor | Moat 63,38–63,47 | Hapus ketiganya, diusulkan |
+| Sungai melewati sekitar 306 m³/detik | Luapan di utara; pada Y 64,3 seluruh kota tergenang 29 cm | Debit sungai harus ditetapkan |
 | Got jalan tersumbat | Sebagian besar jalan basah | Jalur perawatan dan jeruji |
 | Lumpur, karena air bergerak sangat lambat | Kanal mendangkal | Jadwal pengerukan |
 | Tanah lebih lemah daripada asumsi | Dinding gagal | Survei sebelum blueprint |

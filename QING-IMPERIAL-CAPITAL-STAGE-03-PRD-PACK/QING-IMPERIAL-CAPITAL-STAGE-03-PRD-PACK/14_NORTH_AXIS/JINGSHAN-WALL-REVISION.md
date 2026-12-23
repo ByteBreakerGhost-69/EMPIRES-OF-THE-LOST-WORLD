@@ -74,10 +74,13 @@ Geser / guling / daya dukung. Sudut geser tanah 30°.
 | Normal, barat / timur | 62,30 / 62,21 | Bebas 0,70 / 0,79 blok |
 | Badai rancangan 200 mm | 62,69 | Bebas 0,31 blok |
 | Hujan 300 mm | 62,92 | Bebas 0,08 blok |
-| Kedua petak utara gagal | 63,27 | **Tertutup** |
-| Katup sungai macet | 64,00 | **Tertutup**, moat rata tanah |
+| **200 mm dalam 6 jam, tanpa kegagalan** | 63,19 | **Terhalang 3 jam** |
+| Kedua petak utara gagal | 63,27 | **Terhalang** |
+| Badai kedua, padang masih berisi | 63,34 | **Terhalang** |
+| Pintu X2 tidak terbuka | 63,50 | **Terhalang** |
+| Katup sungai macet | 64,00 | **Terhalang**, moat rata tanah |
 
-Kedua keadaan terakhir masih di dalam rentang yang diperiksa. Pintu satu arah tetap wajib.
+Semuanya di dalam rentang yang diperiksa. Tanah jenuh dengan moat 63,27 dan 64,00 diuji kemudian dan juga memenuhi patokan ([tabel](../15_HYDROLOGY/SYSTEM_C_FINAL_REVIEW/JINGSHAN_WALL_STATES.csv)). **Itu tidak menghapus kegagalan pengaman banjirnya.** Pintu satu arah tetap wajib.
 
 ## 4. Penurunan tanah: BLOCKER
 

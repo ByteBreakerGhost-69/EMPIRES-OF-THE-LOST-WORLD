@@ -17,7 +17,7 @@ Status: **PROPOSED**. Semua ukuran dalam blok.
 | Saluran antardanau Shichahai | 13 | 63,00 | 58 |
 | Air Emas Dalam | 9 | 62,21 | 58 |
 | Irigasi dan taman | 9 | 62,11–62,20 | 57 |
-| Pelimpah darurat W22 | 21 | Kering saat normal, ambang 62,6 | 57 |
+| Jalur limpasan darurat W22 dan W25 | 21 | Kering saat normal, ambang 62,2 | 57 |
 
 Dasar dan dinding dilapisi batu 1 blok. Setiap tepi punya jalur perawatan 5 blok. Dasar setiap ruas datar; airnya bergerak karena muka air turun di ambang.
 

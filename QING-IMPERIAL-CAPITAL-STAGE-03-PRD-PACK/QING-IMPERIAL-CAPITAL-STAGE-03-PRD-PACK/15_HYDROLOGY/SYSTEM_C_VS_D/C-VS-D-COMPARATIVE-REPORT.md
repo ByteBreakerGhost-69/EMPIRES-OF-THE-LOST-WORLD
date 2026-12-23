@@ -183,6 +183,8 @@ Keuntungan D di sini adalah waktu: pada hujan 100 mm dengan pintu tertutup, moat
 2. Aturan validator diperluas lewat persetujuan terpisah, hanya untuk Shichahai dan reservoir.
 3. Standar banjirnya ditulis jujur: hujan 200 mm dengan pintu tertutup akan meluap.
 
+> **Catatan kemudian.** Pemilik lalu meminta kasus 200 mm dengan pintu tertutup diselesaikan, dan 200 mm menjadi badai rancangan. Dengan muka sungai yang dihitung, D tetap lebih rendah daripada C: 61,90 dibanding 62,75 pada 200 mm. Lihat [audit akhir](../SYSTEM_C_FINAL_REVIEW/ADR-007-DECISION-READINESS-REPORT.md).
+
 Alasannya:
 - Keunggulan D bertumpu pada air Y 61 di luar peta, dan itu tidak bisa dibuktikan dari data proyek.
 - Air Minecraft tidak menjalankan banjir ini dengan sendirinya. Manfaat D sebagian besar hanya ada di hitungan, sedangkan biayanya nyata: galian, perubahan data, dan moat yang tampak lebih rendah.

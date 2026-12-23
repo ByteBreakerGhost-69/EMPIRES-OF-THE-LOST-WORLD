@@ -1,7 +1,8 @@
 # ADR-007 — Sistem air ibu kota Qing
 
 - Status: **Proposed**, menunggu persetujuan pemilik proyek
-- Riwayat, 23 Desember 2026: draf satu muka air Y 62 tidak disetujui; Sistem C dan D dibandingkan; **pemilik memilih Sistem C bertingkat sebagai dasar pengembangan**; pemilik lalu meminta cadangan banjir diperbesar. Kedua arahan itu belum mengesahkan ADR ini
+- Kesiapan: **REQUIRES REVISION** menurut [audit akhir](../../QING-IMPERIAL-CAPITAL-STAGE-03-PRD-PACK/QING-IMPERIAL-CAPITAL-STAGE-03-PRD-PACK/15_HYDROLOGY/SYSTEM_C_FINAL_REVIEW/ADR-007-DECISION-READINESS-REPORT.md). Jangan disahkan sebelum BLOCKER di bawah selesai
+- Riwayat, 23 Desember 2026: draf satu muka air Y 62 tidak disetujui; Sistem C dan D dibandingkan; **pemilik memilih Sistem C bertingkat sebagai dasar pengembangan**; pemilik lalu meminta cadangan banjir diperbesar; audit akhir menemukan tujuh BLOCKER. Tidak satu pun arahan itu mengesahkan ADR ini
 - Tanggal: 2026-12-23
 - Pemilik keputusan: pemilik proyek
 - PRD terkait: Stage 03 PRD 07, 08, 19, 31; ADR-001, 002, 005, 012, 015; ADR-004 (belum ditulis); ADR-008 (Proposed)
@@ -47,7 +48,9 @@ Setiap penurunan diatur ambang dan pintu. Di Minecraft, muka air 62,00–62,50 t
 - **Dua petak padang kering di utara**, 1.120 × 610 dan 1.160 × 610 blok, langsung di samping moat kota.
 - **Satu padang kering di selatan**, 1.150 × 680 blok. Ketiganya berdasar Y 60 dan kosong kecuali saat badai besar.
 - **Dua jalur limpasan darurat** ke selatan, W22 di X 4513 dan W25 di X 480, selebar 21, ambang Y 62,2.
-- **Tiga pelimpah tetap ke sungai** (O1, O2, O3), ambang Y 62,45, tanpa pintu yang harus dibuka.
+- **Pintu X2** di (4508, 4503), dibuka saat badai. Ini satu-satunya jalan air istana ke ketiga padang. **BLOCKER.**
+- **Tiga pelimpah ke sungai** (O1, O2, O3), ambang Y 62,45. Ketiganya **bukan pelimpah pasif**: saat sungai tinggi, 223 blok klep satu arah harus menahan air sungai. **BLOCKER.**
+- **Saluran pengosongan** W24 dan W27. Jalurnya baru berupa usulan, dan petak utara barat belum punya keluaran. **BLOCKER.**
 - **Pelimpah reservoir** ke kanal irigasi utara, ambang Y 64,5.
 - **Dua katup berurutan** di setiap bukaan mulut sungai, ditambah balok penutup.
 
@@ -75,22 +78,41 @@ Bentuk akhir danau, lebar akhir moat, bentuk moat di Wumen, letak sumur dan got 
 | 200 mm dalam 6 jam, sungai Y 64 | – | 63,40 | **63,19** |
 | 200 mm, sungai Y 64, kedua petak utara gagal | – | – | **63,27** |
 | 200 mm, sungai Y 64, satu bukaan katup macet tanpa cadangan | – | – | **64,00** |
+| 200 mm, sungai Y 64, pintu X2 tidak terbuka | – | – | **63,50** |
+| 200 mm, sungai Y 64, satu klep pelimpah macet | – | – | **63,38** |
+| Badai kedua 200 mm, padang masih berisi sampai Y 62 | – | – | **63,34** |
 
 - **Cadangan pada badai rancangan naik dari 0,07 menjadi 0,31 blok**, dengan galian 9,3 juta blok, dari 7,2 juta.
 - Dua belas rancangan dibandingkan. Memperbesar padang selatan saja tidak menambah cadangan; petak di utara yang paling efisien.
 - Arah aliran normal sesuai rancangan, dan neraca air menutup di semua simulasi.
 - **Ini hitungan dengan asumsi, bukan bukti bahwa kota bebas banjir.**
+- Hasil dengan pintu terbuka yang menahan sungai di Y 62 terlalu optimistis. Sungai meluap di atas sekitar 306 m³/detik, dan debit sungainya sendiri belum ditetapkan.
 - Rincian: [laporan cadangan banjir](../../QING-IMPERIAL-CAPITAL-STAGE-03-PRD-PACK/QING-IMPERIAL-CAPITAL-STAGE-03-PRD-PACK/15_HYDROLOGY/SYSTEM_C_RESERVE/FLOOD-RESERVE-REPORT.md), [rancangan Sistem C](../../QING-IMPERIAL-CAPITAL-STAGE-03-PRD-PACK/QING-IMPERIAL-CAPITAL-STAGE-03-PRD-PACK/15_HYDROLOGY/SYSTEM_C_FLOOD_RELIEF/SYSTEM-C-DESIGN-REPORT.md), dan [asumsinya](../../QING-IMPERIAL-CAPITAL-STAGE-03-PRD-PACK/QING-IMPERIAL-CAPITAL-STAGE-03-PRD-PACK/15_HYDROLOGY/SYSTEM_C_RESERVE/README.md).
 
 ![Muka air tertinggi](../../QING-IMPERIAL-CAPITAL-STAGE-03-PRD-PACK/QING-IMPERIAL-CAPITAL-STAGE-03-PRD-PACK/15_HYDROLOGY/SYSTEM_C_RESERVE/RESERVE-PEAKS.svg)
 
+## BLOCKER dan revisi yang diusulkan
+Diuji di audit akhir, **belum diterapkan**, dan menunggu persetujuan pemilik.
+
+| # | BLOCKER | Usulan |
+|---|---|---|
+| 1 | Pintu X2 adalah titik gagal tunggal | Sambungan terbuka tanpa pintu, dua bukaan 21: tetap 62,69 |
+| 2 | Klep O1–O3 | Hapus ketiganya: 62,69 pada 200 mm dan 62,90 pada 300 mm dengan pintu tertutup |
+| 3 | W24, W27, dan petak utara barat | Rute bebas benturan W24, W27, dan W28; galian tambahan 391.734 blok |
+| 4 | 200 mm dalam 6 jam melewati batas tanpa kegagalan | Tetapkan durasi badai rancangan, atau tambah tampungan |
+| 5 | Badai kedua | Tetapkan jarak antarbadai, atau tambah tampungan |
+| 6 | Katup sungai | Dua katup berurutan di setiap mulut; belum digambar |
+| 7 | Debit Sungai Timur sendiri | Tetapkan, lalu ulangi simulasi |
+
+Rincian, pilihan lain, dan daftar keputusan: [laporan kesiapan](../../QING-IMPERIAL-CAPITAL-STAGE-03-PRD-PACK/QING-IMPERIAL-CAPITAL-STAGE-03-PRD-PACK/15_HYDROLOGY/SYSTEM_C_FINAL_REVIEW/ADR-007-DECISION-READINESS-REPORT.md).
+
 ## Akibat
-- Pengaman banjir memerlukan galian sekitar 9,3 juta blok dan memakai 18% Perluasan Utara serta 6% Perluasan Selatan. Tidak ada bangunan atau jalan kanonis yang tertimpa.
+- Pengaman banjir memerlukan galian sekitar 9,3 juta blok, atau 9,7 juta bersama saluran pengosongannya, dan memakai 18% Perluasan Utara serta 6% Perluasan Selatan. Tidak ada bangunan atau jalan kanonis yang tertimpa.
 - Dua koridor di utara disisakan untuk jalan Deshengmen dan Andingmen, yang letaknya masih perkiraan.
 - Validator proyek hanya menerima muka air Y 62. Shichahai dan reservoir memerlukan perluasan aturan itu.
 - Lima jembatan tetap tidak punya ruang 5 blok di bawah lantainya.
 - Kompleks bawah tanah tetap memerlukan pengangkatan air.
-- Syarat ADR-008 tentang moat paling tinggi Y 63 terpenuhi dalam hitungan pada badai rancangan dan pada kegagalan satu jalur, tetapi tidak bila katup sungai jebol atau kedua petak utara gagal. **Kedua dinding Jingshan belum boleh dinyatakan aman.**
+- Syarat ADR-008 tentang moat paling tinggi Y 63 terpenuhi dalam hitungan pada badai rancangan dan pada kegagalan satu jalur, tetapi tidak pada hujan 200 mm dalam 6 jam, badai kedua, X2 yang tidak terbuka, katup sungai yang jebol, atau kedua petak utara yang gagal. **Kedua dinding Jingshan belum boleh dinyatakan aman.**
 - Semua pengaman banjir adalah `EXPANDED_CANON`, bukan rekonstruksi.
 
 ## Migrasi dan rollback
@@ -103,6 +125,9 @@ Bentuk akhir danau, lebar akhir moat, bentuk moat di Wumen, letak sumur dan got 
 - Muka air hilir tidak pernah lebih tinggi daripada hulu pada keadaan normal.
 - Jalur darurat, kedua petak utara, dan masukannya tetap terpisah satu sama lain, dan setiap bukaan mulut sungai punya dua katup.
 - Cadangan pada badai rancangan paling sedikit 0,25 blok.
+- Tidak ada satu pintu, klep, atau saluran yang kegagalannya sendiri membawa danau atau moat istana melewati Y 63.
+- Setiap padang punya jalur keluar yang terpetakan sampai sungai.
+- Debit Sungai Timur ditetapkan, dan muka sungai dihitung, bukan dianggap tetap.
 - Padang tahan banjir kosong sebelum musim hujan, dan lama pengosongannya sudah diuji.
 - Arti "muka air Y" dan "ruang bebas jembatan" sudah ditetapkan.
 - Air, ambang, pintu, dan padang sudah diuji di dunia uji Java dan Bedrock.

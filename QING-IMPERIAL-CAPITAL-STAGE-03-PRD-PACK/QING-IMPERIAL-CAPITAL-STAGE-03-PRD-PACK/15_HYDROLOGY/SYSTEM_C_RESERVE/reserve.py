@@ -40,15 +40,15 @@ def build():
             if k == 'I05': s.crest[i] = I05['crest']
             if k == 'W27': s.crest[i] = 62.02
             if k == 'O4': s.crest[i] = O4['crest']
-        s.share = np.ones(len(g.E)); s.until, s.clock, s.next = None, 0., 0.
+        s.share = np.ones(len(g.E)); s.hang = np.zeros(len(g.E), bool); s.until, s.clock, s.next = None, 0., 0.
         if isinstance(stuck, dict):                                         # {'gate': (share of the opening that jams, hours until the backup gate is down)}
             for i, e in enumerate(g.E):
                 s.oneway[i] = bool(s.riv[i]) and e[0] not in ('X2', 'W19b')
-                if e[0] in stuck: s.oneway[i] = False; s.share[i], s.until = stuck[e[0]]
+                if e[0] in stuck: s.oneway[i] = False; s.hang[i] = True; s.share[i], s.until = stuck[e[0]]
     flow = g.Net.flow; step = g.Net.step
     def flow2(s, h, river):
         q = flow(s, h, river)
-        if s.until is not None: q = np.where(s.riv & (q < 0) & (s.share < 1), q*s.share*(s.clock < s.until*3600), q)
+        if s.until is not None: q = np.where(s.hang & (q < 0), q*s.share*(s.clock < s.until*3600), q)      # also when the whole opening hangs (share 1)
         return q
     def step2(s, h0, inflow, dt, river, deep=0):
         if deep == 0: s.clock = s.next; s.next += dt                        # the clock stands still until the flows of this step are booked

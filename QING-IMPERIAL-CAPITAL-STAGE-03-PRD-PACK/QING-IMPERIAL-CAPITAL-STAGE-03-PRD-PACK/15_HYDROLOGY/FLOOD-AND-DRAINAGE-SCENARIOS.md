@@ -1,6 +1,6 @@
 # Skenario banjir, limpasan, dan daya tampung
 
-Status: **PROPOSED**. Hitungan dengan asumsi, bukan ramalan banjir. Hasil ini belum memakai pengaman banjir; versi terbaru dengan pengaman ada di [laporan cadangan banjir](SYSTEM_C_RESERVE/FLOOD-RESERVE-REPORT.md).
+Status: **PROPOSED**. Hitungan dengan asumsi, bukan ramalan banjir. Hasil ini belum memakai pengaman banjir; versi dengan pengaman ada di [laporan cadangan banjir](SYSTEM_C_RESERVE/FLOOD-RESERVE-REPORT.md), dan muka sungai yang dihitung ada di [audit akhir](SYSTEM_C_FINAL_REVIEW/ADR-007-DECISION-READINESS-REPORT.md).
 
 **Kesimpulan:** dengan pintu terbuka dan sungai normal, hujan 200 mm tertangani. Dengan semua pintu tertutup, hujan 100 mm sudah melewati Y 63, dan hujan 200 mm membuat air keluar ke tanah.
 

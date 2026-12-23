@@ -1,0 +1,4 @@
+﻿source,moat_max,where
+tercatat sebelum koreksi (pintu cadangan tidak dihitung),64.0,M21 lama di commit 274f289
+model utama sesudah koreksi,63.55,reserve_scenarios.py
+"model utama sesudah koreksi, cadangan 1 jam",63.08,failures.py F29

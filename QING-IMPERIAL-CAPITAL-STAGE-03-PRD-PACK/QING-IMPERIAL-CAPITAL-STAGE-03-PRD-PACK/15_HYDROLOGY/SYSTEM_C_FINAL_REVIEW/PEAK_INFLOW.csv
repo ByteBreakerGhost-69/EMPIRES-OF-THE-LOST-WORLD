@@ -1,0 +1,5 @@
+﻿set,runs,highest_inflow_m3s,scenario,runs_above_306,which
+rancangan M,28,443.0,M09,1,M09
+kegagalan F dan U,45,443.7,U5b,13,U5b U4b U3b U2b U1b F18 F17 F16 F15 F20 F19 F33 F35
+kritis G,27,442.7,G13,7,G13 G12 G08 G16 G10 G23 G27
+perbandingan C dan D,55,415.0,15D,2,15D 15C

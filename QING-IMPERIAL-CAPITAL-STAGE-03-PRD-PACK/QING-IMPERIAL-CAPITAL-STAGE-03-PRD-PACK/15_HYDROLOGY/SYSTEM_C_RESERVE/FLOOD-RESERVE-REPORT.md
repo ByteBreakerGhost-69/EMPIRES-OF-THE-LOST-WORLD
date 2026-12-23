@@ -4,6 +4,8 @@ Status: **PROPOSED**. 23 Desember 2026. Pemilik memilih "perbesar cadangan" seba
 
 **Hasil ini tidak membuktikan bahwa kota bebas banjir.** Hujan, limpasan, tanah, dan debit adalah asumsi, dan tidak ada yang diuji di Minecraft.
 
+> **Audit akhir menemukan cacat di rancangan ini**, antara lain pintu X2, klep O1–O3, dan saluran pengosongan. Baca bersama [laporan kesiapan ADR-007](../SYSTEM_C_FINAL_REVIEW/ADR-007-DECISION-READINESS-REPORT.md).
+
 ## Ringkasan
 
 | | Sebelum | Sesudah |
@@ -62,7 +64,7 @@ Data: [SEARCH_RESULTS.csv](SEARCH_RESULTS.csv). Pencarian memakai grid 100 blok;
 | Jalur barat W25 | X 480, Z 5560–7300 | Lebar 21 | Dipersempit, digeser 60 blok |
 | Masukan selatan W23 | X 1850, Z 7300–7420 | Lebar 61 | Dipersempit |
 | Pelimpah reservoir O4 | Reservoir ke kanal irigasi utara | Lebar 9, ambang Y 64,5 | **Baru** |
-| Pelimpah sungai O1, O2, O3 | Tepi sungai | Lebar 101, 61, 61 | Tetap |
+| Pelimpah sungai O1, O2, O3, dengan klep satu arah | Tepi sungai | Lebar 101, 61, 61 | Tetap |
 
 Muka air normal Sistem C tidak berubah.
 
@@ -96,10 +98,11 @@ Muka air tertinggi di moat istana. **Tebal**: melewati Y 63.
 | M17 | Semua padang sudah berisi 1,5 blok air | **63,31** | **63,11** |
 | M19 | Satu dari lima bukaan W17 macet, pintu cadangan turun 2 jam | – | 62,78 |
 | M20 | Satu bukaan W17 macet, tanpa pintu cadangan | – | **64,00** |
-| M21 | Katup W17 macet penuh, pintu cadangan turun 2 jam | – | **64,00** |
+| M21 | Katup W17 macet penuh, pintu cadangan turun 2 jam | – | **63,55** (dikoreksi) |
 | M18 | Katup W17 macet penuh, tanpa cadangan (100 mm) | **64,00** | **64,00** |
 
-- Kegagalan dari M10 sampai M27 dan M19–M21 dihitung dengan hujan 200 mm dan sungai Y 64, kecuali ditulis lain.
+- Kegagalan dari M10 sampai M27 dan M19–M21 dihitung dengan hujan 200 mm dan sungai Y 64, kecuali ditulis lain. M16 memakai pintu tertutup dan sungai Y 62.
+- **Koreksi M21:** versi pertama menulis 64,00, karena model tidak menerapkan pintu cadangan bila seluruh katup macet. Sesudah diperbaiki, hasilnya 63,55; pemecah independen memberi 63,57. Kasus lain tidak berubah.
 - Neraca air menutup di semua 28 simulasi, dengan selisih di bawah satu per seratus juta. Setengah langkah waktu dan grid yang lebih kasar memberi muka moat yang sama.
 - Tanpa hujan dan dengan semua keluaran reservoir macet, pelimpah O4 menahan reservoir di Y 64,76, di bawah tanggul Y 66.
 
@@ -180,7 +183,7 @@ File log itu tidak dihapus, karena bukan bagian dari pekerjaan ini.
 | 1 | Katup ganda di setiap mulut sungai belum digambar | Satu katup macet bisa membanjiri kota |
 | 2 | Hujan sangat deras, 200 mm dalam 6 jam | Moat 63,19 |
 | 3 | Kedua petak utara gagal bersamaan | Moat 63,27; kedua masukannya harus benar-benar terpisah |
-| 4 | Lama pengosongan padang | Badai berturutan mencapai 63,11 |
+| 4 | Lama pengosongan padang | Badai berturutan mencapai 63,11, atau 63,34 bila padang masih berisi sampai Y 62 |
 | 5 | Tanah alami di bawah Y 64 | Genangan setempat bisa jauh lebih dalam |
 | 6 | Jaringan got jalan | Angka genangan kota bisa terlalu optimistis |
 | 7 | Letak Deshengmen dan Andingmen | Koridor jalan mungkin harus digeser |

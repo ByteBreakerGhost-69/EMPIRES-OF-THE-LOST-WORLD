@@ -1,6 +1,6 @@
 # Sistem C: rancangan hidrologi dan pengaman banjir
 
-Status: **PROPOSED**. 23 Desember 2026. Sistem C dipilih pemilik sebagai dasar pengembangan ADR-007. **Pengaman banjir di laporan ini sudah digantikan** oleh [cadangan yang diperbesar](../SYSTEM_C_RESERVE/FLOOD-RESERVE-REPORT.md). Hasilnya disimpan sebagai pembanding. Dua koreksi: jalur barat W25 di sini menabrak jalan kanonis `west_inner_ring`, dan seluruh galiannya 7,2 juta blok, bukan 5,9 juta. Bagian lain, termasuk tingkat muka air normal, tetap berlaku.
+Status: **PROPOSED**. 23 Desember 2026. Sistem C dipilih pemilik sebagai dasar pengembangan ADR-007. **Pengaman banjir di laporan ini sudah digantikan** oleh [cadangan yang diperbesar](../SYSTEM_C_RESERVE/FLOOD-RESERVE-REPORT.md). Hasilnya disimpan sebagai pembanding. Dua koreksi: jalur barat W25 di sini menabrak jalan kanonis `west_inner_ring`, dan seluruh galiannya 7,2 juta blok, bukan 5,9 juta. Bagian lain, termasuk tingkat muka air normal, tetap berlaku. Pelimpah O1–O3 bergantung pada klep satu arah dan bukan pelimpah pasif; lihat [audit akhir](../SYSTEM_C_FINAL_REVIEW/ADR-007-DECISION-READINESS-REPORT.md).
 
 Sistem D tetap menjadi [pembanding yang terdokumentasi](../SYSTEM_C_VS_D/C-VS-D-COMPARATIVE-REPORT.md).
 

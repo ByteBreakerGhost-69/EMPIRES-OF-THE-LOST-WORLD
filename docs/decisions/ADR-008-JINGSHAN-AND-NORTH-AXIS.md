@@ -185,7 +185,8 @@ Disesuaikan dengan Sistem C, dasar ADR-007 yang masih Proposed:
 2. Muka air saat banjir tidak lebih dari Y 63. Badai rancangan mencapai 62,69 dan hujan 300 mm 62,92.
 3. Pintu satu arah di kedua keluaran, dan pelimpah moat.
 
-- **Bila pengaman banjir gagal, syarat 2 tidak terpenuhi:** 63,27 bila kedua petak utara gagal dan 64,00 bila katup sungai macet. Keluaran saluran lalu tertutup. Kedua dinding sudah diperiksa sampai moat Y 64.
+- **Syarat 2 tidak selalu terpenuhi, juga tanpa kegagalan:** 63,19 pada hujan 200 mm dalam 6 jam dan 63,34 pada badai kedua. Bila komponen gagal: 63,27 (kedua petak utara), 63,50 (pintu X2), dan 64,00 (katup sungai).
+- Saat itu keluaran saluran terhalang air balik. Menurut hitungan, air tertampung di saluran kaki tanpa meluap. Kedua dinding sudah diperiksa sampai moat Y 64, juga pada tanah jenuh.
 - Bila ADR-007 mengubah muka air ini, bagian 3 dan drainase ditinjau kembali.
 - Syarat lama, moat paling tinggi Y 62, tidak dipakai lagi. Syarat itu menganggap saluran berakhir di Y 62 dan karena itu tidak punya ruang bebas.
 - Dua saluran tertutup untuk halaman Shouhuang diusulkan di rencana drainase dan **belum menjadi bagian keputusan ini**.
