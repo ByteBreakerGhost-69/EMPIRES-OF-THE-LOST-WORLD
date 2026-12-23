@@ -3,7 +3,7 @@
 **Status:** Proposed site design; coordinate migration gate required.  
 **Proposed local centre:** `(2600,3275)`  
 **Proposed unrotated envelope:** 1,200 X × 1,550 Z blocks  
-**Proposed orientation:** 2.5° west of geographic north, palace-local frame only.
+**Main axis:** 2.2° west of geographic north (ADR-005, Accepted 2026-12-23; first proposed as 2.5°). Building bodies and the palace wall shape are not set by this angle. Sections 3 and 4 still show the original 2.5° transform and anchor until ADR-002 and ADR-012 are decided.
 
 ## 1. Objective
 Create a monumental but historically legible Forbidden City compound, enlarged for Minecraft exploration while preserving the real palace's spatial hierarchy: south-facing ceremonial entrance, Outer Court in the south, Inner Court in the north, Six Eastern/Western Palaces, northern garden, eastern Ningshou precinct and separate service/security circulation.

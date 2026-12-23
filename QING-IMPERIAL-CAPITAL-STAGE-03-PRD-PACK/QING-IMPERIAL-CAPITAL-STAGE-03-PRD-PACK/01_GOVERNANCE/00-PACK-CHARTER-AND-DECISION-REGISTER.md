@@ -13,7 +13,7 @@ Create a historically grounded, monumental, walkable and inhabited Qing imperial
 | D-004 | Layered defence | OWNER_APPROVED | Preserve historical walls/gates where appropriate and design an additional expansion perimeter. |
 | D-005 | Monumental Forbidden City | OWNER_APPROVED | A larger Minecraft compound is allowed, but its exact final geometry remains subject to repository migration and drawing validation. |
 | D-006 | Mixed density | OWNER_APPROVED | Dense markets; medium residential/government; monumental palace; open gardens and water landscapes. |
-| D-007 | Historical palace axis ~2.5° west of geographic north | OWNER_APPROVED AS DESIGN DIRECTION | Use only for the palace local frame pending source/map overlay; do not rotate all city streets. |
+| D-007 | Main palace and ceremonial axis 2.2° west of geographic north (previously ~2.5°; superseded by ADR-005, Accepted 2026-12-23) | OWNER_APPROVED AS DESIGN DECISION | Applies to the axis line only. Building bodies, palace wall shape, city walls and streets are decided separately; do not rotate all city streets. |
 | D-008 | Integrated water and landscape | OWNER_APPROVED | Water, moat, rivers, lakes, canals, wells and drainage are planned with buildings. |
 | D-009 | Multicultural architecture according to function | OWNER_APPROVED | Beijing/Han official architecture remains dominant; other traditions appear in suitable cultural/religious contexts. |
 | D-010 | Underground Treasury, History Hall and Archive | OWNER_APPROVED | Monumental public museum-style complex; distinct public, staff, official and imperial access. |
@@ -28,7 +28,7 @@ These are implementation proposals, not owner-approved facts unless separately c
 - City-local coordinate envelope `[0,5000) × [0,10000)`.
 - Proposed local-to-world translation `(21500,-5000)` for the Bedrock envelope.
 - Proposed Forbidden City centre local `(2600,3275)`, size 1,200 × 1,550 blocks.
-- Proposed palace rotation 2.5° west of north, with cardinal city grid.
+- Main axis 2.2° west of north (ADR-005; the original proposal was 2.5°), with cardinal city grid.
 - Proposed perimeter offset of 80–100 blocks inside envelope edges.
 - Proposed water level around Y=62, subject to canonical terrain/hydrology rules.
 - Proposed four-level museum concourse/archive/treasury concept. Actual floor levels, excavation depth and exact plan are not approved until survey and world-build-limit verification.

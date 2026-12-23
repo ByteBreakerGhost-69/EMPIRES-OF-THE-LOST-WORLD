@@ -40,6 +40,8 @@ Store numerical residual units (source pixels and/or map metres where scale is v
 
 ## 5. 2.5-degree palace orientation
 
+> **Superseded for the main axis by ADR-005 (Accepted 2026-12-23): 2.2° west of geographic north.** The paper's text says 2.5°, but its Table 2 lists an azimuth of 177°40′, which is 2.33°. The project's own measurement of major north–south streets is about 1.65°, so a cardinal grid is a design choice. The original text is kept below.
+
 Baratta & Magli (2021) report a 2.5° westward deviation of the Forbidden City axis and a surviving Ming wall section; they also report the wider urban grid they measured to be close to cardinal. This is a scholarly interpretation of Ming planning. The owner has selected the 2.5° orientation as a design direction for the palace. It must not be generalized to the entire city grid. The exact bearing used by the project must record whether it is geographic north, a true/magnetic azimuth, the paper's reference meridian, and the chosen sign convention.
 
 The same study discusses the east and west side gates as displaced southward relative to the enclosure midline. Therefore:
@@ -81,7 +83,7 @@ A current structure may preserve a historic footprint but have different interio
 
 - At least two independent period-appropriate map sources compared for the historic city where available.
 - Every exact coordinate has source, transform and confidence.
-- The 2.5° palace-axis proposal does not rotate unrelated city roads without evidence.
+- The main axis angle (2.2°, ADR-005) does not rotate unrelated city roads or individual building bodies without a recorded decision.
 - Side gate offsets are not guessed.
 - Source distortion and uncertainty are disclosed.
 - If a feature cannot be reliably placed, mark `UNPLACED` and move to owner review rather than fabricating precision.

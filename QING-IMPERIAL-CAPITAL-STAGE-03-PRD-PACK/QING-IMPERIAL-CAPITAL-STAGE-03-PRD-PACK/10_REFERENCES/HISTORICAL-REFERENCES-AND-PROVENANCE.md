@@ -65,7 +65,8 @@ This register is a research starting point for Claude Code. It is not permission
 - Published: 28 April 2021.
 - DOI / URL: https://doi.org/10.1007/s00004-021-00555-y
 - Supports: the authors' measured interpretation that the Forbidden City axis and a surviving Ming wall section show a 2.5° westward deviation, while the average urban grid measured in their study is close to the cardinal points (error not exceeding 40 arcminutes). The paper interprets the skew in terms of magnetic orientation / compass feng shui.
-- Limits: this is a scholarly interpretation of Ming Beijing, not a direct survey certificate for a Qing-era reconstruction. The project adopts 2.5° as an owner-approved design direction, but Claude must record it as a research-based hypothesis and validate the bearing against historic map overlays. Do not rotate the entire city grid.
+- Check on 2026-12-23: read in full. The text says 2.5°, but Table 2 lists azimuth 177°40′ (2.33°) for the Forbidden City. All values come from Google Earth, and the line measured is not stated.
+- Limits: this is a scholarly interpretation of Ming Beijing, not a direct survey certificate for a Qing-era reconstruction. The project first adopted 2.5° as an owner-approved design direction and now uses 2.2° for the main axis (ADR-005), but Claude must record it as a research-based hypothesis and validate the bearing against historic map overlays. Do not rotate the entire city grid.
 
 ## Scholarly context
 

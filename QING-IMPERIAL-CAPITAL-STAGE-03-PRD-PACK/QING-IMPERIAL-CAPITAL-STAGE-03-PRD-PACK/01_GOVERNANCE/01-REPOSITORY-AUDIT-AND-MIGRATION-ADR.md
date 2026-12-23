@@ -47,7 +47,7 @@ The pack proposes a city-local coordinate system to avoid confusing local coordi
 - Local Forbidden City centre: `(2600,3275)`.
 - Proposed dimensions: 1,200 X × 1,550 Z before rotation.
 - Local origin is at the centre for the transform; building drawings use their own southwest-bottom local origin.
-- Angle: 2.5° west of geographic north, based on a published interpretation to be independently checked against georeferenced historic maps.
+- Main axis angle: 2.2° west of geographic north (ADR-005). The original proposal was 2.5°, based on a published interpretation; the evidence check is in `11_MAP_GEOREFERENCE/AXIS_EVIDENCE_RECONCILIATION_REPORT.md`.
 - The entire rotated polygon and moat/buffer must be validated against Imperial City, inner-city walls, neighbouring landmark parcels and the overall city bounds.
 
 ## 6. Migration choices that must be presented to the owner

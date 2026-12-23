@@ -3,7 +3,7 @@
 **Pack version:** 0.1.0  
 **Project:** EMPIRES OF THE LOST WORLD  
 **Target setting:** Beijing and Qing imperial court, Qianlong era, around 1790  
-**Owner-approved direction:** 5,000 × 10,000-block capital planning envelope; historically grounded Beijing core plus planned expanded districts; monumental Forbidden City; mixed urban density; layered defence; cardinal city grid with a separate 2.5° palace-axis proposal; integrated water, landscape and underground planning; multicultural architecture according to function.
+**Owner-approved direction:** 5,000 × 10,000-block capital planning envelope; historically grounded Beijing core plus planned expanded districts; monumental Forbidden City; mixed urban density; layered defence; cardinal city grid with a separate 2.2° main palace axis (ADR-005; first proposed as 2.5°); integrated water, landscape and underground planning; multicultural architecture according to function.
 
 ## What this ZIP contains
 
@@ -35,7 +35,7 @@ Machine-readable proposals are under `08_DATA/`; the schematic map and legend ar
 - Local `+X` = east; local `+Z` = south; north = `-Z`.
 - World mapping proposed for the Bedrock 5,000 × 10,000 envelope: `worldX = 21500 + localX`, `worldZ = -5000 + localZ`.
 - Bounds are minimum-inclusive / maximum-exclusive.
-- The 2.5° historical-axis proposal applies to the Forbidden City local frame only. It does **not** rotate the entire city grid.
+- The 2.2° main axis (ADR-005) is a design decision for the Forbidden City axis and the ceremonial axis. It does **not** rotate the city grid, and it does not set the orientation of individual buildings.
 - Every dimension is Minecraft blocks, not metres.
 
 ## Important repository migration warning
