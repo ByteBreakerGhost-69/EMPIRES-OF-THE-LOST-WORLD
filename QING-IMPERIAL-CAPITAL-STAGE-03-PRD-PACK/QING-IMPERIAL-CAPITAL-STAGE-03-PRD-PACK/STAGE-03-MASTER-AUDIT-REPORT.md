@@ -570,3 +570,18 @@ Status `LEGACY / MIGRATION_PENDING` baru dicatat di laporan ini. Status itu belu
 **Syarat membuka kembali ADR-002:** minimal dua peta periode yang sesuai telah dibandingkan, titik kontrol dan residualnya tercatat, posisi gerbang samping punya sumber, dan skala permainan (ADR-001) sudah dipilih.
 
 **Perubahan urutan kerja:** tahap 1 (peta) dan persiapan skema data pada tahap 2 boleh direncanakan lebih dulu. Tahap 3 dan seterusnya terhalang sampai ADR-002 selesai.
+
+### 23 Desember 2026: pencocokan peta, putaran pertama
+
+Hasil lengkap ada di `11_MAP_GEOREFERENCE/HISTORIC_TO_GAME_COORDINATE_REPORT.md`. Perubahan terhadap temuan audit:
+
+| Temuan | Pembaruan |
+|---|---|
+| K-03, poros kota | Diperkuat: 19 landmark segaris pada 2,17° ke barat, sepanjang 7,8 km |
+| T-01 dan T-02, skala | Diperkuat: istana sekitar 11% Imperial City pada peta Qianlong, bukan 36% |
+| S-01, Sungai Air Emas | Terkonfirmasi berada di antara Wumen dan Taihemen |
+| R-004, UNESCO | Sekarang sudah dibaca |
+| R-006, peta 1750 | Tetap tidak bisa diakses |
+| Bagian 5.7, gerbang samping | Letak sekitar 86% panjang tembok dari utara, didukung dua sumber |
+
+ADR-002 tetap `DEFER`. Penghalang yang tersisa adalah skala permainan (ADR-001).
