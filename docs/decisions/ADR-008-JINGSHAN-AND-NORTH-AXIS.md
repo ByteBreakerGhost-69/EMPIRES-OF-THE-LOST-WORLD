@@ -1,7 +1,7 @@
 # ADR-008 — Jingshan dan ruang utara istana
 
 - Status: **Proposed**, menunggu persetujuan pemilik proyek
-- Riwayat, 23 Desember 2026: draf +6; +24 pilihan pemilik; audit toleransi; **+18 dengan lereng 1:2** dipilih sebagai usulan utama; optimasi tata ruang; pemilik memilih **Alternatif 2**; audit penyelesaian; pemilik menyetujui **halaman luar samping Shouhuang** masuk rancangan. Belum Accepted
+- Riwayat, 23 Desember 2026: draf +6; +24 pilihan pemilik; audit toleransi; **+18 dengan lereng 1:2** dipilih sebagai usulan utama; optimasi tata ruang; pemilik memilih **Alternatif 2**; audit penyelesaian; pemilik menyetujui **halaman luar samping Shouhuang** masuk rancangan; **kedua dinding dirancang ulang** setelah audit hidrologi Sistem C. Belum Accepted
 - Tanggal: 2026-12-23
 - Pemilik keputusan: pemilik proyek
 - PRD terkait: Stage 03 PRD 02 §6; ADR-001, 002, 005, 012; `docs/00`, `docs/02`
@@ -66,16 +66,21 @@ Pelana di antaranya 7, 9, 9, dan 7 blok, sehingga terbaca sebagai satu bukit. Ja
 | Tinggi terbesar | **7** | **5** |
 | Tinggi di ujung, dekat tangga | 4 | 2 |
 | Panjang | 57 | 57 |
-| Badan batu | 3 | 2 |
-| Telapak di bawah bukit, lebar × tebal | 11 × 2 | 9 × 2 |
+| Badan batu bertangga, lebar dari bawah ke puncak | 13 ke 3 | 11 ke 2 |
+| Telapak di bawah bukit, lebar × tebal | 15 × 2 | 13 × 2 |
 | Dasar telapak | Y 62 | Y 62 |
+| Bantalan padat di bawah telapak | 3 blok, Y 59–62 | 3 blok, Y 59–62 |
 
 - Tinggi 7 dan 5 adalah **batas maksimum**. Dinding hanya boleh ada di dua ceruk itu.
-- **Wajib ada:** saluran bibir, lapisan kedap, lapisan pengering, pipa pengumpul, lubang air tiap 4 blok, dan dua keluaran ke moat.
+- Muka, tinggi, panjang, dan lebar puncak dinding tidak berubah dari draf sebelumnya. Tangga batunya terkubur di dalam bukit.
+- **Wajib ada:** saluran bibir, penutup lereng dari tanah padat berkohesi 2 blok, lapisan pengering dengan saringan, dua pipa pengumpul terpisah, lubang air tiap 4 blok, lubang periksa, dan dua keluaran ke moat dengan pintu satu arah.
 - Dasar saluran di kaki dinding Y 63, satu blok di atas dasar telapak.
-- **Status dinding: rancangan awal, belum terbukti aman.** Tanah, daya dukung, dan muka air belum diverifikasi.
+- **Urutan yang mengikat:** survei tanah, prabeban, dinding, bukit, baru gerbang Shouhuang dan Qiwang Lou. Galian fondasi selatan masuk 2 blok ke tapak Qiwang Lou.
+- **Status dinding: belum terbukti aman dan belum boleh dibangun.** Penurunan tanah dan survei tanah adalah **BLOCKER**.
 
-![Rincian dinding](../../QING-IMPERIAL-CAPITAL-STAGE-03-PRD-PACK/QING-IMPERIAL-CAPITAL-STAGE-03-PRD-PACK/14_NORTH_AXIS/RETAINING-WALL-DETAIL.svg)
+![Potongan dinding](../../QING-IMPERIAL-CAPITAL-STAGE-03-PRD-PACK/QING-IMPERIAL-CAPITAL-STAGE-03-PRD-PACK/14_NORTH_AXIS/WALL-REVISION-SECTION.svg)
+
+**Rancangan lama: SUPERSEDED / NOT FOR CONSTRUCTION.** Badan 3 dan 2 dengan telapak 11 dan 9 gagal di ketujuh keadaan air. Usulan sementara dengan telapak 15 dan 13 tetapi badan 3 dan 2 juga ditolak, karena badan batunya terlalu tipis. Hitungan lamanya tetap di `ALTERNATIVE-2-FINAL-AUDIT.md`.
 
 ### 4. Letak kerja objek
 
@@ -175,11 +180,15 @@ Halaman dalam juga dimampatkan menjadi 24 blok, 30% dari 80 blok pada skala ista
 ![Denah akhir](../../QING-IMPERIAL-CAPITAL-STAGE-03-PRD-PACK/QING-IMPERIAL-CAPITAL-STAGE-03-PRD-PACK/14_NORTH_AXIS/ALTERNATIVE-2-FINAL-PLAN.svg)
 
 ### 9. Syarat yang diminta dari ADR-007
-1. Muka air normal moat tidak lebih dari Y 62. Pada Y 62 saluran **tidak punya ruang bebas**; Y 61 memberi 1 blok.
-2. Muka air tertinggi saat banjir tidak lebih dari Y 63.
-3. Katup satu arah di kedua keluaran, dan pelimpah moat.
+Disesuaikan dengan Sistem C, dasar ADR-007 yang masih Proposed:
+1. Dasar saluran tetap Y 63 sampai bibir moat, lalu jatuh ke moat. Muka air normal moat paling tinggi Y 62,30.
+2. Muka air saat banjir tidak lebih dari Y 63. Badai rancangan mencapai 62,69 dan hujan 300 mm 62,92.
+3. Pintu satu arah di kedua keluaran, dan pelimpah moat.
 
-Bila tidak bisa dipenuhi, bagian 3 dan drainase ditinjau kembali.
+- **Bila pengaman banjir gagal, syarat 2 tidak terpenuhi:** 63,27 bila kedua petak utara gagal dan 64,00 bila katup sungai macet. Keluaran saluran lalu tertutup. Kedua dinding sudah diperiksa sampai moat Y 64.
+- Bila ADR-007 mengubah muka air ini, bagian 3 dan drainase ditinjau kembali.
+- Syarat lama, moat paling tinggi Y 62, tidak dipakai lagi. Syarat itu menganggap saluran berakhir di Y 62 dan karena itu tidak punya ruang bebas.
+- Dua saluran tertutup untuk halaman Shouhuang diusulkan di rencana drainase dan **belum menjadi bagian keputusan ini**.
 
 ### Yang tidak diputuskan di sini
 Arah badan bangunan, ukuran akhir Di'anmen, tembok Imperial City dan tembok kompleks Shouhuang, tembok utara Inner City, rincian jalan lingkar, gerbang barat Z 3465, Beishangmen, danau, lebar akhir, muka air, dan kedalaman moat. Keputusan ini bukan izin membangun.
@@ -192,11 +201,13 @@ Arah badan bangunan, ukuran akhir Di'anmen, tembok Imperial City dan tembok komp
 | Jalur pemeliharaan | Lebar 9 blok, **menerus** mengelilingi bukit di sisi barat dan timur |
 | Jalur pengunjung | Keempat tangga terjangkau dari jalan selatan lewat jalur selebar 5 blok atau lebih |
 | Tangga | Lebar 5, ruas tertinggi 9 blok; tiga anak tangga pertama di utara memakai balok penuh |
-| Drainase | Tidak terputus dan tidak ada cekungan; jalur terpanjang 265 blok turun 2 blok |
-| Dinding, pengering bekerja | Geser 1,72 dan 1,71; guling 5,05 dan 5,12 (utara dan selatan); patokan 1,5 dan 2,0 |
-| Dinding, pengering tersumbat penuh | Geser 1,10 dan 1,12; patokan ekstrem 1,1. **Tepat di batas** |
-| Longsoran di bawah dinding, tanah basah | 1,17 dan 1,11 pada sudut geser 30°; bergantung pada mutu tanah |
-| Tekanan di kaki dinding | 291–342 kPa utara dan 226–263 kPa selatan; **daya dukung tanah belum diketahui** |
+| Drainase | Tidak terputus dan tidak ada cekungan; jalur terpanjang 265 blok, dasar Y 63 sampai bibir moat |
+| Dinding, drainase bekerja, moat Y 63 | Geser 1,75 dan 1,78; guling 5,02 dan 5,22; daya dukung 4,17 dan 4,25 (utara dan selatan). Patokan 1,5, 2,0, dan 3,0 |
+| Dinding, jenuh penuh | Geser 1,30 dan 1,36; guling 2,81 dan 3,01; daya dukung 2,93 dan 3,31. Patokan 1,1, 1,3, dan 2,0 |
+| Dinding, ketujuh keadaan air | Memenuhi patokan, juga di setiap sambungan batu, pada tanah 30° dan 28° |
+| Longsoran di bawah dinding, sangat basah | 1,14 dan 1,11 pada 30°; patokan 1,1. **Gagal pada 28° tanpa kohesi:** 1,05 dan 1,03 |
+| **Penurunan tanah** | **Gagal tanpa prabeban:** 63–125 mm utara dan 51–103 mm selatan pada tanah 60 MPa; batas 50. Dengan prabeban 21–42 dan 17–34 mm. Pada tanah 30 MPa bisa sampai 80 mm |
+| Tekanan ke tanah | Sampai 306 kPa utara dan 242 kPa selatan; **daya dukung tanah belum diketahui** |
 | Pandangan | Dari Wanchun aula istana tertutup Shenwumen; Taihe Dian terlihat dari Zhoushang dan sudut timur Guanmiao |
 
 Angka dinding adalah **hitungan dengan asumsi**, 1 blok = 1 m, bukan verifikasi. Yang terverifikasi hanya geometrinya: letak, tinggi, jarak, jalur, dan sambungan saluran. Di Minecraft dinding tidak menahan beban.
@@ -228,7 +239,9 @@ Dua diff disiapkan terpisah. **Keduanya belum diterapkan** dan hanya menambah ba
 - Permukaan bukit tidak melebihi Y 82 dan tidak keluar dari lahan di bagian 6.
 - Lereng tidak lebih curam dari 1:2, kecuali kedua dinding.
 - Dinding utara tidak lebih dari 7 blok dan dinding selatan tidak lebih dari 5, keduanya dengan sistem pengering lengkap.
-- Sebelum dinding dibangun: ADR-007 disahkan, tanah disurvei, dan air, jalur, serta bahannya diuji di dunia uji.
+- Sebelum dinding dibangun: ADR-007 disahkan, tanah disurvei, prabeban terbukti menahan penurunan di bawah 50 mm, gempa dihitung, dan air, jalur, serta bahannya diuji di dunia uji.
+- Tanah pilihan bersudut geser 30° atau lebih, atau 28° dengan kohesi 5 kPa.
+- Tidak ada bagian batu dinding yang keluar dari permukaan bukit.
 - Pelana antarpuncak paling rendah setengah tinggi puncak tetangganya yang lebih rendah.
 - Jalur 9 blok mengelilingi bukit tanpa terputus, dan keempat tangga terjangkau.
 - Saluran tersambung sampai moat, tanpa cekungan.
@@ -242,7 +255,9 @@ Dua diff disiapkan terpisah. **Keduanya belum diterapkan** dan hanya menambah ba
 - Dibuka kembali bila lokasi istana, lebar moat, garis utara Imperial City, atau tembok utara Inner City berubah.
 
 ## Rujukan
-- `14_NORTH_AXIS/ALTERNATIVE-2-FINAL-AUDIT.md`: dinding, moat, dan kompleks Shouhuang
+- `14_NORTH_AXIS/JINGSHAN-WALL-REVISION.md`: rancangan dinding yang berlaku, hitungan, dan penghalangnya
+- `15_HYDROLOGY/RETAINING-WALL-HYDROLOGY-ASSESSMENT.md` dan `JINGSHAN-DRAINAGE-PLAN.md`: audit air dan drainase
+- `14_NORTH_AXIS/ALTERNATIVE-2-FINAL-AUDIT.md`: kompleks Shouhuang, dan riwayat dinding lama
 - `14_NORTH_AXIS/NORTH-LAYOUT-OPTIMIZATION.md`: pilihan tata ruang, jarak, dan sirkulasi
 - `14_NORTH_AXIS/NORTH-AXIS-STUDY-REPORT.md`: ruang utara, sumber sejarah, dan garis pandang
 - ADR-001, ADR-002, ADR-005, ADR-012, ADR-014

@@ -9,7 +9,7 @@
 - **Caranya dua ceruk berdinding penahan** di kaki bukit: di depan gerbang Shouhuang dan di belakang Qiwang Lou.
 - **Dipilih: Alternatif 2.** Bukit tetap di tempatnya, dindingnya 7 dan 5 blok, dan 6 blok di selatan dijaga sebagai cadangan.
 - **Satu perbaikan ditemukan saat audit:** jalur 9 blok semula terputus di sudut barat laut. Kaki kedua tangga utara dipangkas supaya jalurnya menerus (bagian 6).
-- **Rancangan dinding pertama tidak memadai** dan sudah diganti. Rinciannya, hubungannya dengan moat, dan audit kompleks Shouhuang ada di `ALTERNATIVE-2-FINAL-AUDIT.md`.
+- **Rancangan dinding sudah dua kali diganti.** Yang berlaku ada di [JINGSHAN-WALL-REVISION.md](JINGSHAN-WALL-REVISION.md); muka, tinggi, dan panjangnya tidak berubah. Audit kompleks Shouhuang ada di `ALTERNATIVE-2-FINAL-AUDIT.md`.
 - **Alternatif 3** memberi halaman 32 blok, sehingga tidak perlu pengecualian jarak bila bangunan sejajar grid.
 
 ![Perbandingan tata ruang](LAYOUT-OPTIONS-MAP.svg)
@@ -116,7 +116,7 @@ Perbaikannya: kaki kedua tangga utara mulai di Z 2024, bukan Z 2019. Tiga anak t
 | Cekungan di permukaan bukit | Tidak ada |
 
 - Saluran ditutup di bawah keempat tangga dan di bawah jalan sampai moat.
-- Saluran hanya mengalir bila muka air moat Y 62 dipastikan (ADR-007).
+- Dasar saluran Y 63 sampai bibir moat. Saluran mengalir selama moat di bawah Y 63; muka normal Sistem C 62,30 (ADR-007, masih Proposed).
 
 ## 7. Dinding penahan
 
@@ -127,8 +127,11 @@ Perbaikannya: kaki kedua tangga utara mulai di Z 2024, bukan Z 2019. Tiga anak t
 | Tinggi di ujung, dekat tangga | 4 | 2 |
 | Panjang | 57 | 57 |
 | Dinding samping di tepi tangga, paling tinggi | 3 | 2 |
+| Badan bertangga, bawah ke puncak | 13 ke 3 | 11 ke 2 |
+| Telapak, terkubur di bukit | 15 × 2 | 13 × 2 |
+| Bantalan padat | 3 | 3 |
 
-Rancangan badan, telapak, pengering, dan hitungannya ada di `ALTERNATIVE-2-FINAL-AUDIT.md`. Angka tebal 4 dan 3 blok yang pernah ditulis di sini **tidak dipakai lagi**, karena gagal setelah beban pengunjung dan kedalaman fondasi dihitung.
+Hitungan, bahan, dan penghalangnya ada di [JINGSHAN-WALL-REVISION.md](JINGSHAN-WALL-REVISION.md). **SUPERSEDED / NOT FOR CONSTRUCTION:** badan 4 dan 3 blok, lalu badan 3 dan 2 dengan telapak 11 dan 9.
 
 ## 8. Konflik yang tersisa pada Alternatif 2
 
@@ -138,8 +141,9 @@ Rancangan badan, telapak, pengering, dan hitungannya ada di `ALTERNATIVE-2-FINAL
 | Jarak aula–gerbang | Perlu pengecualian khusus, paling sedikit 23 blok |
 | Lereng 1:2 terputus dinding | Perlu persetujuan; tinggi dinding dibatasi 7 dan 5 |
 | Halaman dan jalur pemeliharaan tanpa cadangan | Diterima; perubahan memerlukan tinjauan ulang |
-| Dinding penahan | Rancangan awal; tanah dan daya dukung belum diverifikasi |
-| Muka air dan lebar akhir moat | Menunggu ADR-007 |
+| Dinding penahan | Dirancang ulang; **BLOCKER:** penurunan tanah dan survei tanah |
+| Urutan pembangunan | Dinding dan bukit lebih dulu, lalu gerbang Shouhuang dan Qiwang Lou |
+| Muka air dan lebar akhir moat | Sistem C diusulkan, 62,30; menunggu ADR-007 disahkan |
 | Kompleks Shouhuang | Belum lengkap: halaman luar samping dan tujuh bangunan pendukung masuk rancangan; sisi selatan menjadi pengorbanan desain |
 | Pandangan dari tepi moat tertutup Qiwang Lou | Tetap |
 

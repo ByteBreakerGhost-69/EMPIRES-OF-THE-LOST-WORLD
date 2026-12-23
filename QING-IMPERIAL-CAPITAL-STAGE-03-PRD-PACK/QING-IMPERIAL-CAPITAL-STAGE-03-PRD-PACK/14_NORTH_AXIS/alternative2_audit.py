@@ -6,7 +6,7 @@ from pathlib import Path
 import north_axis_study as n, layout_options as lo
 g = n.g; LAY = {r[0]: r for r in n.layout()}; ZC = n.zc_(n.layout()); XC = n.ax(ZC); B = n.main_hill(); at = lambda x, z: B.get((x, z), 0); HALL, GATE, QI = (n.box(LAY[k]) for k in ('Shouhuang Dian', 'Gerbang Shouhuang', 'Qiwang Lou'))
 NOTCH = range(XC-n.LANE+3, XC+n.LANE-2); LANES = [(XC-n.LANE-2, XC-n.LANE+3), (XC+n.LANE-2, XC+n.LANE+3)]; COMP = (GATE[2]+GATE[3])//2+2; EDGE = {w: {x: n.north_edge(lo.MO[w], x, x+1) for x in range(XC-190, XC+191)} for w in (0, 6)}
-THICK = {'utara': 3, 'selatan': 2}                                        # stem only; the base slab lies under the hill
+THICK = {'utara': 3, 'selatan': 2}                                        # width at the top, the only part in sight; the steps and the slab lie under the hill (wall_revision.py)
 def walls():
     out = []
     for name, z, back in (('utara', n.NORTH_FACE, 1), ('selatan', n.SOUTH_FACE-1, -1)):
@@ -96,7 +96,7 @@ def svg_plan(F, c, op, cov):
     for b, lab in ((GATE, 'Gerbang Shouhuang'), (QI, 'Qiwang Lou')): R(b, '#a5442f', '#5c2117'); T(X((b[0]+b[1])/2), Y((b[2]+b[3])/2)+4, lab, 12, '#fff', 'middle', True)
     def dim(x, z0, z1, v): t.append(f'<line x1="{X(x):.1f}" y1="{Y(z0):.1f}" x2="{X(x):.1f}" y2="{Y(z1):.1f}" stroke="#b3261e" stroke-width="2"/>'); T(X(x)+6, Y((z0+z1)/2)+4, v, 12, '#b3261e', 'start', True)
     dim(GATE[1]+4, HALL[3], GATE[2], '24 halaman'); dim(GATE[1]-8, GATE[3], GATE[3]+9, '9'); m = EDGE[6][QI[0]+8]; dim(QI[0]+8, QI[3], m, '30 = saluran 3 + jalan 21 + cadangan 6'); y = Y(ZB)+22
-    items = (('#4a4a4a', f'Dinding penahan: utara 7 blok, tebal {THICK["utara"]}; selatan 5 blok, tebal {THICK["selatan"]}'), ('#e7dcf0', 'Area yang bisa dilalui jalur selebar 9 blok, tersambung mengelilingi bukit'), ('#2f7fb0', 'Saluran terbuka, lebar 3'), ('#8a8fb5', 'Saluran tertutup di bawah tangga dan jalan'), ('#f3c9a5', 'Cadangan 6 blok: tidak boleh ada bangunan baru'), ('#cfe2ec', 'Moat bila melebar 6 blok'))
+    items = (('#4a4a4a', f'Dinding penahan: utara 7 blok, lebar puncak {THICK["utara"]}; selatan 5 blok, lebar puncak {THICK["selatan"]}'), ('#e7dcf0', 'Area yang bisa dilalui jalur selebar 9 blok, tersambung mengelilingi bukit'), ('#2f7fb0', 'Saluran terbuka, lebar 3'), ('#8a8fb5', 'Saluran tertutup di bawah tangga dan jalan'), ('#f3c9a5', 'Cadangan 6 blok: tidak boleh ada bangunan baru'), ('#cfe2ec', 'Moat bila melebar 6 blok'))
     for i, (f, v) in enumerate(items): x = px+(i % 2)*480; yy = y+(i//2)*20; t.append(f'<rect x="{x}" y="{yy-10}" width="22" height="12" fill="{f}" stroke="#777"/>'); T(x+30, yy, v)
     (F/'JINGSHAN-SITE-PLAN.svg').write_text(n.head(1018, int(y+58), 'Alternatif 2: Jingshan +18 dengan dua dinding penahan (PROPOSED)', 'Koordinat lokal, dalam blok. Utara di atas. Bukan izin bangun.')+''.join(t)+'</svg>\n', encoding='utf-8', newline='\n')
 def main():

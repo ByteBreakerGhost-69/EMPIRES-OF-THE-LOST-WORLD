@@ -10,7 +10,7 @@ Status: **PROPOSED**. 23 Desember 2026, versi rekonsiliasi. Pemilik sudah memili
 | 2 | Sungai Timur tidak punya arah, dan garisnya berhenti di dalam batas kota | Utara ke selatan; sambungkan kedua ujungnya lewat diff terpisah |
 | 3 | Standar banjir | 100 mm dengan pintu tertutup; 200 mm hanya dengan pintu terbuka |
 | 4 | Lima jembatan tidak bisa memenuhi ruang bebas 5 blok | Pengecualian untuk lantai rendah tanpa perahu |
-| 5 | Dinding Jingshan di ADR-008 gagal pada daya dukung | Revisi ADR-008: telapak 15 dan 13, isian dan bantalan kerikil |
+| 5 | Dinding Jingshan di ADR-008 gagal pada daya dukung | Sudah direvisi menjadi dinding bertangga; penurunan dan survei tanah masih **BLOCKER** |
 | 6 | Halaman Shouhuang belum punya drainase di ADR-008 | Tambahkan dua saluran tertutup |
 | 7 | Kedalaman kompleks bawah tanah | Paling dalam Y 32; putuskan di ADR-004 |
 | 8 | Arti "muka air Y": bidang atau lapisan blok | Tetapkan sebelum blueprint mana pun |

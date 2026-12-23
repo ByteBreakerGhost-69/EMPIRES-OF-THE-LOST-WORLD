@@ -143,7 +143,7 @@ Semua dihitung pada peta ketinggian. Tidak ada yang diuji di Minecraft.
 | **Tanah, padanan dunia nyata** | Faktor keamanan 1,15–1,40 saat kering dan 0,87–1,05 saat berair. Patokan asumsi 1,3 | **Tidak lolos tanpa perkuatan** |
 | **Drainase permukaan** | Semua 16.755 blok bukit punya jalan turun; tidak ada cekungan | Lolos |
 | **Saluran** | Lebar 3, satu jaringan sampai moat. Jalur terpanjang 265 blok, turun dari Y 64 ke Y 62 | Bisa, tetapi landai (1:132) dan bergantung pada muka air moat |
-| **Dinding penahan** | Utara 7 blok, selatan 5 blok | Rancangan awal, belum diverifikasi; lihat `ALTERNATIVE-2-FINAL-AUDIT.md` |
+| **Dinding penahan** | Utara 7 blok, selatan 5 blok | Dirancang ulang, belum terbukti aman; lihat `JINGSHAN-WALL-REVISION.md` |
 | **Tangga** | Empat tangga lewat pelana di kiri dan kanan Wanchun, lebar 5, ruas tertinggi 9 blok. Tiga anak tangga pertama di utara memakai balok penuh | Lolos; galian samping paling besar 1 blok |
 | **Jalur punggung bukit** | Menghubungkan kelima paviliun, 190 blok | Lolos |
 | **Akses** | Di'anmen ke Wanchun 266 blok; tepi moat ke Wanchun 126 blok | Lolos |

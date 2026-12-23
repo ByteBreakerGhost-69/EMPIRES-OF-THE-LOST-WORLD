@@ -8,15 +8,17 @@
 - **Belum semua kebutuhan kawasan utara tertampung.** Kebutuhan pokok terpenuhi, tetapi kompleks Shouhuang masih kehilangan halaman luar selatan, gapura selatan, pintu utama selatan, aula samping, paviliun prasasti, dan aula sayap.
 - **Sebagian sudah masuk rancangan tanpa menggeser apa pun:** halaman luar barat dan timur, tujuh bangunan pendukung, dan dua pintu samping.
 - **Kompleks Shouhuang belum lengkap.** Sisi selatannya dicatat sebagai pengorbanan desain. Gapura barat dan timur berstatus `OPTIONAL / UNRESOLVED` dan bukan bagian rancangan utama.
-- **Rancangan dinding sebelumnya tidak memadai.** Tebal 4 dan 3 blok gagal bahkan saat kering, setelah beban pengunjung dan fondasi yang cukup dalam dihitung. Rancangan baru memakai telapak lebar di bawah bukit.
-- **Dinding belum boleh disebut aman.** Rancangan baru lolos di atas kertas sampai jenuh penuh, tetapi tanah, muka air, dan daya dukungnya belum diverifikasi.
-- **Muka air moat Y 62 tepat di batas.** Saluran tidak punya ruang bebas; ADR-007 harus memutuskannya.
+- **Rancangan dinding sebelumnya tidak memadai.** Tebal 4 dan 3 blok gagal bahkan saat kering, setelah beban pengunjung dan fondasi yang cukup dalam dihitung. Rancangan bertelapak 11 dan 9 di bagian 2 juga sudah diganti; lihat [JINGSHAN-WALL-REVISION.md](JINGSHAN-WALL-REVISION.md).
+- **Dinding belum boleh disebut aman.** Penurunan tanah dan survei tanah masih menjadi penghalang.
+- **Muka air moat** sekarang mengikuti usulan Sistem C, 62,30, dan dasar saluran Y 63 sampai bibir moat. Bagian 4 ditulis sebelum itu.
 
 ![Denah akhir](ALTERNATIVE-2-FINAL-PLAN.svg)
 
 ![Penampang akhir](ALTERNATIVE-2-FINAL-SECTION.svg)
 
-## 2. Rancangan kedua dinding penahan
+## 2. Rancangan kedua dinding penahan: SUPERSEDED / NOT FOR CONSTRUCTION
+
+> **Bagian ini riwayat.** Audit hidrologi membuktikan rancangan di bawah gagal di ketujuh keadaan air. Rancangan yang berlaku ada di [JINGSHAN-WALL-REVISION.md](JINGSHAN-WALL-REVISION.md). Angkanya dibiarkan supaya hitungannya bisa ditelusuri.
 
 ![Rincian dinding](RETAINING-WALL-DETAIL.svg)
 
@@ -85,9 +87,12 @@ Lereng 1:2 sendiri hanya punya faktor 1,15 pada 30° saat kering. **Pengeringan 
 | Penurunan tanah, gempa, dan pengaruh ke Qiwang Lou | – | **Belum dihitung** |
 | Perilaku air dan jalur di Minecraft | – | **Belum diuji** |
 
-**Kesimpulan: kedua dinding adalah rancangan awal yang masuk akal, bukan dinding yang terbukti aman.** Untuk dunia nyata diperlukan survei tanah dan insinyur struktur. Untuk Minecraft, dinding tidak menahan beban; yang perlu dibuktikan adalah air, jalur, dan bahan.
+**Kesimpulan saat itu, sekarang tidak berlaku: kedua dinding adalah rancangan awal, bukan dinding yang terbukti aman.** Untuk dunia nyata diperlukan survei tanah dan insinyur struktur. Untuk Minecraft, dinding tidak menahan beban; yang perlu dibuktikan adalah air, jalur, dan bahan.
 
-## 4. Hubungan dengan moat dan ADR-007
+## 4. Hubungan dengan moat dan ADR-007 (riwayat)
+
+> Ditulis sebelum Sistem C dan memakai dinding lama. Yang berlaku: [JINGSHAN-WALL-REVISION.md](JINGSHAN-WALL-REVISION.md) bagian 3 dan [rencana drainase](../15_HYDROLOGY/JINGSHAN-DRAINAGE-PLAN.md).
+
 Dasar keluaran saluran di moat Y 62, sama dengan muka air kanonis.
 
 | Muka air moat | Ruang bebas di keluaran | Air di kaki dinding | Geser utara / selatan | Akibat |

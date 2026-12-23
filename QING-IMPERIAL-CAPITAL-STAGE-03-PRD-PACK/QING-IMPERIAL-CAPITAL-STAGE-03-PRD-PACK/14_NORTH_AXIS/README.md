@@ -8,7 +8,8 @@ Status: **PROPOSED**. Folder ini mendukung [ADR-008](../../../docs/decisions/ADR
 |---|---|
 | Kawasan utara, Di'anmen, Menara Genderang, Menara Lonceng, dan tinggi Jingshan | [NORTH-AXIS-STUDY-REPORT.md](NORTH-AXIS-STUDY-REPORT.md) |
 | Pilihan tata ruang, Alternatif 2, dan jalur pemeliharaan | [NORTH-LAYOUT-OPTIMIZATION.md](NORTH-LAYOUT-OPTIMIZATION.md) |
-| Rancangan +18 dengan lereng 1:2, lima paviliun, kompleks Shouhuang, dinding penahan, dan drainase | [ALTERNATIVE-2-FINAL-AUDIT.md](ALTERNATIVE-2-FINAL-AUDIT.md) |
+| **Dinding penahan yang berlaku** | [JINGSHAN-WALL-REVISION.md](JINGSHAN-WALL-REVISION.md) |
+| Rancangan +18 dengan lereng 1:2, lima paviliun, dan kompleks Shouhuang; riwayat dinding lama | [ALTERNATIVE-2-FINAL-AUDIT.md](ALTERNATIVE-2-FINAL-AUDIT.md) |
 
 | Data masukan | Isi |
 |---|---|
@@ -24,9 +25,9 @@ Keduanya dokumen usulan. **Jangan diterapkan** sebelum ADR-008 disetujui pemilik
 - [`ADR-008-PROPOSED-SHOUHUANG-CLEARANCE.patch`](../../../docs/reports/ADR-008-PROPOSED-SHOUHUANG-CLEARANCE.patch): pengecualian jarak aula dan gerbang Shouhuang
 
 ## Temuan yang lebih baru
-Studi hidrologi ditulis sesudah folder ini dan mengoreksi sebagian hitungannya. ADR-008 belum diperbarui:
+Studi hidrologi ditulis sesudah folder ini dan mengoreksi sebagian hitungannya:
 
-- **Rancangan dinding penahan di sini belum memenuhi patokan daya dukung tanah.** Kedua dinding belum boleh dinyatakan aman. Lihat [audit dinding](../15_HYDROLOGY/RETAINING-WALL-HYDROLOGY-ASSESSMENT.md).
+- **Dinding penahan sudah dirancang ulang dan ADR-008 sudah diperbarui.** Kedua dinding tetap belum boleh dinyatakan aman; penurunan dan survei tanah masih menjadi penghalang.
 - Saran bahwa muka moat Y 61 lebih baik tidak berlaku lagi. Lihat [rencana drainase](../15_HYDROLOGY/JINGSHAN-DRAINAGE-PLAN.md).
 - Halaman Shouhuang masih memerlukan dua saluran tertutup, dan berat bukit menurunkan tanahnya sendiri. Lihat [rancangan Sistem C](../15_HYDROLOGY/SYSTEM_C_FLOOD_RELIEF/SYSTEM-C-DESIGN-REPORT.md).
 
@@ -58,7 +59,11 @@ python final_audit.py --out .
 ```
 
 ```powershell
-python -m unittest test_north_axis test_layout_options test_alternative2 test_final_audit
+python wall_revision.py --out .
 ```
 
-Tes berjumlah 64. Beberapa di antaranya memeriksa bahwa ADR-008 tetap Proposed dan bahwa kedua patch belum diterapkan.
+```powershell
+python -m unittest test_north_axis test_layout_options test_alternative2 test_final_audit test_wall_revision
+```
+
+Tes berjumlah 78. Beberapa di antaranya memeriksa bahwa ADR-008 tetap Proposed dan bahwa kedua patch belum diterapkan.

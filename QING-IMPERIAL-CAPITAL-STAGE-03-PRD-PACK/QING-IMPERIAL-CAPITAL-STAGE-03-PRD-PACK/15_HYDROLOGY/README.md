@@ -62,12 +62,12 @@ Studi lanjutan punya perintahnya sendiri: [C dan D](SYSTEM_C_VS_D/README.md), [S
 | Folder | Berkas tes | Jumlah |
 |---|---|---|
 | `12_GRID_QUANTIZATION` | `test_grid_quantization.py` | 23 |
-| `14_NORTH_AXIS` | empat berkas | 64 |
+| `14_NORTH_AXIS` | lima berkas | 78 |
 | `15_HYDROLOGY` | `test_hydrology.py` | 33 |
 | `15_HYDROLOGY/SYSTEM_C_VS_D` | `test_comparison.py` | 15 |
 | `15_HYDROLOGY/SYSTEM_C_FLOOD_RELIEF` | `test_relief.py` | 16 |
 | `15_HYDROLOGY/SYSTEM_C_RESERVE` | `test_reserve.py` | 18 |
-| **Jumlah** | | **169** |
+| **Jumlah** | | **183** |
 
 Setiap berkas dijalankan dengan `python nama_berkas.py` dari foldernya. Validator proyek dijalankan dari akar repository:
 

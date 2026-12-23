@@ -1,0 +1,17 @@
+﻿wall,stiffness_MPa,soft_depth,wall_only_mm,wall_and_hill_mm,after_preload_mm,tilt_one_in,without_preload,with_preload
+utara,30,15,88,118,39,252,TIDAK,memenuhi
+utara,30,30,142,241,80,133,TIDAK,TIDAK
+utara,45,15,61,81,27,366,TIDAK,memenuhi
+utara,45,30,97,163,54,196,TIDAK,TIDAK
+utara,60,15,48,63,21,473,TIDAK,memenuhi
+utara,60,30,75,125,42,257,TIDAK,memenuhi
+utara,100,15,32,41,14,728,memenuhi,memenuhi
+utara,100,30,48,78,26,410,TIDAK,memenuhi
+selatan,30,15,64,96,32,251,TIDAK,memenuhi
+selatan,30,30,100,200,67,133,TIDAK,TIDAK
+selatan,45,15,44,66,22,364,TIDAK,memenuhi
+selatan,45,30,69,136,45,196,TIDAK,memenuhi
+selatan,60,15,35,51,17,470,TIDAK,memenuhi
+selatan,60,30,53,103,34,257,TIDAK,memenuhi
+selatan,100,15,23,33,11,721,memenuhi,memenuhi
+selatan,100,30,34,65,22,409,TIDAK,memenuhi

@@ -175,6 +175,8 @@ Elevasi tetap: air Y 62, dasar Y 56. **Data kanonis belum diubah.** Di luar tepi
 Pilihan lengkap: [pembuangan air bawah tanah](../UNDERGROUND-DRAINAGE-OPTIONS.md). Keputusannya milik ADR-004.
 
 ## 7. Dinding penahan Jingshan
+> Rancangan dan angka penurunan di bagian ini sudah diganti oleh [revisi dinding](../../14_NORTH_AXIS/JINGSHAN-WALL-REVISION.md).
+
 **Kedua dinding belum boleh dinyatakan aman.**
 
 | Rancangan, tanah 30° | Normal | Badai rancangan | Badai, jenuh penuh |
