@@ -71,8 +71,8 @@ Peta Qianlong 1747–1776 memperlihatkan plaza bertembok berbentuk T di selatan 
 
 | No. | Konflik | Tingkat | Usulan |
 |---:|---|---|---|
-| 1 | Forbidden City lama menutup lengan T, batang T, Daqingmen, dan halaman Zhengyangmen | Tinggi | ADR migrasi sebelum jalur dibangun |
-| 2 | Tembok luar lama melewati istana, memotong tembok Inner City di sisi barat, timur, dan selatan, serta jalan Qianmen | Tinggi | ADR migrasi untuk seluruh tembok |
+| 1 | Forbidden City lama menutup lengan T, batang T, Daqingmen, dan halaman Zhengyangmen | Tinggi | ADR-016, `PROPOSED` |
+| 2 | Tembok luar lama melewati istana, memotong tembok Inner City di sisi barat, timur, dan selatan, serta jalan Qianmen | Tinggi | ADR-017, `PROPOSED` |
 | 3 | Xuanwumen (X 1466) menghadap distrik Administrasi, dan Chongwenmen (X 3584) menghadap History Hall. Jalan ke utara tertutup | Tinggi | Belokkan jalan ke celah X 1601–1900 dan X 3101–3200, atau migrasikan parcel |
 | 4 | Jalan Qianmen melewati distrik Pasar lama | Sedang | Jadikan jalan pasar; lebarkan jalur tengah parcel dari 5 ke 41 lewat ADR |
 | 5 | Tembok selatan memotong jalan lingkar barat, jalan lingkar timur, dan akses Administrasi | Sedang | Gerbang kecil atau rute baru |

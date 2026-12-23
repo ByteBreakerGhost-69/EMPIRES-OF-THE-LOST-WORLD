@@ -624,3 +624,7 @@ Pemilik menandai tembok luar lama, jalan lingkar utara lama, dan Forbidden City 
 ### 23 Desember 2026: Z 5483 menjadi dasar perencanaan
 
 Pemilik memakai Z 5483 sebagai batas selatan Inner City untuk perencanaan, dengan status `PROPOSED`. Dampaknya ada di `11_MAP_GEOREFERENCE/CAPITAL_S2_IMPACT_REPORT.md` dan ADR-015. Target 5.000 × 10.000 blok tetap terpenuhi, dan perubahan proporsi ditandai `EXPANDED_CANON`. Data kanonis dan `ZONE_LAYOUT.csv` asli tidak diubah.
+
+### 23 Desember 2026: usulan ADR migrasi
+
+ADR-016 (Forbidden City lama) dan ADR-017 (tembok luar lama) disusun dengan status `PROPOSED`. Keduanya mengusulkan pengarsipan di tempat dan pemanfaatan ulang desain. Snapshot dan daftar checksum pelestarian ada di `08_DATA/`. Data kanonis, blueprint, dan aset lama tidak berubah.
