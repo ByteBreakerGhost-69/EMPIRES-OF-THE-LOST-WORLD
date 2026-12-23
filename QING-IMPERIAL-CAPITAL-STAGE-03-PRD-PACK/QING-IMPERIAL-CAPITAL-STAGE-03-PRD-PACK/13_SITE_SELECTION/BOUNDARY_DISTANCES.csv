@@ -1,0 +1,61 @@
+﻿case,from,to,clear_blocks,kind
+"C, badan GRID",Moat,History Hall,674.0,situs lama
+"C, badan GRID",Moat,Imperial Vault,69.0,situs lama
+"C, badan GRID",Moat,Militer,103.9,situs lama
+"C, badan GRID",Moat,Taman Timur,38.0,situs lama
+"C, badan GRID",Wumen,Imperial Vault,35.1,situs lama
+"C, badan GRID",Duanmen,Imperial Vault,32.0,situs lama
+"C, badan GRID",Tian'anmen,Imperial Vault,195.0,situs lama
+"C, badan GRID",Zhengyangmen,Pasar,180.0,situs lama
+"C, badan GRID",Wumen,Duanmen,307.2,jalur upacara
+"C, badan GRID",Duanmen,Tian'anmen,100.0,jalur upacara
+"C, badan GRID",Tian'anmen,Daqingmen,693.0,jalur upacara
+"C, badan GRID",Daqingmen,Zhengyangmen,290.0,jalur upacara
+"C, badan GRID",Zhengyangmen,Yongdingmen,1730.0,jalur upacara
+"C, badan GRID",Moat,Garis timur Imperial City (X 3130),18,garis usulan
+"C, badan GRID",Moat,Garis barat daya Imperial City (X 1640),63,garis usulan
+"C, badan GRID",Moat,Garis utara Imperial City (Z 1880),252,garis usulan
+"C, badan GRID",Moat,Zona danau Xiyuan (X 1600),45,zona usulan
+"C, badan GRID",Moat,Tembok utara Inner City (Z 1400),732,batas usulan
+"C, badan GRID",Duanmen,Zona Shejitan (X 2290),42,zona usulan
+"C, badan GRID",Duanmen,Zona Taimiao (X 2695),174,zona usulan
+"C, badan AXIS",Moat,History Hall,674.0,situs lama
+"C, badan AXIS",Moat,Imperial Vault,69.0,situs lama
+"C, badan AXIS",Moat,Militer,103.9,situs lama
+"C, badan AXIS",Moat,Taman Timur,38.0,situs lama
+"C, badan AXIS",Wumen,Imperial Vault,35.1,situs lama
+"C, badan AXIS",Duanmen,Imperial Vault,32.0,situs lama
+"C, badan AXIS",Tian'anmen,Imperial Vault,195.0,situs lama
+"C, badan AXIS",Zhengyangmen,Pasar,180.0,situs lama
+"C, badan AXIS",Wumen,Duanmen,314.3,jalur upacara
+"C, badan AXIS",Duanmen,Tian'anmen,99.2,jalur upacara
+"C, badan AXIS",Tian'anmen,Daqingmen,687.9,jalur upacara
+"C, badan AXIS",Daqingmen,Zhengyangmen,290.0,jalur upacara
+"C, badan AXIS",Zhengyangmen,Yongdingmen,1730.0,jalur upacara
+"C, badan AXIS",Moat,Garis timur Imperial City (X 3130),18,garis usulan
+"C, badan AXIS",Moat,Garis barat daya Imperial City (X 1640),63,garis usulan
+"C, badan AXIS",Moat,Garis utara Imperial City (Z 1880),252,garis usulan
+"C, badan AXIS",Moat,Zona danau Xiyuan (X 1600),45,zona usulan
+"C, badan AXIS",Moat,Tembok utara Inner City (Z 1400),732,batas usulan
+"C, badan AXIS",Duanmen,Zona Shejitan (X 2290),41,zona usulan
+"C, badan AXIS",Duanmen,Zona Taimiao (X 2695),173,zona usulan
+"C-barat, badan GRID",Moat,History Hall,680.0,situs lama
+"C-barat, badan GRID",Moat,Imperial Vault,70.2,situs lama
+"C-barat, badan GRID",Moat,Militer,67.0,situs lama
+"C-barat, badan GRID",Moat,Taman Timur,75.0,situs lama
+"C-barat, badan GRID",Wumen,Imperial Vault,37.0,situs lama
+"C-barat, badan GRID",Duanmen,Imperial Vault,32.0,situs lama
+"C-barat, badan GRID",Tian'anmen,Imperial Vault,195.0,situs lama
+"C-barat, badan GRID",Zhengyangmen,Pasar,180.0,situs lama
+"C-barat, badan GRID",Wumen,Duanmen,307.2,jalur upacara
+"C-barat, badan GRID",Duanmen,Tian'anmen,100.0,jalur upacara
+"C-barat, badan GRID",Tian'anmen,Daqingmen,693.0,jalur upacara
+"C-barat, badan GRID",Daqingmen,Zhengyangmen,290.0,jalur upacara
+"C-barat, badan GRID",Zhengyangmen,Yongdingmen,1730.0,jalur upacara
+"C-barat, badan GRID",Moat,Garis timur Imperial City (X 3130),55,garis usulan
+"C-barat, badan GRID",Moat,Garis barat daya Imperial City (X 1640),26,garis usulan
+"C-barat, badan GRID",Moat,Garis utara Imperial City (Z 1880),252,garis usulan
+"C-barat, badan GRID",Moat,Zona danau Xiyuan (X 1600),8,zona usulan
+"C-barat, badan GRID",Moat,Tembok utara Inner City (Z 1400),732,batas usulan
+"C-barat, badan GRID",Duanmen,Zona Shejitan (X 2290),5,zona usulan
+"C-barat, badan GRID",Duanmen,Zona Taimiao (X 2695),211,zona usulan

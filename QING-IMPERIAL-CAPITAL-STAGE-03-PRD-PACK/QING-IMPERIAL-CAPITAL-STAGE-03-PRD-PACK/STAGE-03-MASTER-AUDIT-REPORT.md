@@ -667,3 +667,7 @@ ADR-012 mengusulkan istana 1.201 × 1.551 blok, jangkar berupa blok, dan satu at
 ### 23 Desember 2026: ADR-012 disetujui
 
 Pemilik menetapkan ukuran Forbidden City 1.201 × 1.551 blok, diukur pada muka luar tembok istana, dengan satu blok pusat. Kebijakan pembulatan dan spesifikasi grid berlaku untuk geometri baru. Sudut resmi tetap 2,2° (ADR-005); 1:26 hanya perwakilan raster. Migrasi dicatat sebagai pekerjaan tersendiri. Data kanonis, blueprint lama, dan Kandidat C tidak berubah.
+
+### 23 Desember 2026: audit lokasi untuk ADR-002
+
+Kandidat C diaudit dengan geometri ADR-012 dan dibandingkan dengan seluruh titik di Inner City. Rekomendasinya menerima (2378, 3033) dengan syarat. ADR-002 tetap `PROPOSED` dan Kandidat C tetap `PROVISIONAL`. Hasilnya di folder `13_SITE_SELECTION/`.

@@ -1,0 +1,10 @@
+﻿item,size,blocks,x_min,x_max_exclusive,z_min,z_max_exclusive,world_x_min,world_x_max_exclusive,world_z_min,world_z_max_exclusive
+"Footprint, muka luar tembok",1201 x 1551,1862703,1749,3008,2236,3831,23249,24508,-2764,-1169
+Tepi luar jalur tanah,1241 x 1591,1974401,1728,3029,2215,3852,23228,24529,-2785,-1148
+Tepi luar moat,1401 x 1751,2453123,1645,3112,2132,3935,23145,24612,-2868,-1065
+"Wumen, badan (ukuran kerja)",305 x 177,53977,2255,2566,3759,3948,23755,24066,-1241,-1052
+"Duanmen (ukuran kerja, badan sejajar grid)",189 x 63,11907,2332,2521,4253,4316,23832,24021,-747,-684
+"Tian'anmen (ukuran kerja, badan sejajar grid)",189 x 63,11907,2338,2527,4416,4479,23838,24027,-584,-521
+"Daqingmen (ukuran kerja, badan sejajar grid)",61 x 21,1281,2431,2492,5172,5193,23931,23992,172,193
+"Zhengyangmen (ukuran kerja, badan sejajar grid)",177 x 37,6549,2385,2562,5483,5520,23885,24062,483,520
+"Yongdingmen (ukuran kerja, badan sejajar grid)",101 x 31,3131,2491,2592,7250,7281,23991,24092,2250,2281
