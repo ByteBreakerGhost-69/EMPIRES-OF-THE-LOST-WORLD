@@ -1,0 +1,100 @@
+diff --git a/QING-IMPERIAL-CAPITAL-STAGE-03-PRD-PACK/QING-IMPERIAL-CAPITAL-STAGE-03-PRD-PACK/01_GOVERNANCE/00-PACK-CHARTER-AND-DECISION-REGISTER.md b/QING-IMPERIAL-CAPITAL-STAGE-03-PRD-PACK/QING-IMPERIAL-CAPITAL-STAGE-03-PRD-PACK/01_GOVERNANCE/00-PACK-CHARTER-AND-DECISION-REGISTER.md
+--- a/QING-IMPERIAL-CAPITAL-STAGE-03-PRD-PACK/QING-IMPERIAL-CAPITAL-STAGE-03-PRD-PACK/01_GOVERNANCE/00-PACK-CHARTER-AND-DECISION-REGISTER.md
++++ b/QING-IMPERIAL-CAPITAL-STAGE-03-PRD-PACK/QING-IMPERIAL-CAPITAL-STAGE-03-PRD-PACK/01_GOVERNANCE/00-PACK-CHARTER-AND-DECISION-REGISTER.md
+@@ -13,7 +13,7 @@
+ | D-004 | Layered defence | OWNER_APPROVED | Preserve historical walls/gates where appropriate and design an additional expansion perimeter. |
+ | D-005 | Monumental Forbidden City | OWNER_APPROVED | A larger Minecraft compound is allowed, but its exact final geometry remains subject to repository migration and drawing validation. |
+ | D-006 | Mixed density | OWNER_APPROVED | Dense markets; medium residential/government; monumental palace; open gardens and water landscapes. |
+-| D-007 | Historical palace axis ~2.5° west of geographic north | OWNER_APPROVED AS DESIGN DIRECTION | Use only for the palace local frame pending source/map overlay; do not rotate all city streets. |
++| D-007 | Main palace and ceremonial axis 2.2° west of geographic north (previously ~2.5°; superseded by ADR-005, Accepted 2026-12-23) | OWNER_APPROVED AS DESIGN DECISION | Applies to the axis line only. Building bodies, palace wall shape, city walls and streets are decided separately; do not rotate all city streets. |
+ | D-008 | Integrated water and landscape | OWNER_APPROVED | Water, moat, rivers, lakes, canals, wells and drainage are planned with buildings. |
+ | D-009 | Multicultural architecture according to function | OWNER_APPROVED | Beijing/Han official architecture remains dominant; other traditions appear in suitable cultural/religious contexts. |
+ | D-010 | Underground Treasury, History Hall and Archive | OWNER_APPROVED | Monumental public museum-style complex; distinct public, staff, official and imperial access. |
+@@ -28,7 +28,7 @@
+ - City-local coordinate envelope `[0,5000) × [0,10000)`.
+ - Proposed local-to-world translation `(21500,-5000)` for the Bedrock envelope.
+ - Proposed Forbidden City centre local `(2600,3275)`, size 1,200 × 1,550 blocks.
+-- Proposed palace rotation 2.5° west of north, with cardinal city grid.
++- Main axis 2.2° west of north (ADR-005; the original proposal was 2.5°), with cardinal city grid.
+ - Proposed perimeter offset of 80–100 blocks inside envelope edges.
+ - Proposed water level around Y=62, subject to canonical terrain/hydrology rules.
+ - Proposed four-level museum concourse/archive/treasury concept. Actual floor levels, excavation depth and exact plan are not approved until survey and world-build-limit verification.
+diff --git a/QING-IMPERIAL-CAPITAL-STAGE-03-PRD-PACK/QING-IMPERIAL-CAPITAL-STAGE-03-PRD-PACK/01_GOVERNANCE/01-REPOSITORY-AUDIT-AND-MIGRATION-ADR.md b/QING-IMPERIAL-CAPITAL-STAGE-03-PRD-PACK/QING-IMPERIAL-CAPITAL-STAGE-03-PRD-PACK/01_GOVERNANCE/01-REPOSITORY-AUDIT-AND-MIGRATION-ADR.md
+--- a/QING-IMPERIAL-CAPITAL-STAGE-03-PRD-PACK/QING-IMPERIAL-CAPITAL-STAGE-03-PRD-PACK/01_GOVERNANCE/01-REPOSITORY-AUDIT-AND-MIGRATION-ADR.md
++++ b/QING-IMPERIAL-CAPITAL-STAGE-03-PRD-PACK/QING-IMPERIAL-CAPITAL-STAGE-03-PRD-PACK/01_GOVERNANCE/01-REPOSITORY-AUDIT-AND-MIGRATION-ADR.md
+@@ -47,7 +47,7 @@
+ - Local Forbidden City centre: `(2600,3275)`.
+ - Proposed dimensions: 1,200 X × 1,550 Z before rotation.
+ - Local origin is at the centre for the transform; building drawings use their own southwest-bottom local origin.
+-- Angle: 2.5° west of geographic north, based on a published interpretation to be independently checked against georeferenced historic maps.
++- Main axis angle: 2.2° west of geographic north (ADR-005). The original proposal was 2.5°, based on a published interpretation; the evidence check is in `11_MAP_GEOREFERENCE/AXIS_EVIDENCE_RECONCILIATION_REPORT.md`.
+ - The entire rotated polygon and moat/buffer must be validated against Imperial City, inner-city walls, neighbouring landmark parcels and the overall city bounds.
+ 
+ ## 6. Migration choices that must be presented to the owner
+diff --git a/QING-IMPERIAL-CAPITAL-STAGE-03-PRD-PACK/QING-IMPERIAL-CAPITAL-STAGE-03-PRD-PACK/README-FIRST.md b/QING-IMPERIAL-CAPITAL-STAGE-03-PRD-PACK/QING-IMPERIAL-CAPITAL-STAGE-03-PRD-PACK/README-FIRST.md
+--- a/QING-IMPERIAL-CAPITAL-STAGE-03-PRD-PACK/QING-IMPERIAL-CAPITAL-STAGE-03-PRD-PACK/README-FIRST.md
++++ b/QING-IMPERIAL-CAPITAL-STAGE-03-PRD-PACK/QING-IMPERIAL-CAPITAL-STAGE-03-PRD-PACK/README-FIRST.md
+@@ -3,7 +3,7 @@
+ **Pack version:** 0.1.0  
+ **Project:** EMPIRES OF THE LOST WORLD  
+ **Target setting:** Beijing and Qing imperial court, Qianlong era, around 1790  
+-**Owner-approved direction:** 5,000 × 10,000-block capital planning envelope; historically grounded Beijing core plus planned expanded districts; monumental Forbidden City; mixed urban density; layered defence; cardinal city grid with a separate 2.5° palace-axis proposal; integrated water, landscape and underground planning; multicultural architecture according to function.
++**Owner-approved direction:** 5,000 × 10,000-block capital planning envelope; historically grounded Beijing core plus planned expanded districts; monumental Forbidden City; mixed urban density; layered defence; cardinal city grid with a separate 2.2° main palace axis (ADR-005; first proposed as 2.5°); integrated water, landscape and underground planning; multicultural architecture according to function.
+ 
+ ## What this ZIP contains
+ 
+@@ -35,7 +35,7 @@
+ - Local `+X` = east; local `+Z` = south; north = `-Z`.
+ - World mapping proposed for the Bedrock 5,000 × 10,000 envelope: `worldX = 21500 + localX`, `worldZ = -5000 + localZ`.
+ - Bounds are minimum-inclusive / maximum-exclusive.
+-- The 2.5° historical-axis proposal applies to the Forbidden City local frame only. It does **not** rotate the entire city grid.
++- The 2.2° main axis (ADR-005) is a design decision for the Forbidden City axis and the ceremonial axis. It does **not** rotate the city grid, and it does not set the orientation of individual buildings.
+ - Every dimension is Minecraft blocks, not metres.
+ 
+ ## Important repository migration warning
+diff --git a/QING-IMPERIAL-CAPITAL-STAGE-03-PRD-PACK/QING-IMPERIAL-CAPITAL-STAGE-03-PRD-PACK/02_MASTERPLAN/14-HISTORICAL-MAP-GEOREFERENCE-AND-PLACEMENT-PRD.md b/QING-IMPERIAL-CAPITAL-STAGE-03-PRD-PACK/QING-IMPERIAL-CAPITAL-STAGE-03-PRD-PACK/02_MASTERPLAN/14-HISTORICAL-MAP-GEOREFERENCE-AND-PLACEMENT-PRD.md
+--- a/QING-IMPERIAL-CAPITAL-STAGE-03-PRD-PACK/QING-IMPERIAL-CAPITAL-STAGE-03-PRD-PACK/02_MASTERPLAN/14-HISTORICAL-MAP-GEOREFERENCE-AND-PLACEMENT-PRD.md
++++ b/QING-IMPERIAL-CAPITAL-STAGE-03-PRD-PACK/QING-IMPERIAL-CAPITAL-STAGE-03-PRD-PACK/02_MASTERPLAN/14-HISTORICAL-MAP-GEOREFERENCE-AND-PLACEMENT-PRD.md
+@@ -40,6 +40,8 @@
+ 
+ ## 5. 2.5-degree palace orientation
+ 
++> **Superseded for the main axis by ADR-005 (Accepted 2026-12-23): 2.2° west of geographic north.** The paper's text says 2.5°, but its Table 2 lists an azimuth of 177°40′, which is 2.33°. The project's own measurement of major north–south streets is about 1.65°, so a cardinal grid is a design choice. The original text is kept below.
++
+ Baratta & Magli (2021) report a 2.5° westward deviation of the Forbidden City axis and a surviving Ming wall section; they also report the wider urban grid they measured to be close to cardinal. This is a scholarly interpretation of Ming planning. The owner has selected the 2.5° orientation as a design direction for the palace. It must not be generalized to the entire city grid. The exact bearing used by the project must record whether it is geographic north, a true/magnetic azimuth, the paper's reference meridian, and the chosen sign convention.
+ 
+ The same study discusses the east and west side gates as displaced southward relative to the enclosure midline. Therefore:
+@@ -81,7 +83,7 @@
+ 
+ - At least two independent period-appropriate map sources compared for the historic city where available.
+ - Every exact coordinate has source, transform and confidence.
+-- The 2.5° palace-axis proposal does not rotate unrelated city roads without evidence.
++- The main axis angle (2.2°, ADR-005) does not rotate unrelated city roads or individual building bodies without a recorded decision.
+ - Side gate offsets are not guessed.
+ - Source distortion and uncertainty are disclosed.
+ - If a feature cannot be reliably placed, mark `UNPLACED` and move to owner review rather than fabricating precision.
+diff --git a/QING-IMPERIAL-CAPITAL-STAGE-03-PRD-PACK/QING-IMPERIAL-CAPITAL-STAGE-03-PRD-PACK/03_FORBIDDEN_CITY/03-FORBIDDEN-CITY-SITE-AND-TOP-DOWN-BLUEPRINT-PRD.md b/QING-IMPERIAL-CAPITAL-STAGE-03-PRD-PACK/QING-IMPERIAL-CAPITAL-STAGE-03-PRD-PACK/03_FORBIDDEN_CITY/03-FORBIDDEN-CITY-SITE-AND-TOP-DOWN-BLUEPRINT-PRD.md
+--- a/QING-IMPERIAL-CAPITAL-STAGE-03-PRD-PACK/QING-IMPERIAL-CAPITAL-STAGE-03-PRD-PACK/03_FORBIDDEN_CITY/03-FORBIDDEN-CITY-SITE-AND-TOP-DOWN-BLUEPRINT-PRD.md
++++ b/QING-IMPERIAL-CAPITAL-STAGE-03-PRD-PACK/QING-IMPERIAL-CAPITAL-STAGE-03-PRD-PACK/03_FORBIDDEN_CITY/03-FORBIDDEN-CITY-SITE-AND-TOP-DOWN-BLUEPRINT-PRD.md
+@@ -3,7 +3,7 @@
+ **Status:** Proposed site design; coordinate migration gate required.  
+ **Proposed local centre:** `(2600,3275)`  
+ **Proposed unrotated envelope:** 1,200 X × 1,550 Z blocks  
+-**Proposed orientation:** 2.5° west of geographic north, palace-local frame only.
++**Main axis:** 2.2° west of geographic north (ADR-005, Accepted 2026-12-23; first proposed as 2.5°). Building bodies and the palace wall shape are not set by this angle. Sections 3 and 4 still show the original 2.5° transform and anchor until ADR-002 and ADR-012 are decided.
+ 
+ ## 1. Objective
+ Create a monumental but historically legible Forbidden City compound, enlarged for Minecraft exploration while preserving the real palace's spatial hierarchy: south-facing ceremonial entrance, Outer Court in the south, Inner Court in the north, Six Eastern/Western Palaces, northern garden, eastern Ningshou precinct and separate service/security circulation.
+diff --git a/QING-IMPERIAL-CAPITAL-STAGE-03-PRD-PACK/QING-IMPERIAL-CAPITAL-STAGE-03-PRD-PACK/10_REFERENCES/HISTORICAL-REFERENCES-AND-PROVENANCE.md b/QING-IMPERIAL-CAPITAL-STAGE-03-PRD-PACK/QING-IMPERIAL-CAPITAL-STAGE-03-PRD-PACK/10_REFERENCES/HISTORICAL-REFERENCES-AND-PROVENANCE.md
+--- a/QING-IMPERIAL-CAPITAL-STAGE-03-PRD-PACK/QING-IMPERIAL-CAPITAL-STAGE-03-PRD-PACK/10_REFERENCES/HISTORICAL-REFERENCES-AND-PROVENANCE.md
++++ b/QING-IMPERIAL-CAPITAL-STAGE-03-PRD-PACK/QING-IMPERIAL-CAPITAL-STAGE-03-PRD-PACK/10_REFERENCES/HISTORICAL-REFERENCES-AND-PROVENANCE.md
+@@ -65,7 +65,8 @@
+ - Published: 28 April 2021.
+ - DOI / URL: https://doi.org/10.1007/s00004-021-00555-y
+ - Supports: the authors' measured interpretation that the Forbidden City axis and a surviving Ming wall section show a 2.5° westward deviation, while the average urban grid measured in their study is close to the cardinal points (error not exceeding 40 arcminutes). The paper interprets the skew in terms of magnetic orientation / compass feng shui.
+-- Limits: this is a scholarly interpretation of Ming Beijing, not a direct survey certificate for a Qing-era reconstruction. The project adopts 2.5° as an owner-approved design direction, but Claude must record it as a research-based hypothesis and validate the bearing against historic map overlays. Do not rotate the entire city grid.
++- Check on 2026-12-23: read in full. The text says 2.5°, but Table 2 lists azimuth 177°40′ (2.33°) for the Forbidden City. All values come from Google Earth, and the line measured is not stated.
++- Limits: this is a scholarly interpretation of Ming Beijing, not a direct survey certificate for a Qing-era reconstruction. The project first adopted 2.5° as an owner-approved design direction and now uses 2.2° for the main axis (ADR-005), but Claude must record it as a research-based hypothesis and validate the bearing against historic map overlays. Do not rotate the entire city grid.
+ 
+ ## Scholarly context
+ 
