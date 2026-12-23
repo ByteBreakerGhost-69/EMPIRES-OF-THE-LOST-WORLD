@@ -1,6 +1,6 @@
 # Kebijakan Pembulatan Koordinat
 
-**Status:** `PROPOSED`, bagian dari ADR-012. Belum berlaku sampai ADR-012 disetujui.
+**Status:** `ACCEPTED` bersama ADR-012, 23 Desember 2026. Berlaku untuk geometri baru; data dan blueprint lama tidak diubah.
 
 ## 1. Dua fungsi, dua kegunaan
 

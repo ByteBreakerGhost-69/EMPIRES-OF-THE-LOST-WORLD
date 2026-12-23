@@ -1,12 +1,29 @@
 # Spesifikasi Kuantisasi Grid Minecraft
 
-**Status:** `PROPOSED`, bagian dari ADR-012.
+**Status:** `ACCEPTED` bersama ADR-012, 23 Desember 2026.
 **Implementasi acuan:** `grid_quantization.py`. **Uji:** `python -m unittest test_grid_quantization`.
 
-## 1. Ruang dan blok
-- Blok `i` menempati `[i, i+1)`. Titik tengahnya `i + 0,5`. Aturan yang sama berlaku untuk X, Y, dan Z.
-- +X timur, +Z selatan, utara = −Z. Batas memakai minimum inklusif dan maksimum eksklusif.
-- Dunia = lokal + (21500, −5000). Transformasi ini berasal dari paket Stage 03 dan belum kanonis.
+## 1. Definisi matematis
+Berlaku sama untuk X, Y, dan Z. +X timur, +Z selatan, utara = −Z.
+
+| Istilah | Definisi |
+|---|---|
+| Titik | Bilangan real `x` |
+| Blok | Bilangan bulat `i`, yang menempati selang `[i, i + 1)` |
+| Pusat blok | `c(i) = i + 1/2` |
+| Garis grid | Bilangan bulat; garis `k` memisahkan blok `k − 1` dan blok `k` |
+| Tepi | Bilangan real; letak ideal suatu muka, sebelum menjadi garis grid |
+| Titik ke blok | `β(x) = ⌊x⌋` |
+| Tepi ke garis grid | `σ(x) = ⌊x + 1/2⌋` |
+| Batas | `[min, maks)`: blok `i` termasuk bila `min ≤ i < maks`; jumlahnya `n = maks − min` |
+| Pusat footprint | `(min + maks) / 2`; berupa satu blok hanya bila `n` ganjil |
+
+**Sifat yang dijamin:**
+- **Bebas bingkai.** Untuk bilangan bulat `k`: `β(x + k) = β(x) + k` dan `σ(x + k) = σ(x) + k`. Jadi lokal dan dunia selalu sepakat, juga untuk koordinat negatif.
+- **Jangkar.** Untuk blok pusat `j` dan `n` ganjil: `min = j − (n − 1)/2`, `maks = j + (n + 1)/2`, dan pusatnya `j + 1/2`.
+- **Tanpa celah.** Bentuk sejajar grid dengan tepi ideal `a` dan `b` mengisi blok yang memenuhi `a < i + 1/2 ≤ b`. Hasilnya tepat `[σ(a), σ(b))`, sehingga dua bentuk yang berbagi satu tepi tidak pernah bertumpuk atau berjarak.
+
+Dunia = lokal + (21500, −5000). Transformasi ini berasal dari paket Stage 03 dan belum kanonis.
 
 ## 2. Jangkar
 - **Jangkar adalah satu blok**, ditulis sebagai bilangan bulat, misalnya (2378, 3033).
@@ -25,7 +42,7 @@
 Bila satu muka sudah ditetapkan **dan** bangunan harus berpusat di sumbu, muka didahulukan, lalu blok pusatnya diturunkan. Contoh: Zhengyangmen bermula di Z 5483; dengan kedalaman kerja 37, blok pusatnya Z 5501.
 
 ## 4. Sumbu utama
-ADR-005 menetapkan 2,2°. Di grid, sumbu diwakili perbandingan bilangan bulat **1 blok ke barat setiap 26 blok ke utara**, yaitu 2,2026°. Selisihnya 0,19 blok di Yongdingmen.
+**Sudut resmi tetap 2,2° (ADR-005).** Khusus untuk rasterisasi, sumbu diwakili perbandingan bilangan bulat **1 blok ke barat setiap 26 blok ke utara**, yaitu 2,2026°. Selisihnya 0,19 blok di Yongdingmen.
 
 ```
 kolom(z) = jangkar_x + floor((2·(z − jangkar_z) + 26) / 52)
@@ -58,8 +75,20 @@ Blok (x, z) terisi bila titik tengahnya di dalam persegi panjang W × L yang ber
 
 Setiap bangunan baru wajib mengisi salah satu nilai. Tembok kota dan grid jalan tetap `GRID` pada rencana sekarang. Badan gerbang dan bentuk tembok istana masih `UNRESOLVED`.
 
-## 7. Asal gambar bangunan
+## 7. Lapisan Forbidden City
+**1.201 × 1.551 diukur pada muka luar tembok istana.** Semua lapisan memakai jangkar dan sumbu yang sama.
+
+| Lapisan | Rumus | Pada angka kerja |
+|---|---|---|
+| Area istana | (1.201 − 2t) × (1.551 − 2t) | 1.183 × 1.533 untuk t = 9 |
+| Footprint, muka luar tembok | 1.201 × 1.551 | 1.201 × 1.551 |
+| Tepi luar jalur tanah | + 2 × 20 | 1.241 × 1.591 |
+| Tepi luar moat | + 2 × (20 + 80) | 1.401 × 1.751 |
+
+Tebal tembok, jalur tanah, dan moat masih angka kerja. Badan gerbang yang menjorok, menara sudut, jembatan, dan barbikan dicatat sebagai struktur sendiri dan tidak menambah ukuran istana.
+
+## 8. Asal gambar bangunan
 Blueprint baru memakai sudut **barat laut-bawah** sebagai (0, 0, 0), sehingga ketiga sumbu bertambah searah dunia. Blueprint lama yang memakai barat daya tetap berlaku. Konversinya: `z_baratlaut = L − 1 − z_baratdaya`.
 
-## 8. Kecocokan dengan Minecraft
+## 9. Kecocokan dengan Minecraft
 Entitas dan NPC berdiri di tengah blok, `x + 0,5`. Itu sama dengan `Vec3.atBottomCenterOf` yang sudah dipakai di pengujian mod.

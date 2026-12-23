@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""ADR-012 (PROPOSED) simulation: the 1,200 x 1,550 and 1,201 x 1,551 palace on real Minecraft blocks, with gates, wall and moat.
+"""ADR-012 simulation: the 1,200 x 1,550 and 1,201 x 1,551 palace on real Minecraft blocks, with gates, wall and moat.
 Reads canonical and project data, never writes it; places no block. Usage: palace_quantization_simulation.py [--table FILE] [--compare FILE] [--svg FILE]"""
 import csv, math, sys
 from pathlib import Path
@@ -102,7 +102,7 @@ def run(z):
     r = g.row(z, A, 1201, 1551, False); return r or (None, None)
 def svg(path):
     E_, O_ = '#d2691e', '#1f5fa8'; t = []; txt = lambda x, y, v, sz=12, col='#222', a='start', b=False: t.append(f'<text x="{x:.1f}" y="{y:.1f}" font-size="{sz}" fill="{col}" text-anchor="{a}"' + (' font-weight="bold"' if b else '') + f'>{v}</text>')
-    txt(40, 34, 'Istana 1.200 × 1.550 dan 1.201 × 1.551 di grid Minecraft (PROPOSED)', 20, b=True); txt(40, 54, 'Setiap kotak kecil adalah satu blok. Koordinat lokal. Simulasi saja; tidak ada blok yang dipasang dan tidak ada data kanonis yang berubah.', 12, '#555')
+    txt(40, 34, 'Istana 1.200 × 1.550 dan 1.201 × 1.551 di grid Minecraft (simulasi ADR-012)', 20, b=True); txt(40, 54, 'Setiap kotak kecil adalah satu blok. Koordinat lokal. Simulasi saja; tidak ada blok yang dipasang dan tidak ada data kanonis yang berubah.', 12, '#555')
     k = .165; X = lambda x: 40+(x-1560)*k; Y = lambda z: 100+(z-2080)*k; txt(40, 82, 'Letak keseluruhan', 14, b=True); txt(40, 96, 'Kedua garis berimpit; bedanya hanya 1 blok', 11, '#555'); t.append(f'<rect x="40" y="100" width="{1700*k:.0f}" height="{5250*k:.0f}" fill="#faf8f2" stroke="#999"/>')
     line = lambda pts, col, w=1.4, d='', f='none': t.append('<polygon points="' + ' '.join(f'{X(a):.1f},{Y(b):.1f}' for a, b in pts) + f'" fill="{f}" stroke="{col}" stroke-width="{w}"' + (f' stroke-dasharray="{d}"' if d else '') + '/>')
     for n, r in SITES.items():

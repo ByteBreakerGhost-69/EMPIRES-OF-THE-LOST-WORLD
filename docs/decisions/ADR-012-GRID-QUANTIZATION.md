@@ -1,6 +1,7 @@
 # ADR-012 — Kuantisasi grid, pembulatan koordinat, dan ukuran ganjil/genap
 
-- Status: **Proposed**, menunggu persetujuan pemilik proyek
+- Status: **Accepted**, pilihan B (1.201 × 1.551), disetujui pemilik pada 23 Desember 2026 dengan ketentuan di bagian Keputusan
+- Riwayat: Proposed, lalu Accepted; keduanya 23 Desember 2026
 - Tanggal: 2026-12-23
 - Pemilik keputusan: pemilik proyek
 - PRD terkait: `docs/03`, `docs/04`, `docs/05`; Stage 03 PRD 01, 03, 10, 12; ADR-001, ADR-002, ADR-005, ADR-015
@@ -14,7 +15,7 @@ Istana direncanakan 1.200 × 1.550 blok dan ADR-001 menyerahkan soal ganjil atau
 |---|---|---|---|
 | Batas | Minimum inklusif, maksimum eksklusif | Sama | Sejalan |
 | Pusat | **Satu blok**; `min = pusat − (n−1)/2` | **Titik** di sudut blok | Selisih setengah blok |
-| Ukuran situs bertempat tetap | **54 dari 54 ganjil** | Genap: 1.200 × 1.550 | Bertentangan |
+| Ukuran situs bertempat tetap | **54 dari 54 dimensi ganjil** (27 catatan) | Genap: 1.200 × 1.550 | Bertentangan |
 | Validator | Rumusnya hanya bisa dipenuhi ukuran ganjil | Tidak memeriksa | Istana genap tidak bisa didaftarkan |
 | Pembulatan | Tidak diatur | Setengah menjauhi nol | Lokal dan dunia bisa berselisih 1 blok |
 | Dunia | Bilangan bulat | Lokal + (21500, −5000) | Sejalan; transformasi belum kanonis |
@@ -25,7 +26,7 @@ Istana direncanakan 1.200 × 1.550 blok dan ADR-001 menyerahkan soal ganjil atau
 
 ## Pilihan ukuran istana
 
-| | A. 1.200 × 1.550 | **B. 1.201 × 1.551 (disarankan)** |
+| | A. 1.200 × 1.550 (ditolak) | **B. 1.201 × 1.551 (dipilih)** |
 |---|---|---|
 | Luas nominal | 1.860.000 | 1.862.751 |
 | Pusat | Pertemuan empat blok | Satu blok, (2378, 3033) |
@@ -41,17 +42,53 @@ Istana direncanakan 1.200 × 1.550 blok dan ADR-001 menyerahkan soal ganjil atau
 
 Secara visual keduanya hampir sama. Perbedaannya ada pada cara membangun dan mencatatnya.
 
-## Usulan keputusan
-1. **Ukuran istana 1.201 × 1.551 blok**, dengan jangkar satu blok.
-2. **Jangkar adalah blok.** Titik geometrisnya berada di tengah blok, `+0,5`.
-3. **Footprint yang berpusat pada blok wajib ganjil.** Tembok, pita air, dan zona yang diikat pada satu muka boleh genap.
-4. **Dua fungsi pembulatan saja:** `floor(x)` untuk titik menjadi blok, dan `floor(x + 0,5)` untuk tepi menjadi garis grid. Pembulatan bawaan bahasa dilarang.
-5. **Dibulatkan sekali**, dari nilai ideal, dan tidak pernah saat transformasi.
-6. **Sumbu 2,2° diwakili 1:26** dan dihitung dengan bilangan bulat. Bentuk miring dirasterkan dengan uji titik tengah blok.
-7. **Setiap bangunan mencatat orientasi badannya sendiri:** `GRID`, `AXIS`, atau `UNRESOLVED`. Tidak ada rotasi otomatis.
-8. **Asal gambar blueprint baru: barat laut-bawah.**
+## Keputusan
 
-Rinciannya di `COORDINATE-ROUNDING-POLICY.md` dan `GRID-QUANTIZATION-SPECIFICATION.md`.
+### 1. Ukuran utama
+**Forbidden City berukuran 1.201 blok (timur–barat) × 1.551 blok (utara–selatan), diukur pada muka luar tembok istana.**
+
+- Pusat geometrisnya **satu blok** pada kedua sumbu. Di tiap sisi blok itu ada 600 blok timur–barat dan 775 blok utara–selatan.
+- Simetri putar 180° wajib dipertahankan.
+- Ukuran dihitung di kerangka istana, sebelum dipetakan ke grid.
+
+Dasar definisinya: angka asli 753 × 961 m dari Museum Istana cocok dengan ukuran tembok hasil pengukuran peta, sekitar 751 × 962 m.
+
+| Lapisan | Yang diukur | Ukuran | Status |
+|---|---|---|---|
+| Area istana | Di dalam muka dalam tembok | (1.201 − 2t) × (1.551 − 2t), dengan t = tebal tembok | Menunggu tebal tembok |
+| Tembok istana | Antara muka dalam dan muka luar | Tebal t; uji memakai 9 | `UNRESOLVED` |
+| **Footprint Forbidden City** | **Sampai muka luar tembok** | **1.201 × 1.551** | **`ACCEPTED`** |
+| Jalur tanah | Antara tembok dan parit | Lebar 20; tepi luar 1.241 × 1.591 | Angka kerja |
+| Moat (Tongzihe) | Air di luar jalur tanah | Lebar 80; tepi luar 1.401 × 1.751 | Angka kerja |
+| Area luar | Di luar tepi luar moat | – | Bukan bagian ukuran istana |
+
+**Tidak termasuk dalam 1.201 × 1.551:**
+- **Badan gerbang yang menjorok.** Wumen, pada ukuran kerja, menjorok sekitar 140 blok ke selatan garis tembok.
+- **Menara sudut** yang menonjol keluar dari tembok.
+- **Moat, jalur tanah, dan jembatan.**
+- **Barbikan.** Istana tidak punya barbikan dalam rencana ini. Barbikan Zhengyangmen adalah bagian tembok kota dan tetap `UNRESOLVED` di ADR-015.
+
+Bila bentuk tembok yang dipilih nanti tidak siku, bagian ukuran ini dibuka kembali.
+
+### 2. Kebijakan koordinat
+1. **Jangkar adalah blok.** Titik geometrisnya berada di tengah blok, `+0,5`.
+2. **Titik menjadi blok:** `floor(x)`.
+3. **Tepi menjadi garis grid:** `floor(x + 0,5)`.
+4. **Pembulatan bawaan bahasa pemrograman dilarang.**
+5. **Pembulatan hanya sekali**, pada tahap kuantisasi akhir, dari nilai ideal. Tidak pernah saat transformasi.
+6. **Footprint yang berpusat pada blok wajib ganjil.** Benda yang diikat pada satu muka, seperti tembok, pita air, dan zona, boleh genap.
+7. **Asal gambar blueprint baru:** sudut barat laut-bawah.
+
+Definisi matematis titik, tepi, pusat blok, dan batas ada di `GRID-QUANTIZATION-SPECIFICATION.md`, bagian 1.
+
+### 3. Rotasi
+1. **ADR-005 tetap standar resmi: 2,2°.** Bila ada perbedaan, ADR-005 yang berlaku.
+2. **1:26 hanya perwakilan raster** yang mendekati sudut itu (2,2026°). Angka ini tidak boleh dicatat sebagai sudut resmi.
+3. **Setiap struktur punya orientasi sendiri:** `GRID`, `AXIS`, atau `UNRESOLVED`. Tidak ada rotasi otomatis dan tidak ada nilai bawaan.
+
+### 4. Perlindungan keputusan lama
+- Koordinat Kandidat C, ADR-005, ADR-015, ke-27 catatan situs kanonis (54 dimensi), dan blueprint lama **tidak berubah** karena keputusan ini.
+- Migrasi adalah **pekerjaan tersendiri**. Setiap langkahnya memerlukan diff, persetujuan, dan rollback.
 
 ## Alasan
 - **Satu konvensi.** Ukuran ganjil mengikuti seluruh data kanonis. Pilihan A memerlukan pengecualian permanen atau perubahan validator.
@@ -59,7 +96,7 @@ Rinciannya di `COORDINATE-ROUNDING-POLICY.md` dan `GRID-QUANTIZATION-SPECIFICATI
 - **Hasil yang sama di setiap bahasa.** Pembulatan bawaan Python, .NET, Java, dan JavaScript berbeda untuk nilai setengah. Rumus bilangan bulat 1:26 tidak bergantung pada itu.
 - **Biaya kecil.** Selisihnya satu blok di dua sisi, dan semua jarak minimal tetap terpenuhi.
 
-**Yang tidak mendukung pilihan B:** simetri cerminnya tidak lebih baik, dan sumbunya memerlukan aturan untuk kasus seri. Bila blueprint tidak memakai bukaan dan jalan ganjil, keunggulannya mengecil.
+**Kelemahan pilihan B:** simetri cerminnya tidak lebih baik, dan sumbunya memerlukan aturan untuk kasus seri. Bila blueprint tidak memakai bukaan dan jalan ganjil, keunggulannya mengecil.
 
 ## Hubungan dengan ADR yang sudah diterima
 
@@ -83,7 +120,7 @@ Rinciannya di `COORDINATE-ROUNDING-POLICY.md` dan `GRID-QUANTIZATION-SPECIFICATI
 | Koordinat | Simpan nilai lokal ideal, blok lokal, dan blok dunia |
 | Ukuran genap yang sudah ada | Tidak diubah diam-diam; ditandai untuk ditinjau |
 
-**File yang perlu diselaraskan bila disetujui.** Tidak ada yang diubah sekarang, dan masing-masing menunggu persetujuan terpisah.
+**Pekerjaan migrasi yang tercatat.** Tidak ada yang diterapkan oleh penerimaan ADR ini. Setiap baris menunggu diff dan persetujuan sendiri.
 
 | Kelompok | File | Dampak |
 |---|---|---|
@@ -113,6 +150,7 @@ Rinciannya di `COORDINATE-ROUNDING-POLICY.md` dan `GRID-QUANTIZATION-SPECIFICATI
 Status Kandidat C, bentuk dan tebal tembok istana, arah badan semua gerbang, ukuran gerbang, lebar jalan, dan tiga tumpang tindih di ADR-015.
 
 ## Kriteria penerimaan
+- Footprint pada muka luar tembok tepat 1.201 × 1.551 dengan satu blok pusat, dan simetri putar 180° sempurna.
 - 23 uji di `test_grid_quantization.py` lolos.
 - Hasil yang sama di Python, JavaScript, dan Java.
 - Tidak ada tabrakan baru, dan jarak ke situs lama minimal 32 blok.

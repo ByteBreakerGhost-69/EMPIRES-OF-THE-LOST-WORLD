@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Automated tests for ADR-012 (PROPOSED). Run: python -m unittest -v test_grid_quantization   (standard library only; reads canonical data, writes nothing)"""
+"""Automated tests for ADR-012. Run: python -m unittest -v test_grid_quantization   (standard library only; reads canonical data, writes nothing)"""
 import csv, json, math, random, shutil, subprocess, unittest
 from pathlib import Path
 import grid_quantization as g

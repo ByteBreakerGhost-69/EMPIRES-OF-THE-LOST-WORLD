@@ -663,3 +663,7 @@ Pemilik menetapkan batas selatan Inner City di Z lokal 5483 (dunia 483), sebagai
 ### 23 Desember 2026: draf ADR-012 disusun
 
 ADR-012 mengusulkan istana 1.201 × 1.551 blok, jangkar berupa blok, dan satu aturan pembulatan. Statusnya `PROPOSED`. Hasilnya ada di folder `12_GRID_QUANTIZATION/`. Kandidat C tetap `PROVISIONAL`, dan data kanonis tidak berubah.
+
+### 23 Desember 2026: ADR-012 disetujui
+
+Pemilik menetapkan ukuran Forbidden City 1.201 × 1.551 blok, diukur pada muka luar tembok istana, dengan satu blok pusat. Kebijakan pembulatan dan spesifikasi grid berlaku untuk geometri baru. Sudut resmi tetap 2,2° (ADR-005); 1:26 hanya perwakilan raster. Migrasi dicatat sebagai pekerjaan tersendiri. Data kanonis, blueprint lama, dan Kandidat C tidak berubah.

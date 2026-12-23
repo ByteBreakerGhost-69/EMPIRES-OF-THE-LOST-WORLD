@@ -1,6 +1,7 @@
 # Perbandingan Footprint 1.200 × 1.550 dan 1.201 × 1.551
 
-**Status:** `PROPOSED`, bagian dari ADR-012. Simulasi saja; tidak ada blok yang dipasang.
+**Status:** bukti pendukung ADR-012 (`ACCEPTED`, 1.201 × 1.551). Simulasi saja; tidak ada blok yang dipasang.
+**Yang diukur:** muka luar tembok istana, tanpa jalur tanah, moat, dan badan gerbang yang menjorok.
 **Hitung ulang:** `python palace_quantization_simulation.py`
 
 ![Perbandingan](ODD-EVEN-COMPARISON-MAP.svg)

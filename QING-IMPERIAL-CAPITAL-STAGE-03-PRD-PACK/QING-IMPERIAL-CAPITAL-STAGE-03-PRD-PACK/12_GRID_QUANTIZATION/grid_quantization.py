@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""ADR-012 (PROPOSED) reference functions for the Minecraft block grid. Pure functions; reads and writes nothing.
+"""ADR-012 reference functions for the Minecraft block grid. Pure functions; reads and writes nothing.
 
 Continuous space: block i covers [i, i+1) and its centre is i + 0.5. Axes: +X east, +Z south. World = local + (21500, -5000).
 Axis direction (ADR-005): 1 block west for every 26 blocks north, exactly rational, 2.2026 degrees. No float is needed to rasterise."""
