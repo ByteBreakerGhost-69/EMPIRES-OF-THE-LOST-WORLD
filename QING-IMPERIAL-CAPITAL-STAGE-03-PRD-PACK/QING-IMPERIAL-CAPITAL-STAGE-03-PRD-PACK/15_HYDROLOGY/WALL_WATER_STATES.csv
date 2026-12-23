@@ -1,0 +1,113 @@
+﻿phi,design,wall,state,class,sliding,overturning,bearing,eccentricity,pressure_kPa,thrust_kN,water_thrust_kN,result
+30,"ADR-008 sekarang, 11 dan 9",utara,"Drainase bekerja, moat Y 62,3",normal,1.67,4.47,2.21,0.03,260,804,4,TIDAK
+30,"ADR-008 sekarang, 11 dan 9",utara,"Drainase bekerja, moat Y 63",normal,1.66,4.33,2.04,0.028,255,800,0,TIDAK
+30,"ADR-008 sekarang, 11 dan 9",utara,"Setengah tersumbat, moat Y 62,3",terganggu,1.46,3.27,1.85,0.05,253,860,99,TIDAK
+30,"ADR-008 sekarang, 11 dan 9",utara,"Drainase bekerja, moat Y 64",terganggu,1.6,3.78,2.02,0.03,245,794,0,TIDAK
+30,"ADR-008 sekarang, 11 dan 9",utara,"Setengah tersumbat, moat Y 64",ekstrem,1.44,3.09,1.72,0.045,242,841,80,TIDAK
+30,"ADR-008 sekarang, 11 dan 9",utara,"Jenuh penuh, moat Y 62,3",ekstrem,1.09,2.24,0.96,0.109,262,1037,397,TIDAK
+30,"ADR-008 sekarang, 11 dan 9",utara,"Jenuh penuh, moat surut cepat ke Y 62",ekstrem,1.1,2.25,1.02,0.109,265,1038,397,TIDAK
+30,"ADR-008 sekarang, 11 dan 9",selatan,"Drainase bekerja, moat Y 62,3",normal,1.65,4.4,2.42,0.025,204,530,4,TIDAK
+30,"ADR-008 sekarang, 11 dan 9",selatan,"Drainase bekerja, moat Y 63",normal,1.63,4.22,2.2,0.022,200,526,0,TIDAK
+30,"ADR-008 sekarang, 11 dan 9",selatan,"Setengah tersumbat, moat Y 62,3",terganggu,1.46,3.33,2.06,0.043,199,563,60,TIDAK
+30,"ADR-008 sekarang, 11 dan 9",selatan,"Drainase bekerja, moat Y 64",terganggu,1.56,3.6,2.18,0.024,190,520,0,TIDAK
+30,"ADR-008 sekarang, 11 dan 9",selatan,"Setengah tersumbat, moat Y 64",ekstrem,1.44,3.1,1.93,0.036,188,544,40,TIDAK
+30,"ADR-008 sekarang, 11 dan 9",selatan,"Jenuh penuh, moat Y 62,3",ekstrem,1.11,2.31,1.16,0.096,204,670,240,TIDAK
+30,"ADR-008 sekarang, 11 dan 9",selatan,"Jenuh penuh, moat surut cepat ke Y 62",ekstrem,1.12,2.34,1.23,0.097,207,671,240,TIDAK
+30,"Usulan pertama, 15 dan 11",utara,"Drainase bekerja, moat Y 62,3",normal,1.83,5.72,3.21,-0.006,262,1064,4,memenuhi
+30,"Usulan pertama, 15 dan 11",utara,"Drainase bekerja, moat Y 63",normal,1.81,5.5,2.98,-0.008,260,1060,0,TIDAK
+30,"Usulan pertama, 15 dan 11",utara,"Setengah tersumbat, moat Y 62,3",terganggu,1.63,4.02,2.97,0.009,248,1120,99,memenuhi
+30,"Usulan pertama, 15 dan 11",utara,"Drainase bekerja, moat Y 64",terganggu,1.75,4.7,2.98,-0.008,250,1054,0,memenuhi
+30,"Usulan pertama, 15 dan 11",utara,"Setengah tersumbat, moat Y 64",ekstrem,1.6,3.77,2.85,0.003,237,1101,80,memenuhi
+30,"Usulan pertama, 15 dan 11",utara,"Jenuh penuh, moat Y 62,3",ekstrem,1.29,2.78,2.0,0.045,245,1297,397,memenuhi
+30,"Usulan pertama, 15 dan 11",utara,"Jenuh penuh, moat surut cepat ke Y 62",ekstrem,1.3,2.8,2.07,0.046,247,1298,397,memenuhi
+30,"Usulan pertama, 15 dan 11",selatan,"Drainase bekerja, moat Y 62,3",normal,1.75,5.16,3.14,0.001,202,633,4,memenuhi
+30,"Usulan pertama, 15 dan 11",selatan,"Drainase bekerja, moat Y 63",normal,1.74,4.93,2.88,-0.002,199,629,0,TIDAK
+30,"Usulan pertama, 15 dan 11",selatan,"Setengah tersumbat, moat Y 62,3",terganggu,1.57,3.82,2.78,0.016,197,666,60,memenuhi
+30,"Usulan pertama, 15 dan 11",selatan,"Drainase bekerja, moat Y 64",terganggu,1.66,4.13,2.89,-0.001,189,623,0,memenuhi
+30,"Usulan pertama, 15 dan 11",selatan,"Setengah tersumbat, moat Y 64",ekstrem,1.55,3.53,2.66,0.008,185,647,40,memenuhi
+30,"Usulan pertama, 15 dan 11",selatan,"Jenuh penuh, moat Y 62,3",ekstrem,1.24,2.67,1.83,0.055,196,773,240,TIDAK
+30,"Usulan pertama, 15 dan 11",selatan,"Jenuh penuh, moat surut cepat ke Y 62",ekstrem,1.25,2.69,1.92,0.056,198,773,240,TIDAK
+30,"15 dan 11, isian kerikil",utara,"Drainase bekerja, moat Y 62,3",normal,2.46,7.13,4.22,-0.013,256,759,4,memenuhi
+30,"15 dan 11, isian kerikil",utara,"Drainase bekerja, moat Y 63",normal,2.44,6.76,3.94,-0.016,254,754,0,memenuhi
+30,"15 dan 11, isian kerikil",utara,"Setengah tersumbat, moat Y 62,3",terganggu,2.12,4.57,4.18,0.001,234,826,99,memenuhi
+30,"15 dan 11, isian kerikil",utara,"Drainase bekerja, moat Y 64",terganggu,2.36,5.53,3.99,-0.016,244,750,0,memenuhi
+30,"15 dan 11, isian kerikil",utara,"Setengah tersumbat, moat Y 64",ekstrem,2.1,4.21,3.94,-0.006,228,807,80,memenuhi
+30,"15 dan 11, isian kerikil",utara,"Jenuh penuh, moat Y 62,3",ekstrem,1.55,2.95,2.83,0.037,232,1038,397,memenuhi
+30,"15 dan 11, isian kerikil",utara,"Jenuh penuh, moat surut cepat ke Y 62",ekstrem,1.56,2.98,2.92,0.038,234,1038,397,memenuhi
+30,"15 dan 11, isian kerikil",selatan,"Drainase bekerja, moat Y 62,3",normal,2.36,6.37,4.18,-0.008,197,452,4,memenuhi
+30,"15 dan 11, isian kerikil",selatan,"Drainase bekerja, moat Y 63",normal,2.34,6.0,3.85,-0.011,194,447,0,memenuhi
+30,"15 dan 11, isian kerikil",selatan,"Setengah tersumbat, moat Y 62,3",terganggu,2.04,4.35,3.98,0.006,185,491,60,memenuhi
+30,"15 dan 11, isian kerikil",selatan,"Drainase bekerja, moat Y 64",terganggu,2.24,4.79,3.92,-0.011,184,443,0,memenuhi
+30,"15 dan 11, isian kerikil",selatan,"Setengah tersumbat, moat Y 64",ekstrem,2.03,3.96,3.85,-0.002,175,472,40,memenuhi
+30,"15 dan 11, isian kerikil",selatan,"Jenuh penuh, moat Y 62,3",ekstrem,1.49,2.84,2.63,0.046,184,619,240,memenuhi
+30,"15 dan 11, isian kerikil",selatan,"Jenuh penuh, moat surut cepat ke Y 62",ekstrem,1.5,2.88,2.73,0.047,186,620,240,memenuhi
+30,"15 dan 13, isian kerikil, bantalan 3",utara,"Drainase bekerja, moat Y 62,3",normal,2.46,7.13,6.69,-0.013,256,759,4,memenuhi
+30,"15 dan 13, isian kerikil, bantalan 3",utara,"Drainase bekerja, moat Y 63",normal,2.44,6.76,6.41,-0.016,254,754,0,memenuhi
+30,"15 dan 13, isian kerikil, bantalan 3",utara,"Setengah tersumbat, moat Y 62,3",terganggu,2.12,4.57,6.54,0.001,234,826,99,memenuhi
+30,"15 dan 13, isian kerikil, bantalan 3",utara,"Drainase bekerja, moat Y 64",terganggu,2.36,5.53,6.48,-0.016,244,750,0,memenuhi
+30,"15 dan 13, isian kerikil, bantalan 3",utara,"Setengah tersumbat, moat Y 64",ekstrem,2.1,4.21,6.31,-0.006,228,807,80,memenuhi
+30,"15 dan 13, isian kerikil, bantalan 3",utara,"Jenuh penuh, moat Y 62,3",ekstrem,1.55,2.95,4.67,0.037,232,1038,397,memenuhi
+30,"15 dan 13, isian kerikil, bantalan 3",utara,"Jenuh penuh, moat surut cepat ke Y 62",ekstrem,1.56,2.98,4.76,0.038,234,1038,397,memenuhi
+30,"15 dan 13, isian kerikil, bantalan 3",selatan,"Drainase bekerja, moat Y 62,3",normal,2.47,7.2,7.44,-0.023,212,531,4,memenuhi
+30,"15 dan 13, isian kerikil, bantalan 3",selatan,"Drainase bekerja, moat Y 63",normal,2.45,6.75,7.1,-0.026,210,527,0,memenuhi
+30,"15 dan 13, isian kerikil, bantalan 3",selatan,"Setengah tersumbat, moat Y 62,3",terganggu,2.18,4.83,7.32,-0.011,196,571,60,memenuhi
+30,"15 dan 13, isian kerikil, bantalan 3",selatan,"Drainase bekerja, moat Y 64",terganggu,2.35,5.31,7.17,-0.027,200,523,0,memenuhi
+30,"15 dan 13, isian kerikil, bantalan 3",selatan,"Setengah tersumbat, moat Y 64",ekstrem,2.16,4.37,7.04,-0.02,190,551,40,memenuhi
+30,"15 dan 13, isian kerikil, bantalan 3",selatan,"Jenuh penuh, moat Y 62,3",ekstrem,1.64,3.17,5.86,0.02,184,699,240,memenuhi
+30,"15 dan 13, isian kerikil, bantalan 3",selatan,"Jenuh penuh, moat surut cepat ke Y 62",ekstrem,1.65,3.21,5.98,0.021,186,699,240,memenuhi
+28,"ADR-008 sekarang, 11 dan 9",utara,"Drainase bekerja, moat Y 62,3",normal,1.43,3.97,1.29,0.038,273,970,4,TIDAK
+28,"ADR-008 sekarang, 11 dan 9",utara,"Drainase bekerja, moat Y 63",normal,1.41,3.86,1.17,0.036,268,966,0,TIDAK
+28,"ADR-008 sekarang, 11 dan 9",utara,"Setengah tersumbat, moat Y 62,3",terganggu,1.27,3.03,1.06,0.059,267,1018,99,TIDAK
+28,"ADR-008 sekarang, 11 dan 9",utara,"Drainase bekerja, moat Y 64",terganggu,1.37,3.44,1.14,0.038,258,959,0,TIDAK
+28,"ADR-008 sekarang, 11 dan 9",utara,"Setengah tersumbat, moat Y 64",ekstrem,1.25,2.88,0.97,0.054,255,999,80,TIDAK
+28,"ADR-008 sekarang, 11 dan 9",utara,"Jenuh penuh, moat Y 62,3",ekstrem,0.99,2.16,0.55,0.116,275,1170,397,TIDAK
+28,"ADR-008 sekarang, 11 dan 9",utara,"Jenuh penuh, moat surut cepat ke Y 62",ekstrem,1.0,2.17,0.59,0.116,277,1171,397,TIDAK
+28,"ADR-008 sekarang, 11 dan 9",selatan,"Drainase bekerja, moat Y 62,3",normal,1.41,3.92,1.41,0.033,214,640,4,TIDAK
+28,"ADR-008 sekarang, 11 dan 9",selatan,"Drainase bekerja, moat Y 63",normal,1.39,3.79,1.26,0.031,210,635,0,TIDAK
+28,"ADR-008 sekarang, 11 dan 9",selatan,"Setengah tersumbat, moat Y 62,3",terganggu,1.27,3.08,1.19,0.051,210,668,60,TIDAK
+28,"ADR-008 sekarang, 11 dan 9",selatan,"Drainase bekerja, moat Y 64",terganggu,1.34,3.3,1.23,0.033,200,628,0,TIDAK
+28,"ADR-008 sekarang, 11 dan 9",selatan,"Setengah tersumbat, moat Y 64",ekstrem,1.25,2.89,1.08,0.045,198,649,40,TIDAK
+28,"ADR-008 sekarang, 11 dan 9",selatan,"Jenuh penuh, moat Y 62,3",ekstrem,1.01,2.22,0.67,0.104,215,759,240,TIDAK
+28,"ADR-008 sekarang, 11 dan 9",selatan,"Jenuh penuh, moat surut cepat ke Y 62",ekstrem,1.02,2.24,0.72,0.104,217,760,240,TIDAK
+28,"Usulan pertama, 15 dan 11",utara,"Drainase bekerja, moat Y 62,3",normal,1.56,5.07,1.99,-0.001,267,1285,4,TIDAK
+28,"Usulan pertama, 15 dan 11",utara,"Drainase bekerja, moat Y 63",normal,1.54,4.9,1.83,-0.003,265,1280,0,TIDAK
+28,"Usulan pertama, 15 dan 11",utara,"Setengah tersumbat, moat Y 62,3",terganggu,1.41,3.74,1.75,0.014,258,1333,99,TIDAK
+28,"Usulan pertama, 15 dan 11",utara,"Drainase bekerja, moat Y 64",terganggu,1.49,4.28,1.81,-0.003,254,1273,0,TIDAK
+28,"Usulan pertama, 15 dan 11",utara,"Setengah tersumbat, moat Y 64",ekstrem,1.38,3.52,1.66,0.008,247,1313,80,TIDAK
+28,"Usulan pertama, 15 dan 11",utara,"Jenuh penuh, moat Y 62,3",ekstrem,1.16,2.68,1.18,0.05,255,1484,397,TIDAK
+28,"Usulan pertama, 15 dan 11",utara,"Jenuh penuh, moat surut cepat ke Y 62",ekstrem,1.17,2.7,1.23,0.051,257,1485,397,TIDAK
+28,"Usulan pertama, 15 dan 11",selatan,"Drainase bekerja, moat Y 62,3",normal,1.5,4.6,1.87,0.007,211,764,4,TIDAK
+28,"Usulan pertama, 15 dan 11",selatan,"Drainase bekerja, moat Y 63",normal,1.48,4.42,1.71,0.005,206,759,0,TIDAK
+28,"Usulan pertama, 15 dan 11",selatan,"Setengah tersumbat, moat Y 62,3",terganggu,1.36,3.54,1.64,0.022,205,792,60,TIDAK
+28,"Usulan pertama, 15 dan 11",selatan,"Drainase bekerja, moat Y 64",terganggu,1.42,3.79,1.69,0.005,196,752,0,TIDAK
+28,"Usulan pertama, 15 dan 11",selatan,"Setengah tersumbat, moat Y 64",ekstrem,1.34,3.3,1.53,0.015,194,773,40,TIDAK
+28,"Usulan pertama, 15 dan 11",selatan,"Jenuh penuh, moat Y 62,3",ekstrem,1.12,2.56,1.08,0.061,204,883,240,TIDAK
+28,"Usulan pertama, 15 dan 11",selatan,"Jenuh penuh, moat surut cepat ke Y 62",ekstrem,1.12,2.59,1.14,0.061,206,884,240,TIDAK
+28,"15 dan 11, isian kerikil",utara,"Drainase bekerja, moat Y 62,3",normal,2.46,7.13,3.19,-0.013,256,759,4,memenuhi
+28,"15 dan 11, isian kerikil",utara,"Drainase bekerja, moat Y 63",normal,2.44,6.76,2.97,-0.016,254,754,0,TIDAK
+28,"15 dan 11, isian kerikil",utara,"Setengah tersumbat, moat Y 62,3",terganggu,2.12,4.57,3.16,0.001,234,826,99,memenuhi
+28,"15 dan 11, isian kerikil",utara,"Drainase bekerja, moat Y 64",terganggu,2.36,5.53,3.01,-0.016,244,750,0,memenuhi
+28,"15 dan 11, isian kerikil",utara,"Setengah tersumbat, moat Y 64",ekstrem,2.1,4.21,2.97,-0.006,228,807,80,memenuhi
+28,"15 dan 11, isian kerikil",utara,"Jenuh penuh, moat Y 62,3",ekstrem,1.55,2.95,2.14,0.037,232,1038,397,memenuhi
+28,"15 dan 11, isian kerikil",utara,"Jenuh penuh, moat surut cepat ke Y 62",ekstrem,1.56,2.98,2.21,0.038,234,1038,397,memenuhi
+28,"15 dan 11, isian kerikil",selatan,"Drainase bekerja, moat Y 62,3",normal,2.36,6.37,3.17,-0.008,197,452,4,memenuhi
+28,"15 dan 11, isian kerikil",selatan,"Drainase bekerja, moat Y 63",normal,2.34,6.0,2.9,-0.011,194,447,0,TIDAK
+28,"15 dan 11, isian kerikil",selatan,"Setengah tersumbat, moat Y 62,3",terganggu,2.04,4.35,3.02,0.006,185,491,60,memenuhi
+28,"15 dan 11, isian kerikil",selatan,"Drainase bekerja, moat Y 64",terganggu,2.24,4.79,2.96,-0.011,184,443,0,memenuhi
+28,"15 dan 11, isian kerikil",selatan,"Setengah tersumbat, moat Y 64",ekstrem,2.03,3.96,2.91,-0.002,175,472,40,memenuhi
+28,"15 dan 11, isian kerikil",selatan,"Jenuh penuh, moat Y 62,3",ekstrem,1.49,2.84,2.0,0.046,184,619,240,memenuhi
+28,"15 dan 11, isian kerikil",selatan,"Jenuh penuh, moat surut cepat ke Y 62",ekstrem,1.5,2.88,2.08,0.047,186,620,240,memenuhi
+28,"15 dan 13, isian kerikil, bantalan 3",utara,"Drainase bekerja, moat Y 62,3",normal,2.46,7.13,5.12,-0.013,256,759,4,memenuhi
+28,"15 dan 13, isian kerikil, bantalan 3",utara,"Drainase bekerja, moat Y 63",normal,2.44,6.76,4.9,-0.016,254,754,0,memenuhi
+28,"15 dan 13, isian kerikil, bantalan 3",utara,"Setengah tersumbat, moat Y 62,3",terganggu,2.12,4.57,5.0,0.001,234,826,99,memenuhi
+28,"15 dan 13, isian kerikil, bantalan 3",utara,"Drainase bekerja, moat Y 64",terganggu,2.36,5.53,4.94,-0.016,244,750,0,memenuhi
+28,"15 dan 13, isian kerikil, bantalan 3",utara,"Setengah tersumbat, moat Y 64",ekstrem,2.1,4.21,4.82,-0.006,228,807,80,memenuhi
+28,"15 dan 13, isian kerikil, bantalan 3",utara,"Jenuh penuh, moat Y 62,3",ekstrem,1.55,2.95,3.58,0.037,232,1038,397,memenuhi
+28,"15 dan 13, isian kerikil, bantalan 3",utara,"Jenuh penuh, moat surut cepat ke Y 62",ekstrem,1.56,2.98,3.65,0.038,234,1038,397,memenuhi
+28,"15 dan 13, isian kerikil, bantalan 3",selatan,"Drainase bekerja, moat Y 62,3",normal,2.47,7.2,5.7,-0.023,212,531,4,memenuhi
+28,"15 dan 13, isian kerikil, bantalan 3",selatan,"Drainase bekerja, moat Y 63",normal,2.45,6.75,5.43,-0.026,210,527,0,memenuhi
+28,"15 dan 13, isian kerikil, bantalan 3",selatan,"Setengah tersumbat, moat Y 62,3",terganggu,2.18,4.83,5.61,-0.011,196,571,60,memenuhi
+28,"15 dan 13, isian kerikil, bantalan 3",selatan,"Drainase bekerja, moat Y 64",terganggu,2.35,5.31,5.49,-0.027,200,523,0,memenuhi
+28,"15 dan 13, isian kerikil, bantalan 3",selatan,"Setengah tersumbat, moat Y 64",ekstrem,2.16,4.37,5.39,-0.02,190,551,40,memenuhi
+28,"15 dan 13, isian kerikil, bantalan 3",selatan,"Jenuh penuh, moat Y 62,3",ekstrem,1.64,3.17,4.5,0.02,184,699,240,memenuhi
+28,"15 dan 13, isian kerikil, bantalan 3",selatan,"Jenuh penuh, moat surut cepat ke Y 62",ekstrem,1.65,3.21,4.6,0.021,186,699,240,memenuhi

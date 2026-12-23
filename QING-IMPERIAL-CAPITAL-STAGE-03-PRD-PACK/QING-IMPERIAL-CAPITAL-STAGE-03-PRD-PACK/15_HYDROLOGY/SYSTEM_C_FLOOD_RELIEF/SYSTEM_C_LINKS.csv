@@ -1,0 +1,42 @@
+﻿link,from,to,level_up,level_down,flow_l_s,control,use
+W02,Reservoir Barat Laut,Pintu air barat laut,64.001,63.003,1420.4,ambang,normal
+W03,Pintu air barat laut,Jishuitan,63.003,63.003,915.8,tanpa pintu,normal
+W04,Jishuitan,Houhai,63.003,63.003,910.3,tanpa pintu,normal
+W05,Houhai,Qianhai,63.003,63.002,901.3,tanpa pintu,normal
+W06,Qianhai,Beihai,63.002,62.502,574.6,ambang,normal
+W07,Beihai,Zhonghai,62.502,62.502,292.5,tanpa pintu,normal
+W08,Zhonghai,Nanhai,62.502,62.502,274.6,tanpa pintu,normal
+W09,Beihai,"Moat istana, sisi barat",62.502,62.303,267.3,ambang,normal
+W10,"Moat istana, sisi barat",Air Emas Dalam,62.303,62.206,92.2,ambang,normal
+W10b,Air Emas Dalam,"Moat istana, sisi timur",62.206,62.206,90.0,tanpa pintu,normal
+X1,"Moat istana, sisi barat","Moat istana, sisi timur",62.303,62.206,63.5,ambang,normal
+W11,"Moat istana, sisi barat","Air Emas Luar, hulu",62.303,62.106,92.2,ambang,normal
+W12,"Moat istana, sisi timur","Air Emas Luar, hilir",62.206,62.106,134.1,ambang,normal
+W13,Nanhai,"Air Emas Luar, hulu",62.502,62.106,267.0,ambang,normal
+W14,"Air Emas Luar, hulu","Air Emas Luar, hilir",62.106,62.106,358.5,tanpa pintu,normal
+W15,Qianhai,"Yuhe, hulu",63.002,62.204,320.2,ambang,normal
+W15b,"Yuhe, hulu",Yuhe hilir dan kanal buangan utama,62.204,62.105,227.4,ambang,normal
+W16,"Air Emas Luar, hilir",Yuhe hilir dan kanal buangan utama,62.106,62.105,490.0,tanpa pintu,normal
+W17,Yuhe hilir dan kanal buangan utama,Sungai Timur,62.105,62.0,799.7,ambang dan pintu satu arah,normal
+G01,"Yuhe, hulu",Lingkar Taman Timur,62.204,62.204,87.5,tanpa pintu,normal
+G02,Lingkar Taman Timur,Yuhe hilir dan kanal buangan utama,62.204,62.105,85.3,ambang,normal
+W18,Pintu air barat laut,Moat kota barat dan selatan,63.003,62.108,226.1,ambang,normal
+W19,Pintu air barat laut,Moat kota utara dan timur,63.003,62.108,278.1,ambang,normal
+W20,Moat kota barat dan selatan,Moat kota utara dan timur,62.108,62.108,212.6,tanpa pintu,normal
+W21,Moat kota utara dan timur,Sungai Timur,62.108,62.0,476.0,ambang dan pintu satu arah,normal
+D03,"Drainase selatan, barat","Drainase selatan, timur",62.094,62.094,96.7,tanpa pintu,normal
+D04,"Drainase selatan, timur",Kolam pengendap selatan,62.094,62.094,190.7,tanpa pintu,normal
+D05,Kolam pengendap selatan,Sungai Timur,62.094,62.0,128.1,ambang dan pintu satu arah,normal
+I01,Reservoir Barat Laut,Irigasi utara,64.001,62.105,208.4,ambang,normal
+I1b,Irigasi utara,Sungai Timur,62.105,62.0,204.6,ambang dan pintu satu arah,normal
+I02,Reservoir Barat Laut,Irigasi selatan,64.001,62.108,360.1,ambang,normal
+I03,Irigasi selatan,Sungai Timur,62.108,62.0,351.3,ambang dan pintu satu arah,normal
+X2,Yuhe hilir dan kanal buangan utama,Moat kota utara dan timur,,,0,"pintu, dibuka saat badai; lebar 21",banjir
+W22,Moat kota utara dan timur,"Drainase selatan, timur",,,0,ambang tetap dan pintu satu arah; lebar 41; ambang Y 62.2,banjir
+W25,Moat kota barat dan selatan,"Drainase selatan, barat",,,0,ambang tetap dan pintu satu arah; lebar 41; ambang Y 62.2,banjir
+W23,"Drainase selatan, barat",Padang tahan banjir,,,0,ambang tetap dan pintu satu arah; lebar 101; ambang Y 62.2,banjir
+I04,Irigasi selatan,Padang tahan banjir,,,0,ambang tetap dan pintu satu arah; lebar 21; ambang Y 62.4,banjir
+W24,Padang tahan banjir,Sungai Timur,,,0,pintu pengosongan; lebar 21; ambang Y 62.02,banjir
+O1,Yuhe hilir dan kanal buangan utama,Sungai Timur,,,0,ambang tetap dan klep satu arah; lebar 101; ambang Y 62.45,banjir
+O2,Moat kota utara dan timur,Sungai Timur,,,0,ambang tetap dan klep satu arah; lebar 61; ambang Y 62.45,banjir
+O3,Kolam pengendap selatan,Sungai Timur,,,0,ambang tetap dan klep satu arah; lebar 61; ambang Y 62.45,banjir

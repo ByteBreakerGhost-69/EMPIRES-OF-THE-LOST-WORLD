@@ -1,0 +1,15 @@
+﻿system,record,level_now,bed_now,level_needed,bed_needed,validator_rule
+C,qing:water/east_river_corridor,62,56,62,56,lulus
+C,qing:canal/east_garden_loop,62,57,62,57,lulus
+D,qing:water/east_river_corridor,62,56,61,55,GAGAL
+D,qing:canal/east_garden_loop,62,57,61,57,GAGAL
+C,baru: Reservoir Barat Laut,,,64,,GAGAL
+C,baru: Shichahai,,,63,,GAGAL
+C,baru: danau kekaisaran,,,62,,lulus
+C,baru: moat istana,,,62,,lulus
+C,baru: moat kota dan kanal buangan,,,62,,lulus
+D,baru: Reservoir Barat Laut,,,64,,GAGAL
+D,baru: Shichahai,,,63,,GAGAL
+D,baru: danau kekaisaran,,,62,,lulus
+D,baru: moat istana,,,61,,GAGAL
+D,baru: moat kota dan kanal buangan,,,61,,GAGAL

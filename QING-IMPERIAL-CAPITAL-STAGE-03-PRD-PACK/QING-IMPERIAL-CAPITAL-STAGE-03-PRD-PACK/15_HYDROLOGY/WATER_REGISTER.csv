@@ -1,0 +1,44 @@
+﻿id,name,kind,class,inlet,outlet,operating_level_y,bed_y,area_blocks2,width,upkeep_strip,gate_or_overflow,function,flow_m3s
+R1,Reservoir Barat Laut,kolam,EXPANDED_CANON,W01,W02+I01+I02,64.0,57,138000,,5,pelimpah lewat W02+I01+I02,Menampung dan mengendapkan air masuk,
+S1,Jishuitan (积水潭),kolam,HISTORICAL_CORE (urutan),W03,W04,63.0,58,67200,,5,pelimpah lewat W04,Danau pembagi pertama,
+S2,Houhai (后海),kolam,HISTORICAL_CORE (urutan),W04,W05,63.0,58,110000,,5,pelimpah lewat W05,Danau kota,
+S3,Qianhai (前海),kolam,HISTORICAL_CORE (urutan),W05,W06+W15,63.0,58,80000,,5,pelimpah lewat W06+W15,Danau pembagi: Yuhe dan danau istana,
+L1,Beihai (北海),kolam,HISTORICAL_CORE (urutan),W06,W07+W09,62.5,57,177600,,5,pelimpah lewat W07+W09,"Danau kekaisaran, sumber moat",
+L2,Zhonghai (中海),kolam,HISTORICAL_CORE (urutan),W07,W08,62.5,57,220800,,5,pelimpah lewat W08,Danau kekaisaran,
+L3,Nanhai (南海),kolam,HISTORICAL_CORE (urutan),W08,W13,62.5,57,90000,,5,pelimpah lewat W13,"Danau kekaisaran, sumber Sungai Air Emas Luar",
+MO,Moat Forbidden City (筒子河),kolam,HISTORICAL_CORE (urutan),W09+W10,W10+W11+W12,"62.30 barat, 62.21 timur",57,478722,,5,pelimpah lewat W10+W11+W12,Pertahanan dan penampung air istana,
+G1,Kolam Taman Timur,kolam,CANONICAL,G01,G02,62.2,57,25200,,5,pelimpah lewat G02,Lingkar kanal taman yang sudah ada di data kanonis,
+B1,Kolam pengendap dan penahan banjir selatan,kolam,EXPANDED_CANON,D04,D05,62.09,56,765000,,5,pelimpah lewat D05,Mengendapkan air kotor dan menahan banjir,
+W01,Masukan simulasi dari Yuquan–Changhe (长河),saluran,HISTORICAL_CORE (urutan),SOURCE,R1,64.0,58,1950,13,5,tanpa pintu; muka air sama di kedua ujung,Pasokan air bersih,
+W02,Saluran pintu utama reservoir,saluran,EXPANDED_CANON,R1,J1,63.0,58,1170,13,5,ambang dan pintu sorong; air turun dari Y 64 ke Y 63,Pasokan air bersih,1.42
+W03,Masukan kota lewat pintu air barat laut (铁棂闸),saluran,HISTORICAL_CORE (urutan),J1,S1,63.0,58,2860,13,5,jeruji di pintu air tembok kota,Pasokan air bersih,0.916
+W04,Jishuitan ke Houhai (德胜桥),saluran,HISTORICAL_CORE (urutan),S1,S2,63.0,58,910,13,5,tanpa pintu; muka air sama di kedua ujung,Pasokan air bersih,0.91
+W05,Houhai ke Qianhai,saluran,HISTORICAL_CORE (urutan),S2,S3,63.0,58,1170,13,5,tanpa pintu; muka air sama di kedua ujung,Pasokan air bersih,0.901
+W06,Qianhai ke Beihai (西步粮桥),saluran,HISTORICAL_CORE (urutan),S3,L1,62.5,57,5460,13,5,ambang dan pintu sorong (西步粮桥); air turun ke danau kekaisaran,Pasokan air bersih,0.575
+W07,Beihai ke Zhonghai,saluran,HISTORICAL_CORE (urutan),L1,L2,62.5,57,520,13,5,tanpa pintu; muka air sama di kedua ujung,Pasokan air bersih,0.292
+W08,Zhonghai ke Nanhai,saluran,HISTORICAL_CORE (urutan),L2,L3,62.5,57,4050,9,5,tanpa pintu; muka air sama di kedua ujung,Pasokan air bersih,0.275
+W09,"Beihai ke moat, masukan barat laut",saluran,HISTORICAL_CORE (urutan),L1,MO,62.3,57,611,13,5,pintu sorong,Pasokan air bersih,0.267
+W10,Sungai Air Emas Dalam (内金水河),saluran,HISTORICAL_CORE (urutan),MO,MO,62.21,58,26896,9,5,"pintu sorong di masukan, jeruji di keluaran",Air upacara dan pembuangan hujan istana,0.092
+W11,"Buangan barat daya moat, sisi Shejitan",saluran,HISTORICAL_CORE (urutan),MO,J2,62.11,57,5175,9,5,pintu sorong,Pembuangan air bersih dan air hujan,0.092
+W12,"Buangan tenggara moat, sisi Taimiao",saluran,HISTORICAL_CORE (urutan),MO,J3,62.11,57,8073,13,5,pintu sorong,Pembuangan air bersih dan air hujan,0.134
+W13,Nanhai ke Sungai Air Emas Luar,saluran,HISTORICAL_CORE (urutan),L3,J2,62.11,57,2249,13,5,ambang dan pintu sorong,Pasokan air bersih,0.267
+W14,Sungai Air Emas Luar (外金水河),saluran,HISTORICAL_CORE (urutan),J2,J3,62.11,57,25095,21,5,tanpa pintu; muka air sama di kedua ujung,Air upacara dan pembuangan hujan istana,0.358
+W15,Yuhe (玉河) lewat Jembatan Wanning (万宁桥),saluran,HISTORICAL_CORE (urutan),S3,J4,62.2,57,65091,13,5,ambang dan pintu sorong di hulu Jembatan Wanning (澄清闸),Pasokan air bersih,0.32
+W16,Kanal buangan utama timur,saluran,EXPANDED_CANON,J3,J4,62.11,57,27090,21,5,tanpa pintu; muka air sama di kedua ujung,Pembuangan air bersih dan air hujan,0.49
+W17,"Kanal buangan utama, ruas pintu sungai",saluran,EXPANDED_CANON,J4,RIVER,62.11,56,8526,29,5,katup satu arah dan pintu sorong,Pembuangan air bersih dan air hujan,0.8
+W18,Moat kota barat,saluran,HISTORICAL_CORE (urutan),J1,J5,62.11,57,83160,21,5,ambang dan pintu sorong,Pertahanan dan pengumpul hujan,0.226
+W19,Moat kota utara dan timur,saluran,HISTORICAL_CORE (urutan),J1,J6,62.11,57,176904,21,5,ambang dan pintu sorong,Pertahanan dan pengumpul hujan,0.278
+W20,Moat kota selatan (前三门护城河),saluran,HISTORICAL_CORE (urutan),J5,J6,62.11,57,83328,21,5,tanpa pintu; muka air sama di kedua ujung,Pertahanan dan pengumpul hujan,0.213
+W21,Buangan ke arah Tonghui (通惠河),saluran,HISTORICAL_CORE (urutan),J6,RIVER,62.11,56,5191,29,5,katup satu arah dan pintu sorong,Pembuangan air bersih dan air hujan,0.476
+D01,Saluran kotor Outer City barat,saluran,EXPANDED_CANON,DRAIN,J7,62.09,57,11200,7,5,tanpa pintu; muka air sama di kedua ujung,Drainase kotor Outer City,
+D02,Saluran kotor Outer City timur,saluran,EXPANDED_CANON,DRAIN,J8,62.09,57,11200,7,5,tanpa pintu; muka air sama di kedua ujung,Drainase kotor Outer City,
+D06,"Moat luar selatan, ruas barat",saluran,EXPANDED_CANON,DRAIN,J7,62.09,57,30030,21,5,tanpa pintu; muka air sama di kedua ujung,Drainase kotor Outer City,
+D03,"Moat luar selatan, pengumpul air kotor",saluran,EXPANDED_CANON,J7,J8,62.09,57,53445,21,5,tanpa pintu; muka air sama di kedua ujung,Drainase kotor Outer City,0.097
+D04,Masukan kolam pengendap,saluran,EXPANDED_CANON,J8,B1,62.09,57,8715,21,5,tanpa pintu; muka air sama di kedua ujung,Drainase kotor Outer City,0.191
+D05,Buangan kolam pengendap,saluran,EXPANDED_CANON,B1,RIVER,62.09,56,8033,29,5,katup satu arah dan pintu sorong,Pembuangan setelah diendapkan,0.128
+I01,Kanal irigasi utara,saluran,EXPANDED_CANON,R1,RIVER,62.1,57,47043,9,5,"pintu sorong di reservoir, katup satu arah di sungai",Pengairan ladang,0.208
+I02,Kanal irigasi barat dan selatan,saluran,EXPANDED_CANON,R1,J9,62.11,57,75600,9,5,pintu sorong di reservoir,Pengairan ladang,0.36
+I03,Ujung irigasi selatan,saluran,EXPANDED_CANON,J9,RIVER,62.11,57,32337,9,5,katup satu arah,Pengairan ladang,0.351
+G01,Masukan kolam Taman Timur,saluran,EXPANDED_CANON,W15,G1,62.2,57,1350,9,5,tanpa pintu; muka air sama di kedua ujung,Pasokan air bersih,0.087
+G02,Keluaran kolam Taman Timur,saluran,EXPANDED_CANON,G1,W15,62.2,57,1755,9,5,tanpa pintu; muka air sama di kedua ujung,Pembuangan air bersih dan air hujan,0.085
+W22,Pelimpah darurat moat kota ke kolam selatan,saluran,EXPANDED_CANON,J6,J8,62.6,57,38913,21,5,"ambang tetap Y 62,6 dan pintu satu arah",Hanya saat banjir,0

@@ -1,0 +1,25 @@
+﻿node,name,normal_level,bed,depth,block_layer,design_storm_level,volume_normal_1000m3
+R1,Reservoir Barat Laut,64.0,57,7.0,64,64.03,966
+J1,Pintu air barat laut,63.0,58,5.0,63,63.06,20
+S1,Jishuitan,63.0,58,5.0,63,63.06,341
+S2,Houhai,63.0,58,5.0,63,63.06,556
+S3,Qianhai,63.0,58,5.0,63,63.06,400
+L1,Beihai,62.5,57,5.5,62,62.93,1007
+L2,Zhonghai,62.5,57,5.5,62,62.93,1218
+L3,Nanhai,62.5,57,5.5,62,62.93,517
+MW,"Moat istana, sisi barat",62.3,57,5.3,62,62.93,1273
+IG,Air Emas Dalam,62.21,58,4.21,62,62.93,113
+ME,"Moat istana, sisi timur",62.21,57,5.21,62,62.93,1246
+J2,"Air Emas Luar, hulu",62.11,57,5.11,62,62.93,38
+J3,"Air Emas Luar, hilir",62.11,57,5.11,62,62.93,169
+JY,"Yuhe, hulu",62.2,57,5.2,62,62.92,339
+J4,Yuhe hilir dan kanal buangan utama,62.11,56,6.11,62,62.92,217
+G1,Lingkar Taman Timur,62.2,57,5.2,62,62.92,147
+J5,Moat kota barat dan selatan,62.11,57,5.11,62,62.91,850
+J6,Moat kota utara dan timur,62.11,57,5.11,62,62.92,930
+J7,"Drainase selatan, barat",62.09,57,5.09,62,62.78,210
+J8,"Drainase selatan, timur",62.09,57,5.09,62,62.78,374
+B1,Kolam pengendap selatan,62.09,56,6.09,62,62.78,4710
+J9,Irigasi selatan,62.11,57,5.11,62,62.94,551
+JN,Irigasi utara,62.1,57,5.1,62,64.0,240
+T1,Padang tahan banjir,kering,60,0,,62.78,0

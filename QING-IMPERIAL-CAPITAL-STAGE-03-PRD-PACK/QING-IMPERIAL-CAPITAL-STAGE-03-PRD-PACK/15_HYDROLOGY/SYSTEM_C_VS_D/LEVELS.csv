@@ -1,0 +1,24 @@
+﻿node,name,C,D,D_if_downstream_stays_62,bed_C,bed_D
+R1,Reservoir Barat Laut,64.0,64.0,64.0,57,57
+J1,Pintu air barat laut,63.0,63.0,63.0,58,58
+S1,Jishuitan,63.0,63.0,63.0,58,58
+S2,Houhai,63.0,63.0,63.0,58,58
+S3,Qianhai,63.0,63.0,63.0,58,58
+L1,Beihai,62.5,62.0,62.02,57,57
+L2,Zhonghai,62.5,62.0,62.02,57,57
+L3,Nanhai,62.5,62.0,62.02,57,57
+MW,"Moat istana, sisi barat",62.3,61.9,62.0,57,57
+IG,Air Emas Dalam,62.21,61.76,62.0,58,58
+ME,"Moat istana, sisi timur",62.21,61.76,62.0,57,57
+J2,"Air Emas Luar, hulu",62.11,61.51,62.0,57,56
+J3,"Air Emas Luar, hilir",62.11,61.51,62.0,57,56
+JY,"Yuhe, hulu",62.2,61.75,62.0,57,57
+J4,Yuhe hilir dan kanal buangan utama,62.11,61.51,62.0,56,55
+G1,Lingkar Taman Timur,62.2,61.75,62.0,57,57
+J5,Moat kota barat dan selatan,62.11,61.51,62.0,57,56
+J6,Moat kota utara dan timur,62.11,61.51,62.0,57,56
+J7,"Drainase selatan, barat",62.09,61.24,62.0,57,56
+J8,"Drainase selatan, timur",62.09,61.24,62.0,57,56
+B1,Kolam pengendap selatan,62.09,61.24,62.0,56,55
+J9,Irigasi selatan,62.11,61.21,62.0,57,56
+JN,Irigasi utara,62.1,61.2,62.0,57,56

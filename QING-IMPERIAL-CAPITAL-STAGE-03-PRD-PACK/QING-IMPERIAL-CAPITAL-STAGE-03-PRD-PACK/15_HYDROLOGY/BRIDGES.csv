@@ -1,0 +1,14 @@
+﻿channel,road,x,z,water_width,bridge_width,ramp_room_1,ramp_room_2,headroom_5
+W06,jalan lingkar utara pengganti (arah),1760,1792,13,25,300,300,cukup
+W14,poros upacara (kerja),2435,4503,21,41,14,300,tidak cukup untuk ruang bebas 5
+W15,poros upacara (kerja),2328,1751,13,41,18,112,tidak cukup untuk ruang bebas 5
+W15,jalan lingkar utara pengganti (arah),3360,3465,13,25,300,300,cukup
+W15,garden_access,4395,4000,13,9,38,300,tidak cukup untuk ruang bebas 5
+W17,east_inner_ring,4440,4503,29,9,300,300,cukup
+W20,south_ceremonial_approach,2500,5560,21,21,30,130,tidak cukup untuk ruang bebas 5
+W20,west_inner_ring,560,5560,21,9,300,300,cukup
+W20,east_inner_ring,4440,5560,21,9,300,300,cukup
+W20,admin_access,1150,5560,21,9,98,130,cukup
+W20,poros upacara (kerja),2475,5560,21,41,30,130,tidak cukup untuk ruang bebas 5
+D01,south_inner_ring,1850,6535,7,11,300,300,cukup
+D02,south_inner_ring,4395,6535,7,11,300,300,cukup

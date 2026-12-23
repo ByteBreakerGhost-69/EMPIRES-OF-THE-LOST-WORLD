@@ -1,0 +1,5 @@
+﻿system,name,as_designed,reversed,still,outflow_m3s,losses_m3s,balance_error_ls,moat_above_river,main_canal_above_river,inner_golden_ls,river_flow_that_stops_outfall_m3s
+A,Satu muka air Y 62,32,0,0,1.96,0.24,0.0,0.0,0.0,9.2,1
+B,"Dua tingkat, 63 dan 62",32,0,0,1.96,0.24,0.001,0.0,0.0,28.4,1
+C,Dua tingkat dengan ambang bertahap,32,0,0,1.96,0.24,-0.001,0.303,0.1054,92.2,76
+D,"Tingkat penuh, sungai diturunkan ke Y 61",32,0,0,1.96,0.24,-0.001,0.903,0.5054,92.2,175

@@ -1,0 +1,21 @@
+﻿channel,from,to,C_drop,C_speed_m_s,D_drop,D_speed_m_s
+W02,Reservoir Barat Laut,Pintu air barat laut,1.0,4.4,1.0,4.4
+W06,Qianhai,Beihai,0.5,3.1,1.0,4.4
+W09,Beihai,"Moat istana, sisi barat",0.2,2.0,0.1,1.4
+W10,"Moat istana, sisi barat",Air Emas Dalam,0.1,1.4,0.15,1.7
+X1,"Moat istana, sisi barat","Moat istana, sisi timur",0.1,1.4,0.15,1.7
+W11,"Moat istana, sisi barat","Air Emas Luar, hulu",0.2,2.0,0.4,2.8
+W12,"Moat istana, sisi timur","Air Emas Luar, hilir",0.1,1.4,0.25,2.2
+W13,Nanhai,"Air Emas Luar, hulu",0.4,2.8,0.5,3.1
+W15,Qianhai,"Yuhe, hulu",0.8,4.0,1.25,4.9
+W15b,"Yuhe, hulu",Yuhe hilir dan kanal buangan utama,0.1,1.4,0.25,2.2
+W17,Yuhe hilir dan kanal buangan utama,Sungai Timur,0.11,1.4,0.51,3.1
+G02,Lingkar Taman Timur,Yuhe hilir dan kanal buangan utama,0.1,1.4,0.25,2.2
+W18,Pintu air barat laut,Moat kota barat dan selatan,0.89,4.2,1.49,5.4
+W19,Pintu air barat laut,Moat kota utara dan timur,0.89,4.2,1.49,5.4
+W21,Moat kota utara dan timur,Sungai Timur,0.11,1.5,0.51,3.2
+D05,Kolam pengendap selatan,Sungai Timur,0.09,1.4,0.24,2.2
+I01,Reservoir Barat Laut,Irigasi utara,1.9,6.1,2.8,7.4
+I1b,Irigasi utara,Sungai Timur,0.1,1.4,0.2,2.0
+I02,Reservoir Barat Laut,Irigasi selatan,1.89,6.1,2.79,7.4
+I03,Irigasi selatan,Sungai Timur,0.11,1.5,0.21,2.0

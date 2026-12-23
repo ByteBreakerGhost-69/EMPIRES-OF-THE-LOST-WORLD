@@ -1,0 +1,5 @@
+﻿compressible_depth,stiffness_MPa,settlement_mm
+15,30,128
+15,60,64
+30,30,256
+30,60,128

@@ -1,0 +1,6 @@
+﻿bridge,channel,x,z,water_width,bridge_width,ramp_room,deck_y,underside_y,clear_normal,clear_at_63,clear_at_64,ramp_needed,ramp_short,meets_5
+"Sumbu upacara, depan Tian'anmen",W14,2435,4503,21,41,14,64,63,0.9,0,-1,64,-50,tidak
+Jembatan Wanning,W15,2328,1751,13,41,18,65,64,1.8,1,0,64,-46,tidak
+Jalan taman di Yuhe,W15,4395,4000,13,9,38,66,65,2.9,2,1,64,-26,tidak
+Jalan upacara selatan di moat kota,W20,2500,5560,21,21,30,65,64,1.9,1,0,64,-34,tidak
+"Sumbu upacara, depan Zhengyangmen",W20,2475,5560,21,41,30,65,64,1.9,1,0,64,-34,tidak
