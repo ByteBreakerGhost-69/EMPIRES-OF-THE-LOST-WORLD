@@ -1,0 +1,480 @@
+{
+  "schema_version": 1,
+  "status": "SEED_REGISTRY_UNPLACED_OR_APPROXIMATE",
+  "coordinate_frame": "FORBIDDEN_CITY_LOCAL_ROTATED",
+  "rules": [
+    "Chinese names and transliterations must be checked against authoritative Palace Museum material before final approval.",
+    "No exact local or world coordinates are invented in this registry; the historic plan overlay determines them.",
+    "Taihemen and Qianqingmen are internal gates; only Wumen, Shenwumen, Donghuamen and Xihuamen are the four palace perimeter gates.",
+    "Qianlong Garden has four courtyard groups and 27 buildings; do not invent names for all 27."
+  ],
+  "structures": [
+    {
+      "id": "qing:forbidden_city/gate/wumen",
+      "name_en": "Meridian Gate",
+      "name_zh": "午门",
+      "pinyin": "Wumen",
+      "class": "HISTORICAL_CORE",
+      "group": "PERIMETER_GATE",
+      "period_check": "VERIFY_1790_DETAILS",
+      "placement": "SOUTH_PERIMETER"
+    },
+    {
+      "id": "qing:forbidden_city/gate/shenwumen",
+      "name_en": "Gate of Divine Prowess",
+      "name_zh": "神武门",
+      "pinyin": "Shenwumen",
+      "class": "HISTORICAL_CORE",
+      "group": "PERIMETER_GATE",
+      "period_check": "VERIFY_1790_DETAILS",
+      "placement": "NORTH_PERIMETER"
+    },
+    {
+      "id": "qing:forbidden_city/gate/donghuamen",
+      "name_en": "East Glorious Gate",
+      "name_zh": "东华门",
+      "pinyin": "Donghuamen",
+      "class": "HISTORICAL_CORE",
+      "group": "PERIMETER_GATE",
+      "period_check": "VERIFY_1790_DETAILS",
+      "placement": "EAST_PERIMETER"
+    },
+    {
+      "id": "qing:forbidden_city/gate/xihuamen",
+      "name_en": "West Glorious Gate",
+      "name_zh": "西华门",
+      "pinyin": "Xihuamen",
+      "class": "HISTORICAL_CORE",
+      "group": "PERIMETER_GATE",
+      "period_check": "VERIFY_1790_DETAILS",
+      "placement": "WEST_PERIMETER"
+    },
+    {
+      "id": "qing:forbidden_city/gate/taihemen",
+      "name_en": "Gate of Supreme Harmony",
+      "name_zh": "太和门",
+      "pinyin": "Taihemen",
+      "class": "HISTORICAL_CORE",
+      "group": "INTERNAL_GATE",
+      "period_check": "VERIFY_1790_DETAILS",
+      "placement": "OUTER_COURT_AXIS"
+    },
+    {
+      "id": "qing:forbidden_city/gate/qianqingmen",
+      "name_en": "Gate of Heavenly Purity",
+      "name_zh": "乾清门",
+      "pinyin": "Qianqingmen",
+      "class": "HISTORICAL_CORE",
+      "group": "INTERNAL_GATE",
+      "period_check": "VERIFY_1790_DETAILS",
+      "placement": "OUTER_INNER_COURT_TRANSITION"
+    },
+    {
+      "id": "qing:forbidden_city/court/taihedian",
+      "name_en": "Hall of Supreme Harmony",
+      "name_zh": "太和殿",
+      "pinyin": "Taihe Dian",
+      "class": "HISTORICAL_CORE",
+      "group": "OUTER_COURT",
+      "period_check": "VERIFY_1790_USE_AND_FORM",
+      "placement": "CENTRAL_AXIS"
+    },
+    {
+      "id": "qing:forbidden_city/court/zhonghedian",
+      "name_en": "Hall of Central Harmony",
+      "name_zh": "中和殿",
+      "pinyin": "Zhonghe Dian",
+      "class": "HISTORICAL_CORE",
+      "group": "OUTER_COURT",
+      "period_check": "VERIFY_1790_USE_AND_FORM",
+      "placement": "CENTRAL_AXIS"
+    },
+    {
+      "id": "qing:forbidden_city/court/baohedian",
+      "name_en": "Hall of Preserving Harmony",
+      "name_zh": "保和殿",
+      "pinyin": "Baohe Dian",
+      "class": "HISTORICAL_CORE",
+      "group": "OUTER_COURT",
+      "period_check": "VERIFY_1790_USE_AND_FORM",
+      "placement": "CENTRAL_AXIS"
+    },
+    {
+      "id": "qing:forbidden_city/court/tirenge",
+      "name_en": "Tiren Pavilion",
+      "name_zh": "体仁阁",
+      "pinyin": "Tiren Ge",
+      "class": "HISTORICAL_CORE",
+      "group": "OUTER_COURT_SUPPORT",
+      "period_check": "VERIFY_PLACEMENT",
+      "placement": "SIDE_OF_OUTER_COURT"
+    },
+    {
+      "id": "qing:forbidden_city/court/hongyige",
+      "name_en": "Hongyi Pavilion",
+      "name_zh": "弘义阁",
+      "pinyin": "Hongyi Ge",
+      "class": "HISTORICAL_CORE",
+      "group": "OUTER_COURT_SUPPORT",
+      "period_check": "VERIFY_PLACEMENT",
+      "placement": "SIDE_OF_OUTER_COURT"
+    },
+    {
+      "id": "qing:forbidden_city/court/wenhuadian",
+      "name_en": "Hall of Literary Glory",
+      "name_zh": "文华殿",
+      "pinyin": "Wenhua Dian",
+      "class": "HISTORICAL_CORE",
+      "group": "INSTITUTIONAL_HALL",
+      "period_check": "VERIFY_1790_FUNCTION",
+      "placement": "EASTERN_INSTITUTIONAL_AREA"
+    },
+    {
+      "id": "qing:forbidden_city/court/wuyingdian",
+      "name_en": "Hall of Martial Valor",
+      "name_zh": "武英殿",
+      "pinyin": "Wuying Dian",
+      "class": "HISTORICAL_CORE",
+      "group": "INSTITUTIONAL_HALL",
+      "period_check": "VERIFY_1790_FUNCTION",
+      "placement": "WESTERN_INSTITUTIONAL_AREA"
+    },
+    {
+      "id": "qing:forbidden_city/library/wenyuange",
+      "name_en": "Wenyuan Pavilion",
+      "name_zh": "文渊阁",
+      "pinyin": "Wenyuan Ge",
+      "class": "HISTORICAL_CORE",
+      "group": "IMPERIAL_LIBRARY",
+      "period_check": "VERIFY_SIKU_QUANSHU_CONTEXT",
+      "placement": "EASTERN_COURT_AREA"
+    },
+    {
+      "id": "qing:forbidden_city/inner/qianqinggong",
+      "name_en": "Palace of Heavenly Purity",
+      "name_zh": "乾清宫",
+      "pinyin": "Qianqing Gong",
+      "class": "HISTORICAL_CORE",
+      "group": "INNER_COURT",
+      "period_check": "VERIFY_1790_USE",
+      "placement": "CENTRAL_AXIS"
+    },
+    {
+      "id": "qing:forbidden_city/inner/jiaotaidian",
+      "name_en": "Hall of Union",
+      "name_zh": "交泰殿",
+      "pinyin": "Jiaotai Dian",
+      "class": "HISTORICAL_CORE",
+      "group": "INNER_COURT",
+      "period_check": "VERIFY_1790_USE",
+      "placement": "CENTRAL_AXIS"
+    },
+    {
+      "id": "qing:forbidden_city/inner/kunninggong",
+      "name_en": "Palace of Earthly Tranquility",
+      "name_zh": "坤宁宫",
+      "pinyin": "Kunning Gong",
+      "class": "HISTORICAL_CORE",
+      "group": "INNER_COURT",
+      "period_check": "VERIFY_1790_USE",
+      "placement": "CENTRAL_AXIS"
+    },
+    {
+      "id": "qing:forbidden_city/inner/yangxindian",
+      "name_en": "Hall of Mental Cultivation",
+      "name_zh": "养心殿",
+      "pinyin": "Yangxin Dian",
+      "class": "HISTORICAL_CORE",
+      "group": "IMPERIAL_RESIDENCE_AND_WORK",
+      "period_check": "VERIFY_1790_USE",
+      "placement": "WESTERN_INNER_COURT"
+    },
+    {
+      "id": "qing:forbidden_city/inner/cininggong",
+      "name_en": "Palace of Compassion and Tranquility",
+      "name_zh": "慈宁宫",
+      "pinyin": "Cining Gong",
+      "class": "HISTORICAL_CORE",
+      "group": "DOWAGER_AND_COURT_RESIDENCE",
+      "period_check": "VERIFY_1790_OCCUPANCY",
+      "placement": "WESTERN_INNER_COURT_AREA"
+    },
+    {
+      "id": "qing:forbidden_city/inner/shoukanggong",
+      "name_en": "Palace of Longevity and Health",
+      "name_zh": "寿康宫",
+      "pinyin": "Shoukang Gong",
+      "class": "HISTORICAL_CORE",
+      "group": "DOWAGER_AND_COURT_RESIDENCE",
+      "period_check": "VERIFY_1790_OCCUPANCY",
+      "placement": "WESTERN_INNER_COURT_AREA"
+    },
+    {
+      "id": "qing:forbidden_city/inner/nansan-suo",
+      "name_en": "Southern Three Institutes",
+      "name_zh": "南三所",
+      "pinyin": "Nansan Suo",
+      "class": "HISTORICAL_CORE",
+      "group": "PRINCE_RESIDENCE",
+      "period_check": "VERIFY_1790_CONFIGURATION",
+      "placement": "EASTERN_INNER_COURT_AREA"
+    },
+    {
+      "id": "qing:forbidden_city/garden/yuhuage",
+      "name_en": "Belvedere of Raining Flowers",
+      "name_zh": "雨花阁",
+      "pinyin": "Yuhua Ge",
+      "class": "HISTORICAL_RELIGIOUS",
+      "group": "BUDDHIST_SHRINE",
+      "period_check": "VERIFY_1790_RITUAL_CONTEXT",
+      "placement": "INNER_COURT_SPECIAL_PRECINCT"
+    },
+    {
+      "id": "qing:forbidden_city/garden/imperial_garden",
+      "name_en": "Imperial Garden",
+      "name_zh": "御花园",
+      "pinyin": "Yuhuayuan",
+      "class": "HISTORICAL_CORE",
+      "group": "IMPERIAL_GARDEN",
+      "period_check": "VERIFY_1790_LAYOUT",
+      "placement": "NORTHERN_CENTRAL"
+    },
+    {
+      "id": "qing:forbidden_city/ningshou/ningshou-men",
+      "name_en": "Ningshou Gate",
+      "name_zh": "宁寿门",
+      "pinyin": "Ningshou Men",
+      "class": "HISTORICAL_CORE",
+      "group": "NINGSHOU_PRECINCT",
+      "period_check": "VERIFY_SOURCE_NAME",
+      "placement": "EASTERN_PRECINCT"
+    },
+    {
+      "id": "qing:forbidden_city/ningshou/huangjidian",
+      "name_en": "Hall of Imperial Supremacy",
+      "name_zh": "皇极殿",
+      "pinyin": "Huangji Dian",
+      "class": "HISTORICAL_CORE",
+      "group": "NINGSHOU_PRECINCT",
+      "period_check": "VERIFY_1790_USE",
+      "placement": "EASTERN_PRECINCT"
+    },
+    {
+      "id": "qing:forbidden_city/ningshou/ningshougong",
+      "name_en": "Palace of Tranquil Longevity",
+      "name_zh": "宁寿宫",
+      "pinyin": "Ningshou Gong",
+      "class": "HISTORICAL_CORE",
+      "group": "NINGSHOU_PRECINCT",
+      "period_check": "VERIFY_1790_USE",
+      "placement": "EASTERN_PRECINCT"
+    },
+    {
+      "id": "qing:forbidden_city/ningshou/leshoutang",
+      "name_en": "Hall of Joyful Longevity",
+      "name_zh": "乐寿堂",
+      "pinyin": "Leshou Tang",
+      "class": "HISTORICAL_CORE",
+      "group": "NINGSHOU_PRECINCT",
+      "period_check": "VERIFY_1790_USE",
+      "placement": "EASTERN_PRECINCT"
+    },
+    {
+      "id": "qing:forbidden_city/ningshou/yihexuan",
+      "name_en": "Belvedere of Well-nourished Harmony",
+      "name_zh": "颐和轩",
+      "pinyin": "Yihe Xuan",
+      "class": "HISTORICAL_CORE",
+      "group": "NINGSHOU_PRECINCT",
+      "period_check": "VERIFY_NAME_AND_PLACEMENT",
+      "placement": "EASTERN_PRECINCT"
+    },
+    {
+      "id": "qing:forbidden_city/ningshou/yangxingdian",
+      "name_en": "Hall of Nurturing Nature",
+      "name_zh": "养性殿",
+      "pinyin": "Yangxing Dian",
+      "class": "HISTORICAL_CORE",
+      "group": "NINGSHOU_PRECINCT",
+      "period_check": "VERIFY_1790_USE",
+      "placement": "EASTERN_PRECINCT"
+    },
+    {
+      "id": "qing:forbidden_city/ningshou/changyinge",
+      "name_en": "Pavilion of Pleasant Sounds",
+      "name_zh": "畅音阁",
+      "pinyin": "Changyin Ge",
+      "class": "HISTORICAL_CORE",
+      "group": "NINGSHOU_THEATRE",
+      "period_check": "VERIFY_THEATRE_CONFIGURATION",
+      "placement": "EASTERN_PRECINCT"
+    },
+    {
+      "id": "qing:forbidden_city/ningshou/yueshilou",
+      "name_en": "Hall for Viewing Opera",
+      "name_zh": "阅是楼",
+      "pinyin": "Yueshi Lou",
+      "class": "HISTORICAL_CORE",
+      "group": "NINGSHOU_THEATRE",
+      "period_check": "VERIFY_NAME_AND_PLACEMENT",
+      "placement": "EASTERN_PRECINCT"
+    },
+    {
+      "id": "qing:forbidden_city/garden/qianlong_garden",
+      "name_en": "Qianlong Garden",
+      "name_zh": "乾隆花园",
+      "pinyin": "Qianlong Huayuan",
+      "class": "HISTORICAL_CORE",
+      "group": "NINGSHOU_GARDEN",
+      "period_check": "FOUR_COURTS_27_BUILDINGS; VERIFY_FULL_INVENTORY",
+      "placement": "NORTHWEST_CORNER_OF_NINGSHOU_PRECINCT"
+    },
+    {
+      "id": "qing:forbidden_city/garden/juqinzhai",
+      "name_en": "Juanqinzhai",
+      "name_zh": "倦勤斋",
+      "pinyin": "Juanqinzhai",
+      "class": "HISTORICAL_CORE",
+      "group": "QIANLONG_GARDEN",
+      "period_check": "VERIFY_NAME_AND_INTERIOR_REFERENCE",
+      "placement": "QIANLONG_GARDEN"
+    },
+    {
+      "id": "qing:forbidden_city/garden/guhuaxuan",
+      "name_en": "Guhuaxuan",
+      "name_zh": "古华轩",
+      "pinyin": "Guhuaxuan",
+      "class": "HISTORICAL_CORE",
+      "group": "QIANLONG_GARDEN",
+      "period_check": "VERIFY_NAME_AND_PLACEMENT",
+      "placement": "QIANLONG_GARDEN"
+    },
+    {
+      "id": "qing:forbidden_city/garden/suichutang",
+      "name_en": "Suichutang",
+      "name_zh": "遂初堂",
+      "pinyin": "Suichutang",
+      "class": "HISTORICAL_CORE",
+      "group": "QIANLONG_GARDEN",
+      "period_check": "VERIFY_NAME_AND_PLACEMENT",
+      "placement": "QIANLONG_GARDEN"
+    },
+    {
+      "id": "qing:forbidden_city/garden/fuwangge",
+      "name_en": "Fuwangge",
+      "name_zh": "符望阁",
+      "pinyin": "Fuwangge",
+      "class": "HISTORICAL_CORE",
+      "group": "QIANLONG_GARDEN",
+      "period_check": "VERIFY_NAME_AND_PLACEMENT",
+      "placement": "QIANLONG_GARDEN"
+    },
+    {
+      "id": "qing:forbidden_city/service/imperial_kitchen",
+      "name_en": "Imperial Kitchen facility",
+      "name_zh": null,
+      "pinyin": null,
+      "class": "GAMEPLAY_FACILITY",
+      "group": "SERVICE",
+      "period_check": "SITE_AND_HISTORIC_SERVICE_RESEARCH",
+      "placement": "UNPLACED"
+    },
+    {
+      "id": "qing:forbidden_city/service/storehouses",
+      "name_en": "Imperial Storehouses",
+      "name_zh": null,
+      "pinyin": null,
+      "class": "GAMEPLAY_FACILITY",
+      "group": "SERVICE",
+      "period_check": "DISTINGUISH_NAMED_HISTORIC_STORES_FROM_GENERIC_STORAGE",
+      "placement": "UNPLACED"
+    },
+    {
+      "id": "qing:forbidden_city/service/ice_storage",
+      "name_en": "Ice Storage Facility",
+      "name_zh": "冰窖",
+      "pinyin": "Bingjiao",
+      "class": "HISTORICAL_CORE_OR_GAMEPLAY_REVIEW",
+      "group": "SERVICE",
+      "period_check": "VERIFY_SPECIFIC_HISTORIC_SITE",
+      "placement": "UNPLACED"
+    },
+    {
+      "id": "qing:forbidden_city/service/workshops",
+      "name_en": "Palace Workshops",
+      "name_zh": null,
+      "pinyin": null,
+      "class": "GAMEPLAY_FACILITY",
+      "group": "SERVICE",
+      "period_check": "MAP_AND_ROLE_RESEARCH",
+      "placement": "UNPLACED"
+    },
+    {
+      "id": "qing:forbidden_city/service/medical",
+      "name_en": "Palace Medical Facility",
+      "name_zh": null,
+      "pinyin": null,
+      "class": "GAMEPLAY_FACILITY",
+      "group": "SERVICE",
+      "period_check": "GAMEPLAY_ONLY_UNLESS_HISTORIC_SITE_VERIFIED",
+      "placement": "UNPLACED"
+    },
+    {
+      "id": "qing:forbidden_city/service/guards",
+      "name_en": "Palace Guard Barracks / Posts",
+      "name_zh": null,
+      "pinyin": null,
+      "class": "GAMEPLAY_FACILITY",
+      "group": "SECURITY",
+      "period_check": "USE_HISTORIC_GUARD_SITE_WHERE_VERIFIED",
+      "placement": "UNPLACED"
+    },
+    {
+      "id": "qing:forbidden_city/water/tongzihe",
+      "name_en": "Tongzihe Palace Moat",
+      "name_zh": "筒子河",
+      "pinyin": "Tongzihe",
+      "class": "HISTORICAL_CORE",
+      "group": "WATER",
+      "period_check": "MAP_OVERLAY_AND_LEVEL_SURVEY",
+      "placement": "PALACE_PERIMETER"
+    },
+    {
+      "id": "qing:forbidden_city/water/inner_golden_water",
+      "name_en": "Inner Golden Water River",
+      "name_zh": "内金水河",
+      "pinyin": "Nei Jinshui He",
+      "class": "HISTORICAL_CORE",
+      "group": "WATER",
+      "period_check": "MAP_OVERLAY_AND_CHANNEL_SURVEY",
+      "placement": "OUTER_COURT_APPROACH"
+    }
+  ],
+  "group_counts": {
+    "perimeter_gates": 4,
+    "internal_gates": 2,
+    "outer_court_axial_halls": 3,
+    "six_eastern_palaces": 6,
+    "six_western_palaces": 6,
+    "qianlong_garden_courtyard_groups": 4,
+    "qianlong_garden_buildings_reported": 27
+  },
+  "palace_groups_to_research": {
+    "six_eastern_palaces": [
+      "景仁宫",
+      "承乾宫",
+      "钟粹宫",
+      "景阳宫",
+      "永和宫",
+      "延禧宫"
+    ],
+    "six_western_palaces": [
+      "永寿宫",
+      "翊坤宫",
+      "储秀宫",
+      "咸福宫",
+      "长春宫",
+      "太极殿/启祥宫名称需核对"
+    ]
+  }
+}

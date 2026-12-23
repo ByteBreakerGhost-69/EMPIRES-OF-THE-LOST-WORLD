@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "status": "CONCEPT_ONLY_NOT_CANONICAL",
+  "coordinate_reference": "CAPITAL_MASTERPLAN_PROPOSAL.json",
+  "networks": {
+    "defence": {
+      "historic_layers": [
+        {"id":"qing:defence/forbidden_city_wall","classification":"HISTORICAL_CORE","geometry_status":"MAP_OVERLAY_REQUIRED","dependencies":["qing:forbidden_city/gates","qing:forbidden_city/water/tongzihe"]},
+        {"id":"qing:defence/imperial_city_boundary","classification":"HISTORICAL_CORE","geometry_status":"MAP_OVERLAY_REQUIRED"},
+        {"id":"qing:defence/inner_city_wall","classification":"HISTORICAL_CORE","geometry_status":"MAP_OVERLAY_REQUIRED"},
+        {"id":"qing:defence/outer_city_wall","classification":"HISTORICAL_CORE","geometry_status":"MAP_OVERLAY_REQUIRED"}
+      ],
+      "new_expansion_perimeter": {"id":"qing:defence/expanded_capital_perimeter","classification":"EXPANDED_CANON","conceptual_offset_from_envelope_edge":80,"gates":["north","south","east","west"],"status":"PROPOSED"}
+    },
+    "water": {
+      "historical_features": [
+        {"id":"qing:water/tongzihe","name_zh":"筒子河","type":"PALACE_MOAT","status":"MAP_AND_LEVEL_SURVEY_REQUIRED"},
+        {"id":"qing:water/inner_golden_water","name_zh":"内金水河","type":"PALACE_CEREMONIAL_CHANNEL","bridge_count_major":5,"status":"MAP_AND_LEVEL_SURVEY_REQUIRED"},
+        {"id":"qing:water/outer_golden_water","name_zh":"外金水河","type":"IMPERIAL_CITY_CEREMONIAL_CHANNEL","bridge_count_major":7,"status":"MAP_AND_LEVEL_SURVEY_REQUIRED"},
+        {"id":"qing:water/imperial_lakes","name_zh":"西苑水系及皇家园林湖泊","type":"LAKE_AND_GARDEN_SYSTEM","status":"MAP_OVERLAY_REQUIRED"}
+      ],
+      "expanded_features": [
+        {"id":"qing:water/expansion_reservoirs","type":"RETENTION_AND_RESERVOIR_SYSTEM","classification":"EXPANDED_CANON","status":"PROPOSED"},
+        {"id":"qing:water/district_canal_network","type":"DISTRICT_CANAL_AND_DRAINAGE","classification":"EXPANDED_CANON","status":"PROPOSED"}
+      ],
+      "design_rules": {"nominal_ground_y":64,"reference_water_surface_y":62,"typical_riverbed_y":"54..59","typical_canal_bed_y":57,"every_open_channel_requires_inlet_outlet_or_closed_basin_status":true,"every_basement_requires_drain_sump_and_outfall_plan":true}
+    },
+    "roads": {
+      "classes": [
+        {"class":"IMPERIAL_PROCESSIONAL","width_blocks_min":48,"width_blocks_max":64},
+        {"class":"DISTRICT_BOULEVARD","width_blocks_min":24,"width_blocks_max":32},
+        {"class":"COMMERCIAL_STREET","width_blocks_min":12,"width_blocks_max":18},
+        {"class":"RESIDENTIAL_STREET","width_blocks_min":8,"width_blocks_max":12},
+        {"class":"HUTONG_SERVICE_ALLEY","width_blocks_min":5,"width_blocks_max":8}
+      ],
+      "grade_maximum":"1:16",
+      "grade_preferred":"1:32 or flatter",
+      "route_geometry_status":"HISTORIC_MAP_OVERLAY_REQUIRED"
+    }
+  },
+  "no_generation_before": ["owner migration approval","map overlay approval","site survey","water outfall and foundation clash review","prototype acceptance"]
+}

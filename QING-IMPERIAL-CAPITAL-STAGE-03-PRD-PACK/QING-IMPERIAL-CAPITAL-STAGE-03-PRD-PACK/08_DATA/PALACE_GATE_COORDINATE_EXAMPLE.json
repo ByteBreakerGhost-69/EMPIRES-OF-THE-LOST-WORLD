@@ -1,0 +1,64 @@
+{
+  "Wumen_south": {
+    "palace_local": {
+      "u": 600,
+      "v": 1550
+    },
+    "city_local_unrounded": {
+      "x": 2633.8050252081352,
+      "z": 4049.26237172594
+    },
+    "world_unrounded": {
+      "x": 24133.805025208134,
+      "z": -950.7376282740602
+    },
+    "orientation_degrees_west_of_north": 2.5,
+    "city_local_block": {
+      "x": 2634,
+      "z": 4049
+    },
+    "world_block": {
+      "x": 24134,
+      "z": -951
+    },
+    "rounding": "nearest integer, half away from zero"
+  },
+  "Shenwumen_north": {
+    "palace_local": {
+      "u": 600,
+      "v": 0
+    },
+    "city_local_unrounded": {
+      "x": 2566.1949747918648,
+      "z": 2500.73762827406
+    },
+    "world_unrounded": {
+      "x": 24066.194974791866,
+      "z": -2499.26237172594
+    },
+    "orientation_degrees_west_of_north": 2.5,
+    "city_local_block": {
+      "x": 2566,
+      "z": 2501
+    },
+    "world_block": {
+      "x": 24066,
+      "z": -2499
+    },
+    "rounding": "nearest integer, half away from zero"
+  },
+  "Donghuamen_east": {
+    "status": "MAP_OVERLAY_REQUIRED",
+    "wall_side": "EAST",
+    "u": 1200,
+    "v": null,
+    "reason": "Side gate position is not assumed to be at wall midpoint; map historic southward offset."
+  },
+  "Xihuamen_west": {
+    "status": "MAP_OVERLAY_REQUIRED",
+    "wall_side": "WEST",
+    "u": 0,
+    "v": null,
+    "reason": "Side gate position is not assumed to be at wall midpoint; map historic southward offset."
+  }
+}

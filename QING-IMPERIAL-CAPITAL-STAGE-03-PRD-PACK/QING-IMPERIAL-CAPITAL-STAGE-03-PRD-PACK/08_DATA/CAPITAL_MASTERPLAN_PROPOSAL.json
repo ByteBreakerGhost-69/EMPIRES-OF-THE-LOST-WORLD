@@ -1,0 +1,318 @@
+{
+  "schema_version": 1,
+  "status": "PROPOSED_NOT_CANONICAL",
+  "project": "EMPIRES OF THE LOST WORLD",
+  "setting": "Qing Beijing-inspired capital, Qianlong-era target around 1790",
+  "units": "Minecraft blocks, not metres",
+  "bounds_convention": "minimum inclusive, maximum exclusive",
+  "coordinate_convention": {
+    "local_origin": "northwest corner of the 5000 x 10000 city envelope",
+    "local_x": "+X east",
+    "local_z": "+Z south",
+    "local_north": "-Z",
+    "city_local_bounds": {
+      "x_min": 0,
+      "x_max_exclusive": 5000,
+      "z_min": 0,
+      "z_max_exclusive": 10000
+    },
+    "proposed_world_translation": {
+      "world_x_offset": 21500,
+      "world_z_offset": -5000,
+      "formula": "worldX=21500+localX; worldZ=-5000+localZ"
+    },
+    "mapping_note": "Matches the current Bedrock region envelope in WORLD_LAYOUT_MASTER.json; must be audited and owner-approved before canonical promotion. Java envelope remains separately defined."
+  },
+  "owner_approved_directions": {
+    "whole_capital": true,
+    "historical_beijing_core_plus_planned_expansion": true,
+    "planned_expansion_around_historic_core": true,
+    "layered_defence": true,
+    "monumental_forbidden_city_direction": true,
+    "mixed_density": true,
+    "palace_axis_about_2_5_degrees_west_of_north": true,
+    "integrated_water_and_landscape": true,
+    "multicultural_architecture_by_function": true,
+    "public_history_hall_chronology_cutoff_qianlong_circa_1790": true
+  },
+  "proposed_design_values": {
+    "nominal_ground_y": 64,
+    "water_surface_reference_y": 62,
+    "forbidden_city": {
+      "centre_local": {
+        "x": 2600,
+        "z": 3275
+      },
+      "width_x_unrotated": 1200,
+      "length_z_unrotated": 1550,
+      "palace_axis_rotation_degrees_west_of_north": 2.5,
+      "local_origin": "u=0 west edge, v=0 north edge; u east-positive, v south-positive",
+      "centre_local_frame": {
+        "u": 600,
+        "v": 775
+      },
+      "transform": {
+        "x_local": "2600 + (u-600)*cos(theta) + (v-775)*sin(theta)",
+        "z_local": "3275 - (u-600)*sin(theta) + (v-775)*cos(theta)",
+        "theta_degrees": 2.5
+      },
+      "approx_rotated_local_aabb": {
+        "x_min": 1966,
+        "x_max_exclusive": 3234,
+        "z_min": 2474,
+        "z_max_exclusive": 4076
+      },
+      "approx_world_centre": {
+        "x": 24100,
+        "z": -1725
+      },
+      "approx_world_aabb": {
+        "x_min": 23466,
+        "x_max_exclusive": 24734,
+        "z_min": -2526,
+        "z_max_exclusive": -924
+      },
+      "moat_design_width_range": [
+        70,
+        85
+      ],
+      "note": "The dimensions and coordinates are project scale proposals, not historical survey measurements. The 2.5-degree hypothesis is for the palace frame only and must be checked against georeferenced sources."
+    }
+  },
+  "zones": [
+    {
+      "id": "qing:zone/northern_expansion",
+      "name": "Northern Expansion",
+      "classification": "EXPANDED_CANON",
+      "bounds": {
+        "x_min": 100,
+        "x_max_exclusive": 4900,
+        "z_min": 100,
+        "z_max_exclusive": 1750
+      },
+      "area_blocks2": 7920000,
+      "density": [
+        "D1_MONUMENTAL_OPEN",
+        "D4_GREEN_OPEN"
+      ]
+    },
+    {
+      "id": "qing:zone/inner_city",
+      "name": "Inner City historic core",
+      "classification": "HISTORICAL_CORE_WITH_EXPANSION_INTERFACES",
+      "bounds": {
+        "x_min": 600,
+        "x_max_exclusive": 4400,
+        "z_min": 1750,
+        "z_max_exclusive": 4700
+      },
+      "area_blocks2": 11210000,
+      "density": [
+        "D2_MEDIUM"
+      ],
+      "contains_nested_precincts": [
+        "qing:precinct/imperial_city",
+        "qing:precinct/forbidden_city"
+      ]
+    },
+    {
+      "id": "qing:zone/western_expansion",
+      "name": "Western Expansion",
+      "classification": "EXPANDED_CANON",
+      "bounds": {
+        "x_min": 100,
+        "x_max_exclusive": 600,
+        "z_min": 1750,
+        "z_max_exclusive": 4700
+      },
+      "area_blocks2": 1475000,
+      "density": [
+        "D2_MEDIUM",
+        "D4_GREEN_OPEN"
+      ]
+    },
+    {
+      "id": "qing:zone/eastern_expansion",
+      "name": "Eastern Expansion",
+      "classification": "EXPANDED_CANON",
+      "bounds": {
+        "x_min": 4400,
+        "x_max_exclusive": 4900,
+        "z_min": 1750,
+        "z_max_exclusive": 4700
+      },
+      "area_blocks2": 1475000,
+      "density": [
+        "D2_MEDIUM",
+        "D3_DENSE"
+      ]
+    },
+    {
+      "id": "qing:zone/outer_city",
+      "name": "Outer City historic southern extension",
+      "classification": "HISTORICAL_CORE_WITH_EXPANSION_INTERFACES",
+      "bounds": {
+        "x_min": 400,
+        "x_max_exclusive": 4600,
+        "z_min": 4700,
+        "z_max_exclusive": 6300
+      },
+      "area_blocks2": 6720000,
+      "density": [
+        "D2_MEDIUM",
+        "D3_DENSE"
+      ]
+    },
+    {
+      "id": "qing:zone/outer_west_connector",
+      "name": "Outer-West Connector",
+      "classification": "EXPANDED_CANON",
+      "bounds": {
+        "x_min": 100,
+        "x_max_exclusive": 400,
+        "z_min": 4700,
+        "z_max_exclusive": 6300
+      },
+      "area_blocks2": 480000,
+      "density": [
+        "D2_MEDIUM",
+        "D4_GREEN_OPEN"
+      ]
+    },
+    {
+      "id": "qing:zone/outer_east_connector",
+      "name": "Outer-East Connector",
+      "classification": "EXPANDED_CANON",
+      "bounds": {
+        "x_min": 4600,
+        "x_max_exclusive": 4900,
+        "z_min": 4700,
+        "z_max_exclusive": 6300
+      },
+      "area_blocks2": 480000,
+      "density": [
+        "D2_MEDIUM",
+        "D3_DENSE"
+      ]
+    },
+    {
+      "id": "qing:zone/southern_expansion",
+      "name": "Southern Expansion",
+      "classification": "EXPANDED_CANON",
+      "bounds": {
+        "x_min": 100,
+        "x_max_exclusive": 4900,
+        "z_min": 6300,
+        "z_max_exclusive": 9900
+      },
+      "area_blocks2": 17280000,
+      "density": [
+        "D2_MEDIUM",
+        "D3_DENSE",
+        "D4_GREEN_OPEN"
+      ]
+    }
+  ],
+  "nested_precincts": [
+    {
+      "id": "qing:precinct/imperial_city",
+      "name": "Imperial City",
+      "classification": "HISTORICAL_CORE_WITH_EXPANDED_PLAN",
+      "bounds": {
+        "x_min": 1400,
+        "x_max_exclusive": 3600,
+        "z_min": 2100,
+        "z_max_exclusive": 4450
+      },
+      "note": "Proposed planning envelope only; georeference the historic precinct and preserve its actual shape."
+    },
+    {
+      "id": "qing:precinct/forbidden_city",
+      "name": "Forbidden City monumental precinct",
+      "classification": "HISTORICAL_CORE_WITH_MONUMENTAL_PROJECT_SCALE",
+      "coordinate_frame": "FORBIDDEN_CITY_LOCAL_ROTATED",
+      "centre_local": {
+        "x": 2600,
+        "z": 3275
+      },
+      "width_x_unrotated": 1200,
+      "length_z_unrotated": 1550,
+      "rotation_degrees": 2.5,
+      "note": "Nested in Inner City/Imperial City; exact polygon generated from transform."
+    }
+  ],
+  "density_policy": {
+    "D1_MONUMENTAL_OPEN": {
+      "building_coverage_target_percent": [
+        15,
+        30
+      ],
+      "examples": [
+        "imperial palaces",
+        "ceremonial courts",
+        "formal gardens",
+        "major temples"
+      ]
+    },
+    "D2_MEDIUM": {
+      "building_coverage_target_percent": [
+        30,
+        45
+      ],
+      "examples": [
+        "residential courtyards",
+        "government compounds",
+        "institutions"
+      ]
+    },
+    "D3_DENSE": {
+      "building_coverage_target_percent": [
+        45,
+        60
+      ],
+      "examples": [
+        "markets",
+        "craft streets",
+        "inns",
+        "restaurants"
+      ]
+    },
+    "D4_GREEN_OPEN": {
+      "building_coverage_target_percent": [
+        5,
+        15
+      ],
+      "examples": [
+        "lakes",
+        "parks",
+        "groves",
+        "open landscape"
+      ]
+    },
+    "note": "Coverage is calculated on usable parcel after streets, squares, protected water and open space are excluded; targets are project design values."
+  },
+  "construction_grid": {
+    "planning_cell_x": 250,
+    "planning_cell_z": 250,
+    "columns": 20,
+    "rows": 40,
+    "cell_count": 800,
+    "minecraft_chunk": 16,
+    "note": "Planning cells are management units, not Minecraft chunks."
+  },
+  "migration_gate": {
+    "required": true,
+    "do_not_overwrite_canonical_files": true,
+    "legacy_files": [
+      "CLAUDE.md",
+      "WORLD_LAYOUT_MASTER.json",
+      "SITE_PLACEMENT_MASTER.json",
+      "INFRASTRUCTURE_NETWORK_MASTER.json",
+      "docs/04-QING-CAPITAL-MASTERPLAN-PRD.md",
+      "docs/05-FORBIDDEN-CITY-BUILDING-SYSTEM-PRD.md",
+      "docs/06-GREAT-IMPERIAL-HISTORY-HALL-PRD.md",
+      "blueprints/06-IMPERIAL-TREASURE-VAULT.md"
+    ],
+    "owner_approval_required_before_canonical_promotion": true
+  }
+}

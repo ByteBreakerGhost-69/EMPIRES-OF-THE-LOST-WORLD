@@ -1,0 +1,9 @@
+﻿landmark_id,source_id,source_sheet,source_pixel_x,source_pixel_y,source_geometry_type,control_point_ids,transform_model,transform_parameters,rms_error,local_x,local_z,local_u,local_v,orientation_degrees,confidence,period_status,reviewer,notes
+qing:forbidden_city/gate/wumen,REF-PALACE-MUSEUM-LAYOUT,,,,POINT,,,,,,,,,,UNPLACED,VERIFY_1790,,
+qing:forbidden_city/gate/shenwumen,REF-PALACE-MUSEUM-LAYOUT,,,,POINT,,,,,,,,,,UNPLACED,VERIFY_1790,,
+qing:forbidden_city/gate/donghuamen,REF-QIANLONG-1750-MAP,,,,POINT,,,,,,,,,,UNPLACED,VERIFY_SIDE_GATE_SOUTHWARD_OFFSET,,
+qing:forbidden_city/gate/xihuamen,REF-QIANLONG-1750-MAP,,,,POINT,,,,,,,,,,UNPLACED,VERIFY_SIDE_GATE_SOUTHWARD_OFFSET,,
+qing:forbidden_city/court/taihedian,REF-PALACE-MUSEUM-LAYOUT,,,,POLYGON,,,,,,,,,,UNPLACED,VERIFY_1790,,
+qing:forbidden_city/ningshou/precinct,REF-QIANLONG-1750-MAP,,,,POLYGON,,,,,,,,,,UNPLACED,VERIFY_1790,,
+qing:forbidden_city/garden/qianlong_garden,REF-QIANLONG-GARDEN-PALACE-MUSEUM,,,,POLYGON,,,,,,,,,,UNPLACED,VERIFY_1790,,
+qing:water/inner_golden_water,REF-PALACE-MUSEUM-LAYOUT,,,,LINESTRING,,,,,,,,,,UNPLACED,VERIFY_1790,,
