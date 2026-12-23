@@ -1,5 +1,7 @@
 # Blueprint 02 — Forbidden City Compound
 
+> **ARCHIVED_LEGACY (ADR-016, 2026-12-23).** Kept unchanged as a design reference; do not build at this location. Content below is the original text.
+
 **ID:** `qing:palace/forbidden_city_compound` · **Centre:** (24,000,0) · **Envelope:** 1,201×901 · **Area:** 1,082,101 blocks² · **Max height:** 73 · **Perimeter wall:** 9 blocks.
 
 ## Site layout
