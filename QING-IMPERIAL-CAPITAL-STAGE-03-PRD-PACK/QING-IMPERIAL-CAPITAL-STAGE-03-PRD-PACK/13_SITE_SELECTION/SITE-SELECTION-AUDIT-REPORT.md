@@ -1,7 +1,8 @@
 # Audit Pemilihan Lokasi Forbidden City: Kandidat C
 
 **Tanggal:** 23 Desember 2026
-**Status:** pendukung draf ADR-002, yang tetap `PROPOSED`. Kandidat C tetap `PROVISIONAL`. Tidak ada data kanonis yang berubah.
+**Status saat audit ditulis:** pendukung draf ADR-002 yang masih `PROPOSED`, dengan Kandidat C `PROVISIONAL`. Tidak ada data kanonis yang berubah.
+**Keputusan sesudahnya:** ADR-002 `ACCEPTED` pada 23 Desember 2026, hanya untuk lokasi dan titik jangkar istana. Isi audit di bawah tidak diubah.
 **Dasar:** ADR-001, 005, 012, 015, 016, 017 (`ACCEPTED`).
 **Hitung ulang:** `python site_selection_audit.py`
 
