@@ -1,19 +1,27 @@
 # ADR-015 — Batas selatan Inner City
 
-- Status: **Proposed**. Z 5483 adalah kandidat utama; belum disetujui dan belum kanonis
-- Tanggal: 2026-12-23, direvisi pada hari yang sama setelah audit
+- Status: **Accepted**, pilihan A (Z 5483), disetujui pemilik pada 23 Desember 2026. Berlaku hanya untuk garis batas selatan Inner City dan selama syarat di bagian Keputusan terpenuhi
+- Riwayat: Proposed, direvisi setelah audit, lalu Accepted; semuanya 23 Desember 2026
+- Tanggal: 2026-12-23
 - Pemilik keputusan: pemilik proyek
 - PRD terkait: Stage 03 PRD 02, 08, 14; ADR-001, ADR-002, ADR-005, ADR-016, ADR-017
 
 ## Konteks
 Batas ini menentukan letak Zhengyangmen, panjang jalur upacara, dan pembagian seluruh kota. Istana diperbesar (ADR-001) dan Vault lama tetap di tempatnya, sehingga Duanmen dan Tian'anmen harus berada di selatan Vault. Sumbu utama sudah ditetapkan 2,2° (ADR-005), dan istana lama serta tembok luar lama sudah diarsipkan.
 
-## Definisi
-**Garis batas adalah muka dalam (utara) tembok selatan Inner City.** Baris terakhir Inner City adalah Z − 1. Tembok dan badan gerbang berdiri di selatan garis, jadi tebal tembok bisa diputuskan kemudian tanpa menggeser batas. Koordinat lokal: +X timur, +Z selatan; dunia = X + 21500, Z − 5000.
+## Definisi dan koordinat
+**Garis batas adalah muka dalam (utara) tembok selatan Inner City.** Tembok dan badan gerbang berdiri di selatan garis, jadi tebal tembok bisa diputuskan kemudian tanpa menggeser batas.
+
+| | Lokal | Dunia |
+|---|---:|---:|
+| Baris terakhir Inner City | Z 5482 | Z 482 |
+| **Garis batas, baris pertama tembok** | **Z 5483** | **Z 483** |
+
+**Transformasi:** `X dunia = X lokal + 21500` dan `Z dunia = Z lokal − 5000`, jadi 5483 − 5000 = 483. Sumbu +X ke timur, +Z ke selatan, dan utara = −Z. Batas memakai minimum inklusif dan maksimum eksklusif. Transformasi ini berasal dari paket Stage 03 dan belum menjadi data kanonis.
 
 ## Pilihan yang dipertimbangkan
 
-| | **A. Z 5483 (kandidat utama)** | B. Z 4550 | B2. Z 4514, versi utara terbaik |
+| | **A. Z 5483 (dipilih)** | B. Z 4550 (ditolak) | B2. Z 4514, versi utara terbaik (ditolak) |
 |---|---|---|---|
 | Plaza Tian'anmen – Zhengyangmen | 1.003 blok | 106 blok | 70 blok |
 | Plaza T dan Daqingmen | Muat | Tidak muat | Tidak muat |
@@ -28,8 +36,30 @@ Batas ini menentukan letak Zhengyangmen, panjang jalur upacara, dan pembagian se
 
 Untuk semua pilihan, Outer City diberi kedalaman 1.767 blok dan aturan pengukurannya sama. Draf sebelumnya menulis 39 blok untuk plaza pilihan B; angka itu memakai aturan gerbang yang berbeda dan dikoreksi menjadi 106.
 
-## Usulan keputusan
-**Pilihan A, Z 5483 (dunia Z 483),** dengan zona berikut:
+**Z 4550 disimpan sebagai alternatif historis yang ditolak.** Proporsinya lebih dekat ke survei, tetapi temboknya memotong lima parcel dan plaza upacara tidak muat. Seluruh analisisnya tetap ada di laporan audit dan tidak boleh dihapus.
+
+## Keputusan
+**Batas selatan Inner City ditetapkan di Z lokal 5483, setara Z dunia 483, sebagai muka dalam tembok selatan.**
+
+**Dasarnya** adalah dua parcel yang dipertahankan, Administrasi dan History Hall. Tepi selatan keduanya berada di Z lokal 5451 (dunia 451). Ditambah margin 32 blok, hasilnya 5483.
+
+**Syarat berlaku:** keputusan ini hanya berlaku selama kedua parcel tidak dipindahkan. Bila posisi atau ukuran salah satunya berubah, **ADR-015 wajib dibuka kembali**.
+
+### Yang disetujui dan yang tidak
+
+| Hal | Status |
+|---|---|
+| Letak dan definisi garis batas selatan Inner City | `ACCEPTED` |
+| Batas zona lain (Z 1400, X 600 dan 4450, Z 7250, dan seterusnya) serta luas zona | `PROPOSED`, angka kerja |
+| Tebal, tinggi, dan bentuk tembok kota | `UNRESOLVED` |
+| Letak, ukuran, dan arah badan semua gerbang | `PROPOSED` atau `UNRESOLVED` |
+| Rute jalan, parit luar kota, dan geometri distrik | `UNRESOLVED` |
+
+- Garis di Z tetap berarti batas ini lurus timur–barat. Sudut 2,2° dari ADR-005 **tidak** memutar tembok kota atau bangunan mana pun.
+- Letak batas dan jarak antargerbang adalah ekspansi desain (`EXPANDED_CANON`). Hanya susunan dan urutannya yang rekonstruksi historis.
+- History Hall, Imperial Vault, keenam distrik, dan bangunan lama lain tidak dipindahkan.
+
+### Zona kerja yang mengikuti batas ini
 
 | Zona | X | Z | Luas (blok²) |
 |---|---|---|---:|
@@ -39,13 +69,6 @@ Untuk semua pilihan, Outer City diberi kedalaman 1.767 blok dan aturan pengukura
 | Outer City | 400–4540 | 5483–7250 | 7.315.380 |
 | Penghubung Barat / Timur | 100–400 / 4540–4900 | 5483–7250 | 530.100 / 636.120 |
 | Perluasan Selatan | 100–4900 | 7250–9900 | 12.720.000 |
-
-**Syarat yang melekat:**
-1. Letak batas, kedalaman, dan jarak antargerbang berlabel `EXPANDED_CANON`. Hanya susunan dan urutannya yang rekonstruksi historis.
-2. Gerbang di tembok utara, barat, dan timur ditempatkan sebelum zona perluasan dirancang.
-3. Jalan lama yang terpotong tembok diselesaikan lewat ADR jalan.
-4. Barbikan Zhengyangmen memakai skala kota. Skala istana tidak muat.
-5. Keputusan ditinjau ulang bila parcel Administrasi atau History Hall dipindahkan.
 
 ## Alasan dan bukti
 - **Ruang.** Dengan parcel lama tetap, garis yang berjarak 32 blok dari semuanya dan bebas dari jalan silang lama hanya Z 5483–5577 (dan celah sempit Z 5627–5632). Nilai paling utara dipilih karena paling dekat dengan proporsi historis.
@@ -59,19 +82,35 @@ Untuk semua pilihan, Outer City diberi kedalaman 1.767 blok dan aturan pengukura
 ![Perbandingan](../../QING-IMPERIAL-CAPITAL-STAGE-03-PRD-PACK/QING-IMPERIAL-CAPITAL-STAGE-03-PRD-PACK/11_MAP_GEOREFERENCE/INNER-CITY-BOUNDARY-COMPARISON.svg)
 
 ## Akibat
-- Zhengyangmen berpusat di (2473, 5501), dan Yongdingmen di (2541, 7265). Keduanya berada di sumbu 2,2°; arah badannya belum diputuskan.
+- Dengan sumbu 2,2°, letak kerja pusat Zhengyangmen adalah (2473, 5501) dan Yongdingmen (2541, 7265).
 - Tembok Inner City 13% lebih panjang daripada pilihan B, dan luas yang harus diisi 30% lebih besar.
 - Perluasan Selatan 26% lebih kecil daripada pilihan B.
-- Empat jalan lama melintasi tembok tanpa gerbang: lingkar barat, lingkar timur, akses Administrasi, dan lingkar utara. Jalan upacara selatan bertemu Zhengyangmen tetapi tidak lurus dengan bukaannya.
-- Masih tersisa: jalan Qianmen dengan Pasar, dan kawasan Temple of Heaven dengan Pasar serta Permukiman Timur.
 
-## Yang tidak diputuskan di sini
-Tebal tembok, enam gerbang lain Inner City, parit luar kota, letak altar, rute jalan, arah badan gerbang, dan status Kandidat C.
+## Pekerjaan yang belum terselesaikan
+Penerimaan ADR ini tidak menyelesaikan satu pun hal berikut.
+
+| No. | Pekerjaan | Keadaan |
+|---:|---|---|
+| 1 | Tumpang tindih: jalan Qianmen dengan Pasar | `UNRESOLVED` |
+| 2 | Tumpang tindih: kawasan Temple of Heaven dengan Pasar | `UNRESOLVED` |
+| 3 | Tumpang tindih: kawasan Temple of Heaven dengan Permukiman Timur | `UNRESOLVED` |
+| 4 | Jalan lingkar barat (X 560) terpotong tembok selatan | `UNRESOLVED` |
+| 5 | Jalan lingkar timur (X 4440) terpotong tembok selatan | `UNRESOLVED` |
+| 6 | Akses Administrasi (X 1150) terpotong tembok selatan | `UNRESOLVED` |
+| 7 | Jalan lingkar utara (Z 3465) terpotong tembok barat | `UNRESOLVED` |
+| 8 | Gerbang sisi kota: tembok utara, barat, dan timur belum punya gerbang | `UNRESOLVED` |
+| 9 | Barbikan Zhengyangmen: sekitar 80 blok pada skala kota muat; 226 blok pada skala istana tidak | `UNRESOLVED` |
+| 10 | Letak dan luas Temple of Heaven serta Altar of Agriculture | `UNRESOLVED` |
+| 11 | Jalan upacara selatan lama tidak lurus dengan bukaan Zhengyangmen | `UNRESOLVED` |
+
+Kandidat C tetap `PROVISIONAL` (ADR-002).
 
 ## Migrasi dan rollback
-Tidak ada data kanonis yang berubah. Bila disetujui, zona ini masuk ke file usulan Stage 03 lebih dulu, bukan ke master JSON. Rollback: kembali ke `ZONE_LAYOUT.csv` asli, yang tetap disimpan.
+Tidak ada data kanonis, parcel, atau blueprint yang berubah karena keputusan ini. File usulan Stage 03, termasuk `ZONE_LAYOUT.csv` dan `CAPITAL_MASTERPLAN_PROPOSAL.json`, masih memakai batas lama dan hanya diselaraskan dengan persetujuan terpisah. Rollback: `git revert` commit penerimaan, lalu ubah status menjadi `Superseded`.
 
 ## Kriteria penerimaan
+- Muka dalam tembok selatan berada di Z lokal 5483, dan tidak ada bagian tembok di utaranya.
+- Jarak dari garis ke parcel Administrasi dan History Hall minimal 32 blok.
 - Zona menutup 47.040.000 blok² tanpa tumpang tindih, dengan margin 100 blok di tepi.
 - Tidak ada situs yang dipertahankan terpotong tembok kota.
 - Pusat gerbang di poros berjarak paling jauh 1 blok dari garis 2,2°.
