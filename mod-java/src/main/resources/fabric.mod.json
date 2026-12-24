@@ -3,7 +3,7 @@
   "id": "empires",
   "version": "${version}",
   "name": "Empires of the Lost World",
-  "description": "Qing dynasty characters as living Minecraft NPCs.",
+  "description": "Qing dynasty characters as living Minecraft NPCs, and a safe placement tool for approved palace blueprints.",
   "authors": ["Empires of the Lost World"],
   "license": "All-Rights-Reserved",
   "environment": "*",

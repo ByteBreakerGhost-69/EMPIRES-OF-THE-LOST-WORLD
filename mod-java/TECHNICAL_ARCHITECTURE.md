@@ -40,3 +40,18 @@ GeckoLib tetap memuat model dan menghitung animasi. Setelah itu `NpcMesh` menyal
 ## Untuk fase berikutnya
 
 Profesi, perdagangan, dan jadwal bisa ditambahkan sebagai data per `character_id` dan goal AI baru di `QingNpcEntity`. Tidak ada yang mengharuskan perubahan model atau registry.
+
+## Alat konstruksi (`construction/`)
+
+| Kelas | Tugas |
+|---|---|
+| `Blueprint` | Membaca berkas voxel, 36 berkas NBT, dan daftar CSV; menolak bila ada yang tidak cocok |
+| `Site` | Tempat dan putaran bangunan |
+| `Survey` | Memeriksa lahan dan menghitung benturan; menghasilkan kode untuk mulai |
+| `Snapshot` | Backup blok dan isi peti; ditulis, dipaksa ke disk, lalu dibaca ulang |
+| `Project` | Satu bangunan di satu dunia: pemasangan, pemeriksaan, catatan, rollback |
+| `ConstructionManager` | Menjalankan satu pekerjaan, 25 milidetik per tick |
+| `GhostPreview` | Preview yang hanya dikirim ke satu pemain |
+| `ConstructionCommand` | Perintah `/empires construct` |
+
+Urutan di disk selalu backup, berkas proyek, blok, lalu catatan. Setelah crash, isi dunia yang menentukan apa yang sudah selesai. Blok dipasang tanpa pembaruan tetangga, sehingga setiap keadaan tetap seperti di blueprint. Sumber blueprint dan aset genteng adalah folder `09_BLUEPRINTS/JINGREN_GONG`; `build.gradle` menyalinnya ke dalam jar.

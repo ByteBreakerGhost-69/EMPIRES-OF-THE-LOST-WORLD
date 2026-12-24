@@ -1,6 +1,6 @@
 # Blueprint Jingren Gong (景仁宫)
 
-Tanggal: 24 Desember 2026. Revisi geometri 1. Status: **lengkap, menunggu tinjauan pemilik**. Belum ada yang dibangun di Minecraft.
+Tanggal: 24 Desember 2026. Revisi geometri 1. Status: **disetujui pemilik sebagai spesifikasi prototipe, 24 Desember 2026**. Belum ada yang dibangun di dunia utama. Hasil uji di dalam gim: [laporan alat konstruksi](JINGREN-GONG-CONSTRUCTION-TOOL-REPORT.md).
 
 ![Kompleks dari tenggara](drawings/VIEW-01-COMPOUND.png)
 
@@ -14,7 +14,7 @@ Tanggal: 24 Desember 2026. Revisi geometri 1. Status: **lengkap, menunggu tinjau
 | Ruang | 17, semuanya berperabot dan bisa dicapai dari gerbang |
 | Bahan | **40.170 blok, 65 jenis**; 4.962 di antaranya genteng kustom |
 | Arah | Sejajar grid; tidak ada bangunan yang diputar |
-| Pemeriksaan | Dimuat dengan kelas Minecraft 1.21.1 asli tanpa satu pun blok ditolak. **Belum diuji di dalam gim** |
+| Pemeriksaan | Dimuat dengan kelas Minecraft 1.21.1 asli tanpa satu pun blok ditolak. Diuji di dunia terpisah; lihat laporan alat konstruksi |
 
 "Halaman Y 64" berarti blok paving berada di lapisan Y 64. Lantai bangunan berada di Y 65 atau Y 66.
 
@@ -71,7 +71,7 @@ Setiap lembar H memuat empat tampak, dua potongan, denah lantai, dan denah atap.
 Keluarga ini terdiri dari delapan blok: genteng penuh, tangga, pelat, tepi atap, bubungan utama, ujung bubungan, bubungan lereng, dan bubungan sudut dengan lima patung kecil.
 
 - [Spesifikasi](custom_blocks/SPECIFICATION.json), model, tekstur asli 16 × 16, bahasa, dan loot sudah ada di `custom_blocks/`.
-- [Draf Java](custom_blocks/java/GlazedRoofBlocks.java) berhasil dikompilasi dan didaftarkan pada Minecraft 1.21.1. **Belum dimasukkan ke mod, dan teksturnya belum dilihat di dalam gim.**
+- [Kode Java](../../../../mod-java/src/main/java/empires/lostworld/registry/GlazedRoofBlocks.java) ada di mod sejak versi 0.4.0. Mod mengambil model dan teksturnya langsung dari folder ini.
 - Monster tidak bisa muncul di atas genteng.
 
 ![Blok kustom](drawings/K-01-CUSTOM-BLOCKS.png)
@@ -170,10 +170,10 @@ Dua uji kontrol memastikan pemeriksanya memang bisa menemukan kesalahan. Hasil m
 
 | # | Kekurangan | Dampak | Kapan ditutup |
 |---|---|---|---|
-| 1 | **Belum dilihat di dalam gim.** Gambar tiga dimensi memakai warna rata-rata, bukan tekstur | Rupa akhir dan FPS belum diketahui | Saat prototipe |
-| 2 | **Belum ada alat pemasang dengan cadangan dan rollback** | Pembangunan belum boleh dimulai | Pekerjaan berikutnya |
-| 3 | Genteng kustom belum ada di mod | Atap belum bisa dipasang | Bersama nomor 2 |
-| 4 | **Drive C: tersisa sekitar 0,9 GB** | Build dan uji gim bisa gagal | Perlu tindakan pemilik |
+| 1 | Gambar tiga dimensi di sini memakai warna rata-rata, bukan tekstur | Rupa sebenarnya ada di laporan alat konstruksi | Selesai diuji |
+| 2 | Alat pemasang dengan cadangan dan rollback | Sudah ada di mod 0.4.0 | Selesai |
+| 3 | Genteng kustom | Sudah ada di mod 0.4.0 | Selesai |
+| 4 | **Drive C: tersisa sekitar 0,7 GB** | Build dan uji gim bisa gagal | Perlu tindakan pemilik |
 | 5 | Pintu digambar terbuka dan tidak bisa ditutup | NPC sekarang belum bisa membuka pintu | Sesudah prototipe |
 | 6 | NPC belum punya jadwal; titik dan jalur baru berupa data | NPC masih berjalan acak | Sesudah prototipe |
 | 7 | Air hujan tidak mengalir di Minecraft | Drainase hanya bentuk | Batas gim |

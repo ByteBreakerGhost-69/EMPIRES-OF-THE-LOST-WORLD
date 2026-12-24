@@ -101,16 +101,29 @@ class Blocks(unittest.TestCase):
             for x in d['textures'].values(): s.assertTrue((A/f'textures/block/{x.split("/")[1]}.png').exists(), x)
             for e in d.get('elements', []): s.assertTrue(all(-16 <= c <= 32 for c in e['from']+e['to'])); s.assertTrue(all(0 <= c <= 16 for f in e['faces'].values() for c in f['uv']))
     def test_stairs_keep_their_corners(s): s.assertEqual(fix_stairs(dict(V)), 0)
-    def test_java_draft_registers_the_family(s): j = (HERE/'custom_blocks/java/GlazedRoofBlocks.java').read_text(); s.assertEqual(re.findall(r'FAMILY\.put\("(\w+)"', j), list(cb.SPEC)); s.assertFalse(list((ROOT/'mod-java/src').rglob('GlazedRoof*')))
+    def test_mod_uses_this_blueprint(s):
+        """The mod registers the whole family and takes files and resources from this folder, so there is no second copy that could differ."""
+        j = (ROOT/'mod-java/src/main/java/empires/lostworld/registry/GlazedRoofBlocks.java').read_text(encoding='utf-8'); s.assertEqual(re.findall(r'FAMILY\.put\("(\w+)"', j), list(cb.SPEC)); g = (ROOT/'mod-java/build.gradle').read_text(encoding='utf-8'); s.assertIn('09_BLUEPRINTS/JINGREN_GONG', g); s.assertIn('$blueprint/custom_blocks', g); s.assertFalse(list((ROOT/'mod-java/src').rglob('yellow_glazed*')))
+        add = json.loads((HERE/'custom_blocks/LANG_ADDITIONS.json').read_text(encoding='utf-8'))
+        for k in add: s.assertLessEqual(set(add[k].items()), set(json.loads((ROOT/f'mod-java/src/main/resources/assets/empires/lang/{k}.json').read_text(encoding='utf-8')).items()))
 class Minecraft(unittest.TestCase):
     """The stored result of the real 1.21.1 classes must belong to this version of the blueprint."""
     def test_result(s):
         s.assertEqual((MC['palette_states_rejected'], MC['stairs_with_wrong_corner'], MC['blocks_that_would_break_off'], MC['blocks_not_checkable'], MC['notes']), (0, 0, 0, 0, [])); s.assertTrue(MC['matches_voxel_blueprint'] and MC['control_missing_support_is_detected'] and MC['control_wrong_corner_is_detected']); s.assertEqual((MC['palette_states'], MC['cells'], MC['structure_files_loaded'], MC['blueprint_sha256']), (len(BP['palette']), len(o.expected()), len(rd('BATCHES.csv')), BP['sha256_expected']))
     def test_monster_floor_rule_is_the_games(s): f = k.spawn_floors(C); s.assertEqual((len(f), hashlib.sha256(''.join(f'{x},{y},{z}\n' for x, y, z in f).encode()).hexdigest()), (MC['floors_where_monsters_can_stand'], MC['floors_sha256']))
     def test_custom_state_counts(s): import math; s.assertEqual(MC['custom_block_states'], {f'empires:yellow_glazed_{n}': math.prod(len(v) for v in q[3].values()) for n, q in cb.SPEC.items()})
+class ToolReport(unittest.TestCase):
+    """The figures in the tool report are those of the stored in-game results."""
+    A = ROOT/'mod-java/QA/acceptance'; REP = (HERE/'JINGREN-GONG-CONSTRUCTION-TOOL-REPORT.md').read_text(encoding='utf-8'); R = json.loads((A/'construct/report.json').read_text(encoding='utf-8')); K = json.loads((A/'crash2/report.json').read_text(encoding='utf-8'))
+    def test_results(s):
+        s.assertEqual((s.R['models']['problems'], s.R['models']['roof_tile_states'], s.R['models']['states_checked']), ([], 192, 282)); s.assertTrue(s.R['preview']['server_world_unchanged'] and s.R['after_reopening']['same_as_blueprint'] and s.R['rollback']['site_exactly_as_before']); s.assertTrue(s.K['resumed']['same_as_blueprint'] and s.K['site_exactly_as_before_the_crash'])
+        s.assertEqual((s.R['placement']['tool']['blocks_changed'], s.K['found_after_crash']['units_in_journal'], s.K['resumed']['units_redone']), (40156, 367, 42)); [s.assertIn(t, s.REP) for t in ('40.156', '367 langkah', '42 di antaranya')]
+    def test_frame_rates(s):
+        for v, n in (('air', 'Seluruh kompleks dari udara'), ('court', 'Halaman depan'), ('hall', 'Aula utama')): s.assertIn(f'| {n} | '+' | '.join(str(round(s.R[f'fps_{v}_{k}_npc']['fps'])) for k in (0, 8, 25))+' |', s.REP)
+    def test_pictures_exist_and_place_is_not_in_the_mod(s): [s.assertTrue((HERE/p).exists(), p) for p in re.findall(r'\((\.\./[^)]+)\)', s.REP)]; s.assertFalse([p for p in (ROOT/'mod-java/src').rglob('*.java') if '24009' in p.read_text(encoding='utf-8') or '23970' in p.read_text(encoding='utf-8')])
 class Papers(unittest.TestCase):
     def test_materials_add_up(s): r = rd('MATERIALS.csv'); s.assertEqual(sum(int(q['blocks']) for q in r), len(C)); s.assertTrue(all(sum(int(q[f'phase_{i}']) for i in m.PHASES) == int(q['blocks']) for q in r)); [s.assertIn(t, DOC) for t in (dot(len(C)), dot(sum(int(q['blocks']) for q in r if q['kind'] == 'kustom')), f'{len(r)} jenis')]
     def test_phases_in_document(s): c = collections.Counter(V[p][2] for p in C); [s.assertIn(f'| {i} | {m.PHASES[i]} | {dot(c[i])} |', DOC) for i in m.PHASES]
     def test_drawings_exist(s): [s.assertTrue((HERE/'drawings'/f).exists(), f) for f in re.findall(r'\(drawings/([^)]+)\)', DOC)]; s.assertGreaterEqual(len({f for f in re.findall(r'\(drawings/([^)]+)\)', DOC)}), 21)
-    def test_facts_and_assumptions_are_kept_apart(s): e = rd('EVIDENCE.csv'); s.assertEqual({q['class'] for q in e}, {'SUMBER_SEKUNDER', 'DATA_PETA', 'KEPUTUSAN_PEMILIK', 'ASUMSI_DESAIN', 'BELUM_DIKETAHUI'}); s.assertTrue(all(q['basis'] for q in e)); s.assertFalse([q for q in e if q['class'] == 'SUMBER_SEKUNDER' and q['verified'] != 'belum']); s.assertIn('sumber primer', DOC); s.assertIn('Belum ada yang dibangun', DOC)
+    def test_facts_and_assumptions_are_kept_apart(s): e = rd('EVIDENCE.csv'); s.assertEqual({q['class'] for q in e}, {'SUMBER_SEKUNDER', 'DATA_PETA', 'KEPUTUSAN_PEMILIK', 'ASUMSI_DESAIN', 'BELUM_DIKETAHUI'}); s.assertTrue(all(q['basis'] for q in e)); s.assertFalse([q for q in e if q['class'] == 'SUMBER_SEKUNDER' and q['verified'] != 'belum']); s.assertIn('sumber primer', DOC); s.assertIn('Belum ada yang dibangun di dunia utama', DOC)
 if __name__ == '__main__': unittest.main()

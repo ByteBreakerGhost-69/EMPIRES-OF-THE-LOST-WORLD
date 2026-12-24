@@ -1,5 +1,5 @@
 import com.google.gson.*;
-import empires.lostworld.registry.GlazedRoofBlocks;
+import empires.lostworld.registry.GlazedRoofBlocks;      // from mod-java
 import java.lang.reflect.*;
 import java.nio.file.*;
 import java.security.MessageDigest;

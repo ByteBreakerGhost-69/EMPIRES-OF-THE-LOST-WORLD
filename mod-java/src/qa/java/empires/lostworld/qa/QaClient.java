@@ -238,6 +238,9 @@ public class QaClient implements ClientModInitializer {
             case "animations" -> animations();
             case "host" -> new QaMultiplayer(this).host();
             case "guest" -> new QaMultiplayer(this).guest();
+            case "construct" -> new QaConstruction(this).build();
+            case "crash1" -> new QaConstruction(this).crash();
+            case "crash2" -> new QaConstruction(this).recover();
             default -> throw new IllegalStateException("Unknown phase " + phase);
         }
         step(0, this::finish);
@@ -344,9 +347,9 @@ public class QaClient implements ClientModInitializer {
     }
 
     // ------------------------------------------------------------ frame timing
-    private final List<Long> frames = new ArrayList<>();
+    final List<Long> frames = new ArrayList<>();
     private long lastFrame;
-    private boolean timing;
+    boolean timing;
 
     private void frame() {
         long now = System.nanoTime();

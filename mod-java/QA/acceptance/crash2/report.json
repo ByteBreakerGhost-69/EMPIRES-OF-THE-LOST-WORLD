@@ -1,0 +1,29 @@
+{
+  "found_after_crash": {
+    "state": "PAUSED",
+    "note": "interrupted while building",
+    "units_in_journal": 367,
+    "units": 579
+  },
+  "resumed": {
+    "project": "jingren_gong-fe4b0249",
+    "state": "COMPLETE",
+    "note": "matches the blueprint",
+    "units_done": 579,
+    "units": 579,
+    "blocks_changed": 16388,
+    "cells_checked": 199072,
+    "work_ms": 3234,
+    "steps": 53,
+    "longest_step_ms": 1238.33,
+    "world_saves": 4,
+    "world_save_ms": 1735,
+    "units_redone": 42,
+    "wall_clock_s": 3.8,
+    "same_as_blueprint": true
+  },
+  "site_exactly_as_before_the_crash": true,
+  "phase": "crash2",
+  "minecraft": "1.21.1",
+  "renderer": "Intel(R) Graphics"
+}

@@ -1,0 +1,174 @@
+{
+  "models": {
+    "states_checked": 282,
+    "roof_tile_states": 192,
+    "problems": [],
+    "own_textures_used": [
+      "block/yellow_glazed_eave_front",
+      "block/yellow_glazed_ornament",
+      "block/yellow_glazed_ridge_side",
+      "block/yellow_glazed_tile_side",
+      "block/yellow_glazed_tile_top"
+    ]
+  },
+  "fps_empty_site": {
+    "fps": 163.7,
+    "frame_ms_mean": 6.11,
+    "frame_ms_p95": 15.05,
+    "frame_ms_worst": 28.6,
+    "frames": 827,
+    "server_tick_ms": 7.65,
+    "entities": "E: 0/1, B: 0, SD: 5"
+  },
+  "memory_empty_site": {
+    "heap_used_mb": 414,
+    "heap_max_mb": 2048,
+    "outside_heap_mb": 179,
+    "process_committed_mb": 1628,
+    "computer_free_mb": 956
+  },
+  "preview": {
+    "client_sees_building": true,
+    "server_world_unchanged": true,
+    "hidden_again": true
+  },
+  "placement": {
+    "fps": 122.6,
+    "frame_ms_mean": 8.16,
+    "frame_ms_p95": 15.1,
+    "frame_ms_worst": 439.67,
+    "frames": 539,
+    "server_tick_ms": 4.35,
+    "entities": "E: 0/1, B: 0, SD: 5",
+    "seconds": 4.4,
+    "tool": {
+      "project": "jingren_gong-fe4b0249",
+      "state": "COMPLETE",
+      "note": "matches the blueprint",
+      "units_done": 579,
+      "units": 579,
+      "blocks_changed": 40156,
+      "cells_checked": 222841,
+      "work_ms": 3134,
+      "steps": 85,
+      "longest_step_ms": 213.49,
+      "world_saves": 7,
+      "world_save_ms": 811,
+      "units_redone": 0,
+      "wall_clock_s": 4.3
+    }
+  },
+  "fps_air_0_npc": {
+    "fps": 285.4,
+    "frame_ms_mean": 3.5,
+    "frame_ms_p95": 7.08,
+    "frame_ms_worst": 36.96,
+    "frames": 1441,
+    "server_tick_ms": 1.9,
+    "entities": "E: 0/1, B: 0, SD: 5"
+  },
+  "fps_court_0_npc": {
+    "fps": 240.8,
+    "frame_ms_mean": 4.15,
+    "frame_ms_p95": 7.86,
+    "frame_ms_worst": 14.75,
+    "frames": 1216,
+    "server_tick_ms": 1.95,
+    "entities": "E: 0/1, B: 0, SD: 5"
+  },
+  "fps_hall_0_npc": {
+    "fps": 242.9,
+    "frame_ms_mean": 4.12,
+    "frame_ms_p95": 7.2,
+    "frame_ms_worst": 10.62,
+    "frames": 1226,
+    "server_tick_ms": 1.89,
+    "entities": "E: 0/1, B: 0, SD: 5"
+  },
+  "fps_air_8_npc": {
+    "fps": 281.6,
+    "frame_ms_mean": 3.55,
+    "frame_ms_p95": 7.04,
+    "frame_ms_worst": 13.0,
+    "frames": 1422,
+    "server_tick_ms": 2.53,
+    "entities": "E: 0/9, B: 0, SD: 5"
+  },
+  "fps_court_8_npc": {
+    "fps": 212.3,
+    "frame_ms_mean": 4.71,
+    "frame_ms_p95": 7.96,
+    "frame_ms_worst": 15.93,
+    "frames": 1072,
+    "server_tick_ms": 2.48,
+    "entities": "E: 6/9, B: 0, SD: 5"
+  },
+  "fps_hall_8_npc": {
+    "fps": 233.1,
+    "frame_ms_mean": 4.29,
+    "frame_ms_p95": 7.09,
+    "frame_ms_worst": 13.19,
+    "frames": 1177,
+    "server_tick_ms": 2.41,
+    "entities": "E: 1/9, B: 0, SD: 5"
+  },
+  "fps_air_25_npc": {
+    "fps": 274.6,
+    "frame_ms_mean": 3.64,
+    "frame_ms_p95": 7.05,
+    "frame_ms_worst": 39.37,
+    "frames": 1387,
+    "server_tick_ms": 2.5,
+    "entities": "E: 1/24, B: 0, SD: 5"
+  },
+  "fps_court_25_npc": {
+    "fps": 198.3,
+    "frame_ms_mean": 5.04,
+    "frame_ms_p95": 8.12,
+    "frame_ms_worst": 16.44,
+    "frames": 1001,
+    "server_tick_ms": 2.55,
+    "entities": "E: 14/26, B: 0, SD: 5"
+  },
+  "fps_hall_25_npc": {
+    "fps": 223.8,
+    "frame_ms_mean": 4.47,
+    "frame_ms_p95": 7.47,
+    "frame_ms_worst": 9.93,
+    "frames": 1129,
+    "server_tick_ms": 2.57,
+    "entities": "E: 5/26, B: 0, SD: 5"
+  },
+  "memory_with_building": {
+    "heap_used_mb": 440,
+    "heap_max_mb": 2048,
+    "outside_heap_mb": 166,
+    "process_committed_mb": 1688,
+    "computer_free_mb": 833
+  },
+  "after_reopening": {
+    "state": "COMPLETE",
+    "same_as_blueprint": true
+  },
+  "rollback": {
+    "project": "jingren_gong-fe4b0249",
+    "state": "ROLLED_BACK",
+    "note": "the original blocks are back",
+    "units_done": 0,
+    "units": 579,
+    "blocks_changed": 40156,
+    "cells_checked": 182668,
+    "work_ms": 671,
+    "steps": 15,
+    "longest_step_ms": 176.51,
+    "world_saves": 1,
+    "world_save_ms": 127,
+    "units_redone": 0,
+    "wall_clock_s": 0.7,
+    "seconds": 1.0,
+    "site_exactly_as_before": true
+  },
+  "phase": "construct",
+  "minecraft": "1.21.1",
+  "renderer": "Intel(R) Graphics"
+}

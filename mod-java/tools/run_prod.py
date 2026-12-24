@@ -64,4 +64,4 @@ if __name__ == "__main__":
     except subprocess.TimeoutExpired: p.kill(); end = "stopped by this script after the set time"
     text = open(log, encoding="utf8", errors="replace").read(); print(name, end, f"{time.time()-started:.0f} s"); crash = glob.glob(os.path.join(d, "crash-reports", "*")); print("crash reports:", crash or "none")
     for line in text.splitlines():
-        if re.search(r"Loading Minecraft|Loading \d+ mods|- (empires|geckolib|fabric-api) |Loaded \d+ characters|QA_FINISHED|joined the game|Exception|/ERROR\]|empires.*WARN", line): print("  ", line[:200])
+        if re.search(r"QA_CRASH|Loading Minecraft|Loading \d+ mods|- (empires|geckolib|fabric-api) |Loaded \d+ characters|QA_FINISHED|joined the game|Exception|/ERROR\]|empires.*WARN", line): print("  ", line[:200])

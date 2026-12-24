@@ -1,6 +1,6 @@
 # Empires of the Lost World: mod Minecraft Java
 
-Memunculkan 112 karakter Qing dari `CHARACTER_PRODUCTION/` sebagai NPC di Minecraft Java 1.21.1 (Fabric + GeckoLib).
+Memunculkan 112 karakter Qing dari `CHARACTER_PRODUCTION/` sebagai NPC di Minecraft Java 1.21.1 (Fabric + GeckoLib), dan memasang blueprint istana yang sudah disetujui.
 
 ## Mencoba di mode pengembangan
 
@@ -21,6 +21,17 @@ Buat dunia baru dengan cheat aktif, lalu di chat:
 - `/empires action @e[type=empires:qing_npc,limit=1,sort=nearest] bow` memainkan aksi.
 - Klik kanan NPC untuk menyapa.
 
+## Memasang blueprint di dunia uji
+
+Alat konstruksi terkunci sampai dunia itu dinamai sebagai dunia uji. **Jangan memakainya di dunia utama sebelum pemilik memberi izin.**
+
+- `/empires construct testworld <nama dunia>`
+- `/empires construct preview jingren_gong <x> 64 <z>` menampilkan bangunan hanya untuk Anda dan memberi sebuah kode.
+- `/empires construct start <kode>` membuat backup, lalu memasang.
+- `/empires construct rollback <proyek>` mengembalikan lahan semula.
+
+Backup dan catatan tiap proyek ada di folder `empires_construction` di dalam folder dunia. Panduan lengkap dan hasil uji: `JINGREN-GONG-CONSTRUCTION-TOOL-REPORT.md` di folder blueprint.
+
 ## Memasang di Minecraft biasa
 
 1. Pasang Fabric Loader untuk 1.21.1.
@@ -37,7 +48,7 @@ Server juga memerlukan ketiga berkas itu.
 .\gradlew.bat runGametest
 ```
 
-Uji klien otomatis (Git Bash): `tools/run_qa.sh slice|all|actions|persist1|persist2|perf`. Jendela Minecraft terbuka, berjalan sendiri, lalu tertutup.
+Uji klien otomatis (Git Bash): `tools/run_qa.sh slice|all|actions|persist1|persist2|perf|construct|crash1|crash2`. Jendela Minecraft terbuka, berjalan sendiri, lalu tertutup.
 
 Uji jar rilis di Minecraft produksi: lihat `QA/RELEASE_BUILD_REPORT.md`.
 
