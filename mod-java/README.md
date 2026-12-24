@@ -34,6 +34,8 @@ Alat konstruksi terkunci sampai dunia itu dinamai sebagai dunia uji. **Jangan me
 - `/empires construct start <kode>` membuat backup, lalu memasang.
 - `/empires construct rollback <proyek>` mengembalikan lahan semula.
 
+Survei lahan tanpa membangun, pada salinan dunia: `python tools/survey_site.py "<folder dunia>"`. Dunia aslinya hanya dibaca.
+
 Backup dan catatan tiap proyek ada di folder `empires_construction` di dalam folder dunia. Panduan lengkap dan hasil uji: `JINGREN-GONG-CONSTRUCTION-TOOL-REPORT.md` di folder blueprint.
 
 ## Memasang di Minecraft biasa

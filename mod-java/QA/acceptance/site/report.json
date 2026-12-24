@@ -1,0 +1,41 @@
+{
+  "ground": {
+    "columns": 7505,
+    "lowest": 64,
+    "median": 64,
+    "highest": 64,
+    "columns_at_y64": 7505,
+    "relief_with_32_blocks_around": 0,
+    "water_columns": 0,
+    "tree_columns": 0,
+    "cave_cells_y57_to_63": 0,
+    "fill_to_y64": 0,
+    "cut_to_y64": 0,
+    "top_blocks": {
+      "minecraft:grass_block": 7505
+    },
+    "placed_by_people_or_structures": {},
+    "examples": [],
+    "structures": [],
+    "biomes": [
+      "minecraft:plains"
+    ],
+    "entities": {}
+  },
+  "tool_survey": {
+    "already_right": 142485,
+    "free": 24695,
+    "natural_ground": 15488,
+    "ground_to_cut": 0,
+    "conflicts": 0,
+    "examples": [],
+    "start": "refused, this is not a test world"
+  },
+  "nothing_built": {
+    "blocks_on_the_server_unchanged": true,
+    "projects_started": 0
+  },
+  "phase": "site",
+  "minecraft": "1.21.1",
+  "renderer": "Intel(R) Graphics"
+}

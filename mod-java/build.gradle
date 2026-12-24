@@ -42,6 +42,7 @@ loom {
             property 'empires.qa.phase', (project.findProperty('qaPhase') ?: 'slice')
             property 'empires.qa.out', file('QA/screenshots').absolutePath
             property 'empires.qa.ids', (project.findProperty('qaIds') ?: '')
+            property 'empires.qa.site', (project.findProperty('qaSite') ?: '')
         }
         gametest {
             server(); name = 'Game Test'; source sourceSets.qa; runDir 'build/run/gametest'; vmArg '-Xmx1G'

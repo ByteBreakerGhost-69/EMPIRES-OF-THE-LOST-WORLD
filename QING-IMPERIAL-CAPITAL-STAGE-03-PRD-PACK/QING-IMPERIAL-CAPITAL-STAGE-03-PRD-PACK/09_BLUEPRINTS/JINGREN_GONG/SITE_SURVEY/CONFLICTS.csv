@@ -1,0 +1,9 @@
+﻿id,conflict,level,how_to_close,status
+K1,"Dunia utama tidak ada, jadi lahan belum disurvei",menghalangi,Anda menentukan dunianya (bagian 5),terbuka
+K2,"Titik ini belum kanonis. Data kanonis masih memuat Forbidden City lama di (24000, 0), dan Jingren Gong belum ada di registri",menghalangi,"Keputusan Anda, lalu satu perubahan data bersama validator",terbuka
+K3,Alat belum menolak atau mengurug lahan yang tidak rata,menghalangi di lahan tak rata,Tambah pemeriksaan sebelum konstruksi,terbuka
+K4,Gerbang Chengqian memakai 12 kotak lorong utara,kecil,Alternatif A di bagian 5,terbuka
+K5,Aturan jarak 32 blok antarbangunan besar tidak mungkin dipenuhi di dalam istana; tetangga berjarak 4–9 blok,kecil,Tetapkan pengecualian tertulis untuk kompleks istana,terbuka
+K6,"Peta hanya memuat sebagian tembok tetangga, jadi lorong bisa lebih sempit",kecil,Diperiksa saat tetangga digambar,terbuka
+K7,Empat lubang air hujan keluar ke lorong selatan tanpa saluran penampung. Air terencana terdekat berjarak 484 blok,kecil,Masuk rancangan drainase istana; air hujan di Minecraft tidak mengalir,terbuka
+K8,Jalan di luar gerbang belum digambar,kecil,Digambar bersama jalan istana,terbuka

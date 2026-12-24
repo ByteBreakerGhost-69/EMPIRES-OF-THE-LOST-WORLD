@@ -202,7 +202,7 @@ Keempat catatan tampilan dari revisi 1 sudah ditangani: papan nama kini besar da
 | 3 | NPC belum duduk atau tidur sendiri di perabot | Menunggu jadwal NPC |
 | 4 | Preview hilang bila pemain menjauh lalu kembali | Ulangi perintah preview |
 | 5 | Backup mencakup lahan bangunan, bukan seluruh dunia | Salin folder dunia sebelum konstruksi sungguhan |
-| 6 | Belum diuji di lahan bergelombang, dekat air, atau bersama pemain lain | Lahan uji selalu datar |
+| 6 | Alat tidak mengurug dan belum menolak tanah di bawah Y 64. Belum diuji membangun di lahan bergelombang, dekat air, atau bersama pemain lain | Lahan uji selalu datar |
 | 7 | Listrik padam belum diuji; yang diuji adalah proses yang dimatikan | Risiko kecil tetap ada |
 | 8 | Contoh tembok miring 1:26 dari rencana Stage 04 belum dibuat | Menunggu keputusan tembok istana |
 | 9 | Drive C: tersisa sekitar 1 GB | Perlu dikosongkan sebelum bangunan berikutnya |
@@ -219,6 +219,7 @@ Status sejarah tidak berubah. Tinggi, fungsi ruang, perabot, dan ornamen tetap *
 | Jalur NPC | Lulus |
 | Performa di PC ini | Lulus |
 | Penilaian tampilan oleh pemilik | Disetujui, 25 Desember 2026 |
+| [Survei lokasi](SITE_SURVEY/JINGREN-GONG-SITE-FEASIBILITY-REPORT.md) | Cocok dengan rancangan; lahan **menunggu dunia utama** |
 | Izin konstruksi | **Menunggu** |
 
 Belum ada pembangunan di dunia utama sampai pemilik memberi izin.

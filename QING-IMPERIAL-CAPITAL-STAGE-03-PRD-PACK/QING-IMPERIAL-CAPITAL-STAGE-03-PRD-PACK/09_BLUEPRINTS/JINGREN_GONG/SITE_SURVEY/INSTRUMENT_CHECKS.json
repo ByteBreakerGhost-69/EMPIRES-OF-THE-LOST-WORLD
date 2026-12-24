@@ -1,0 +1,38 @@
+{
+  "building": {
+    "what": "copy of a test world in which Jingren Gong stands; site corner (100, 100)",
+    "lowest": 58,
+    "median": 63,
+    "highest": 81,
+    "water_columns": 1,
+    "fill_to_y64": 10096,
+    "placed_kinds_found": 12,
+    "structures": [],
+    "biomes": [
+      "minecraft:plains"
+    ],
+    "tool_conflicts": 1279,
+    "start": "not tried, building is allowed in this world",
+    "server_unchanged": true,
+    "original_unchanged": true,
+    "original_files": 31
+  },
+  "normal": {
+    "what": "new ordinary Minecraft world, seed 1; candidate corner (23970, -2407)",
+    "lowest": 20,
+    "median": 36,
+    "highest": 41,
+    "water_columns": 7505,
+    "fill_to_y64": 209710,
+    "placed_kinds_found": 0,
+    "structures": [
+      "minecraft:mineshaft"
+    ],
+    "biomes": [
+      "minecraft:deep_cold_ocean"
+    ],
+    "tool_conflicts": 965,
+    "start": "refused, this is not a test world",
+    "server_unchanged": true
+  }
+}
