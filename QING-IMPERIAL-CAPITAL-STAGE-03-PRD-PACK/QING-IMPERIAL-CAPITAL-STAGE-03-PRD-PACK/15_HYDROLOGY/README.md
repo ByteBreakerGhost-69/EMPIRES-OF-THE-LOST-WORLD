@@ -76,8 +76,8 @@ Studi lanjutan punya perintahnya sendiri: [C dan D](SYSTEM_C_VS_D/README.md), [S
 | `15_HYDROLOGY/SYSTEM_C_REVISION_1` | `test_revision.py` | 17 |
 | `15_HYDROLOGY/EAST_RIVER_FLOOD` | `test_river.py` | 17 |
 | `15_HYDROLOGY/EXTREME_FLOOD_DIVERSION` | `test_diversion.py` | 17 |
-| `15_HYDROLOGY/FLOOD_RESERVATION_PROPOSAL` | `test_reservation.py` | 17 |
-| **Jumlah** | | **269** |
+| `15_HYDROLOGY/FLOOD_RESERVATION_PROPOSAL` | `test_reservation.py` | 18 |
+| **Jumlah** | | **270** |
 
 Setiap berkas dijalankan dengan `python nama_berkas.py` dari foldernya. Validator proyek dijalankan dari akar repository:
 

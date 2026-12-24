@@ -99,6 +99,7 @@ Untuk banjir di atas 250 m³/detik, [studi pengalihan](../../QING-IMPERIAL-CAPIT
 - Letak, ukuran, dan ketinggian tanahnya asumsi rancangan, bukan hasil survei dan bukan fakta sejarah.
 - Penerima air sesudah tepi selatan dunia Java tidak ada dalam data proyek.
 - Pemilik mencadangkan 110 km² itu, ditambah 11,2 km² koridor dan jalur limpasan (jumlah bersih 120,995, dibulatkan 121,0 km²), sebagai `PROVISIONAL FLOOD MANAGEMENT RESERVATION`, hanya di dunia Java, lewat [proposal terpisah](../../QING-IMPERIAL-CAPITAL-STAGE-03-PRD-PACK/QING-IMPERIAL-CAPITAL-STAGE-03-PRD-PACK/15_HYDROLOGY/FLOOD_RESERVATION_PROPOSAL/FLOOD-RESERVATION-PROPOSAL.md). Reservasi itu tidak mengesahkan alternatif D.
+- Patokan survei yang diterima pemilik: tanah tampungan paling banyak 1 blok di atas andaian. Surveinya belum dilakukan.
 
 ![Peta pengalihan](../../QING-IMPERIAL-CAPITAL-STAGE-03-PRD-PACK/QING-IMPERIAL-CAPITAL-STAGE-03-PRD-PACK/15_HYDROLOGY/EXTREME_FLOOD_DIVERSION/DIVERSION-MAP.svg)
 

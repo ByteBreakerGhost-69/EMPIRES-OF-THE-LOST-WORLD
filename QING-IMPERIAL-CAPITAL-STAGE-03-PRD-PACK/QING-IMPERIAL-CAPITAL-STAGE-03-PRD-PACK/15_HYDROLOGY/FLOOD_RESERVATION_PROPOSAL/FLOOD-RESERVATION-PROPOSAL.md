@@ -13,6 +13,7 @@ Pemilik memilih mencadangkan 110 km² tanah rendah di luar peta kota sebagai kaw
 | Zona R, J, dan L dicadangkan sementara di dunia Java | Lahan itu cocok menampung atau mengalirkan air |
 | Penempatan final permukiman ditunda di kawasan yang berpotensi berbenturan | Permukiman dihapus, dipindah, atau dikurangi |
 | Usulan ditinjau sebagai proposal | Alternatif D disahkan |
+| Patokan survei: tanah tampungan paling banyak 1 blok di atas andaian | Tanahnya sudah memenuhi patokan itu |
 
 - **ADR-007 tetap PROPOSED / REQUIRES REVISION.** Alternatif D belum memenuhi dua dari sepuluh skenario wajib: kegagalan hulu total, dan kegagalan hulu bersama jalur timur.
 - **Reservasi ini tidak berlaku di Bedrock.** Wilayahnya berada di luar batas dunia Bedrock.
@@ -117,13 +118,16 @@ Ketinggian dan kondisi tanah **belum diperiksa di zona mana pun**. Uji tambahan 
 | 1,5 blok | Terpenuhi; 63,32 | **Moat 63,53, melewati batas** |
 | 2 blok | **Sungai meluap; 64,20** | **Moat 64,07, melewati batas** |
 
-Karena itu, patokan survei yang diusulkan adalah **paling banyak 1 blok di atas andaian**:
+**Patokan survei, diterima pemilik pada 24 Desember 2026: paling banyak 1 blok di atas andaian.**
 
 | Zona | Andaian | Rata-rata tanah paling tinggi |
 |---|---|---|
 | R1, R2 | Y 60,5 | Y 61,5 |
 | R3 | Y 61,5 di utara, 60,5 di selatan | Y 62,5 dan 61,5 |
 | R4 | Y 60 | Y 61 |
+
+- **Memenuhi patokan tidak berarti aman.** Pada 1 blok pun, sungai tetap meluap bila pengalihan hulu gagal.
+- Ujinya menaikkan semua tanah secara merata. Bila hasil survei tidak merata, hitungannya harus diulang dengan tanah yang sebenarnya.
 
 | Pemeriksaan | Mengapa perlu |
 |---|---|
@@ -146,9 +150,10 @@ Karena itu, patokan survei yang diusulkan adalah **paling banyak 1 blok di atas 
 
 ## 9. Yang ditinjau pemilik
 
-- Apakah patokan survei 1 blok diterima.
+Reservasi, koridor, jalur limpasan, dan patokan survei sudah diputuskan. Yang masih menunggu keputusan:
 
-Hilir dan syarat batas resmi Bedrock juga masih menunggu keputusan.
+- Penerima air di hilir, atau tepi dunia sebagai batas simulasi.
+- Syarat batas resmi untuk Bedrock.
 
 ## 10. Data
 
