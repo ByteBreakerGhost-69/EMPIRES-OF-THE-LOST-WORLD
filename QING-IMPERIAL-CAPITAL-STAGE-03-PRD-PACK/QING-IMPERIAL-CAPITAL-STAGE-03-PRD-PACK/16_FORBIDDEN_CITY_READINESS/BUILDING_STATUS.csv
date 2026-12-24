@@ -1,0 +1,65 @@
+﻿id,name,zone,status,local_x,local_z,world_x,world_z,outline_x,outline_z,height,in_registry,blueprint,missing
+qing:forbidden_city/gate/wumen,Wumen,FC-02,NEEDS DESIGN DECISION,2410,3852,23910,-1148,305,177,,ya,tidak ada,Badan 95 × 41 dan bentuk U masih usulan (ADR-014); tinggi total dan tebal tembok belum ditetapkan
+qing:forbidden_city/water/inner_golden_water,Sungai Air Emas Dalam dan lima jembatan,FC-02,NEEDS DESIGN DECISION,,,,,,,,ya,tidak ada,Jalur 2.988 blok belum disahkan; arti muka air Y belum ditetapkan
+qing:forbidden_city/gate/taihemen,Taihemen,FC-03,NEEDS DESIGN DECISION,2391,3522,23891,-1478,115,85,,ya,tidak ada,Badan belum bisa diturunkan; bangunan sekarang dari sesudah kebakaran 1888
+qing:forbidden_city/court/tirenge,Tiren Ge,FC-03,NEEDS BLUEPRINT,2548,3349,24048,-1651,69,101,40,ya,tidak ada,"Denah, potongan, atap, dan interior belum ada"
+qing:forbidden_city/court/hongyige,Hongyi Ge,FC-03,NEEDS BLUEPRINT,2223,3359,23723,-1641,61,101,38,ya,tidak ada,"Denah, potongan, atap, dan interior belum ada"
+qing:forbidden_city/court/taihedian,Taihe Dian,FC-04,NEEDS DESIGN DECISION,2381,3177,23881,-1823,107,65,56 atau 69,ya,tidak ada,Badan 103 × 59 dan tinggi 56 atau 69 menunggu ADR-014
+qing:forbidden_city/court/zhonghedian,Zhonghe Dian,FC-04,NEEDS DESIGN DECISION,2378,3074,23878,-1926,43,43,,ya,tidak ada,Badan 39 × 39 menunggu ADR-014; tinggi belum ada
+qing:forbidden_city/court/baohedian,Baohe Dian,FC-04,NEEDS DESIGN DECISION,2375,2979,23875,-2021,85,45,47,ya,tidak ada,Badan 79 × 41 menunggu ADR-014
+qing:forbidden_city/gate/qianqingmen,Qianqingmen,FC-05,NEEDS BLUEPRINT,2365,2831,23865,-2169,59,51,26,ya,tidak ada,"Denah, potongan, atap, dan interior belum ada"
+qing:forbidden_city/inner/qianqinggong,Qianqing Gong,FC-05,NEEDS DESIGN DECISION,2360,2667,23860,-2333,83,47,32 atau lebih,ya,tidak ada,Bangunan sekarang dari 1798; badan 81 × 45 menunggu ADR-014
+qing:forbidden_city/inner/jiaotaidian,Jiaotai Dian,FC-05,NEEDS DESIGN DECISION,2357,2608,23857,-2392,35,35,,ya,tidak ada,Badan belum ditetapkan (ADR-014)
+qing:forbidden_city/inner/kunninggong,Kunning Gong,FC-05,NEEDS DESIGN DECISION,2356,2556,23856,-2444,81,39,,ya,tidak ada,Badan belum ditetapkan (ADR-014)
+qing:forbidden_city/garden/imperial_garden,Taman Kekaisaran,FC-06,NEEDS BLUEPRINT,,,,,,,,ya,tidak ada,"Letak paviliun, kolam, dan bukit batu ada di garis peta; denah taman belum digambar"
+qing:forbidden_city/garden/qinandian,Qin'an Dian,FC-06,NEEDS BLUEPRINT,2350,2384,23850,-2616,37,21,,tidak,tidak ada,"Denah, potongan, atap, dan interior belum ada"
+qing:forbidden_city/inner/yangxindian,Yangxin Dian,FC-07,NEEDS BLUEPRINT,2190,2736,23690,-2264,57,25,,ya,tidak ada,"Denah, potongan, atap, dan interior belum ada; bentuk 1790 perlu sumber"
+qing:forbidden_city/inner/yongshougong,Yongshou Gong,FC-07,NEEDS BLUEPRINT,2209,2649,23709,-2351,43,21,,tidak,tidak ada,"Denah, potongan, atap, dan interior belum ada"
+qing:forbidden_city/inner/yikungong,Yikun Gong,FC-07,NEEDS DESIGN DECISION,2207,2566,23707,-2434,43,21,,tidak,tidak ada,Disatukan dengan Chuxiu Gong pada akhir Qing; bentuk 1790 perlu diputuskan
+qing:forbidden_city/inner/chuxiugong,Chuxiu Gong,FC-07,NEEDS DESIGN DECISION,2202,2483,23702,-2517,43,21,,tidak,tidak ada,Gerbang dibongkar 1884; bentuk 1790 perlu diputuskan
+qing:forbidden_city/inner/xianfugong,Xianfu Gong,FC-07,NEEDS BLUEPRINT,2115,2492,23615,-2508,33,25,,tidak,tidak ada,"Denah, potongan, atap, dan interior belum ada"
+qing:forbidden_city/inner/changchungong,Changchun Gong,FC-07,NEEDS DESIGN DECISION,2117,2573,23617,-2427,43,21,,tidak,tidak ada,Disatukan dengan Taiji Dian pada akhir Qing; bentuk 1790 perlu diputuskan
+qing:forbidden_city/inner/qixianggong,Qixiang Gong (kini Taiji Dian),FC-07,NEEDS DESIGN DECISION,2120,2653,23620,-2347,43,21,,tidak,tidak ada,Nama 1790 sudah jelas; bentuk 1790 perlu diputuskan
+qing:forbidden_city/inner/jingrengong,Jingren Gong,FC-08,NEEDS BLUEPRINT,2509,2641,24009,-2359,45,21,,tidak,tidak ada,"Denah, potongan, atap, dan interior belum ada"
+qing:forbidden_city/inner/chengqiangong,Chengqian Gong,FC-08,NEEDS BLUEPRINT,2506,2559,24006,-2441,45,23,,tidak,tidak ada,"Denah, potongan, atap, dan interior belum ada"
+qing:forbidden_city/inner/zhongcuigong,Zhongcui Gong,FC-08,NEEDS BLUEPRINT,2503,2476,24003,-2524,45,25,,tidak,tidak ada,"Denah, potongan, atap, dan interior belum ada"
+qing:forbidden_city/inner/jingyanggong,Jingyang Gong,FC-08,NEEDS BLUEPRINT,2592,2475,24092,-2525,33,23,,tidak,tidak ada,"Denah, potongan, atap, dan interior belum ada"
+qing:forbidden_city/inner/yonghegong,Yonghe Gong,FC-08,NEEDS BLUEPRINT,2595,2560,24095,-2440,45,33,,tidak,tidak ada,"Denah, potongan, atap, dan interior belum ada"
+qing:forbidden_city/inner/yanxigong,Yanxi Gong,FC-08,NEEDS DESIGN DECISION,2597,2648,24097,-2352,25,19,,tidak,tidak ada,Terbakar 1845; bentuk sekarang tidak boleh dipakai untuk 1790
+qing:forbidden_city/inner/zhaigong,Zhai Gong,FC-08,NEEDS BLUEPRINT,2514,2761,24014,-2239,45,35,,tidak,tidak ada,"Denah, potongan, atap, dan interior belum ada"
+qing:forbidden_city/inner/yuqinggong,Yuqing Gong,FC-08,NEEDS BLUEPRINT,2578,2758,24078,-2242,31,17,,tidak,tidak ada,"Denah, potongan, atap, dan interior belum ada"
+qing:forbidden_city/inner/fengxiandian,Fengxian Dian,FC-08,NEEDS BLUEPRINT,2656,2761,24156,-2239,83,49,,tidak,tidak ada,"Denah, potongan, atap, dan interior belum ada"
+qing:forbidden_city/inner/cininggong,Cining Gong,FC-10,NEEDS BLUEPRINT,2014,2858,23514,-2142,67,43,,ya,tidak ada,"Denah, potongan, atap, dan interior belum ada"
+qing:forbidden_city/inner/shoukanggong,Shoukang Gong,FC-10,NEEDS BLUEPRINT,1905,2819,23405,-2181,43,29,,ya,tidak ada,"Denah, potongan, atap, dan interior belum ada"
+qing:forbidden_city/garden/yuhuage,Yuhua Ge,FC-10,NEEDS BLUEPRINT,2021,2652,23521,-2348,31,43,,ya,tidak ada,"Denah, potongan, atap, dan interior belum ada"
+qing:forbidden_city/inner/chonghuagong,Chonghua Gong,FC-07,NEEDS BLUEPRINT,2160,2381,23660,-2619,35,13,,tidak,tidak ada,"Denah, potongan, atap, dan interior belum ada"
+qing:forbidden_city/ningshou/ningshou-men,Ningshou Men,FC-09,NEEDS BLUEPRINT,2836,2803,24336,-2197,49,21,,ya,tidak ada,"Denah, potongan, atap, dan interior belum ada"
+qing:forbidden_city/ningshou/huangjidian,Huangji Dian,FC-09,NEEDS BLUEPRINT,2831,2701,24331,-2299,79,41,,ya,tidak ada,"Denah, potongan, atap, dan interior belum ada"
+qing:forbidden_city/ningshou/ningshougong,Ningshou Gong,FC-09,NEEDS BLUEPRINT,2831,2650,24331,-2350,77,31,,ya,tidak ada,"Denah, potongan, atap, dan interior belum ada"
+qing:forbidden_city/ningshou/yangxingdian,Yangxing Dian,FC-09,NEEDS BLUEPRINT,2826,2542,24326,-2458,59,37,,ya,tidak ada,"Denah, potongan, atap, dan interior belum ada"
+qing:forbidden_city/ningshou/leshoutang,Leshou Tang,FC-09,NEEDS BLUEPRINT,2822,2463,24322,-2537,61,45,,ya,tidak ada,"Denah, potongan, atap, dan interior belum ada"
+qing:forbidden_city/ningshou/yihexuan,Yihe Xuan,FC-09,NEEDS BLUEPRINT,2820,2406,24320,-2594,53,35,,ya,tidak ada,"Denah, potongan, atap, dan interior belum ada"
+qing:forbidden_city/ningshou/changyinge,Changyin Ge,FC-09,NEEDS BLUEPRINT,2895,2574,24395,-2426,23,23,,ya,tidak ada,"Denah, potongan, atap, dan interior belum ada; panggung bertingkat perlu potongan khusus"
+qing:forbidden_city/ningshou/yueshilou,Yueshi Lou,FC-09,NEEDS BLUEPRINT,2890,2534,24390,-2466,29,15,,ya,tidak ada,"Denah, potongan, atap, dan interior belum ada"
+qing:forbidden_city/garden/qianlong_garden,"Taman Qianlong, empat halaman",FC-09,NEEDS DESIGN DECISION,,,,,,,,ya,tidak ada,Daftar 27 bangunan belum disahkan dari sumber museum
+qing:forbidden_city/garden/guhuaxuan,Guhua Xuan,FC-09,NEEDS BLUEPRINT,2762,2542,24262,-2458,23,13,,ya,tidak ada,"Denah, potongan, atap, dan interior belum ada"
+qing:forbidden_city/garden/suichutang,Suichu Tang,FC-09,NEEDS BLUEPRINT,2758,2486,24258,-2514,27,15,,ya,tidak ada,"Denah, potongan, atap, dan interior belum ada"
+qing:forbidden_city/garden/fuwangge,Fuwang Ge,FC-09,NEEDS BLUEPRINT,2764,2386,24264,-2614,35,35,,ya,tidak ada,"Denah, potongan, atap, dan interior belum ada"
+qing:forbidden_city/garden/juqinzhai,Juanqin Zhai,FC-09,NEEDS BLUEPRINT,2752,2339,24252,-2661,49,13,,ya,tidak ada,"Denah, potongan, atap, dan interior belum ada"
+qing:forbidden_city/court/wenhuadian,Wenhua Dian,FC-11,NEEDS BLUEPRINT,2691,3468,24191,-1532,57,81,,ya,tidak ada,"Denah, potongan, atap, dan interior belum ada"
+qing:forbidden_city/library/wenyuange,Wenyuan Ge,FC-11,NEEDS BLUEPRINT,2687,3382,24187,-1618,63,27,,ya,tidak ada,"Denah, potongan, atap, dan interior belum ada"
+qing:forbidden_city/inner/nansan-suo,Nansan Suo (撷芳殿),FC-11,NEEDS BLUEPRINT,2832,3053,24332,-1947,29,17,,ya,tidak ada,"Denah, potongan, atap, dan interior belum ada; letaknya kini ditemukan di sisi timur Outer Court"
+qing:forbidden_city/court/wuyingdian,Wuying Dian,FC-12,NEEDS BLUEPRINT,2043,3487,23543,-1513,59,85,,ya,tidak ada,"Denah, potongan, atap, dan interior belum ada"
+qing:forbidden_city/gate/shenwumen,Shenwumen,FC-01,NEEDS DESIGN DECISION,2346,2278,23846,-2722,183,43,50,ya,tidak ada,Badan belum ditetapkan (ADR-014); tebal tembok belum diputuskan
+qing:forbidden_city/gate/donghuamen,Donghuamen,FC-01,NEEDS DESIGN DECISION,2981,3574,24481,-1426,39,183,,ya,tidak ada,"Ukuran, tinggi, dan tebal tembok belum diputuskan"
+qing:forbidden_city/gate/xihuamen,Xihuamen,FC-01,NEEDS DESIGN DECISION,1822,3613,23322,-1387,45,81,,ya,tidak ada,"Ukuran, tinggi, dan tebal tembok belum diputuskan"
+qing:forbidden_city/wall/palace_wall,Tembok istana,FC-01,NEEDS DESIGN DECISION,,,,,,,,tidak,tidak ada,"Tebal, tinggi, dan bentuk siku atau miring belum diputuskan (ADR-005, ADR-012)"
+qing:forbidden_city/wall/corner_towers,Empat menara sudut,FC-01,NEEDS DESIGN DECISION,,,,,,,44,tidak,tidak ada,Mengikuti tebal tembok; denah belum ada
+qing:forbidden_city/water/tongzihe,Moat Tongzihe,FC-01,NEEDS DESIGN DECISION,,,,,,,,ya,tidak ada,Lebar 80 dan bentuk di Wumen masih nilai kerja; arti muka air Y belum ditetapkan
+qing:forbidden_city/service/imperial_kitchen,Dapur istana (御茶膳房),FC-11,NEEDS BLUEPRINT,2707,3141,24207,-1859,27,101,,ya,tidak ada,"Denah, potongan, atap, dan interior belum ada"
+qing:forbidden_city/service/medical,Balai tabib (太医院),FC-11,NEEDS BLUEPRINT,2935,3103,24435,-1897,37,17,,ya,tidak ada,"Denah, potongan, atap, dan interior belum ada"
+qing:forbidden_city/service/guards,Barak dan pos jaga,,NEEDS DESIGN DECISION,,,,,,,,ya,tidak ada,Belum ditempatkan
+qing:forbidden_city/service/storehouses,Gudang istana,,NEEDS DESIGN DECISION,,,,,,,,ya,tidak ada,Belum ditempatkan
+qing:forbidden_city/service/ice_storage,Gudang es,,NEEDS DESIGN DECISION,,,,,,,,ya,tidak ada,Letak bersejarah belum terverifikasi
+qing:forbidden_city/service/workshops,Bengkel istana,,NEEDS DESIGN DECISION,,,,,,,,ya,tidak ada,Belum ditempatkan
+qing:forbidden_city/underground/complex,Kompleks bawah tanah,,BLOCKED BY EXTERNAL DEPENDENCY,,,,,,,,tidak,tidak ada,"ADR-004 belum ditulis: tidak ada ukuran, letak, atau kedalaman"

@@ -152,7 +152,7 @@ Ketinggian dan kondisi tanah **belum diperiksa di zona mana pun**. Uji tambahan 
 
 Reservasi, koridor, jalur limpasan, dan patokan survei sudah diputuskan. Yang masih menunggu keputusan:
 
-- Rancangan penerima air di hilir. Lahannya sudah dicadangkan pemilik sebagai reservasi tersendiri; [usulannya](../SOUTHERN_RECEIVER/SOUTHERN-RECEIVER-PROPOSAL.md) memakai 53,8 km² di D2. Reservasi 121,0 km² di dokumen ini tidak berubah. Untuk D2, pakai [tabel lahan gabungan](../SOUTHERN_RECEIVER/COMBINED_LAND_USE.csv): yang masih dapat dikembangkan tinggal 40,75 km², bukan 94,5.
+- Rancangan penerima air di hilir. Lahannya sudah dicadangkan pemilik sebagai reservasi tersendiri; [usulannya](../SOUTHERN_RECEIVER/SOUTHERN-RECEIVER-PROPOSAL.md) memakai 53,8 km² di D2. Reservasi 121,0 km² di dokumen ini tidak berubah. Untuk D2, pakai [tabel lahan gabungan](../SOUTHERN_RECEIVER/COMBINED_LAND_USE.csv): yang masih dapat dikembangkan tinggal 39,32 km², bukan 94,5.
 - Syarat batas resmi untuk Bedrock.
 
 ## 10. Data

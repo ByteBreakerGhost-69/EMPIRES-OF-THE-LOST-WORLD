@@ -20,6 +20,9 @@ Pemilik memutuskan merancang penerima air di selatan, bukan membiarkan air mengh
 |---|---|
 | Alternatif 3 dicadangkan di dunia Java, 53,8 km² (tepat 53,750) | `PROVISIONAL SOUTHERN FLOOD RECEIVER RESERVATION` |
 | Aliran normal terus melewati tepi selatan. Batasnya semula 15, lalu **dinaikkan menjadi 17 m³/detik** | `CONTROLLED EXTERNAL OUTFLOW BOUNDARY` |
+| Lahan antara sungai dan penerima, 3,33 km², dicadangkan di dunia Java | `PROVISIONAL SOUTHERN RECEIVER INLET RESERVATION` |
+| Pembukaan pembatas di atas 17 m³/detik saat darurat | **Mekanisme darurat yang diusulkan**; bukan izin operasi. Lihat bagian 4 |
+| Syarat batas Bedrock | **Ditunda** |
 
 **Yang tidak diputuskan:** alternatif 3 tetap proposal desain. Tanah dan elevasinya belum disurvei. Kegagalan pengalihan hulu, hujan 200 mm dalam 6 jam, dan kegagalan gabungan tetap terbuka.
 
@@ -106,12 +109,27 @@ Kenaikan batas menyelesaikan penumpukan normal, **tetapi hampir tidak berpengaru
 
 **Sistem hilir eksternal tidak dirancang.** Yang dicatat hanyalah volume yang diserahkan dan syarat muka airnya.
 
+### Pembukaan darurat: tetap BLOCKER
+
+Dinilai dari simulasi yang sudah ada, tanpa skenario baru. Semuanya saat pengalihan hulu gagal total pada banjir 2.200 m³/detik:
+
+| Keadaan | Moat | Sungai di kota | Kota | Penerima |
+|---|---|---|---|---|
+| Pembatas dibuka, sampai 71 m³/detik | 62,92 | **65,22; meluap 63 jam** | 12,5% lahan perluasan basah, paling dalam 19 cm. Forbidden City, Imperial City, Inner City, bangunan bernama, dan jalan kanonis tidak terkena air sungai | 62,80; mampu |
+| Pembatas gagal dibuka, tetap 17 | **63,03** | 65,22 | Sama; keluaran Jingshan tertutup 44,8 jam | 63,02; mampu |
+| Jalur pembuangan tersumbat | **63,10** | 65,22 | Sama; keluaran Jingshan tertutup 54,8 jam | 63,16; mampu |
+| Penerima hilir tidak berfungsi | **64,40** | 65,22 | **Seluruh kota terendam, termasuk Forbidden City, 29 bangunan bernama, dan semua jalan kanonis** | Gagal |
+
+- 71 m³/detik adalah **hasil pengujian, bukan kapasitas operasi**.
+- **Statusnya BLOCKER** karena dua hal: sungai di kota tetap meluap, dan sistem hilir eksternal yang menerima air itu belum terbukti ada. Moat di bawah Y 63 tidak cukup untuk menutupnya.
+- Debit keluar normal tetap 17 m³/detik.
+
 ## 5. Letak
 
 ![Peta](RECEIVER-MAP.svg)
 
 - Ketiga alternatif berada di lahan yang semula **D2, barat daya**, di dalam batas dunia Java. Tidak ada yang masuk reservasi 121,0 km² atau peta kota.
-- **Ambang masuknya belum termasuk reservasi.** Antara sungai dan penerima ada 3,33 km²: 1,90 di zona U4 dan 1,43 di D2.
+- **Ambang masuknya, zona A1, dicadangkan tersendiri.** Luas bersihnya 3,33 km²: 1,90 dari zona U4 dan 1,43 dari D2.
 - **Tidak berlaku di Bedrock**, karena wilayah itu tidak ada di sana.
 
 | Jenis lahan | Zona | Status |
@@ -120,25 +138,28 @@ Kenaikan batas menyelesaikan penumpukan normal, **tetapi hampir tidak berpengaru
 | Koridor pengalihan | J1–J5 | Reservasi sementara |
 | Jalur limpasan | L1–L3 | Reservasi sementara |
 | **Kawasan penerima hilir** | H1 telaga, H2 dataran, H3 kanal | **Reservasi sementara tersendiri** |
+| **Ambang masuk penerima** | A1 | **Reservasi sementara tersendiri** |
 
-## 6. Dua reservasi sementara
+## 6. Tiga reservasi sementara
 
-![Dua reservasi](COMBINED-RESERVATION-MAP.svg)
+![Tiga reservasi](COMBINED-RESERVATION-MAP.svg)
 
 | Kategori | Zona | Luas bersih tepat, km² | Reservasi |
 |---|---|---|---|
 | Tampungan | R1–R4 | 109,780 | Pengendalian banjir, tidak berubah |
 | Koridor pengalihan | J1–J5 | 5,055 | Pengendalian banjir, tidak berubah |
 | Jalur limpasan | L1–L3 | 6,160 | Pengendalian banjir, tidak berubah |
-| **Penerima hilir** | H1 21,600; H2 31,680; H3 0,470 | **53,750** | **Penerima banjir selatan** |
-| **Jumlah** | | **174,745** | **Dibulatkan 174,7** |
-| Belum dapat dipastikan | U1–U5 | 34,505 | Tidak dicadangkan |
-| Masih dapat dikembangkan | D1 24,500; D2 16,250 | 40,750 | Tidak dicadangkan |
+| Penerima hilir | H1 21,600; H2 31,680; H3 0,470 | 53,750 | Penerima banjir selatan |
+| **Ambang masuk penerima** | A1 | **3,330** | **Ambang masuk penerima** |
+| **Jumlah** | | **178,075** | **Dibulatkan 178,1** |
+| Belum dapat dipastikan | U1–U5 | 32,605 | Tidak dicadangkan |
+| Masih dapat dikembangkan | D1 24,500; D2 14,820 | 39,320 | Tidak dicadangkan |
 
-- **174,7, bukan 174,8.** Angka 174,8 muncul bila 121,0 dan 53,8 yang sudah dibulatkan dijumlahkan. Aturan yang ditetapkan pemilik mengharuskan pembulatan sesudah penjumlahan.
-- **Tidak ada tumpang tindih.** Seluruh penerima mengambil lahan D2 saja. Setiap petak 50 × 50 blok dihitung satu kali, dan jumlahnya tepat 300 km².
-- Kedua reservasi mencakup 69,9% tanah Java di luar peta kota.
-- **Permukiman:** rencana 24–36 tetap utuh. Penempatan final ditunda di 209,25 km². Tersisa 40,75 km² untuk calon lokasi, dan sebagian D2 hanya berupa jalur sempit di pinggir penerima.
+- **Tanpa duplikasi.** Setiap petak 50 × 50 blok dihitung satu kali, dan jumlahnya tepat 300 km². Pembulatan dilakukan sesudah penjumlahan. Kanal H3 yang berada di tengah A1 tetap dihitung sebagai H3.
+- Sebelum A1 ditambahkan, kedua reservasi berjumlah tepat 174,745 km², dibulatkan **174,7, bukan 174,8.** Angka 174,8 muncul bila 121,0 dan 53,8 yang sudah dibulatkan dijumlahkan.
+- Ketiga reservasi mencakup 71,2% tanah Java di luar peta kota.
+- **Permukiman:** rencana 24–36 tetap utuh. Penempatan final ditunda di 210,68 km². Tersisa 39,32 km² untuk calon lokasi.
+- Tanah dan elevasinya **belum diverifikasi** di zona mana pun.
 
 Tabel: [penggunaan lahan](COMBINED_LAND_USE.csv), [total](COMBINED_TOTALS.csv), [zona penerima](SOUTHERN_RESERVATION_ZONES.csv), dan [potensi benturan](SETTLEMENT_CONFLICTS.csv).
 
@@ -246,9 +267,7 @@ Jadi angka lama 62,88 untuk kegagalan hulu **hanya berlaku bila ada penerima yan
 
 ## 14. Yang diputuskan pemilik
 
-1. Apakah pembatas boleh dibuka lebih besar saat darurat. Itu menurunkan moat dari 63,03 ke 62,92 bila pengalihan hulu gagal, tetapi mengirim sampai 71 m³/detik ke luar.
-2. Apakah lahan ambang masuk, 3,33 km², ikut dicadangkan.
-3. Syarat batas resmi untuk Bedrock.
+Tidak ada yang mendesak. Menurut arahan pemilik, pekerjaan ini masuk **BACKLOG** sampai Forbidden City membutuhkannya. Yang masih terbuka: izin operasi pembukaan darurat, survei tanah, sistem hilir eksternal, dan syarat batas Bedrock (ditunda).
 
 ## 15. Data
 
