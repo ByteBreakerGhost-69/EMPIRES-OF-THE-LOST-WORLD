@@ -10,12 +10,12 @@ Bangunan ini hanya pernah didirikan di dunia uji yang dibuat dan dihapus oleh pe
 
 | Pertanyaan | Jawaban |
 |---|---|
-| Apakah alat pemasangnya bekerja? | Ya. 40.197 blok berdiri sama persis dengan blueprint, dalam sekitar 4,6 detik |
+| Apakah alat pemasangnya bekerja? | Ya. 40.197 blok berdiri sama persis dengan blueprint, dalam sekitar 5,1 detik |
 | Apakah blok kustom tampil benar? | Ya. Kedelapan genteng dan 115 blok istana punya model dan tekstur; tidak ada tekstur ungu |
 | Apakah semua perabot bisa dipakai? | Ya. 94 dari 95 jenis diklik pemain di dalam bangunan, dan semuanya menjawab. Yang satu lagi, huruf teratas papan nama aula, terlalu tinggi untuk dijangkau dari lantai |
 | Apakah aman bila gim mati mendadak? | Ya. Proses dimatikan pada 62%, lalu dilanjutkan sampai selesai |
 | Apakah rollback mengembalikan lahan? | Ya, sama persis, termasuk isi peti |
-| Apakah PC ini kuat? | Ya. 191 FPS atau lebih dengan 25 NPC, tanpa shader |
+| Apakah PC ini kuat? | Ya. 140 FPS atau lebih dengan 25 NPC, tanpa shader |
 | Apakah prototipe siap? | **Siap secara teknis.** Menunggu penilaian tampilan dan izin konstruksi dari pemilik |
 
 ## 2. Fitur alat pemasang
@@ -96,7 +96,7 @@ Alat melaporkan 40.183 blok "diubah": beberapa blok tanah lahan uji sudah sesuai
 |---|---|
 | Build | Berhasil |
 | Berkas | `empires-lost-world-0.6.0+1.21.1.jar`, 3,2 MB |
-| SHA-256 | `9693291ffa0c02cd02a4ae59ee0e1948a93ae6a39d815606dcf2c10271fe0d3c` |
+| SHA-256 | `ef50adab346433323aa92a17358195b8cab386a9ac21a687f86c1a1c5d82a809` |
 | Diuji dengan | Fabric Loader 0.20.1, Fabric API 0.116.19, GeckoLib 4.9.3, Java 21 |
 
 Jar ini belum dimasukkan ke folder `release/`, yang masih berisi 0.3.0. Membangun ulang dapat mengubah SHA-256.
@@ -144,7 +144,7 @@ Dijalankan tanpa kelas pengembangan, di folder gim baru:
 | Cahaya di layar | Sama dengan server di ke-145.360 sel, siang dan malam |
 | **Proses dimatikan pada 62%** | Lihat di bawah |
 
-**Crash sungguhan.** Catatan menyebut 363 langkah selesai, tetapi 38 di antaranya hilang karena Minecraft belum menyimpannya. Alat menemukan ke-38 langkah itu, memasangnya ulang, dan menyelesaikan bangunan sama persis dengan blueprint. Rollback sesudahnya juga tepat.
+**Crash sungguhan.** Catatan menyebut 367 langkah selesai, tetapi 42 di antaranya hilang karena Minecraft belum menyimpannya. Alat menemukan ke-42 langkah itu, memasangnya ulang, dan menyelesaikan bangunan sama persis dengan blueprint. Rollback sesudahnya juga tepat.
 
 | Sesudah crash | Sesudah dilanjutkan |
 |---|---|
@@ -153,6 +153,7 @@ Dijalankan tanpa kelas pengembangan, di folder gim baru:
 **Kesalahan yang ditemukan dan diperbaiki selama pengujian:**
 - Lampu tampak tidak menerangi ruangan bila pemasangan dimulai saat preview masih terlihat; preview kini hilang sendiri.
 - NPC menganggap pintu tertutup sebagai tembok; sekarang mengenalinya sebagai pintu.
+- Pintu tetap terbuka selama ada yang berdiri di dekatnya; sekarang hanya bila ada yang berdiri di ambangnya. Uji pintu lalu diulang 120 kali tanpa kegagalan.
 - Lukisan yang diganti pemain terbaca sebagai kerusakan; sekarang tidak.
 - Proyek yang sudah di-rollback terbaca "100% selesai" setelah gim dibuka lagi.
 - NPC yang jauh dari pemain dilaporkan macet; sekarang ditolak dengan penjelasan.
@@ -164,19 +165,19 @@ Laptop ini: RAM 7,7 GB, grafis Intel terintegrasi. Jendela 1280 × 720, jarak pa
 
 | Pandangan | Tanpa NPC | 8 NPC | 25 NPC |
 |---|---|---|---|
-| Seluruh kompleks dari udara | 267 | 246 | 249 |
-| Halaman depan | 214 | 206 | 191 |
-| Aula utama | 231 | 207 | 198 |
+| Seluruh kompleks dari udara | 232 | 202 | 184 |
+| Halaman depan | 220 | 177 | 140 |
+| Aula utama | 227 | 190 | 195 |
 
 | Pekerjaan | Waktu | Jeda terpanjang |
 |---|---|---|
-| Memasang 40.197 blok | 4,6 detik | 0,2 detik |
-| Rollback | 0,8 detik | 0,2 detik |
-| Melanjutkan setelah crash | 2,9 detik | 0,6 detik |
+| Memasang 40.197 blok | 5,1 detik | 0,2 detik |
+| Rollback | 1,4 detik | 0,3 detik |
+| Melanjutkan setelah crash | 5,1 detik | 1,9 detik |
 
-- FPS rata-rata 129 selama pemasangan, dengan satu bingkai terlama 0,6 detik.
-- **Cermin:** 190 FPS di depan cermin, 273 FPS pada pandangan yang sama tanpa cermin.
-- Memori heap 415 MB sebelum dan 433 MB sesudah bangunan berdiri, dari batas 2 GB.
+- FPS rata-rata 156 selama pemasangan, dengan satu bingkai terlama 0,3 detik.
+- **Cermin:** 207 FPS di depan cermin, 322 FPS pada pandangan yang sama tanpa cermin.
+- Memori heap 420 MB sebelum dan 432 MB sesudah bangunan berdiri, dari batas 2 GB.
 - Angka FPS diambil lima detik per pandangan dan berubah antarputaran, tergantung program lain yang berjalan. Jangan dibandingkan langsung dengan revisi sebelumnya.
 - Seluruh Forbidden City jauh lebih besar; angka ini tidak bisa dipakai untuk memperkirakannya.
 

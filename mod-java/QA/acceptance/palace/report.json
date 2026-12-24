@@ -6,7 +6,7 @@
   },
   "one_click_on_every_kind": {
     "answers": {
-      "palace_window": "changes",
+      "palace_window": "sound",
       "palace_door_leaf": "changes",
       "palace_door_leaf_skirt": "changes",
       "palace_door": "changes",
@@ -115,21 +115,21 @@
     "people_in_the_mirror": 1
   },
   "fps_in_front_of_the_mirror": {
-    "fps": 190.5,
-    "frame_ms_mean": 5.25,
-    "frame_ms_p95": 11.75,
-    "frame_ms_worst": 14.87,
-    "frames": 962,
-    "server_tick_ms": 3.79,
+    "fps": 207.3,
+    "frame_ms_mean": 4.82,
+    "frame_ms_p95": 9.22,
+    "frame_ms_worst": 12.48,
+    "frames": 1047,
+    "server_tick_ms": 3.54,
     "entities": "E: 0/1, B: 0, SD: 5"
   },
   "fps_same_view_without_the_mirror": {
-    "fps": 273.0,
-    "frame_ms_mean": 3.66,
-    "frame_ms_p95": 8.62,
-    "frame_ms_worst": 18.72,
-    "frames": 1379,
-    "server_tick_ms": 3.15,
+    "fps": 321.7,
+    "frame_ms_mean": 3.11,
+    "frame_ms_p95": 6.53,
+    "frame_ms_worst": 11.69,
+    "frames": 1625,
+    "server_tick_ms": 2.99,
     "entities": "E: 0/1, B: 0, SD: 5"
   },
   "great_bed": {

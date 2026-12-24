@@ -161,7 +161,7 @@ public final class PalaceUse {
 
     /** True for a door panel that stands closed in its opening. */
     public static boolean closedDoor(BlockState s) { return PalaceBlocks.is(s, "door") && !s.getValue(PalaceBlock.OPEN) && !PalaceBlocks.info(s.getBlock()).name().contains("leaf"); }
-    /** Nobody stands in the opening. */
-    public static boolean clear(ServerLevel l, BlockPos p) { for (BlockPos q : group(l, p)) if (!l.getEntitiesOfClass(net.minecraft.world.entity.LivingEntity.class, new AABB(q).inflate(.6)).isEmpty()) return false; return true; }
+    /** Nobody stands in the opening; somebody close beside it does not keep the door open. */
+    public static boolean clear(ServerLevel l, BlockPos p) { for (BlockPos q : group(l, p)) if (!l.getEntitiesOfClass(net.minecraft.world.entity.LivingEntity.class, new AABB(q).inflate(.05)).isEmpty()) return false; return true; }
     public static Direction front(BlockState s) { return s.getValue(PalaceBlock.FACING); }
 }
