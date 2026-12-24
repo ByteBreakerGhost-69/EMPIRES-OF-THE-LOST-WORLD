@@ -1,0 +1,1072 @@
+{
+ "schema_version": 1,
+ "applied_to_world": false,
+ "note": "Configuration only; made by terrain_plan.py from the project data. Coordinates are world blocks, minimum inclusive and maximum exclusive.",
+ "seed": 1790,
+ "baseline_ground_y": 64,
+ "envelope": {
+  "x_min": 19000,
+  "z_min": -15000,
+  "x_max": 29000,
+  "z_max": 15000
+ },
+ "capital": {
+  "x_min": 21500,
+  "z_min": -5000,
+  "x_max": 26500,
+  "z_max": 5000
+ },
+ "limits": {
+  "ordinary_ground_y_min": 60,
+  "ordinary_ground_y_max": 68,
+  "local_exception_y_min": 58,
+  "local_exception_y_max": 72,
+  "maximum_natural_relief_in_128_block_window": 6,
+  "maximum_natural_relief_in_512_block_window": 12
+ },
+ "order_of_precedence": [
+  "water",
+  "hill",
+  "lowland",
+  "baseline"
+ ],
+ "features": [
+  {
+   "id": "qing:water/east_river_corridor",
+   "name": "Qing Eastern Lowland River",
+   "kind": "river",
+   "shape": "line",
+   "points": [
+    [
+     26300,
+     -4500
+    ],
+    [
+     26150,
+     -2200
+    ],
+    [
+     26200,
+     0
+    ],
+    [
+     26150,
+     2200
+    ],
+    [
+     26300,
+     4500
+    ]
+   ],
+   "width": 31,
+   "water_y": 62,
+   "bed_y": 56,
+   "status": "CANONICAL",
+   "source": "INFRASTRUCTURE_NETWORK_MASTER.json"
+  },
+  {
+   "id": "qing:canal/east_garden_loop",
+   "name": "East Imperial Garden Canal Loop",
+   "kind": "canal",
+   "shape": "line",
+   "points": [
+    [
+     24800,
+     -1250
+    ],
+    [
+     25700,
+     -1250
+    ],
+    [
+     25700,
+     -750
+    ],
+    [
+     24800,
+     -750
+    ],
+    [
+     24800,
+     -1250
+    ]
+   ],
+   "width": 9,
+   "water_y": 62,
+   "bed_y": 57,
+   "status": "CANONICAL",
+   "source": "INFRASTRUCTURE_NETWORK_MASTER.json"
+  },
+  {
+   "id": "qing:water/R1",
+   "name": "Reservoir Barat Laut",
+   "kind": "lake",
+   "shape": "box",
+   "box": [
+    21650,
+    -3560,
+    21950,
+    -3100
+   ],
+   "water_y": 64,
+   "bed_y": 57,
+   "status": "PROPOSED",
+   "source": "ADR-007; 15_HYDROLOGY/water_network.py"
+  },
+  {
+   "id": "qing:water/S1",
+   "name": "Jishuitan (积水潭)",
+   "kind": "lake",
+   "shape": "box",
+   "box": [
+    22260,
+    -3550,
+    22580,
+    -3340
+   ],
+   "water_y": 63,
+   "bed_y": 58,
+   "status": "PROPOSED",
+   "source": "ADR-007; 15_HYDROLOGY/water_network.py"
+  },
+  {
+   "id": "qing:water/S2",
+   "name": "Houhai (后海)",
+   "kind": "lake",
+   "shape": "box",
+   "box": [
+    22650,
+    -3520,
+    23150,
+    -3300
+   ],
+   "water_y": 63,
+   "bed_y": 58,
+   "status": "PROPOSED",
+   "source": "ADR-007; 15_HYDROLOGY/water_network.py"
+  },
+  {
+   "id": "qing:water/S3",
+   "name": "Qianhai (前海)",
+   "kind": "lake",
+   "shape": "box",
+   "box": [
+    23240,
+    -3440,
+    23640,
+    -3240
+   ],
+   "water_y": 63,
+   "bed_y": 58,
+   "status": "PROPOSED",
+   "source": "ADR-007; 15_HYDROLOGY/water_network.py"
+  },
+  {
+   "id": "qing:water/L1",
+   "name": "Beihai (北海)",
+   "kind": "lake",
+   "shape": "box",
+   "box": [
+    22860,
+    -3040,
+    23100,
+    -2300
+   ],
+   "water_y": 62,
+   "bed_y": 57,
+   "status": "PROPOSED",
+   "source": "ADR-007; 15_HYDROLOGY/water_network.py"
+  },
+  {
+   "id": "qing:water/L2",
+   "name": "Zhonghai (中海)",
+   "kind": "lake",
+   "shape": "box",
+   "box": [
+    22860,
+    -2260,
+    23100,
+    -1340
+   ],
+   "water_y": 62,
+   "bed_y": 57,
+   "status": "PROPOSED",
+   "source": "ADR-007; 15_HYDROLOGY/water_network.py"
+  },
+  {
+   "id": "qing:water/L3",
+   "name": "Nanhai (南海)",
+   "kind": "lake",
+   "shape": "box",
+   "box": [
+    23165,
+    -1000,
+    23390,
+    -600
+   ],
+   "water_y": 62,
+   "bed_y": 57,
+   "status": "PROPOSED",
+   "source": "ADR-007; 15_HYDROLOGY/water_network.py"
+  },
+  {
+   "id": "qing:water/G1",
+   "name": "Kolam Taman Timur",
+   "kind": "lake",
+   "shape": "box",
+   "box": [
+    24800,
+    -1250,
+    25700,
+    -750
+   ],
+   "water_y": 62,
+   "bed_y": 57,
+   "status": "PROPOSED",
+   "source": "ADR-007; 15_HYDROLOGY/water_network.py"
+  },
+  {
+   "id": "qing:water/B1",
+   "name": "Kolam pengendap dan penahan banjir selatan",
+   "kind": "lake",
+   "shape": "box",
+   "box": [
+    25000,
+    2420,
+    25900,
+    3270
+   ],
+   "water_y": 62,
+   "bed_y": 56,
+   "status": "PROPOSED",
+   "source": "ADR-007; 15_HYDROLOGY/water_network.py"
+  },
+  {
+   "id": "qing:water/W01",
+   "name": "Masukan simulasi dari Yuquan–Changhe (长河)",
+   "kind": "canal",
+   "shape": "line",
+   "points": [
+    [
+     21500,
+     -3360
+    ],
+    [
+     21650,
+     -3360
+    ]
+   ],
+   "width": 13,
+   "water_y": 64,
+   "bed_y": 58,
+   "status": "PROPOSED",
+   "source": "ADR-007; 15_HYDROLOGY/water_network.py"
+  },
+  {
+   "id": "qing:water/W02",
+   "name": "Saluran pintu utama reservoir",
+   "kind": "canal",
+   "shape": "line",
+   "points": [
+    [
+     21950,
+     -3400
+    ],
+    [
+     22040,
+     -3400
+    ]
+   ],
+   "width": 13,
+   "water_y": 64,
+   "bed_y": 58,
+   "status": "PROPOSED",
+   "source": "ADR-007; 15_HYDROLOGY/water_network.py"
+  },
+  {
+   "id": "qing:water/W03",
+   "name": "Masukan kota lewat pintu air barat laut (铁棂闸)",
+   "kind": "canal",
+   "shape": "line",
+   "points": [
+    [
+     22040,
+     -3400
+    ],
+    [
+     22260,
+     -3400
+    ]
+   ],
+   "width": 13,
+   "water_y": 63,
+   "bed_y": 58,
+   "status": "PROPOSED",
+   "source": "ADR-007; 15_HYDROLOGY/water_network.py"
+  },
+  {
+   "id": "qing:water/W04",
+   "name": "Jishuitan ke Houhai (德胜桥)",
+   "kind": "canal",
+   "shape": "line",
+   "points": [
+    [
+     22580,
+     -3420
+    ],
+    [
+     22650,
+     -3420
+    ]
+   ],
+   "width": 13,
+   "water_y": 63,
+   "bed_y": 58,
+   "status": "PROPOSED",
+   "source": "ADR-007; 15_HYDROLOGY/water_network.py"
+  },
+  {
+   "id": "qing:water/W05",
+   "name": "Houhai ke Qianhai",
+   "kind": "canal",
+   "shape": "line",
+   "points": [
+    [
+     23150,
+     -3360
+    ],
+    [
+     23240,
+     -3360
+    ]
+   ],
+   "width": 13,
+   "water_y": 63,
+   "bed_y": 58,
+   "status": "PROPOSED",
+   "source": "ADR-007; 15_HYDROLOGY/water_network.py"
+  },
+  {
+   "id": "qing:water/W06",
+   "name": "Qianhai ke Beihai (西步粮桥)",
+   "kind": "canal",
+   "shape": "line",
+   "points": [
+    [
+     23260,
+     -3240
+    ],
+    [
+     23260,
+     -3155
+    ],
+    [
+     23040,
+     -3155
+    ],
+    [
+     23040,
+     -3040
+    ]
+   ],
+   "width": 13,
+   "water_y": 62,
+   "bed_y": 57,
+   "status": "PROPOSED",
+   "source": "ADR-007; 15_HYDROLOGY/water_network.py"
+  },
+  {
+   "id": "qing:water/W07",
+   "name": "Beihai ke Zhonghai",
+   "kind": "canal",
+   "shape": "line",
+   "points": [
+    [
+     22980,
+     -2300
+    ],
+    [
+     22980,
+     -2260
+    ]
+   ],
+   "width": 13,
+   "water_y": 62,
+   "bed_y": 57,
+   "status": "PROPOSED",
+   "source": "ADR-007; 15_HYDROLOGY/water_network.py"
+  },
+  {
+   "id": "qing:water/W08",
+   "name": "Zhonghai ke Nanhai",
+   "kind": "canal",
+   "shape": "line",
+   "points": [
+    [
+     23100,
+     -1360
+    ],
+    [
+     23170,
+     -1360
+    ],
+    [
+     23170,
+     -1015
+    ],
+    [
+     23190,
+     -1015
+    ],
+    [
+     23190,
+     -1000
+    ]
+   ],
+   "width": 9,
+   "water_y": 62,
+   "bed_y": 57,
+   "status": "PROPOSED",
+   "source": "ADR-007; 15_HYDROLOGY/water_network.py"
+  },
+  {
+   "id": "qing:water/W09",
+   "name": "Beihai ke moat, masukan barat laut",
+   "kind": "canal",
+   "shape": "line",
+   "points": [
+    [
+     23100,
+     -2750
+    ],
+    [
+     23147,
+     -2750
+    ]
+   ],
+   "width": 13,
+   "water_y": 62,
+   "bed_y": 57,
+   "status": "PROPOSED",
+   "source": "ADR-007; 15_HYDROLOGY/water_network.py"
+  },
+  {
+   "id": "qing:water/W10",
+   "name": "Sungai Air Emas Dalam (内金水河)",
+   "kind": "canal",
+   "shape": "line",
+   "points": [
+    [
+     23751,
+     -2786
+    ],
+    [
+     23754,
+     -2724
+    ],
+    [
+     23373,
+     -2674
+    ],
+    [
+     23419,
+     -1482
+    ],
+    [
+     23596,
+     -1424
+    ],
+    [
+     23728,
+     -1324
+    ],
+    [
+     24078,
+     -1337
+    ],
+    [
+     24202,
+     -1447
+    ],
+    [
+     24425,
+     -1456
+    ],
+    [
+     24434,
+     -1198
+    ]
+   ],
+   "width": 9,
+   "water_y": 62,
+   "bed_y": 58,
+   "status": "PROPOSED",
+   "source": "ADR-007; 15_HYDROLOGY/water_network.py"
+  },
+  {
+   "id": "qing:water/W11",
+   "name": "Buangan barat daya moat, sisi Shejitan",
+   "kind": "canal",
+   "shape": "line",
+   "points": [
+    [
+     23410,
+     -1072
+    ],
+    [
+     23410,
+     -497
+    ]
+   ],
+   "width": 9,
+   "water_y": 62,
+   "bed_y": 57,
+   "status": "PROPOSED",
+   "source": "ADR-007; 15_HYDROLOGY/water_network.py"
+  },
+  {
+   "id": "qing:water/W12",
+   "name": "Buangan tenggara moat, sisi Taimiao",
+   "kind": "canal",
+   "shape": "line",
+   "points": [
+    [
+     24605,
+     -1118
+    ],
+    [
+     24605,
+     -497
+    ]
+   ],
+   "width": 13,
+   "water_y": 62,
+   "bed_y": 57,
+   "status": "PROPOSED",
+   "source": "ADR-007; 15_HYDROLOGY/water_network.py"
+  },
+  {
+   "id": "qing:water/W13",
+   "name": "Nanhai ke Sungai Air Emas Luar",
+   "kind": "canal",
+   "shape": "line",
+   "points": [
+    [
+     23340,
+     -600
+    ],
+    [
+     23340,
+     -497
+    ],
+    [
+     23410,
+     -497
+    ]
+   ],
+   "width": 13,
+   "water_y": 62,
+   "bed_y": 57,
+   "status": "PROPOSED",
+   "source": "ADR-007; 15_HYDROLOGY/water_network.py"
+  },
+  {
+   "id": "qing:water/W14",
+   "name": "Sungai Air Emas Luar (外金水河)",
+   "kind": "canal",
+   "shape": "line",
+   "points": [
+    [
+     23410,
+     -497
+    ],
+    [
+     24605,
+     -497
+    ]
+   ],
+   "width": 21,
+   "water_y": 62,
+   "bed_y": 57,
+   "status": "PROPOSED",
+   "source": "ADR-007; 15_HYDROLOGY/water_network.py"
+  },
+  {
+   "id": "qing:water/W15",
+   "name": "Yuhe (玉河) lewat Jembatan Wanning (万宁桥)",
+   "kind": "canal",
+   "shape": "line",
+   "points": [
+    [
+     23640,
+     -3249
+    ],
+    [
+     24860,
+     -3249
+    ],
+    [
+     24860,
+     -1400
+    ],
+    [
+     25895,
+     -1400
+    ],
+    [
+     25895,
+     -497
+    ]
+   ],
+   "width": 13,
+   "water_y": 62,
+   "bed_y": 57,
+   "status": "PROPOSED",
+   "source": "ADR-007; 15_HYDROLOGY/water_network.py"
+  },
+  {
+   "id": "qing:water/W16",
+   "name": "Kanal buangan utama timur",
+   "kind": "canal",
+   "shape": "line",
+   "points": [
+    [
+     24605,
+     -497
+    ],
+    [
+     25895,
+     -497
+    ]
+   ],
+   "width": 21,
+   "water_y": 62,
+   "bed_y": 57,
+   "status": "PROPOSED",
+   "source": "ADR-007; 15_HYDROLOGY/water_network.py"
+  },
+  {
+   "id": "qing:water/W17",
+   "name": "Kanal buangan utama, ruas pintu sungai",
+   "kind": "canal",
+   "shape": "line",
+   "points": [
+    [
+     25895,
+     -497
+    ],
+    [
+     26008,
+     -497
+    ],
+    [
+     26189,
+     -497
+    ]
+   ],
+   "width": 29,
+   "water_y": 62,
+   "bed_y": 56,
+   "status": "PROPOSED",
+   "source": "ADR-007; 15_HYDROLOGY/water_network.py"
+  },
+  {
+   "id": "qing:water/W18",
+   "name": "Moat kota barat",
+   "kind": "canal",
+   "shape": "line",
+   "points": [
+    [
+     22040,
+     -3400
+    ],
+    [
+     22040,
+     560
+    ]
+   ],
+   "width": 21,
+   "water_y": 62,
+   "bed_y": 57,
+   "status": "PROPOSED",
+   "source": "ADR-007; 15_HYDROLOGY/water_network.py"
+  },
+  {
+   "id": "qing:water/W19",
+   "name": "Moat kota utara dan timur",
+   "kind": "canal",
+   "shape": "line",
+   "points": [
+    [
+     22040,
+     -3400
+    ],
+    [
+     22040,
+     -3648
+    ],
+    [
+     26008,
+     -3648
+    ],
+    [
+     26008,
+     560
+    ]
+   ],
+   "width": 21,
+   "water_y": 62,
+   "bed_y": 57,
+   "status": "PROPOSED",
+   "source": "ADR-007; 15_HYDROLOGY/water_network.py"
+  },
+  {
+   "id": "qing:water/W20",
+   "name": "Moat kota selatan (前三门护城河)",
+   "kind": "canal",
+   "shape": "line",
+   "points": [
+    [
+     22040,
+     560
+    ],
+    [
+     26008,
+     560
+    ]
+   ],
+   "width": 21,
+   "water_y": 62,
+   "bed_y": 57,
+   "status": "PROPOSED",
+   "source": "ADR-007; 15_HYDROLOGY/water_network.py"
+  },
+  {
+   "id": "qing:water/W21",
+   "name": "Buangan ke arah Tonghui (通惠河)",
+   "kind": "canal",
+   "shape": "line",
+   "points": [
+    [
+     26008,
+     560
+    ],
+    [
+     26187,
+     560
+    ]
+   ],
+   "width": 29,
+   "water_y": 62,
+   "bed_y": 56,
+   "status": "PROPOSED",
+   "source": "ADR-007; 15_HYDROLOGY/water_network.py"
+  },
+  {
+   "id": "qing:water/D01",
+   "name": "Saluran kotor Outer City barat",
+   "kind": "canal",
+   "shape": "line",
+   "points": [
+    [
+     23350,
+     700
+    ],
+    [
+     23350,
+     2300
+    ]
+   ],
+   "width": 7,
+   "water_y": 62,
+   "bed_y": 57,
+   "status": "PROPOSED",
+   "source": "ADR-007; 15_HYDROLOGY/water_network.py"
+  },
+  {
+   "id": "qing:water/D02",
+   "name": "Saluran kotor Outer City timur",
+   "kind": "canal",
+   "shape": "line",
+   "points": [
+    [
+     25895,
+     700
+    ],
+    [
+     25895,
+     2300
+    ]
+   ],
+   "width": 7,
+   "water_y": 62,
+   "bed_y": 57,
+   "status": "PROPOSED",
+   "source": "ADR-007; 15_HYDROLOGY/water_network.py"
+  },
+  {
+   "id": "qing:water/D06",
+   "name": "Moat luar selatan, ruas barat",
+   "kind": "canal",
+   "shape": "line",
+   "points": [
+    [
+     21920,
+     2300
+    ],
+    [
+     23350,
+     2300
+    ]
+   ],
+   "width": 21,
+   "water_y": 62,
+   "bed_y": 57,
+   "status": "PROPOSED",
+   "source": "ADR-007; 15_HYDROLOGY/water_network.py"
+  },
+  {
+   "id": "qing:water/D03",
+   "name": "Moat luar selatan, pengumpul air kotor",
+   "kind": "canal",
+   "shape": "line",
+   "points": [
+    [
+     23350,
+     2300
+    ],
+    [
+     25895,
+     2300
+    ]
+   ],
+   "width": 21,
+   "water_y": 62,
+   "bed_y": 57,
+   "status": "PROPOSED",
+   "source": "ADR-007; 15_HYDROLOGY/water_network.py"
+  },
+  {
+   "id": "qing:water/D04",
+   "name": "Masukan kolam pengendap",
+   "kind": "canal",
+   "shape": "line",
+   "points": [
+    [
+     25895,
+     2300
+    ],
+    [
+     25895,
+     2360
+    ],
+    [
+     25600,
+     2360
+    ],
+    [
+     25600,
+     2420
+    ]
+   ],
+   "width": 21,
+   "water_y": 62,
+   "bed_y": 57,
+   "status": "PROPOSED",
+   "source": "ADR-007; 15_HYDROLOGY/water_network.py"
+  },
+  {
+   "id": "qing:water/D05",
+   "name": "Buangan kolam pengendap",
+   "kind": "canal",
+   "shape": "line",
+   "points": [
+    [
+     25900,
+     2620
+    ],
+    [
+     26177,
+     2620
+    ]
+   ],
+   "width": 29,
+   "water_y": 62,
+   "bed_y": 56,
+   "status": "PROPOSED",
+   "source": "ADR-007; 15_HYDROLOGY/water_network.py"
+  },
+  {
+   "id": "qing:water/I01",
+   "name": "Kanal irigasi utara",
+   "kind": "canal",
+   "shape": "line",
+   "points": [
+    [
+     21800,
+     -3560
+    ],
+    [
+     21800,
+     -4300
+    ],
+    [
+     26287,
+     -4300
+    ]
+   ],
+   "width": 9,
+   "water_y": 62,
+   "bed_y": 57,
+   "status": "PROPOSED",
+   "source": "ADR-007; 15_HYDROLOGY/water_network.py"
+  },
+  {
+   "id": "qing:water/I02",
+   "name": "Kanal irigasi barat dan selatan",
+   "kind": "canal",
+   "shape": "line",
+   "points": [
+    [
+     21800,
+     -3100
+    ],
+    [
+     21800,
+     2560
+    ],
+    [
+     22700,
+     2560
+    ],
+    [
+     22700,
+     4400
+    ]
+   ],
+   "width": 9,
+   "water_y": 62,
+   "bed_y": 57,
+   "status": "PROPOSED",
+   "source": "ADR-007; 15_HYDROLOGY/water_network.py"
+  },
+  {
+   "id": "qing:water/I03",
+   "name": "Ujung irigasi selatan",
+   "kind": "canal",
+   "shape": "line",
+   "points": [
+    [
+     22700,
+     4400
+    ],
+    [
+     26293,
+     4400
+    ]
+   ],
+   "width": 9,
+   "water_y": 62,
+   "bed_y": 57,
+   "status": "PROPOSED",
+   "source": "ADR-007; 15_HYDROLOGY/water_network.py"
+  },
+  {
+   "id": "qing:water/G01",
+   "name": "Masukan kolam Taman Timur",
+   "kind": "canal",
+   "shape": "line",
+   "points": [
+    [
+     25250,
+     -1400
+    ],
+    [
+     25250,
+     -1250
+    ]
+   ],
+   "width": 9,
+   "water_y": 62,
+   "bed_y": 57,
+   "status": "PROPOSED",
+   "source": "ADR-007; 15_HYDROLOGY/water_network.py"
+  },
+  {
+   "id": "qing:water/G02",
+   "name": "Keluaran kolam Taman Timur",
+   "kind": "canal",
+   "shape": "line",
+   "points": [
+    [
+     25700,
+     -900
+    ],
+    [
+     25895,
+     -900
+    ]
+   ],
+   "width": 9,
+   "water_y": 62,
+   "bed_y": 57,
+   "status": "PROPOSED",
+   "source": "ADR-007; 15_HYDROLOGY/water_network.py"
+  },
+  {
+   "id": "qing:water/tongzihe",
+   "name": "Moat Forbidden City (筒子河)",
+   "kind": "moat",
+   "shape": "rows",
+   "box": [
+    23145,
+    -2868,
+    24612,
+    -1065
+   ],
+   "width": 80,
+   "water_y": 62,
+   "bed_y": 57,
+   "status": "PROPOSED",
+   "source": "ADR-002 for the place; width 80 is a working value; 14_NORTH_AXIS"
+  },
+  {
+   "id": "qing:hill/jingshan",
+   "name": "Jingshan (景山)",
+   "kind": "hill",
+   "shape": "cells",
+   "box": [
+    23718,
+    -2977,
+    23965,
+    -2894
+   ],
+   "top_y": 82,
+   "fill_blocks": 144334,
+   "status": "PROPOSED",
+   "source": "ADR-008, height +18 and layout 2; 14_NORTH_AXIS/jingshan_checks.py"
+  },
+  {
+   "id": "qing:terrain/lowland_swell",
+   "name": "Gelombang dataran rendah di luar ibu kota",
+   "kind": "lowland",
+   "shape": "function",
+   "height_blocks": [
+    0,
+    3
+   ],
+   "wave_length": 384,
+   "fades_out_within": 512,
+   "status": "DESIGN_ASSUMPTION",
+   "source": "terrain_plan.swell; limits from WORLD_LAYOUT_MASTER.json"
+  }
+ ],
+ "open_questions": [
+  "Sungai Timur di data kanonis berhenti di Z -4.500 dan Z 4.500; ruasnya sampai batas envelope belum ada",
+  "Arti \"muka air Y 62\": blok air teratas di Y 62 atau di Y 61 (ADR-007)",
+  "Danau dan kanal masih berbentuk kotak dan garis lurus; tepi alami belum digambar",
+  "Puncak Jingshan Y 82 melebihi batas pad Y 72; memerlukan pengecualian di ADR-008",
+  "Lebar moat 80 masih nilai kerja",
+  "Bioma per kawasan belum ditentukan"
+ ]
+}

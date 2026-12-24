@@ -1,0 +1,119 @@
+{
+ "status": "CANDIDATE_MAIN_WORLD",
+ "saved_world": {
+  "level_name": "EMPIRES OF THE LOST WORLD",
+  "minecraft": "1.21.1",
+  "data_version": 3955,
+  "seed": 1790,
+  "generate_structures": false,
+  "generator": "minecraft:flat",
+  "biome": "minecraft:plains",
+  "layers": [
+   [
+    "minecraft:bedrock",
+    1
+   ],
+   [
+    "minecraft:deepslate",
+    63
+   ],
+   [
+    "minecraft:stone",
+    55
+   ],
+   [
+    "minecraft:dirt",
+    9
+   ],
+   [
+    "minecraft:grass_block",
+    1
+   ]
+  ],
+  "features": false,
+  "lakes": false,
+  "spawn": [
+   0,
+   65,
+   0
+  ],
+  "game_type": 1,
+  "difficulty": 0,
+  "commands": true,
+  "rules": {
+   "globalSoundEvents": "true",
+   "tntExplosionDropDecay": "false",
+   "enderPearlsVanishOnDeath": "true",
+   "doFireTick": "true",
+   "maxCommandChainLength": "65536",
+   "doVinesSpread": "true",
+   "disableElytraMovementCheck": "false",
+   "lavaSourceConversion": "false",
+   "commandBlockOutput": "true",
+   "forgiveDeadPlayers": "true",
+   "playersNetherPortalCreativeDelay": "1",
+   "doMobSpawning": "false",
+   "maxEntityCramming": "24",
+   "universalAnger": "false",
+   "playersSleepingPercentage": "100",
+   "snowAccumulationHeight": "1",
+   "blockExplosionDropDecay": "true",
+   "doImmediateRespawn": "false",
+   "naturalRegeneration": "true",
+   "doMobLoot": "true",
+   "fallDamage": "true",
+   "doEntityDrops": "true",
+   "randomTickSpeed": "3",
+   "playersNetherPortalDefaultDelay": "80",
+   "spawnRadius": "10",
+   "freezeDamage": "true",
+   "sendCommandFeedback": "true",
+   "doWardenSpawning": "true",
+   "fireDamage": "true",
+   "reducedDebugInfo": "false",
+   "waterSourceConversion": "true",
+   "projectilesCanBreakBlocks": "true",
+   "announceAdvancements": "true",
+   "drowningDamage": "true",
+   "spawnChunkRadius": "2",
+   "disableRaids": "true",
+   "doWeatherCycle": "true",
+   "mobExplosionDropDecay": "true",
+   "doDaylightCycle": "true",
+   "showDeathMessages": "true",
+   "doTileDrops": "true",
+   "doInsomnia": "true",
+   "keepInventory": "false",
+   "doLimitedCrafting": "false",
+   "mobGriefing": "true",
+   "commandModificationBlockLimit": "32768",
+   "doTraderSpawning": "false",
+   "logAdminCommands": "true",
+   "spectatorsGenerateChunks": "true",
+   "doPatrolSpawning": "false",
+   "maxCommandForkCount": "65536"
+  }
+ },
+ "fingerprint": {
+  "sha256": "1335aff6490e68d70bd2ef7513e6fd9b44405cab2071c85d0305e4e50acef1ad",
+  "files": 14,
+  "bytes": 5059173
+ },
+ "regions_generated": [
+  "r.-1.-1.mca",
+  "r.-1.0.mca",
+  "r.0.-1.mca",
+  "r.0.0.mca"
+ ],
+ "backup": {
+  "file": "EMPIRES_OF_THE_LOST_WORLD-0001-pristine.zip",
+  "sha256": "b55fa1f97d53b3572c29f42d62ed2b78724ba1c5c10deb1bb700ced7718dccc0",
+  "bytes": 381954,
+  "world": {
+   "sha256": "1335aff6490e68d70bd2ef7513e6fd9b44405cab2071c85d0305e4e50acef1ad",
+   "files": 14,
+   "bytes": 5059173
+  }
+ },
+ "backup_restores_the_same_world": true
+}

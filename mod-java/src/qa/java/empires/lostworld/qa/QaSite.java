@@ -62,7 +62,7 @@ final class QaSite {
     }
 
     private void look(double x, double y, double z, double tx, double ty, double tz) { qa.camera(new Vec3(x0 + x, y, z0 + z), new Vec3(x0 + tx, ty, z0 + tz)); }
-    private void picture(String name, double... c) { qa.step(50, () -> look(c[0], c[1], c[2], c[3], c[4], c[5])); qa.until(2400, () -> mc.levelRenderer.hasRenderedAllSections()); qa.step(10, () -> {}); qa.step(0, () -> qa.shot(name)); }
+    private void picture(String name, double... c) { qa.step(50, () -> look(c[0], c[1], c[2], c[3], c[4], c[5])); qa.until(4800, () -> loaded(x0 + c[0], z0 + c[2])); qa.until(2400, () -> mc.levelRenderer.hasRenderedAllSections()); qa.step(10, () -> {}); qa.step(0, () -> qa.shot(name)); }
 
     private void open() {
         if (world.equals("flat")) { site.create(); return; }
@@ -75,6 +75,7 @@ final class QaSite {
         open();
         qa.step(20, () -> { mc.options.fov().set(70); look(39.5, 140, 47.5, 39.5, 64, 47.4); });
         qa.step(200, () -> site.server(() -> { for (int cx = x0 - 64 >> 4; cx <= x0 + W + 64 >> 4; cx++) for (int cz = z0 - 64 >> 4; cz <= z0 + D + 64 >> 4; cz++) qa.level().getChunk(cx, cz); }));
+        area();
         qa.step(10, () -> qa.command("tick freeze"));                                      // no water flows and no grass grows while the blocks are compared
         qa.step(0, () -> site.server(() -> { qa.report.add("ground", ground(qa.level())); before = count(qa.level()); }));
         qa.step(0, () -> site.type("empires construct preview jingren_gong " + x0 + " " + COURT + " " + z0)); qa.until(2400, () -> !site.manager().busy()); qa.step(20, () -> {});
@@ -83,11 +84,56 @@ final class QaSite {
             projects = site.manager().projects.size(); qa.report.add("tool_survey", o); if (site.manager().isTestWorld()) { o.addProperty("start", "not tried, building is allowed in this world"); return; }
             site.type("empires construct start " + v.code); boolean refused = !site.manager().busy() && site.manager().projects.size() == projects; o.addProperty("start", refused ? "refused, this is not a test world" : "NOT REFUSED"); site.need(refused, "the tool did not refuse to build");
         });
-        qa.step(20, this::markers);
+        qa.until(4800, () -> loaded(x0 + 39, z0 + 47)); qa.step(20, this::markers);
         picture("01_from_above", 39.5, 176, 47.6, 39.5, 64, 47.5); picture("02_from_the_southeast", 128, 122, 158, 38, 64, 44); picture("03_from_the_northwest", -30, 118, -34, 40, 64, 46);
         picture("04_in_front_of_the_gate", -3, 66.6, 98, 60, 66.4, 97.6); picture("05_gate_from_the_south_lane", 39.5, 66.6, 99.6, 39.5, 69.5, 90); picture("06_north_lane_with_shared_cells", 58, 68, 5.6, 36, 65, 3.6); picture("07_east_lane", 82, 66.6, 98, 81.5, 66.5, 20); picture("08_west_street", -5, 66.6, 98, -5, 66.5, 10); picture("09_ground_level_from_the_east", 126, 70, 47, 60, 70, 47);
+        overview();
         qa.step(20, () -> site.type("empires construct hide"));
         qa.step(0, () -> site.server(() -> { long after = count(qa.level()); JsonObject o = new JsonObject(); o.addProperty("blocks_on_the_server_unchanged", after == before); o.addProperty("projects_started", site.manager().projects.size() - projects); qa.report.add("nothing_built", o); site.need(after == before, "blocks changed on the server"); }));
+    }
+
+    // ------------------------------------------------------------ a large area, chunk by chunk
+    private final JsonObject wide = new JsonObject(), kinds = new JsonObject();
+    private int chunks, odd, low = 999, high = -999, fluids, alive;
+    private final TreeSet<String> strange = new TreeSet<>(), built = new TreeSet<>(), climates = new TreeSet<>();
+
+    /** Counts every block of every chunk of the area against the layers of the world, and looks for water, structures and creatures. Nothing is written. */
+    private void area() {
+        if (!order.has("area")) return; JsonArray a = order.getAsJsonArray("area"); int cx0 = a.get(0).getAsInt() >> 4, cz0 = a.get(1).getAsInt() >> 4, cx1 = a.get(2).getAsInt() - 1 >> 4, cz1 = a.get(3).getAsInt() - 1 >> 4;
+        Map<String, Integer> want = new TreeMap<>(); order.getAsJsonObject("layers").entrySet().forEach(e -> want.put(e.getKey(), e.getValue().getAsInt() * 256)); Map<String, Long> total = new TreeMap<>();
+        for (int row = cz0; row <= cz1; row++) { int cz = row; qa.step(1, () -> site.server(() -> { for (int cx = cx0; cx <= cx1; cx++) chunk(qa.level(), cx, cz, want, total); })); }
+        qa.step(0, () -> {
+            total.forEach(kinds::addProperty); wide.addProperty("chunks", chunks); wide.addProperty("columns", chunks * 256); wide.addProperty("lowest_surface", low); wide.addProperty("highest_surface", high); wide.addProperty("chunks_that_differ_from_the_layers", odd); wide.addProperty("fluid_blocks", fluids); wide.addProperty("creatures", alive); wide.add("blocks", kinds); wide.add("other_blocks", list(strange)); wide.add("structures", list(built)); wide.add("biomes", list(climates)); qa.report.add("area", wide);
+        });
+    }
+
+    private void chunk(ServerLevel l, int cx, int cz, Map<String, Integer> want, Map<String, Long> total) {
+        LevelChunk c = l.getChunk(cx, cz); Map<String, Integer> have = new TreeMap<>(); chunks++;
+        for (var s : c.getSections()) if (!s.hasOnlyAir()) s.getStates().count((b, n) -> { if (b.isAir()) return; have.merge(BuiltInRegistries.BLOCK.getKey(b.getBlock()).toString(), n, Integer::sum); if (!b.getFluidState().isEmpty()) fluids += n; });
+        have.forEach((k, n) -> { total.merge(k, (long) n, Long::sum); if (!want.containsKey(k)) strange.add(k); }); if (!have.equals(want)) odd++;
+        for (int x = 0; x < 16; x++) for (int z = 0; z < 16; z++) { int y = c.getHeight(Heightmap.Types.WORLD_SURFACE, x, z); low = Math.min(low, y); high = Math.max(high, y); }
+        var names = l.registryAccess().registryOrThrow(Registries.STRUCTURE); c.getAllStarts().forEach((s, i) -> { if (i.isValid()) built.add(String.valueOf(names.getKey(s))); }); l.getBiome(new BlockPos(cx * 16 + 8, COURT, cz * 16 + 8)).unwrapKey().ifPresent(k -> climates.add(k.location().toString()));
+        alive += l.getEntities((Entity) null, new AABB(cx * 16, l.getMinBuildHeight(), cz * 16, cx * 16 + 16, l.getMaxBuildHeight(), cz * 16 + 16), e -> !(e instanceof Player)).size();
+    }
+
+    /** Pictures of further places, each with the lines of the plan near it: only on this screen. */
+    private void overview() {
+        if (!order.has("views")) return; qa.step(0, () -> mc.options.cloudStatus().set(net.minecraft.client.CloudStatus.OFF));
+        for (JsonElement e : order.getAsJsonArray("views")) {
+            JsonObject v = e.getAsJsonObject(); JsonArray p = v.getAsJsonArray("camera"); double[] q = new double[6]; for (int i = 0; i < 6; i++) q[i] = p.get(i).getAsDouble();
+            qa.step(60, () -> qa.camera(new Vec3(q[0], q[1], q[2]), new Vec3(q[3], q[4], q[5]))); qa.until(4800, () -> loaded(q[0], q[2])); qa.step(30, () -> lines(q[0], q[2])); qa.until(2400, () -> mc.levelRenderer.hasRenderedAllSections()); qa.step(20, () -> {}); qa.step(0, () -> qa.shot(v.get("name").getAsString()));
+        }
+    }
+
+    /** Every chunk that the player can see from here has arrived. */
+    private boolean loaded(double x, double z) {
+        int r = mc.options.renderDistance().get() - 2, cx = (int) Math.floor(x) >> 4, cz = (int) Math.floor(z) >> 4; for (int a = -r; a <= r; a++) for (int b = -r; b <= r; b++) if (a * a + b * b <= r * r && mc.level.getChunkSource().getChunk(cx + a, cz + b, net.minecraft.world.level.chunk.status.ChunkStatus.FULL, false) == null) return false; return true;
+    }
+
+    private void lines(double x, double z) {
+        JsonObject m; try { m = JsonParser.parseString(Files.readString(Path.of(order.get("lines").getAsString()))).getAsJsonObject(); } catch (IOException e) { throw new IllegalStateException(e); }
+        var l = Objects.requireNonNull(mc.level); Map<String, BlockState> colour = Map.of("wall", Blocks.RED_CONCRETE.defaultBlockState(), "moat", Blocks.LIGHT_BLUE_CONCRETE.defaultBlockState(), "roof", Blocks.ORANGE_CONCRETE.defaultBlockState(), "axis", Blocks.MAGENTA_CONCRETE.defaultBlockState(), "hill", Blocks.LIME_CONCRETE.defaultBlockState());
+        colour.forEach((k, s) -> { for (JsonElement e : m.getAsJsonArray(k)) { int a = e.getAsJsonArray().get(0).getAsInt(), b = e.getAsJsonArray().get(1).getAsInt(); if (Math.abs(a - x) < 330 && Math.abs(b - z) < 330) l.setBlock(new BlockPos(a, COURT, b), s, 19); } });
     }
 
     private Survey found() { try { Field f = ConstructionManager.class.getDeclaredField("surveys"); f.setAccessible(true); return (Survey) ((Map<?, ?>) f.get(site.manager())).values().iterator().next(); } catch (ReflectiveOperationException e) { throw new IllegalStateException(e); } }

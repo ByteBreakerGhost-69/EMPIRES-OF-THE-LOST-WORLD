@@ -1,0 +1,58 @@
+{
+  "made": {
+    "minecraft": "1.21.1",
+    "data_version": 3955,
+    "level_name": "EMPIRES OF THE LOST WORLD",
+    "seed": 1790,
+    "structures": false,
+    "generator": {
+      "settings": {
+        "biome": "minecraft:plains",
+        "structure_overrides": [],
+        "layers": [
+          {
+            "height": 1,
+            "block": "minecraft:bedrock"
+          },
+          {
+            "height": 63,
+            "block": "minecraft:deepslate"
+          },
+          {
+            "height": 55,
+            "block": "minecraft:stone"
+          },
+          {
+            "height": 9,
+            "block": "minecraft:dirt"
+          },
+          {
+            "height": 1,
+            "block": "minecraft:grass_block"
+          }
+        ],
+        "lakes": false,
+        "features": false
+      },
+      "type": "minecraft:flat"
+    },
+    "min_y": -64,
+    "max_y_exclusive": 320,
+    "surface_block_y_at_spawn": 64,
+    "surface_block_at_spawn": "minecraft:grass_block",
+    "spawn": "0, 65, 0",
+    "game_mode": "creative",
+    "difficulty": "peaceful",
+    "commands_allowed": true,
+    "world_border": 5.9999968E7,
+    "game_rules": {
+      "doMobSpawning": "false",
+      "doTraderSpawning": "false",
+      "doPatrolSpawning": "false",
+      "disableRaids": "true"
+    }
+  },
+  "phase": "mainworld",
+  "minecraft": "1.21.1",
+  "renderer": "Intel(R) Graphics"
+}

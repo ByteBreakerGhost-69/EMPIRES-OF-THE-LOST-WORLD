@@ -219,7 +219,7 @@ Status sejarah tidak berubah. Tinggi, fungsi ruang, perabot, dan ornamen tetap *
 | Jalur NPC | Lulus |
 | Performa di PC ini | Lulus |
 | Penilaian tampilan oleh pemilik | Disetujui, 25 Desember 2026 |
-| [Survei lokasi](SITE_SURVEY/JINGREN-GONG-SITE-FEASIBILITY-REPORT.md) | Cocok dengan rancangan; lahan **menunggu dunia utama** |
+| [Survei lokasi](SITE_SURVEY/JINGREN-GONG-SITE-FEASIBILITY-REPORT.md) | Cocok dengan rancangan. Lahan rata di [kandidat dunia utama](../../17_MAIN_WORLD/MAIN-WORLD-CANDIDATE-REPORT.md), yang **menunggu persetujuan** |
 | Izin konstruksi | **Menunggu** |
 
 Belum ada pembangunan di dunia utama sampai pemilik memberi izin.

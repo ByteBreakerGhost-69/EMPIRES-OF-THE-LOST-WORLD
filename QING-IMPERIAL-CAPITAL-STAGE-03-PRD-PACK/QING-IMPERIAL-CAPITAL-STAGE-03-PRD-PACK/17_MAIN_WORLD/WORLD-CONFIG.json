@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "status": "CANDIDATE_MAIN_WORLD",
+  "status_note": "Not a production world. The owner approves it before any construction.",
+  "level_name": "EMPIRES OF THE LOST WORLD",
+  "folder": "EMPIRES_OF_THE_LOST_WORLD",
+  "minecraft": "1.21.1",
+  "seed": 1790,
+  "seed_reason": "Chosen by hand for the year of the setting. The flat ground does not depend on it; it is recorded so that later terrain can be repeated exactly.",
+  "game_mode": "creative",
+  "difficulty": "peaceful",
+  "commands_allowed": true,
+  "generator": {
+    "type": "minecraft:flat",
+    "biome": "minecraft:plains",
+    "layers_bottom_to_top": [
+      {"block": "minecraft:bedrock", "height": 1},
+      {"block": "minecraft:deepslate", "height": 63},
+      {"block": "minecraft:stone", "height": 55},
+      {"block": "minecraft:dirt", "height": 9},
+      {"block": "minecraft:grass_block", "height": 1}
+    ],
+    "world_bottom_y": -64,
+    "surface_block_y": 64,
+    "structures": false,
+    "features": false,
+    "lakes": false
+  },
+  "game_rules": {
+    "doMobSpawning": "false",
+    "doTraderSpawning": "false",
+    "doPatrolSpawning": "false",
+    "disableRaids": "true"
+  },
+  "game_rules_reason": "Nothing walks into the survey by itself, and the project has no raids. Every other rule keeps its default.",
+  "spawn": {"x": 0, "y": 65, "z": 0},
+  "world_border": "default; it lies far outside the project",
+  "java_envelopes": {
+    "qing_empire": {"x_min": 19000, "x_max": 29000, "z_min": -15000, "z_max": 15000},
+    "mongol_empire": {"x_min": -29000, "x_max": -19000, "z_min": -15000, "z_max": 15000}
+  },
+  "terrain_plan": "TERRAIN_PLAN.json",
+  "terrain_plan_applied": false
+}
