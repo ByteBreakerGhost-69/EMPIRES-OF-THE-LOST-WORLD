@@ -1,0 +1,19 @@
+{
+ "variants": {
+  "facing=north": {
+   "model": "empires:block/palace/food_dishes"
+  },
+  "facing=east": {
+   "model": "empires:block/palace/food_dishes",
+   "y": 90
+  },
+  "facing=south": {
+   "model": "empires:block/palace/food_dishes",
+   "y": 180
+  },
+  "facing=west": {
+   "model": "empires:block/palace/food_dishes",
+   "y": 270
+  }
+ }
+}

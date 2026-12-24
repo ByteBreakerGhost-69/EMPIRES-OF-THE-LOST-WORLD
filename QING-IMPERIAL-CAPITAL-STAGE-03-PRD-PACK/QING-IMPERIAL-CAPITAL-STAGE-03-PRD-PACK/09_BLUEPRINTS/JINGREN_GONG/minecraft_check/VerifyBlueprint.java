@@ -24,7 +24,7 @@ public class VerifyBlueprint {
     static BlockState at(BlockPos p) { BlockState s = WORLD.get(p); return s != null ? s : p.getY() < 64 ? Blocks.DIRT.defaultBlockState() : p.getY() == 64 ? Blocks.GRASS_BLOCK.defaultBlockState() : Blocks.AIR.defaultBlockState(); }
 
     public static void main(String[] a) throws Exception {
-        SharedConstants.tryDetectVersion(); Bootstrap.bootStrap(); thaw(BuiltInRegistries.BLOCK); thaw(BuiltInRegistries.ITEM); GlazedRoofBlocks.register(); BuiltInRegistries.BLOCK.freeze(); BuiltInRegistries.ITEM.freeze();
+        SharedConstants.tryDetectVersion(); Bootstrap.bootStrap(); thaw(BuiltInRegistries.BLOCK); thaw(BuiltInRegistries.ITEM); GlazedRoofBlocks.register(); empires.lostworld.registry.PalaceBlocks.register(); BuiltInRegistries.BLOCK.freeze(); BuiltInRegistries.ITEM.freeze();
         Path dir = Path.of(a[0]); JsonObject bp = JsonParser.parseString(Files.readString(dir.resolve("jingren_gong.voxels.json"))).getAsJsonObject(), out = new JsonObject();
         var look = BuiltInRegistries.BLOCK.asLookup(); int bad = 0; JsonArray notes = new JsonArray();
         for (var e : bp.getAsJsonArray("palette")) { String s = e.getAsString(); try { String t = BlockStateParser.serialize(BlockStateParser.parseForBlock(look, s, false).blockState()); if (!t.equals(s)) { bad++; notes.add(s + " -> " + t); } } catch (Exception x) { bad++; notes.add(s + ": " + x.getMessage()); } }
@@ -44,16 +44,18 @@ public class VerifyBlueprint {
         Method shape = StairBlock.class.getDeclaredMethod("getStairsShape", BlockState.class, BlockGetter.class, BlockPos.class); shape.setAccessible(true); int stairs = 0, wrong = 0, fall = 0, unchecked = 0;
         for (BlockPos p : ps) { BlockState s = WORLD.get(p); if (s.isAir()) continue;
             if (s.getBlock() instanceof StairBlock) { stairs++; if (shape.invoke(null, s, lr, p) != s.getValue(StairBlock.SHAPE)) { wrong++; if (wrong < 6) notes.add("stairs " + p.toShortString()); } }
-            try { if (!s.canSurvive(lr, p)) { fall++; if (fall < 9) notes.add("cannot stay " + p.toShortString() + " " + s); } } catch (UnsupportedOperationException x) { unchecked++; } 
+            boolean soil = s.is(Blocks.PINK_PETALS) && (at(p.below()).is(Blocks.GRASS_BLOCK) || at(p.below()).is(Blocks.DIRT));      // block tags are not loaded here, so this rule is written out
+            try { if (!soil && !s.canSurvive(lr, p)) { fall++; if (fall < 9) notes.add("cannot stay " + p.toShortString() + " " + s); } } catch (UnsupportedOperationException x) { unchecked++; } 
             if (s.getBlock() instanceof FallingBlock && at(p.below()).isAir()) { fall++; notes.add("falls " + p.toShortString()); } }
         out.addProperty("stairs_checked", stairs); out.addProperty("stairs_with_wrong_corner", wrong); out.addProperty("blocks_that_would_break_off", fall); out.addProperty("blocks_not_checkable", unchecked);
-        BlockPos lamp = ps.stream().filter(p -> WORLD.get(p).is(Blocks.LANTERN) && WORLD.get(p).getValue(LanternBlock.HANGING)).findFirst().orElseThrow(); BlockState above = WORLD.put(lamp.above(), Blocks.AIR.defaultBlockState());
+        BlockPos beam = ps.stream().filter(p -> WORLD.get(p).is(Blocks.SPRUCE_PLANKS) && at(p.below()).isAir() && at(p.below(2)).isAir()).findFirst().orElseThrow(); BlockState lamp = Blocks.LANTERN.defaultBlockState().setValue(LanternBlock.HANGING, true);
         BlockPos st = ps.stream().filter(p -> WORLD.get(p).getBlock() instanceof StairBlock && WORLD.get(p).getValue(StairBlock.SHAPE) != net.minecraft.world.level.block.state.properties.StairsShape.STRAIGHT).findFirst().orElseThrow(); BlockState turned = WORLD.get(st).setValue(StairBlock.SHAPE, net.minecraft.world.level.block.state.properties.StairsShape.STRAIGHT);
-        out.addProperty("control_missing_support_is_detected", !WORLD.get(lamp).canSurvive(lr, lamp)); out.addProperty("control_wrong_corner_is_detected", shape.invoke(null, turned, lr, st) != turned.getValue(StairBlock.SHAPE)); WORLD.put(lamp.above(), above);
+        out.addProperty("control_missing_support_is_detected", lamp.canSurvive(lr, beam.below()) && !lamp.canSurvive(lr, beam.below(2))); out.addProperty("control_wrong_corner_is_detected", shape.invoke(null, turned, lr, st) != turned.getValue(StairBlock.SHAPE));
         MessageDigest sp = MessageDigest.getInstance("SHA-256"); int floors = 0; List<String> list = new ArrayList<>();
         for (BlockPos p : ps) { if (WORLD.get(p).isAir() || p.getZ() < 3 || !WORLD.get(p).isValidSpawn(lr, p, net.minecraft.world.entity.EntityType.ZOMBIE)) continue; boolean open = true; for (int i = 1; i < 3; i++) { BlockState u = at(p.above(i)); open &= u.getCollisionShape(lr, p.above(i)).isEmpty() && u.getFluidState().isEmpty(); } if (open) { floors++; String t = p.getX() + "," + p.getY() + "," + p.getZ() + "\n"; list.add(t); sp.update(t.getBytes()); } }
         out.addProperty("floors_where_monsters_can_stand", floors); out.addProperty("floors_sha256", HexFormat.of().formatHex(sp.digest())); if (a.length > 2) Files.writeString(Path.of(a[2]), String.join("", list));
         JsonObject cs = new JsonObject(); for (String n : GlazedRoofBlocks.FAMILY.keySet()) { Block b = BuiltInRegistries.BLOCK.get(net.minecraft.resources.ResourceLocation.fromNamespaceAndPath("empires", "yellow_glazed_" + n)); cs.addProperty("empires:yellow_glazed_" + n, b.getStateDefinition().getPossibleStates().size()); }
+        int own = 0; for (Block b : empires.lostworld.registry.PalaceBlocks.ALL.values()) own += b.getStateDefinition().getPossibleStates().size(); out.addProperty("palace_blocks", empires.lostworld.registry.PalaceBlocks.ALL.size()); out.addProperty("palace_block_states", own);
         out.add("custom_block_states", cs); out.add("notes", notes); Files.writeString(Path.of(a[1]), new GsonBuilder().setPrettyPrinting().disableHtmlEscaping().create().toJson(out) + "\n"); System.out.println(out); System.exit(0);
     }
 }

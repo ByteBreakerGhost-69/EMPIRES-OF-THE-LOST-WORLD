@@ -23,6 +23,7 @@ import net.minecraft.world.entity.ai.goal.RandomLookAroundGoal;
 import net.minecraft.world.entity.ai.goal.WaterAvoidingRandomStrollGoal;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.level.Level;
+import net.minecraft.world.level.pathfinder.PathType;
 import net.minecraft.world.phys.Vec3;
 import software.bernie.geckolib.animatable.GeoEntity;
 import software.bernie.geckolib.animatable.instance.AnimatableInstanceCache;
@@ -54,6 +55,8 @@ public class QingNpcEntity extends PathfinderMob implements GeoEntity {
     public QingNpcEntity(EntityType<? extends QingNpcEntity> type, Level level) {
         super(type, level);
         setPersistenceRequired();
+        setPathfindingMalus(PathType.TRAPDOOR, -1);                             // furniture is in the way ...
+        setPathfindingMalus(PathType.DANGER_TRAPDOOR, -1);                      // ... and not a place to stand on
     }
 
     public static AttributeSupplier.Builder createAttributes() {

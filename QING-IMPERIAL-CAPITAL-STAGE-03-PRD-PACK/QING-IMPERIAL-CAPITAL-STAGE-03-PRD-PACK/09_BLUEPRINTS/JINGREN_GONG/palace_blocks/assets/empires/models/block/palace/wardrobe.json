@@ -1,0 +1,147 @@
+{
+ "parent": "minecraft:block/block",
+ "textures": {
+  "rosewood_carved": "empires:block/palace/rosewood_carved",
+  "wardrobe_low": "empires:block/palace/wardrobe_low",
+  "rosewood": "empires:block/palace/rosewood",
+  "particle": "empires:block/palace/rosewood_carved"
+ },
+ "elements": [
+  {
+   "from": [
+    0,
+    0,
+    2
+   ],
+   "to": [
+    16,
+    2,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      0,
+      14,
+      16,
+      16
+     ],
+     "texture": "#rosewood_carved"
+    },
+    "south": {
+     "uv": [
+      0,
+      14,
+      16,
+      16
+     ],
+     "texture": "#rosewood_carved"
+    },
+    "west": {
+     "uv": [
+      2,
+      14,
+      16,
+      16
+     ],
+     "texture": "#rosewood_carved"
+    },
+    "east": {
+     "uv": [
+      0,
+      14,
+      14,
+      16
+     ],
+     "texture": "#rosewood_carved"
+    },
+    "up": {
+     "uv": [
+      0,
+      2,
+      16,
+      16
+     ],
+     "texture": "#rosewood_carved"
+    },
+    "down": {
+     "uv": [
+      0,
+      0,
+      16,
+      14
+     ],
+     "texture": "#rosewood_carved"
+    }
+   }
+  },
+  {
+   "from": [
+    0,
+    2,
+    1
+   ],
+   "to": [
+    16,
+    16,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#wardrobe_low"
+    },
+    "south": {
+     "uv": [
+      0,
+      0,
+      16,
+      14
+     ],
+     "texture": "#rosewood"
+    },
+    "west": {
+     "uv": [
+      1,
+      0,
+      16,
+      14
+     ],
+     "texture": "#rosewood"
+    },
+    "east": {
+     "uv": [
+      0,
+      0,
+      15,
+      14
+     ],
+     "texture": "#rosewood"
+    },
+    "up": {
+     "uv": [
+      0,
+      1,
+      16,
+      16
+     ],
+     "texture": "#rosewood"
+    },
+    "down": {
+     "uv": [
+      0,
+      0,
+      16,
+      15
+     ],
+     "texture": "#rosewood"
+    }
+   }
+  }
+ ]
+}

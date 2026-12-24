@@ -1,0 +1,146 @@
+{
+ "parent": "minecraft:block/block",
+ "textures": {
+  "bark": "empires:block/palace/bark",
+  "herbs": "empires:block/palace/herbs",
+  "particle": "empires:block/palace/bark"
+ },
+ "elements": [
+  {
+   "from": [
+    0,
+    14,
+    13
+   ],
+   "to": [
+    16,
+    16,
+    15
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      0,
+      0,
+      16,
+      2
+     ],
+     "texture": "#bark"
+    },
+    "south": {
+     "uv": [
+      0,
+      0,
+      16,
+      2
+     ],
+     "texture": "#bark"
+    },
+    "west": {
+     "uv": [
+      13,
+      0,
+      15,
+      2
+     ],
+     "texture": "#bark"
+    },
+    "east": {
+     "uv": [
+      1,
+      0,
+      3,
+      2
+     ],
+     "texture": "#bark"
+    },
+    "up": {
+     "uv": [
+      0,
+      13,
+      16,
+      15
+     ],
+     "texture": "#bark"
+    },
+    "down": {
+     "uv": [
+      0,
+      1,
+      16,
+      3
+     ],
+     "texture": "#bark"
+    }
+   }
+  },
+  {
+   "from": [
+    0,
+    0,
+    14
+   ],
+   "to": [
+    16,
+    14,
+    15
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#herbs"
+    },
+    "south": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#herbs"
+    },
+    "west": {
+     "uv": [
+      14,
+      2,
+      15,
+      16
+     ],
+     "texture": "#bark"
+    },
+    "east": {
+     "uv": [
+      1,
+      2,
+      2,
+      16
+     ],
+     "texture": "#bark"
+    },
+    "up": {
+     "uv": [
+      0,
+      14,
+      16,
+      15
+     ],
+     "texture": "#bark"
+    },
+    "down": {
+     "uv": [
+      0,
+      1,
+      16,
+      2
+     ],
+     "texture": "#bark"
+    }
+   }
+  }
+ ]
+}

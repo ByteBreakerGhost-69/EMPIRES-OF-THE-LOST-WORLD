@@ -1,0 +1,350 @@
+{
+ "parent": "minecraft:block/block",
+ "textures": {
+  "fu": "empires:block/palace/fu",
+  "gold": "empires:block/palace/gold",
+  "particle": "empires:block/palace/fu"
+ },
+ "elements": [
+  {
+   "from": [
+    1,
+    1,
+    15
+   ],
+   "to": [
+    15,
+    15,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#fu"
+    },
+    "south": {
+     "uv": [
+      1,
+      1,
+      15,
+      15
+     ],
+     "texture": "#gold"
+    },
+    "west": {
+     "uv": [
+      15,
+      1,
+      16,
+      15
+     ],
+     "texture": "#gold"
+    },
+    "east": {
+     "uv": [
+      0,
+      1,
+      1,
+      15
+     ],
+     "texture": "#gold"
+    },
+    "up": {
+     "uv": [
+      1,
+      15,
+      15,
+      16
+     ],
+     "texture": "#gold"
+    },
+    "down": {
+     "uv": [
+      1,
+      0,
+      15,
+      1
+     ],
+     "texture": "#gold"
+    }
+   }
+  },
+  {
+   "from": [
+    0,
+    0,
+    14
+   ],
+   "to": [
+    16,
+    1,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      0,
+      15,
+      16,
+      16
+     ],
+     "texture": "#gold"
+    },
+    "south": {
+     "uv": [
+      0,
+      15,
+      16,
+      16
+     ],
+     "texture": "#gold"
+    },
+    "west": {
+     "uv": [
+      14,
+      15,
+      16,
+      16
+     ],
+     "texture": "#gold"
+    },
+    "east": {
+     "uv": [
+      0,
+      15,
+      2,
+      16
+     ],
+     "texture": "#gold"
+    },
+    "up": {
+     "uv": [
+      0,
+      14,
+      16,
+      16
+     ],
+     "texture": "#gold"
+    },
+    "down": {
+     "uv": [
+      0,
+      0,
+      16,
+      2
+     ],
+     "texture": "#gold"
+    }
+   }
+  },
+  {
+   "from": [
+    0,
+    15,
+    14
+   ],
+   "to": [
+    16,
+    16,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      0,
+      0,
+      16,
+      1
+     ],
+     "texture": "#gold"
+    },
+    "south": {
+     "uv": [
+      0,
+      0,
+      16,
+      1
+     ],
+     "texture": "#gold"
+    },
+    "west": {
+     "uv": [
+      14,
+      0,
+      16,
+      1
+     ],
+     "texture": "#gold"
+    },
+    "east": {
+     "uv": [
+      0,
+      0,
+      2,
+      1
+     ],
+     "texture": "#gold"
+    },
+    "up": {
+     "uv": [
+      0,
+      14,
+      16,
+      16
+     ],
+     "texture": "#gold"
+    },
+    "down": {
+     "uv": [
+      0,
+      0,
+      16,
+      2
+     ],
+     "texture": "#gold"
+    }
+   }
+  },
+  {
+   "from": [
+    0,
+    1,
+    14
+   ],
+   "to": [
+    1,
+    15,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      15,
+      1,
+      16,
+      15
+     ],
+     "texture": "#gold"
+    },
+    "south": {
+     "uv": [
+      0,
+      1,
+      1,
+      15
+     ],
+     "texture": "#gold"
+    },
+    "west": {
+     "uv": [
+      14,
+      1,
+      16,
+      15
+     ],
+     "texture": "#gold"
+    },
+    "east": {
+     "uv": [
+      0,
+      1,
+      2,
+      15
+     ],
+     "texture": "#gold"
+    },
+    "up": {
+     "uv": [
+      0,
+      14,
+      1,
+      16
+     ],
+     "texture": "#gold"
+    },
+    "down": {
+     "uv": [
+      0,
+      0,
+      1,
+      2
+     ],
+     "texture": "#gold"
+    }
+   }
+  },
+  {
+   "from": [
+    15,
+    1,
+    14
+   ],
+   "to": [
+    16,
+    15,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      0,
+      1,
+      1,
+      15
+     ],
+     "texture": "#gold"
+    },
+    "south": {
+     "uv": [
+      15,
+      1,
+      16,
+      15
+     ],
+     "texture": "#gold"
+    },
+    "west": {
+     "uv": [
+      14,
+      1,
+      16,
+      15
+     ],
+     "texture": "#gold"
+    },
+    "east": {
+     "uv": [
+      0,
+      1,
+      2,
+      15
+     ],
+     "texture": "#gold"
+    },
+    "up": {
+     "uv": [
+      15,
+      14,
+      16,
+      16
+     ],
+     "texture": "#gold"
+    },
+    "down": {
+     "uv": [
+      15,
+      0,
+      16,
+      2
+     ],
+     "texture": "#gold"
+    }
+   }
+  }
+ ]
+}

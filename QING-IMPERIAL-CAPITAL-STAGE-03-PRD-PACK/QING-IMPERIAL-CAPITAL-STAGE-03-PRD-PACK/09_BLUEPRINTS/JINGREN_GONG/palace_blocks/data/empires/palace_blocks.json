@@ -1,0 +1,1824 @@
+{
+ "note": "Read by the mod when it registers the family; shapes face north",
+ "blocks": {
+  "palace_window": {
+   "light": 0,
+   "sound": "wood",
+   "full": false,
+   "soft": false,
+   "cutout": false,
+   "shape": [
+    [
+     0,
+     0,
+     6,
+     16,
+     16,
+     10
+    ]
+   ]
+  },
+  "palace_door_skirt": {
+   "light": 0,
+   "sound": "wood",
+   "full": false,
+   "soft": false,
+   "cutout": false,
+   "shape": [
+    [
+     0,
+     0,
+     6,
+     16,
+     16,
+     10
+    ]
+   ]
+  },
+  "palace_door_leaf": {
+   "light": 0,
+   "sound": "wood",
+   "full": false,
+   "soft": false,
+   "cutout": false,
+   "shape": [
+    [
+     0,
+     0,
+     13,
+     16,
+     16,
+     16
+    ]
+   ]
+  },
+  "palace_door_leaf_skirt": {
+   "light": 0,
+   "sound": "wood",
+   "full": false,
+   "soft": false,
+   "cutout": false,
+   "shape": [
+    [
+     0,
+     0,
+     13,
+     16,
+     16,
+     16
+    ]
+   ]
+  },
+  "gate_leaf": {
+   "light": 0,
+   "sound": "wood",
+   "full": false,
+   "soft": false,
+   "cutout": false,
+   "shape": [
+    [
+     0,
+     0,
+     13,
+     16,
+     16,
+     16
+    ]
+   ]
+  },
+  "lacquer_panel": {
+   "light": 0,
+   "sound": "wood",
+   "full": true,
+   "soft": false,
+   "cutout": false,
+   "shape": [
+    [
+     0,
+     0,
+     0,
+     16,
+     16,
+     16
+    ]
+   ]
+  },
+  "palace_column": {
+   "light": 0,
+   "sound": "wood",
+   "full": true,
+   "soft": false,
+   "cutout": false,
+   "shape": [
+    [
+     0,
+     0,
+     0,
+     16,
+     16,
+     16
+    ]
+   ]
+  },
+  "palace_column_top": {
+   "light": 0,
+   "sound": "wood",
+   "full": true,
+   "soft": false,
+   "cutout": false,
+   "shape": [
+    [
+     0,
+     0,
+     0,
+     16,
+     16,
+     16
+    ]
+   ]
+  },
+  "column_base": {
+   "light": 0,
+   "sound": "stone",
+   "full": false,
+   "soft": false,
+   "cutout": false,
+   "shape": [
+    [
+     0,
+     0,
+     0,
+     16,
+     16,
+     16
+    ]
+   ]
+  },
+  "beam_dragon": {
+   "light": 0,
+   "sound": "wood",
+   "full": true,
+   "soft": false,
+   "cutout": false,
+   "shape": [
+    [
+     0,
+     0,
+     0,
+     16,
+     16,
+     16
+    ]
+   ]
+  },
+  "beam_dragon_end": {
+   "light": 0,
+   "sound": "wood",
+   "full": true,
+   "soft": false,
+   "cutout": false,
+   "shape": [
+    [
+     0,
+     0,
+     0,
+     16,
+     16,
+     16
+    ]
+   ]
+  },
+  "beam_phoenix": {
+   "light": 0,
+   "sound": "wood",
+   "full": true,
+   "soft": false,
+   "cutout": false,
+   "shape": [
+    [
+     0,
+     0,
+     0,
+     16,
+     16,
+     16
+    ]
+   ]
+  },
+  "beam_whirl": {
+   "light": 0,
+   "sound": "wood",
+   "full": true,
+   "soft": false,
+   "cutout": false,
+   "shape": [
+    [
+     0,
+     0,
+     0,
+     16,
+     16,
+     16
+    ]
+   ]
+  },
+  "beam_whirl_end": {
+   "light": 0,
+   "sound": "wood",
+   "full": true,
+   "soft": false,
+   "cutout": false,
+   "shape": [
+    [
+     0,
+     0,
+     0,
+     16,
+     16,
+     16
+    ]
+   ]
+  },
+  "dougong": {
+   "light": 0,
+   "sound": "wood",
+   "full": false,
+   "soft": false,
+   "cutout": false,
+   "shape": [
+    [
+     0,
+     8,
+     0,
+     16,
+     16,
+     16
+    ]
+   ]
+  },
+  "eave_rafters": {
+   "light": 0,
+   "sound": "wood",
+   "full": false,
+   "soft": false,
+   "cutout": false,
+   "shape": [
+    [
+     0,
+     8,
+     0,
+     16,
+     16,
+     16
+    ]
+   ]
+  },
+  "dragon_ceiling": {
+   "light": 0,
+   "sound": "wood",
+   "full": false,
+   "soft": false,
+   "cutout": false,
+   "shape": [
+    [
+     0,
+     0,
+     0,
+     16,
+     3,
+     16
+    ]
+   ]
+  },
+  "hall_wall": {
+   "light": 0,
+   "sound": "stone",
+   "full": true,
+   "soft": false,
+   "cutout": false,
+   "shape": [
+    [
+     0,
+     0,
+     0,
+     16,
+     16,
+     16
+    ]
+   ]
+  },
+  "hall_wall_border": {
+   "light": 0,
+   "sound": "stone",
+   "full": true,
+   "soft": false,
+   "cutout": false,
+   "shape": [
+    [
+     0,
+     0,
+     0,
+     16,
+     16,
+     16
+    ]
+   ]
+  },
+  "hall_wall_base": {
+   "light": 0,
+   "sound": "stone",
+   "full": true,
+   "soft": false,
+   "cutout": false,
+   "shape": [
+    [
+     0,
+     0,
+     0,
+     16,
+     16,
+     16
+    ]
+   ]
+  },
+  "palace_floor": {
+   "light": 0,
+   "sound": "stone",
+   "full": true,
+   "soft": false,
+   "cutout": false,
+   "shape": [
+    [
+     0,
+     0,
+     0,
+     16,
+     16,
+     16
+    ]
+   ]
+  },
+  "marble_relief": {
+   "light": 0,
+   "sound": "stone",
+   "full": true,
+   "soft": false,
+   "cutout": false,
+   "shape": [
+    [
+     0,
+     0,
+     0,
+     16,
+     16,
+     16
+    ]
+   ]
+  },
+  "marble_cloud": {
+   "light": 0,
+   "sound": "stone",
+   "full": true,
+   "soft": false,
+   "cutout": false,
+   "shape": [
+    [
+     0,
+     0,
+     0,
+     16,
+     16,
+     16
+    ]
+   ]
+  },
+  "board_jing": {
+   "light": 0,
+   "sound": "wood",
+   "full": false,
+   "soft": false,
+   "cutout": false,
+   "shape": [
+    [
+     0,
+     0,
+     13,
+     16,
+     16,
+     16
+    ]
+   ]
+  },
+  "board_ren": {
+   "light": 0,
+   "sound": "wood",
+   "full": false,
+   "soft": false,
+   "cutout": false,
+   "shape": [
+    [
+     0,
+     0,
+     13,
+     16,
+     16,
+     16
+    ]
+   ]
+  },
+  "board_gong": {
+   "light": 0,
+   "sound": "wood",
+   "full": false,
+   "soft": false,
+   "cutout": false,
+   "shape": [
+    [
+     0,
+     0,
+     13,
+     16,
+     16,
+     16
+    ]
+   ]
+  },
+  "gate_board_men": {
+   "light": 0,
+   "sound": "wood",
+   "full": false,
+   "soft": false,
+   "cutout": false,
+   "shape": [
+    [
+     0,
+     0,
+     13,
+     16,
+     16,
+     16
+    ]
+   ]
+  },
+  "gate_board_ren": {
+   "light": 0,
+   "sound": "wood",
+   "full": false,
+   "soft": false,
+   "cutout": false,
+   "shape": [
+    [
+     0,
+     0,
+     13,
+     16,
+     16,
+     16
+    ]
+   ]
+  },
+  "gate_board_jing": {
+   "light": 0,
+   "sound": "wood",
+   "full": false,
+   "soft": false,
+   "cutout": false,
+   "shape": [
+    [
+     0,
+     0,
+     13,
+     16,
+     16,
+     16
+    ]
+   ]
+  },
+  "tablet_wei": {
+   "light": 0,
+   "sound": "wood",
+   "full": false,
+   "soft": false,
+   "cutout": false,
+   "shape": [
+    [
+     0,
+     0,
+     13,
+     16,
+     16,
+     16
+    ]
+   ]
+  },
+  "tablet_gong": {
+   "light": 0,
+   "sound": "wood",
+   "full": false,
+   "soft": false,
+   "cutout": false,
+   "shape": [
+    [
+     0,
+     0,
+     13,
+     16,
+     16,
+     16
+    ]
+   ]
+  },
+  "tablet_de": {
+   "light": 0,
+   "sound": "wood",
+   "full": false,
+   "soft": false,
+   "cutout": false,
+   "shape": [
+    [
+     0,
+     0,
+     13,
+     16,
+     16,
+     16
+    ]
+   ]
+  },
+  "tablet_zan": {
+   "light": 0,
+   "sound": "wood",
+   "full": false,
+   "soft": false,
+   "cutout": false,
+   "shape": [
+    [
+     0,
+     0,
+     13,
+     16,
+     16,
+     16
+    ]
+   ]
+  },
+  "palace_lantern": {
+   "light": 15,
+   "sound": "wood",
+   "full": false,
+   "soft": false,
+   "cutout": false,
+   "shape": [
+    [
+     3,
+     2,
+     3,
+     13,
+     14,
+     13
+    ]
+   ]
+  },
+  "palace_floor_lamp": {
+   "light": 14,
+   "sound": "wood",
+   "full": false,
+   "soft": false,
+   "cutout": false,
+   "shape": [
+    [
+     3,
+     0,
+     3,
+     13,
+     16,
+     13
+    ]
+   ]
+  },
+  "stone_lantern": {
+   "light": 15,
+   "sound": "stone",
+   "full": false,
+   "soft": false,
+   "cutout": false,
+   "shape": [
+    [
+     2,
+     0,
+     2,
+     14,
+     16,
+     14
+    ]
+   ]
+  },
+  "crane_candlestick": {
+   "light": 12,
+   "sound": "metal",
+   "full": false,
+   "soft": false,
+   "cutout": false,
+   "shape": [
+    [
+     3,
+     0,
+     3,
+     13,
+     16,
+     13
+    ]
+   ]
+  },
+  "charcoal_brazier": {
+   "light": 9,
+   "sound": "metal",
+   "full": false,
+   "soft": false,
+   "cutout": false,
+   "shape": [
+    [
+     2,
+     0,
+     2,
+     14,
+     10,
+     14
+    ]
+   ]
+  },
+  "dragon_throne": {
+   "light": 0,
+   "sound": "wood",
+   "full": false,
+   "soft": false,
+   "cutout": false,
+   "shape": [
+    [
+     0,
+     0,
+     1,
+     16,
+     16,
+     16
+    ]
+   ]
+  },
+  "official_chair": {
+   "light": 0,
+   "sound": "wood",
+   "full": false,
+   "soft": false,
+   "cutout": false,
+   "shape": [
+    [
+     2,
+     0,
+     2,
+     14,
+     16,
+     14
+    ]
+   ]
+  },
+  "drum_stool": {
+   "light": 0,
+   "sound": "stone",
+   "full": false,
+   "soft": false,
+   "cutout": false,
+   "shape": [
+    [
+     3,
+     0,
+     3,
+     13,
+     12,
+     13
+    ]
+   ]
+  },
+  "rosewood_table": {
+   "light": 0,
+   "sound": "wood",
+   "full": false,
+   "soft": false,
+   "cutout": false,
+   "shape": [
+    [
+     0,
+     0,
+     0,
+     16,
+     16,
+     16
+    ]
+   ]
+  },
+  "rosewood_table_end": {
+   "light": 0,
+   "sound": "wood",
+   "full": false,
+   "soft": false,
+   "cutout": false,
+   "shape": [
+    [
+     0,
+     0,
+     0,
+     16,
+     16,
+     16
+    ]
+   ]
+  },
+  "rosewood_table_middle": {
+   "light": 0,
+   "sound": "wood",
+   "full": false,
+   "soft": false,
+   "cutout": false,
+   "shape": [
+    [
+     0,
+     11,
+     0,
+     16,
+     16,
+     16
+    ]
+   ]
+  },
+  "tea_set": {
+   "light": 0,
+   "sound": "glass",
+   "full": false,
+   "soft": false,
+   "cutout": false,
+   "shape": [
+    [
+     1,
+     0,
+     2,
+     15,
+     7,
+     14
+    ]
+   ]
+  },
+  "writing_set": {
+   "light": 0,
+   "sound": "wood",
+   "full": false,
+   "soft": false,
+   "cutout": false,
+   "shape": [
+    [
+     1,
+     0,
+     2,
+     15,
+     11,
+     14
+    ]
+   ]
+  },
+  "food_dishes": {
+   "light": 0,
+   "sound": "glass",
+   "full": false,
+   "soft": false,
+   "cutout": false,
+   "shape": [
+    [
+     1,
+     0,
+     1,
+     15,
+     3,
+     15
+    ]
+   ]
+  },
+  "fruit_plate": {
+   "light": 0,
+   "sound": "glass",
+   "full": false,
+   "soft": false,
+   "cutout": false,
+   "shape": [
+    [
+     2,
+     0,
+     2,
+     14,
+     10,
+     14
+    ]
+   ]
+  },
+  "go_board": {
+   "light": 0,
+   "sound": "wood",
+   "full": false,
+   "soft": false,
+   "cutout": false,
+   "shape": [
+    [
+     2,
+     0,
+     2,
+     14,
+     2,
+     14
+    ]
+   ]
+  },
+  "kang_tea_table": {
+   "light": 0,
+   "sound": "wood",
+   "full": false,
+   "soft": false,
+   "cutout": false,
+   "shape": [
+    [
+     1,
+     0,
+     1,
+     15,
+     8,
+     15
+    ]
+   ]
+  },
+  "kang_go_table": {
+   "light": 0,
+   "sound": "wood",
+   "full": false,
+   "soft": false,
+   "cutout": false,
+   "shape": [
+    [
+     1,
+     0,
+     1,
+     15,
+     4,
+     15
+    ]
+   ]
+  },
+  "guqin": {
+   "light": 0,
+   "sound": "wood",
+   "full": false,
+   "soft": false,
+   "cutout": false,
+   "shape": [
+    [
+     0,
+     0,
+     5,
+     16,
+     3,
+     11
+    ]
+   ]
+  },
+  "open_scroll": {
+   "light": 0,
+   "sound": "wood",
+   "full": false,
+   "soft": false,
+   "cutout": false,
+   "shape": [
+    [
+     0,
+     0,
+     1,
+     16,
+     2,
+     15
+    ]
+   ]
+  },
+  "bonsai": {
+   "light": 0,
+   "sound": "grass",
+   "full": false,
+   "soft": false,
+   "cutout": false,
+   "shape": [
+    [
+     3,
+     0,
+     4,
+     15,
+     14,
+     12
+    ]
+   ]
+  },
+  "table_clock": {
+   "light": 0,
+   "sound": "metal",
+   "full": false,
+   "soft": false,
+   "cutout": false,
+   "shape": [
+    [
+     2,
+     0,
+     4,
+     14,
+     16,
+     13
+    ]
+   ]
+  },
+  "mirror_stand": {
+   "light": 0,
+   "sound": "glass",
+   "full": false,
+   "soft": false,
+   "cutout": false,
+   "shape": [
+    [
+     2,
+     0,
+     5,
+     14,
+     16,
+     13
+    ]
+   ]
+  },
+  "incense_burner": {
+   "light": 0,
+   "sound": "metal",
+   "full": false,
+   "soft": false,
+   "cutout": false,
+   "shape": [
+    [
+     1,
+     0,
+     3,
+     15,
+     13,
+     13
+    ]
+   ]
+  },
+  "cloisonne_vase": {
+   "light": 0,
+   "sound": "glass",
+   "full": false,
+   "soft": false,
+   "cutout": false,
+   "shape": [
+    [
+     3,
+     0,
+     3,
+     13,
+     16,
+     13
+    ]
+   ]
+  },
+  "plum_vase": {
+   "light": 0,
+   "sound": "glass",
+   "full": false,
+   "soft": false,
+   "cutout": false,
+   "shape": [
+    [
+     4,
+     0,
+     4,
+     12,
+     16,
+     12
+    ]
+   ]
+  },
+  "bronze_tripod": {
+   "light": 0,
+   "sound": "metal",
+   "full": false,
+   "soft": false,
+   "cutout": false,
+   "shape": [
+    [
+     0,
+     0,
+     0,
+     16,
+     16,
+     16
+    ]
+   ]
+  },
+  "gilt_vat": {
+   "light": 0,
+   "sound": "metal",
+   "full": false,
+   "soft": false,
+   "cutout": false,
+   "shape": [
+    [
+     0,
+     0,
+     0,
+     16,
+     16,
+     16
+    ]
+   ]
+  },
+  "scroll_jar": {
+   "light": 0,
+   "sound": "glass",
+   "full": false,
+   "soft": false,
+   "cutout": false,
+   "shape": [
+    [
+     3,
+     0,
+     3,
+     13,
+     16,
+     13
+    ]
+   ]
+  },
+  "flower_tub": {
+   "light": 0,
+   "sound": "grass",
+   "full": false,
+   "soft": false,
+   "cutout": false,
+   "shape": [
+    [
+     2,
+     0,
+     1,
+     15,
+     16,
+     14
+    ]
+   ]
+  },
+  "curio_shelf": {
+   "light": 0,
+   "sound": "wood",
+   "full": false,
+   "soft": false,
+   "cutout": false,
+   "shape": [
+    [
+     0,
+     0,
+     2,
+     16,
+     16,
+     16
+    ]
+   ]
+  },
+  "curio_shelf_upper": {
+   "light": 0,
+   "sound": "wood",
+   "full": false,
+   "soft": false,
+   "cutout": false,
+   "shape": [
+    [
+     0,
+     0,
+     2,
+     16,
+     16,
+     16
+    ]
+   ]
+  },
+  "book_cabinet": {
+   "light": 0,
+   "sound": "wood",
+   "full": false,
+   "soft": false,
+   "cutout": false,
+   "shape": [
+    [
+     0,
+     0,
+     3,
+     16,
+     16,
+     16
+    ]
+   ]
+  },
+  "wardrobe": {
+   "light": 0,
+   "sound": "wood",
+   "full": false,
+   "soft": false,
+   "cutout": false,
+   "shape": [
+    [
+     0,
+     0,
+     1,
+     16,
+     16,
+     16
+    ]
+   ]
+  },
+  "wardrobe_upper": {
+   "light": 0,
+   "sound": "wood",
+   "full": false,
+   "soft": false,
+   "cutout": false,
+   "shape": [
+    [
+     0,
+     0,
+     1,
+     16,
+     16,
+     16
+    ]
+   ]
+  },
+  "lacquer_chest": {
+   "light": 0,
+   "sound": "wood",
+   "full": false,
+   "soft": false,
+   "cutout": false,
+   "shape": [
+    [
+     0,
+     0,
+     1,
+     16,
+     12,
+     15
+    ]
+   ]
+  },
+  "medicine_cabinet": {
+   "light": 0,
+   "sound": "wood",
+   "full": false,
+   "soft": false,
+   "cutout": false,
+   "shape": [
+    [
+     0,
+     0,
+     2,
+     16,
+     16,
+     16
+    ]
+   ]
+  },
+  "silk_shelf": {
+   "light": 0,
+   "sound": "wool",
+   "full": false,
+   "soft": false,
+   "cutout": false,
+   "shape": [
+    [
+     0,
+     0,
+     3,
+     16,
+     16,
+     16
+    ]
+   ]
+  },
+  "crockery_shelf": {
+   "light": 0,
+   "sound": "wood",
+   "full": false,
+   "soft": false,
+   "cutout": false,
+   "shape": [
+    [
+     0,
+     0,
+     2,
+     16,
+     16,
+     16
+    ]
+   ]
+  },
+  "silk_couch": {
+   "light": 0,
+   "sound": "wool",
+   "full": false,
+   "soft": false,
+   "cutout": false,
+   "shape": [
+    [
+     0,
+     0,
+     0,
+     16,
+     16,
+     16
+    ]
+   ]
+  },
+  "silk_couch_cushion": {
+   "light": 0,
+   "sound": "wool",
+   "full": false,
+   "soft": false,
+   "cutout": false,
+   "shape": [
+    [
+     0,
+     0,
+     0,
+     16,
+     16,
+     16
+    ]
+   ]
+  },
+  "canopy_bed": {
+   "light": 0,
+   "sound": "wool",
+   "full": false,
+   "soft": false,
+   "cutout": false,
+   "shape": [
+    [
+     0,
+     0,
+     0,
+     16,
+     10,
+     16
+    ]
+   ]
+  },
+  "canopy_bed_left": {
+   "light": 0,
+   "sound": "wool",
+   "full": false,
+   "soft": false,
+   "cutout": false,
+   "shape": [
+    [
+     0,
+     0,
+     0,
+     16,
+     16,
+     16
+    ]
+   ]
+  },
+  "canopy_bed_right": {
+   "light": 0,
+   "sound": "wool",
+   "full": false,
+   "soft": false,
+   "cutout": false,
+   "shape": [
+    [
+     0,
+     0,
+     0,
+     16,
+     16,
+     16
+    ]
+   ]
+  },
+  "canopy_bed_rear": {
+   "light": 0,
+   "sound": "wool",
+   "full": false,
+   "soft": false,
+   "cutout": false,
+   "shape": [
+    [
+     0,
+     0,
+     0,
+     16,
+     16,
+     16
+    ]
+   ]
+  },
+  "simple_bed_head": {
+   "light": 0,
+   "sound": "wool",
+   "full": false,
+   "soft": false,
+   "cutout": false,
+   "shape": [
+    [
+     0,
+     0,
+     0,
+     16,
+     14,
+     16
+    ]
+   ]
+  },
+  "simple_bed_foot": {
+   "light": 0,
+   "sound": "wool",
+   "full": false,
+   "soft": false,
+   "cutout": false,
+   "shape": [
+    [
+     0,
+     0,
+     0,
+     16,
+     10,
+     16
+    ]
+   ]
+  },
+  "folding_screen_left": {
+   "light": 0,
+   "sound": "wood",
+   "full": false,
+   "soft": false,
+   "cutout": false,
+   "shape": [
+    [
+     0,
+     0,
+     3,
+     16,
+     16,
+     13
+    ]
+   ]
+  },
+  "folding_screen_middle": {
+   "light": 0,
+   "sound": "wood",
+   "full": false,
+   "soft": false,
+   "cutout": false,
+   "shape": [
+    [
+     0,
+     0,
+     3,
+     16,
+     16,
+     13
+    ]
+   ]
+  },
+  "folding_screen_right": {
+   "light": 0,
+   "sound": "wood",
+   "full": false,
+   "soft": false,
+   "cutout": false,
+   "shape": [
+    [
+     0,
+     0,
+     3,
+     16,
+     16,
+     13
+    ]
+   ]
+  },
+  "painting_landscape": {
+   "light": 0,
+   "sound": "wood",
+   "full": false,
+   "soft": true,
+   "cutout": false,
+   "shape": [
+    [
+     1,
+     0,
+     14,
+     15,
+     16,
+     16
+    ]
+   ]
+  },
+  "painting_flowers": {
+   "light": 0,
+   "sound": "wood",
+   "full": false,
+   "soft": true,
+   "cutout": false,
+   "shape": [
+    [
+     1,
+     0,
+     14,
+     15,
+     16,
+     16
+    ]
+   ]
+  },
+  "calligraphy_fu": {
+   "light": 0,
+   "sound": "wood",
+   "full": false,
+   "soft": true,
+   "cutout": false,
+   "shape": [
+    [
+     0,
+     0,
+     14,
+     16,
+     16,
+     16
+    ]
+   ]
+  },
+  "dragon_carpet_center": {
+   "light": 0,
+   "sound": "wool",
+   "full": false,
+   "soft": true,
+   "cutout": false,
+   "shape": [
+    [
+     0,
+     0,
+     0,
+     16,
+     1,
+     16
+    ]
+   ]
+  },
+  "dragon_carpet_field": {
+   "light": 0,
+   "sound": "wool",
+   "full": false,
+   "soft": true,
+   "cutout": false,
+   "shape": [
+    [
+     0,
+     0,
+     0,
+     16,
+     1,
+     16
+    ]
+   ]
+  },
+  "dragon_carpet_edge": {
+   "light": 0,
+   "sound": "wool",
+   "full": false,
+   "soft": true,
+   "cutout": false,
+   "shape": [
+    [
+     0,
+     0,
+     0,
+     16,
+     1,
+     16
+    ]
+   ]
+  },
+  "dragon_carpet_corner": {
+   "light": 0,
+   "sound": "wool",
+   "full": false,
+   "soft": true,
+   "cutout": false,
+   "shape": [
+    [
+     0,
+     0,
+     0,
+     16,
+     1,
+     16
+    ]
+   ]
+  },
+  "robe_rack": {
+   "light": 0,
+   "sound": "wool",
+   "full": false,
+   "soft": false,
+   "cutout": true,
+   "shape": [
+    [
+     0,
+     0,
+     5,
+     16,
+     16,
+     11
+    ]
+   ]
+  },
+  "embroidery_frame": {
+   "light": 0,
+   "sound": "wood",
+   "full": false,
+   "soft": false,
+   "cutout": false,
+   "shape": [
+    [
+     0,
+     0,
+     1,
+     16,
+     12,
+     15
+    ]
+   ]
+  },
+  "spinning_wheel": {
+   "light": 0,
+   "sound": "wood",
+   "full": false,
+   "soft": false,
+   "cutout": false,
+   "shape": [
+    [
+     0,
+     0,
+     4,
+     16,
+     16,
+     12
+    ]
+   ]
+  },
+  "clay_stove": {
+   "light": 9,
+   "sound": "stone",
+   "full": false,
+   "soft": false,
+   "cutout": false,
+   "shape": [
+    [
+     0,
+     0,
+     0,
+     16,
+     16,
+     16
+    ]
+   ]
+  },
+  "steamer_stack": {
+   "light": 0,
+   "sound": "wood",
+   "full": false,
+   "soft": false,
+   "cutout": false,
+   "shape": [
+    [
+     2,
+     0,
+     2,
+     14,
+     12,
+     14
+    ]
+   ]
+  },
+  "kitchen_stove": {
+   "light": 9,
+   "sound": "stone",
+   "full": false,
+   "soft": false,
+   "cutout": false,
+   "shape": [
+    [
+     0,
+     0,
+     0,
+     16,
+     16,
+     16
+    ]
+   ]
+  },
+  "water_jar": {
+   "light": 0,
+   "sound": "stone",
+   "full": false,
+   "soft": false,
+   "cutout": false,
+   "shape": [
+    [
+     1,
+     0,
+     1,
+     15,
+     16,
+     15
+    ]
+   ]
+  },
+  "chopping_table": {
+   "light": 0,
+   "sound": "wood",
+   "full": false,
+   "soft": false,
+   "cutout": false,
+   "shape": [
+    [
+     0,
+     0,
+     0,
+     16,
+     16,
+     16
+    ]
+   ]
+  },
+  "hanging_herbs": {
+   "light": 0,
+   "sound": "grass",
+   "full": false,
+   "soft": true,
+   "cutout": true,
+   "shape": [
+    [
+     0,
+     0,
+     13,
+     16,
+     16,
+     15
+    ]
+   ]
+  },
+  "mortar": {
+   "light": 0,
+   "sound": "stone",
+   "full": false,
+   "soft": false,
+   "cutout": false,
+   "shape": [
+    [
+     3,
+     0,
+     3,
+     13,
+     15,
+     13
+    ]
+   ]
+  },
+  "bathtub": {
+   "light": 0,
+   "sound": "wood",
+   "full": false,
+   "soft": false,
+   "cutout": false,
+   "shape": [
+    [
+     0,
+     0,
+     1,
+     16,
+     13,
+     15
+    ]
+   ]
+  },
+  "basin_stand": {
+   "light": 0,
+   "sound": "wood",
+   "full": false,
+   "soft": false,
+   "cutout": false,
+   "shape": [
+    [
+     2,
+     0,
+     2,
+     14,
+     16,
+     15
+    ]
+   ]
+  },
+  "wicker_basket": {
+   "light": 0,
+   "sound": "wood",
+   "full": false,
+   "soft": false,
+   "cutout": false,
+   "shape": [
+    [
+     1,
+     0,
+     1,
+     15,
+     12,
+     15
+    ]
+   ]
+  },
+  "broom_rack": {
+   "light": 0,
+   "sound": "wood",
+   "full": false,
+   "soft": false,
+   "cutout": false,
+   "shape": [
+    [
+     0,
+     0,
+     11,
+     16,
+     16,
+     16
+    ]
+   ]
+  },
+  "storage_jar": {
+   "light": 0,
+   "sound": "stone",
+   "full": false,
+   "soft": false,
+   "cutout": false,
+   "shape": [
+    [
+     3,
+     0,
+     3,
+     13,
+     14,
+     13
+    ]
+   ]
+  },
+  "watch_gong": {
+   "light": 0,
+   "sound": "metal",
+   "full": false,
+   "soft": false,
+   "cutout": false,
+   "shape": [
+    [
+     0,
+     0,
+     3,
+     16,
+     16,
+     9
+    ]
+   ]
+  },
+  "well_winch": {
+   "light": 0,
+   "sound": "wood",
+   "full": false,
+   "soft": false,
+   "cutout": false,
+   "shape": [
+    [
+     0,
+     0,
+     14,
+     16,
+     4,
+     16
+    ]
+   ]
+  }
+ }
+}

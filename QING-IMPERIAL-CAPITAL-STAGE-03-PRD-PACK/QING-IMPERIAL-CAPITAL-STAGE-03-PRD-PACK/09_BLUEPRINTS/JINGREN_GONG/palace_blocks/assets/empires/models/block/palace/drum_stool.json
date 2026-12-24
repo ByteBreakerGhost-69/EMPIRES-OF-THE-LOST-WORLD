@@ -1,0 +1,214 @@
+{
+ "parent": "minecraft:block/block",
+ "textures": {
+  "porcelain": "empires:block/palace/porcelain",
+  "silk_blue": "empires:block/palace/silk_blue",
+  "particle": "empires:block/palace/porcelain"
+ },
+ "elements": [
+  {
+   "from": [
+    4,
+    0,
+    4
+   ],
+   "to": [
+    12,
+    11,
+    12
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      4,
+      5,
+      12,
+      16
+     ],
+     "texture": "#porcelain"
+    },
+    "south": {
+     "uv": [
+      4,
+      5,
+      12,
+      16
+     ],
+     "texture": "#porcelain"
+    },
+    "west": {
+     "uv": [
+      4,
+      5,
+      12,
+      16
+     ],
+     "texture": "#porcelain"
+    },
+    "east": {
+     "uv": [
+      4,
+      5,
+      12,
+      16
+     ],
+     "texture": "#porcelain"
+    },
+    "up": {
+     "uv": [
+      4,
+      4,
+      12,
+      12
+     ],
+     "texture": "#porcelain"
+    },
+    "down": {
+     "uv": [
+      4,
+      4,
+      12,
+      12
+     ],
+     "texture": "#porcelain"
+    }
+   }
+  },
+  {
+   "from": [
+    3,
+    2,
+    3
+   ],
+   "to": [
+    13,
+    9,
+    13
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      3,
+      7,
+      13,
+      14
+     ],
+     "texture": "#porcelain"
+    },
+    "south": {
+     "uv": [
+      3,
+      7,
+      13,
+      14
+     ],
+     "texture": "#porcelain"
+    },
+    "west": {
+     "uv": [
+      3,
+      7,
+      13,
+      14
+     ],
+     "texture": "#porcelain"
+    },
+    "east": {
+     "uv": [
+      3,
+      7,
+      13,
+      14
+     ],
+     "texture": "#porcelain"
+    },
+    "up": {
+     "uv": [
+      3,
+      3,
+      13,
+      13
+     ],
+     "texture": "#porcelain"
+    },
+    "down": {
+     "uv": [
+      3,
+      3,
+      13,
+      13
+     ],
+     "texture": "#porcelain"
+    }
+   }
+  },
+  {
+   "from": [
+    4,
+    11,
+    4
+   ],
+   "to": [
+    12,
+    12,
+    12
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      4,
+      4,
+      12,
+      5
+     ],
+     "texture": "#silk_blue"
+    },
+    "south": {
+     "uv": [
+      4,
+      4,
+      12,
+      5
+     ],
+     "texture": "#silk_blue"
+    },
+    "west": {
+     "uv": [
+      4,
+      4,
+      12,
+      5
+     ],
+     "texture": "#silk_blue"
+    },
+    "east": {
+     "uv": [
+      4,
+      4,
+      12,
+      5
+     ],
+     "texture": "#silk_blue"
+    },
+    "up": {
+     "uv": [
+      4,
+      4,
+      12,
+      12
+     ],
+     "texture": "#silk_blue"
+    },
+    "down": {
+     "uv": [
+      4,
+      4,
+      12,
+      12
+     ],
+     "texture": "#silk_blue"
+    }
+   }
+  }
+ ]
+}

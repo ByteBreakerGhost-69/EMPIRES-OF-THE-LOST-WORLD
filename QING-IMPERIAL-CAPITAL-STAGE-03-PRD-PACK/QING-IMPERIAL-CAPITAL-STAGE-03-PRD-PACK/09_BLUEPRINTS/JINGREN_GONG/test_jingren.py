@@ -2,7 +2,7 @@
 """Validation of the Jingren Gong blueprint. Rebuilds the model and compares it with every file in this folder; reads only, writes only to a temporary folder. The real Minecraft classes are checked separately (minecraft_check/RESULT.json)."""
 import collections, csv, gzip, hashlib, json, re, struct, tempfile, unittest
 from pathlib import Path
-import custom_blocks as cb, jg_checks as k, jg_site, jingren_model as m, jingren_outputs as o
+import custom_blocks as cb, palace_blocks as pb, jg_checks as k, jg_site, jingren_model as m, jingren_outputs as o
 from jg_blocks import *
 HERE = Path(__file__).resolve().parent; ROOT = HERE.parents[3]; V = m.build(); C = k.cells(); L = k.lightmap(C); P = k.surfaces(C); D = k.distances(P, (39, 94, 65)); BP = json.loads((HERE/'jingren_gong.voxels.json').read_text(encoding='utf-8')); MC = json.loads((HERE/'minecraft_check/RESULT.json').read_text(encoding='utf-8')); DOC = (HERE/'JINGREN-GONG-BLUEPRINT.md').read_text(encoding='utf-8')
 rd = lambda f: list(csv.DictReader((HERE/f).read_text(encoding='utf-8-sig').splitlines())); dot = lambda v: f'{int(v):,}'.replace(',', '.')
@@ -34,6 +34,11 @@ class Files(unittest.TestCase):
             for f in Path(t).rglob('*'):
                 if f.is_file(): g = lambda q: q.read_bytes().replace(b'\r\n', b'\n') if q.suffix != '.nbt' else q.read_bytes(); s.assertEqual(g(f), g(HERE/f.relative_to(t)), f.name); n += 1
             s.assertEqual(n, 43)
+    def test_palace_block_files_are_current(s):
+        with tempfile.TemporaryDirectory() as d:
+            pb.write(d); new = {f.relative_to(d) for f in Path(d).rglob('*') if f.is_file()}; s.assertEqual(new, {f.relative_to(HERE/'palace_blocks') for f in (HERE/'palace_blocks').rglob('*') if f.is_file()})
+            from PIL import Image
+            for f in new: a, b = Path(d)/f, HERE/'palace_blocks'/f; s.assertEqual(Image.open(a).convert('RGBA').tobytes(), Image.open(b).convert('RGBA').tobytes(), f) if f.suffix == '.png' else s.assertEqual(a.read_text(encoding='utf-8'), b.read_text(encoding='utf-8'), f)
     def test_custom_block_files_are_current(s):
         with tempfile.TemporaryDirectory() as t:
             cb.write(t)
@@ -72,7 +77,7 @@ class Structure(unittest.TestCase):
     def test_drains_reach_the_outside(s):
         for x, z0 in ((3, 11), (75, 11), (17, 24), (61, 24)): s.assertTrue(all('stone_brick_slab' in C[x, 64, z] and (x, 63, z) in C for z in range(z0, 95)), x)
         for x in (3, 17, 61, 75): s.assertEqual(split(C[x, 64, 94])[1]['type'], 'bottom')
-    def test_well(s): s.assertTrue(all('minecraft:water[' in C[21, y, 34] for y in (60, 61, 62))); s.assertTrue(all((21+a, y, 34+b) in C for y in range(59, 67) for a, b in ((1, 0), (-1, 0), (0, 1), (0, -1)))); s.assertIn((21, 59, 34), C)
+    def test_well(s): s.assertTrue(all('minecraft:water[' in C[21, y, 34] for y in (60, 61, 62))); s.assertIn((21, 67, 33), C); s.assertTrue(all((21+a, y, 34+b) in C for y in range(59, 67) for a, b in ((1, 0), (-1, 0), (0, 1), (0, -1)))); s.assertIn((21, 59, 34), C)
 class Use(unittest.TestCase):
     def test_every_room_is_reached_and_lit(s):
         for r in o.rooms(): s.assertGreater(r[6], 15, r[0]); s.assertGreaterEqual(r[8], 4, r[0]); s.assertGreaterEqual(r[9], 4, r[0])
@@ -92,32 +97,44 @@ class Blocks(unittest.TestCase):
             n, p = split(t)
             if n.startswith('minecraft:'): f = k.FACTS[n]['properties']; s.assertEqual(set(p), set(f), n); s.assertTrue(all(p[a] in f[a] for a in p), t)
     def test_custom_states_follow_the_specification(s):
-        used = {v[0] for v in V.values() if v[0].startswith('empires:')}; s.assertEqual({split(t)[0].split('yellow_glazed_')[1] for t in used}, set(cb.SPEC))
+        used = {v[0] for v in V.values() if 'yellow_glazed' in v[0]}; s.assertEqual({split(t)[0].split('yellow_glazed_')[1] for t in used}, set(cb.SPEC))
         for t in used: n, p = split(t); q = cb.SPEC[n.split('yellow_glazed_')[1]][3]; s.assertEqual(set(p), set(q)); s.assertTrue(all(p[a] in q[a] for a in p), t)
     def test_every_used_state_has_a_model(s):
         A = HERE/'custom_blocks/assets/empires'
-        for t in {v[0] for v in V.values() if v[0].startswith('empires:')}:
+        for t in {v[0] for v in V.values() if 'yellow_glazed' in v[0]}:
             n, p = split(t); v = json.loads((A/f'blockstates/{n[8:]}.json').read_text())['variants']; hit = [x for key, x in v.items() if all(p[a.split('=')[0]] == a.split('=')[1] for a in key.split(','))]; s.assertEqual(len(hit), 1, t); d = json.loads((A/f'models/block/{hit[0]["model"].split("/")[1]}.json').read_text())
             for x in d['textures'].values(): s.assertTrue((A/f'textures/block/{x.split("/")[1]}.png').exists(), x)
             for e in d.get('elements', []): s.assertTrue(all(-16 <= c <= 32 for c in e['from']+e['to'])); s.assertTrue(all(0 <= c <= 16 for f in e['faces'].values() for c in f['uv']))
+    def test_palace_models_are_sound(s):
+        """Limits of the Minecraft model format, a texture for every face, and names in both languages."""
+        for n in pb.DEF:
+            m = pb.model(n); s.assertTrue(m['elements'], n)
+            for e in m['elements']: s.assertTrue(all(-16 <= c <= 32 for c in e['from']+e['to']) and all(a < b for a, b in zip(e['from'], e['to'])), n); s.assertTrue(all(0 <= c <= 16 for f in e['faces'].values() for c in f['uv']), n); s.assertTrue(all(f['texture'][1:] in m['textures'] for f in e['faces'].values()), n)
+            s.assertTrue(all(0 <= c <= 16 for b in pb.shape(n) for c in b) and pb.shape(n), n)
+    def test_all_palace_blocks_are_used(s): used = {split(v[0])[0][8:] for v in V.values() if palace(v[0])}; s.assertEqual(set(pb.DEF)-used, set())
+    def test_furniture_stands_or_hangs(s): s.assertEqual(k.hanging(C), [])
+    def test_every_room_is_furnished(s):
+        for r in m.ROOMS[:-1]: kinds = {split(C[p])[0] for p in C if r[2] <= p[0] < r[4] and r[3] <= p[2] < r[5] and 65 < p[1] < 70 and palace(C[p]) and not palace(C[p])['full']}; s.assertGreaterEqual(len(kinds), 7, r[0])
     def test_stairs_keep_their_corners(s): s.assertEqual(fix_stairs(dict(V)), 0)
     def test_mod_uses_this_blueprint(s):
         """The mod registers the whole family and takes files and resources from this folder, so there is no second copy that could differ."""
         j = (ROOT/'mod-java/src/main/java/empires/lostworld/registry/GlazedRoofBlocks.java').read_text(encoding='utf-8'); s.assertEqual(re.findall(r'FAMILY\.put\("(\w+)"', j), list(cb.SPEC)); g = (ROOT/'mod-java/build.gradle').read_text(encoding='utf-8'); s.assertIn('09_BLUEPRINTS/JINGREN_GONG', g); s.assertIn('$blueprint/custom_blocks', g); s.assertFalse(list((ROOT/'mod-java/src').rglob('yellow_glazed*')))
-        add = json.loads((HERE/'custom_blocks/LANG_ADDITIONS.json').read_text(encoding='utf-8'))
-        for k in add: s.assertLessEqual(set(add[k].items()), set(json.loads((ROOT/f'mod-java/src/main/resources/assets/empires/lang/{k}.json').read_text(encoding='utf-8')).items()))
+        s.assertIn('$blueprint/palace_blocks', g)
+        for add in (json.loads((HERE/d/'LANG_ADDITIONS.json').read_text(encoding='utf-8')) for d in ('custom_blocks', 'palace_blocks')):
+          for k in add: s.assertLessEqual(set(add[k].items()), set(json.loads((ROOT/f'mod-java/src/main/resources/assets/empires/lang/{k}.json').read_text(encoding='utf-8')).items()))
 class Minecraft(unittest.TestCase):
     """The stored result of the real 1.21.1 classes must belong to this version of the blueprint."""
     def test_result(s):
         s.assertEqual((MC['palette_states_rejected'], MC['stairs_with_wrong_corner'], MC['blocks_that_would_break_off'], MC['blocks_not_checkable'], MC['notes']), (0, 0, 0, 0, [])); s.assertTrue(MC['matches_voxel_blueprint'] and MC['control_missing_support_is_detected'] and MC['control_wrong_corner_is_detected']); s.assertEqual((MC['palette_states'], MC['cells'], MC['structure_files_loaded'], MC['blueprint_sha256']), (len(BP['palette']), len(o.expected()), len(rd('BATCHES.csv')), BP['sha256_expected']))
     def test_monster_floor_rule_is_the_games(s): f = k.spawn_floors(C); s.assertEqual((len(f), hashlib.sha256(''.join(f'{x},{y},{z}\n' for x, y, z in f).encode()).hexdigest()), (MC['floors_where_monsters_can_stand'], MC['floors_sha256']))
+    def test_palace_family_is_registered(s): s.assertEqual((MC['palace_blocks'], MC['palace_block_states']), (len(pb.DEF), 4*len(pb.DEF)))
     def test_custom_state_counts(s): import math; s.assertEqual(MC['custom_block_states'], {f'empires:yellow_glazed_{n}': math.prod(len(v) for v in q[3].values()) for n, q in cb.SPEC.items()})
 class ToolReport(unittest.TestCase):
     """The figures in the tool report are those of the stored in-game results."""
     A = ROOT/'mod-java/QA/acceptance'; REP = (HERE/'JINGREN-GONG-CONSTRUCTION-TOOL-REPORT.md').read_text(encoding='utf-8'); R = json.loads((A/'construct/report.json').read_text(encoding='utf-8')); K = json.loads((A/'crash2/report.json').read_text(encoding='utf-8'))
     def test_results(s):
-        s.assertEqual((s.R['models']['problems'], s.R['models']['roof_tile_states'], s.R['models']['states_checked']), ([], 192, 282)); s.assertTrue(s.R['preview']['server_world_unchanged'] and s.R['after_reopening']['same_as_blueprint'] and s.R['rollback']['site_exactly_as_before']); s.assertTrue(s.K['resumed']['same_as_blueprint'] and s.K['site_exactly_as_before_the_crash'])
-        s.assertEqual((s.R['placement']['tool']['blocks_changed'], s.K['found_after_crash']['units_in_journal'], s.K['resumed']['units_redone']), (40156, 367, 42)); [s.assertIn(t, s.REP) for t in ('40.156', '367 langkah', '42 di antaranya')]
+        s.assertEqual((s.R['models']['problems'], s.R['models']['roof_tile_states'], s.R['models']['states_checked']), ([], 192, 665)); s.assertEqual(s.R['models']['palace_blocks'], len(pb.DEF)); s.assertTrue(s.R['preview']['server_world_unchanged'] and s.R['after_reopening']['same_as_blueprint'] and s.R['rollback']['site_exactly_as_before']); s.assertTrue(s.K['resumed']['same_as_blueprint'] and s.K['site_exactly_as_before_the_crash'])
+        s.assertEqual((s.R['placement']['tool']['blocks_changed'], s.K['found_after_crash']['units_in_journal'], s.K['resumed']['units_redone']), (39992, 365, 40)); [s.assertIn(t, s.REP) for t in ('39.992', '365 langkah', '40 di antaranya', dot(len(C)))]
     def test_frame_rates(s):
         for v, n in (('air', 'Seluruh kompleks dari udara'), ('court', 'Halaman depan'), ('hall', 'Aula utama')): s.assertIn(f'| {n} | '+' | '.join(str(round(s.R[f'fps_{v}_{k}_npc']['fps'])) for k in (0, 8, 25))+' |', s.REP)
     def test_pictures_exist_and_place_is_not_in_the_mod(s): [s.assertTrue((HERE/p).exists(), p) for p in re.findall(r'\((\.\./[^)]+)\)', s.REP)]; s.assertFalse([p for p in (ROOT/'mod-java/src').rglob('*.java') if '24009' in p.read_text(encoding='utf-8') or '23970' in p.read_text(encoding='utf-8')])

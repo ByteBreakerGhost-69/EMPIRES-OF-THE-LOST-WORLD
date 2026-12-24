@@ -5,8 +5,20 @@ from PIL import Image, ImageDraw
 from jg_blocks import *
 HERE = Path(__file__).resolve().parent; FACTS = json.loads((HERE/'BLOCK_FACTS.json').read_text(encoding='utf-8'))
 CUSTOM = dict(tile=(214, 158, 38), tile_stairs=(222, 166, 44), tile_slab=(214, 158, 38), eave=(188, 130, 26), ridge=(178, 118, 22), ridge_end=(150, 104, 30), slope_ridge=(186, 126, 26), hip_ridge=(168, 116, 28)); _c = {}
+_t = {}
+def face_colour(mat, face='north'):
+    """Average colour of the texture that a palace box shows."""
+    if not _t:
+        import palace_textures as pt
+        for k, im in pt.textures().items(): px = [p for p in im.get_flattened_data() if p[3] > 128]; _t[k] = tuple(round(sum(p[i] for p in px)/len(px)) for i in range(3))
+    return _t[pb.faces(mat)[face][0]]
+def box_colours(s):
+    q = palace(s); return [face_colour(b[6]) for b in q['boxes']] if q and not q['full'] else None
 def colour(s):
     n = s.partition('[')[0]
+    if palace(s):
+        if n not in _c: _c[n] = face_colour(palace(s)['boxes'][0][6])
+        return _c[n]
     if n not in _c: _c[n] = CUSTOM[n.split('yellow_glazed_')[1]] if n.startswith('empires') else tuple(FACTS['blocks'][n]['colour'] or (255, 255, 255))
     return _c[n]
 sh = lambda c, k: tuple(max(0, min(255, round(v*k))) for v in c)
@@ -19,9 +31,9 @@ def iso(cells, path, s=9, size=None, keep=lambda x, y, z: True, bg='#eef1ee', fl
     for x, y, z in sorted(C, key=lambda p: (p[0]+p[1]+p[2], p[1])):
         v = C[x, y, z]; t, r, l = (x, y+1, z) in full, (x+1, y, z) in full, (x, y, z+1) in full
         if t and r and l: continue
-        c = colour(v); c = sh(c, .97+.06*((x*7+y*13+z*5) % 5)/4); B = boxes(v)
-        for a in sorted(B, key=lambda b: b[1]):
-            x0, y0, z0, x1, y1, z1 = a
+        bc = box_colours(v); B = boxes(v); tone = .97+.06*((x*7+y*13+z*5) % 5)/4; view = lambda b: ((16-b[3] if flip else b[0])+b[2]+b[1], b[1])
+        for a, c in sorted(zip(B, bc or [colour(v)]*len(B)), key=lambda e: view(e[0])):
+            c = sh(c, tone); x0, y0, z0, x1, y1, z1 = a
             if flip: x0, x1 = 16-x1, 16-x0
             q = lambda i, j, k: tuple(e-o for e, o in zip(P(x+i/16, y+j/16, z+k/16), (mx, my)))
             if not (l and z1 == 16): d.polygon([q(x0, y0, z1), q(x1, y0, z1), q(x1, y1, z1), q(x0, y1, z1)], fill=sh(c, .84))

@@ -3,7 +3,7 @@ import collections, csv, gzip, hashlib, io, json, struct, sys
 from pathlib import Path
 from jg_blocks import *
 import jingren_model as m, jg_checks as k
-ID, REV = 'qing:forbidden_city/inner/jingrengong', 1; HALL_LOCAL, HALL_WORLD = (2509, 2641), (24009, -2359)          # centre block of the main hall in BUILDING_STATUS.csv; not canonical
+ID, REV = 'qing:forbidden_city/inner/jingrengong', 2; HALL_LOCAL, HALL_WORLD = (2509, 2641), (24009, -2359)          # centre block of the main hall in BUILDING_STATUS.csv; not canonical
 TX, TZ = m.TILE; LX, LZ = HALL_LOCAL[0]-39, HALL_LOCAL[1]-48; WX, WZ = HALL_WORLD[0]-39, HALL_WORLD[1]-48
 AIR = 'minecraft:air'; RESERVE = 3                                          # z 0..2 belongs to the south wall of the neighbouring Chengqian Gong and is left untouched
 def expected():
@@ -77,7 +77,7 @@ def materials():
         if v[0] != AIR: c[v[0].partition('[')[0]][v[2]] += 1
     rows = []
     for n in sorted(c, key=lambda n: (-sum(c[n].values()), n)):
-        t = sum(c[n].values()); it = t//2 if n.endswith('_bed') else t
+        t = sum(c[n].values()); it = t//2 if n.endswith('_bed') and n.startswith('minecraft') else t
         if n.endswith('potted_azalea_bush'): name = 'flower_pot + azalea'
         else: name = item_of(n)
         rows.append([n, 'kustom' if n.startswith('empires') else 'vanilla', t, name, it, -(-it//64), *[c[n][q] for q in m.PHASES]])
@@ -97,12 +97,12 @@ def batches():
     V = m.build(); rows, files = [], {}
     for (cx, cz), c in chunks().items():
         lo, hi, data, sha = template(c); n = f'jingren_c{cx}_{cz}.nbt'; files[n] = data; ph = collections.Counter(V[p][2] for p in c if p in V and V[p][0] != AIR)
-        rows.append([f'JRG-R{REV}-C{cx}{cz}', cx, cz, lo[0]+TX, lo[1], lo[2]+TZ, hi[0]+TX+1, hi[1]+1, hi[2]+TZ+1, len(c), sum(ph.values()), *[ph[q] for q in m.PHASES], sum('yellow_glazed' in s for s in c.values()), n, sha, 'PLANNED'])
+        rows.append([f'JRG-R{REV}-C{cx}{cz}', cx, cz, lo[0]+TX, lo[1], lo[2]+TZ, hi[0]+TX+1, hi[1]+1, hi[2]+TZ+1, len(c), sum(ph.values()), *[ph[q] for q in m.PHASES], sum(s.startswith('empires:') for s in c.values()), n, sha, 'PLANNED'])
     return rows, files
 def rooms():
     C = k.cells(); L = k.lightmap(C); P = k.surfaces(C); D = k.distances(P, (39, 94, 65)); rows = []
     for i, n, x0, z0, x1, z1, use in m.ROOMS:
-        q = [(x, z, y) for x, z, y in P if x0 <= x < x1 and z0 <= z < z1 and (x, z, y) in D and y < 68]; fl = 66 if i[:2] in ('MH', 'RH') else 65; up = [next((y for y in range(fl+1, 88) if (s := C.get((x, y, z))) and not any(t in s for t in ('lantern', 'chain', 'candle', 'carpet', '_trapdoor', '_sign'))), 88)-fl-1 for x, z, _ in q]
+        q = [(x, z, y) for x, z, y in P if x0 <= x < x1 and z0 <= z < z1 and (x, z, y) in D and y < 68]; fl = 66 if i[:2] in ('MH', 'RH') else 65; up = [next((y for y in range(fl+1, 88) if (s := C.get((x, y, z))) and not any(t in s for t in ('lantern', 'chain', 'candle', 'carpet', 'door_leaf', 'gate_leaf', 'painting', 'calligraphy', 'hanging_herbs'))), 88)-fl-1 for x, z, _ in q]
         rows.append([i, n, use, x1-x0, z1-z0, (x1-x0)*(z1-z0), len(q), fl, min(u for u in up), min(L.get((x, y+1, z), 0) for x, z, y in q), 'asumsi desain'])
     return rows
 def tables(P):

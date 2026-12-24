@@ -6,11 +6,17 @@ import empires.lostworld.construction.ConstructionCommand;
 import empires.lostworld.construction.ConstructionManager;
 import empires.lostworld.registry.GlazedRoofBlocks;
 import empires.lostworld.registry.ModEntities;
+import empires.lostworld.registry.PalaceBlocks;
 import net.fabricmc.api.ModInitializer;
 import net.fabricmc.fabric.api.command.v2.CommandRegistrationCallback;
-import net.fabricmc.fabric.api.itemgroup.v1.ItemGroupEvents;
+import net.fabricmc.fabric.api.itemgroup.v1.FabricItemGroup;
+import net.fabricmc.fabric.api.registry.LandPathNodeTypesRegistry;
+import net.minecraft.core.Registry;
+import net.minecraft.core.registries.BuiltInRegistries;
+import net.minecraft.network.chat.Component;
 import net.minecraft.resources.ResourceLocation;
-import net.minecraft.world.item.CreativeModeTabs;
+import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.level.pathfinder.PathType;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 
@@ -27,7 +33,10 @@ public final class EmpiresMod implements ModInitializer {
         CharacterRegistry.load();
         ModEntities.register();
         GlazedRoofBlocks.register();
-        ItemGroupEvents.modifyEntriesEvent(CreativeModeTabs.BUILDING_BLOCKS).register(tab -> GlazedRoofBlocks.all().forEach(tab::accept));
+        PalaceBlocks.register();
+        // An NPC neither walks through furniture nor climbs on it: the game treats the place above such a block as dangerous, and characters refuse that.
+        PalaceBlocks.ALL.values().stream().filter(b -> !b.full && !b.soft).forEach(b -> LandPathNodeTypesRegistry.register(b, PathType.TRAPDOOR, null));
+        Registry.register(BuiltInRegistries.CREATIVE_MODE_TAB, id("palace"), FabricItemGroup.builder().title(Component.translatable("itemGroup.empires.palace")).icon(() -> new ItemStack(PalaceBlocks.ALL.get("dragon_throne"))).displayItems((c, tab) -> { GlazedRoofBlocks.all().forEach(tab::accept); PalaceBlocks.ALL.values().forEach(tab::accept); }).build());
         ConstructionManager.register();
         CommandRegistrationCallback.EVENT.register((dispatcher, access, environment) -> {
             EmpiresCommand.register(dispatcher);

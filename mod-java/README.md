@@ -21,6 +21,10 @@ Buat dunia baru dengan cheat aktif, lalu di chat:
 - `/empires action @e[type=empires:qing_npc,limit=1,sort=nearest] bow` memainkan aksi.
 - Klik kanan NPC untuk menyapa.
 
+## Blok istana
+
+Tab kreatif **Istana Qing** berisi 8 genteng kuning dan 107 blok istana: perabot, lampu, ornamen, dan bagian bangunan. Bentuk dan teksturnya dibuat di folder blueprint (`palace_blocks.py`, `palace_textures.py`); jangan menyunting hasilnya dengan tangan.
+
 ## Memasang blueprint di dunia uji
 
 Alat konstruksi terkunci sampai dunia itu dinamai sebagai dunia uji. **Jangan memakainya di dunia utama sebelum pemilik memberi izin.**

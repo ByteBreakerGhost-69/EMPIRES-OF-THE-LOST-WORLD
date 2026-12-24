@@ -1,6 +1,6 @@
 # Laporan Alat Konstruksi Jingren Gong
 
-Tanggal: 24 Desember 2026. Mod 0.4.0 untuk Minecraft 1.21.1. Status: **siap ditinjau pemilik**.
+Tanggal: 24 Desember 2026. Mod 0.5.0 untuk Minecraft 1.21.1, blueprint revisi 2. Status: **siap ditinjau pemilik**.
 
 Bangunan ini hanya pernah didirikan di dunia uji yang dibuat dan dihapus oleh pengujian. **Dunia utama tidak disentuh.** Koordinat calon (24009, −2359) tidak ada di kode mod.
 
@@ -10,11 +10,11 @@ Bangunan ini hanya pernah didirikan di dunia uji yang dibuat dan dihapus oleh pe
 
 | Pertanyaan | Jawaban |
 |---|---|
-| Apakah alat pemasangnya bekerja? | Ya. 40.170 blok berdiri sama persis dengan blueprint, dalam sekitar 4,4 detik |
-| Apakah genteng kuning tampil benar? | Ya. 192 keadaan blok punya model dan tekstur; tidak ada tekstur ungu |
-| Apakah aman bila gim mati mendadak? | Ya. Proses dimatikan pada 63%, lalu dilanjutkan sampai selesai |
+| Apakah alat pemasangnya bekerja? | Ya. 40.006 blok berdiri sama persis dengan blueprint, dalam sekitar 3,9 detik |
+| Apakah blok kustom tampil benar? | Ya. Kedelapan genteng dan 107 blok istana punya model dan tekstur; tidak ada tekstur ungu |
+| Apakah aman bila gim mati mendadak? | Ya. Proses dimatikan pada 62%, lalu dilanjutkan sampai selesai |
 | Apakah rollback mengembalikan lahan? | Ya, sama persis, termasuk isi peti |
-| Apakah PC ini kuat? | Ya. Sekitar 200 FPS dengan 25 NPC, tanpa shader |
+| Apakah PC ini kuat? | Ya. 287 FPS atau lebih dengan 25 NPC, tanpa shader |
 | Apakah prototipe siap? | **Siap secara teknis.** Menunggu penilaian tampilan dan izin konstruksi dari pemilik |
 
 ## 2. Fitur alat pemasang
@@ -25,7 +25,7 @@ Bangunan ini hanya pernah didirikan di dunia uji yang dibuat dan dihapus oleh pe
 | Memvalidasi koordinat dan blok | Setiap blok dicocokkan dengan daftar gim; tinggi dan batas dunia diperiksa |
 | Memeriksa benturan | Selain udara, tanaman, dan tanah alami, semua dianggap benturan. Tumpang tindih antarproyek juga ditolak |
 | Preview | Bangunan tampil hanya di layar pemain; dunia tidak berubah |
-| Pemasangan bertahap | 579 langkah; bisa dipilih per tahap, petak, atau bagian. Urutan tahap dijaga |
+| Pemasangan bertahap | 585 langkah; bisa dipilih per tahap, petak, atau bagian. Urutan tahap dijaga |
 | Menyimpan progres | Dicatat ke disk setelah setiap langkah diperiksa ulang |
 | Melanjutkan setelah berhenti | Isi dunia yang diperiksa lebih dulu, bukan catatannya |
 | Backup dan rollback | Backup disimpan dan dibaca ulang **sebelum** blok pertama diubah |
@@ -53,41 +53,47 @@ Titik yang diketik adalah sudut barat laut lahan. Lahannya harus datar dengan ru
 
 ## 3. Genteng kuning
 
-![Sudut atap aula utama](../../../../mod-java/QA/acceptance/construct/24_roof_hip_and_ridge.jpg)
+![Sudut atap aula utama](../../../../mod-java/QA/acceptance/construct/24_roof.jpg)
 
-- Kedelapan blok ada di mod dan di tab Building Blocks. Desain atap tidak diubah.
+- Kedelapan blok ada di mod, di tab **Istana Qing**. Desain atap tidak diubah.
 - Mod mengambil model, tekstur, dan struktur langsung dari folder blueprint, jadi tidak ada salinan kedua yang bisa berbeda.
 - Putaran dan cermin diuji pada 192 keadaan, termasuk bentuk benturannya.
 - Genteng memerlukan beliung, menjatuhkan dirinya sendiri, dan tidak bisa menjadi tempat muncul monster.
 
+### Blok istana
+
+![Aula utama dengan NPC](../../../../mod-java/QA/acceptance/construct/52_characters_hall.jpg)
+
+Atas permintaan pemilik, mod 0.5.0 menambah 107 blok yang tidak ada di Minecraft tetapi mengikuti gayanya. [Katalognya di sini](drawings/K-02-PALACE-BLOCKS.png), dan semuanya ada di tab Istana Qing. Perabotnya hiasan: peti dan lemari belum bisa menyimpan barang, dan kursi belum bisa diduduki.
+
 ## 4. Kesesuaian dengan blueprint
 
-| Hal | Disetujui | Dibaca alat |
+| Hal | Blueprint revisi 2 | Dibaca alat |
 |---|---|---|
-| Blok | 40.170 | 40.170 |
-| Jenis bahan | 65 | 65, jumlahnya cocok satu per satu |
+| Blok | 40.006 | 40.006 |
+| Jenis bahan | 137 | 137, jumlahnya cocok satu per satu |
 | Berkas struktur | 36 | 36 |
 | Ruang | 17 | 17 |
 | Bangunan beratap | 13 | 13 |
 | Titik kegiatan, jalur, karakter NPC | 17, 10, 8 | 17, 10, 8 |
 
-Blueprint tidak diubah. Alat melaporkan 40.156 blok "diubah": beberapa blok tanah lahan uji sudah sesuai blueprint, sehingga tidak perlu dipasang.
+Alat melaporkan 39.992 blok "diubah": beberapa blok tanah lahan uji sudah sesuai blueprint, sehingga tidak perlu dipasang.
 
 ## 5. Hasil kompilasi
 
 | Hal | Hasil |
 |---|---|
 | Build | Berhasil |
-| Berkas | `empires-lost-world-0.4.0+1.21.1.jar`, 3,1 MB |
-| SHA-256 | `198ad96bcabc08a47ba1fdb471330ab244a5ab2d350bb68cd1af3a2ac30744bf` |
+| Berkas | `empires-lost-world-0.5.0+1.21.1.jar`, 3,3 MB |
+| SHA-256 | `712458b004d2187c7aa97c5e0c94fea1b0d18e85064331cb8091a8f57cbfad7b` |
 | Diuji dengan | Fabric Loader 0.20.1, Fabric API 0.116.19, GeckoLib 4.9.3, Java 21 |
 
 Jar ini belum dimasukkan ke folder `release/`, yang masih berisi 0.3.0. Membangun ulang dapat mengubah SHA-256.
 
 ## 6. Hasil pengujian
 
-### Uji otomatis di server Minecraft: 24 dari 24 lulus
-Sembilan uji NPC lama dan 15 uji baru:
+### Uji otomatis di server Minecraft: 25 dari 25 lulus
+Sembilan uji NPC lama dan 16 uji konstruksi:
 
 | Uji | Yang dibuktikan |
 |---|---|
@@ -102,21 +108,23 @@ Sembilan uji NPC lama dan 15 uji baru:
 | Backup rusak | Proyek tidak dibuka, berkasnya dibiarkan |
 | Proyek yang sudah di-rollback | Tetap tercatat begitu; lahannya bisa dipakai lagi |
 | Genteng | Putaran, cermin, bentuk, dan alat tambang |
-| Jalur NPC | Kesepuluh jalur benar-benar dijalani sampai tujuan, 9 sampai 44 detik |
+| Blok istana | Putaran, cermin, bentuk benturan, dan jatuhan ke-107 blok |
+| Jalur NPC | Kesepuluh jalur benar-benar dijalani sampai tujuan |
+| NPC dan perabot | Delapan NPC berkeliaran satu menit tanpa sekali pun berdiri di atas perabot |
 
 ### Uji jar di klien Minecraft biasa
 Dijalankan tanpa kelas pengembangan, di folder gim baru:
 
 | Uji | Hasil |
 |---|---|
-| Model dan tekstur | 282 keadaan blok diperiksa, 0 masalah |
+| Model dan tekstur | 665 keadaan blok diperiksa, 0 masalah |
 | Preview | Terlihat di klien; dunia server tidak berubah; hilang lagi saat disembunyikan |
 | Pemasangan | Sama persis dengan blueprint |
 | Dunia ditutup dan dibuka lagi | Tetap sama persis |
 | Rollback | Lahan sama persis seperti sebelum dibangun |
-| **Proses dimatikan pada 63%** | Lihat di bawah |
+| **Proses dimatikan pada 62%** | Lihat di bawah |
 
-**Crash sungguhan.** Catatan menyebut 367 langkah selesai, tetapi 42 di antaranya hilang karena Minecraft belum menyimpannya. Alat menemukan ke-42 langkah itu, memasangnya ulang, dan menyelesaikan bangunan sama persis dengan blueprint. Rollback sesudahnya juga tepat.
+**Crash sungguhan.** Catatan menyebut 365 langkah selesai, tetapi 40 di antaranya hilang karena Minecraft belum menyimpannya. Alat menemukan ke-40 langkah itu, memasangnya ulang, dan menyelesaikan bangunan sama persis dengan blueprint. Rollback sesudahnya juga tepat.
 
 | Sesudah crash | Sesudah dilanjutkan |
 |---|---|
@@ -133,56 +141,55 @@ Laptop ini: RAM 7,7 GB, grafis Intel terintegrasi. Jendela 1280 × 720, jarak pa
 
 | Pandangan | Tanpa NPC | 8 NPC | 25 NPC |
 |---|---|---|---|
-| Seluruh kompleks dari udara | 285 | 282 | 275 |
-| Halaman depan | 241 | 212 | 198 |
-| Aula utama | 243 | 233 | 224 |
+| Seluruh kompleks dari udara | 398 | 373 | 345 |
+| Halaman depan | 354 | 238 | 287 |
+| Aula utama | 370 | 322 | 296 |
 
 | Pekerjaan | Waktu | Jeda terpanjang |
 |---|---|---|
-| Memasang 40.170 blok | 4,4 detik | 0,2 detik |
-| Rollback | 1,0 detik | 0,2 detik |
-| Melanjutkan setelah crash | 3,8 detik | 1,2 detik, saat dunia disimpan |
+| Memasang 40.006 blok | 3,9 detik | 0,1 detik |
+| Rollback | 0,9 detik | 0,1 detik |
+| Melanjutkan setelah crash | 2,6 detik | 0,5 detik |
 
-- FPS tetap rata-rata 123 selama pemasangan, dengan satu bingkai terlama 0,44 detik.
-- Bangunan ini tidak menambah pemakaian memori yang terukur: heap 414 MB sebelum dan 440 MB sesudah, dari batas 2 GB.
-- Angka FPS diambil lima detik per pandangan dan berubah belasan persen antarputaran.
+- FPS tetap rata-rata 221 selama pemasangan, dengan satu bingkai terlama 0,2 detik.
+- Perabot baru tidak menambah pemakaian memori yang terukur: heap 418 MB sebelum dan 437 MB sesudah, dari batas 2 GB.
+- Angka FPS diambil lima detik per pandangan dan berubah antarputaran, tergantung program lain yang berjalan. Jangan dibandingkan langsung dengan revisi 1.
 - Seluruh Forbidden City jauh lebih besar; angka ini tidak bisa dipakai untuk memperkirakannya.
 
 ## 8. Yang terlihat di dalam gim
 
-| Singgasana | Aula utama | Halaman belakang |
+| Halaman depan | Ruang baca | Ruang makan |
 |---|---|---|
-| ![Singgasana](../../../../mod-java/QA/acceptance/construct/51_characters_hall.jpg) | ![Aula](../../../../mod-java/QA/acceptance/construct/22_main_hall_front.jpg) | ![Sumur](../../../../mod-java/QA/acceptance/construct/40_rear_court_well.jpg) |
+| ![Halaman](../../../../mod-java/QA/acceptance/construct/21_front_court.jpg) | ![Ruang baca](../../../../mod-java/QA/acceptance/construct/32_study.jpg) | ![Ruang makan](../../../../mod-java/QA/acceptance/construct/40_dining.jpg) |
 
-Bentuknya sesuai gambar kerja. Hal yang perlu dinilai pemilik:
-1. **Papan nama di aula utama terlalu kecil** untuk dibaca dari pintu.
-2. **Ruang terasa kosong dan agak gelap,** terutama kamar tidur dan ruang makan.
-3. **Pohon** masih sederhana.
-4. **Kisi jendela** tampak bagus dari luar; dari dalam terlihat seperti kaca biasa.
+| Ranjang berkelambu | Ruang duduk | Dapur |
+|---|---|---|
+| ![Ranjang](../../../../mod-java/QA/acceptance/construct/34_canopy_bed.jpg) | ![Ruang duduk](../../../../mod-java/QA/acceptance/construct/36_sitting_room.jpg) | ![Dapur](../../../../mod-java/QA/acceptance/construct/53_character_kitchen.jpg) |
 
-Ini soal selera desain, bukan kesalahan teknis, jadi blueprint tidak saya ubah. [Semua gambar](../../../../mod-java/QA/acceptance/construct/).
+Keempat catatan tampilan dari revisi 1 sudah ditangani: papan nama kini besar dan terbaca, ruang terisi dan lebih terang, pohonnya berbunga, dan jendela berkisi dari kedua sisi. [Semua gambar](../../../../mod-java/QA/acceptance/construct/).
 
 ## 9. Kekurangan yang tersisa
 
 | # | Kekurangan | Dampak |
 |---|---|---|
-| 1 | **NPC naik ke atas perabot.** Juru masak terlihat berdiri di atas tungku karena NPC masih berjalan acak | Perlu jadwal dan batas gerak NPC |
-| 2 | Pintu selalu terbuka | Menunggu NPC bisa membuka pintu |
-| 3 | Preview hilang bila pemain menjauh lalu kembali | Ulangi perintah preview |
-| 4 | Backup mencakup lahan bangunan, bukan seluruh dunia | Salin folder dunia sebelum konstruksi sungguhan |
-| 5 | Belum diuji di lahan bergelombang, dekat air, atau bersama pemain lain | Lahan uji selalu datar |
-| 6 | Listrik padam belum diuji; yang diuji adalah proses yang dimatikan | Risiko kecil tetap ada |
-| 7 | Contoh tembok miring 1:26 dari rencana Stage 04 belum dibuat | Menunggu keputusan tembok istana |
-| 8 | Drive C: tersisa sekitar 0,7 GB | Perlu dikosongkan sebelum bangunan berikutnya |
+| 1 | **Perabot hanya hiasan.** Peti dan lemari belum menyimpan barang, kursi dan ranjang belum bisa dipakai | Perlu fungsi tersendiri |
+| 2 | NPC masih berjalan acak tanpa jadwal | NPC bisa meninggalkan ruangnya |
+| 3 | Pintu selalu terbuka | Menunggu NPC bisa membuka pintu |
+| 4 | Preview hilang bila pemain menjauh lalu kembali | Ulangi perintah preview |
+| 5 | Backup mencakup lahan bangunan, bukan seluruh dunia | Salin folder dunia sebelum konstruksi sungguhan |
+| 6 | Belum diuji di lahan bergelombang, dekat air, atau bersama pemain lain | Lahan uji selalu datar |
+| 7 | Listrik padam belum diuji; yang diuji adalah proses yang dimatikan | Risiko kecil tetap ada |
+| 8 | Contoh tembok miring 1:26 dari rencana Stage 04 belum dibuat | Menunggu keputusan tembok istana |
+| 9 | Drive C: tersisa sekitar 1 GB | Perlu dikosongkan sebelum bangunan berikutnya |
 
-Status sejarah tidak berubah. Tinggi, fungsi ruang, dan perabot tetap **asumsi desain yang belum terverifikasi**, dicatat di [`EVIDENCE.csv`](EVIDENCE.csv).
+Status sejarah tidak berubah. Tinggi, fungsi ruang, perabot, dan ornamen tetap **asumsi desain yang belum terverifikasi**, dicatat di [`EVIDENCE.csv`](EVIDENCE.csv).
 
 ## 10. Status kesiapan prototipe
 
 | Syarat | Status |
 |---|---|
 | Alat pemasang, backup, dan rollback | Lulus |
-| Genteng di klien Minecraft | Lulus |
+| Genteng dan blok istana di klien Minecraft | Lulus |
 | Bangunan sama dengan blueprint | Lulus |
 | Jalur NPC | Lulus |
 | Performa di PC ini | Lulus |

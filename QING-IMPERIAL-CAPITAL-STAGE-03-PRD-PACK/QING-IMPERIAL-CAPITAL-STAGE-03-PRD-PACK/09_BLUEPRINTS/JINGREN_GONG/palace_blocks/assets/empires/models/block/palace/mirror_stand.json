@@ -1,0 +1,354 @@
+{
+ "parent": "minecraft:block/block",
+ "textures": {
+  "rosewood_carved": "empires:block/palace/rosewood_carved",
+  "rosewood": "empires:block/palace/rosewood",
+  "mirror": "empires:block/palace/mirror",
+  "gold": "empires:block/palace/gold",
+  "jade": "empires:block/palace/jade",
+  "cloisonne": "empires:block/palace/cloisonne",
+  "particle": "empires:block/palace/rosewood_carved"
+ },
+ "elements": [
+  {
+   "from": [
+    2,
+    0,
+    5
+   ],
+   "to": [
+    14,
+    3,
+    13
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      2,
+      13,
+      14,
+      16
+     ],
+     "texture": "#rosewood_carved"
+    },
+    "south": {
+     "uv": [
+      2,
+      13,
+      14,
+      16
+     ],
+     "texture": "#rosewood"
+    },
+    "west": {
+     "uv": [
+      5,
+      13,
+      13,
+      16
+     ],
+     "texture": "#rosewood"
+    },
+    "east": {
+     "uv": [
+      3,
+      13,
+      11,
+      16
+     ],
+     "texture": "#rosewood"
+    },
+    "up": {
+     "uv": [
+      2,
+      5,
+      14,
+      13
+     ],
+     "texture": "#rosewood"
+    },
+    "down": {
+     "uv": [
+      2,
+      3,
+      14,
+      11
+     ],
+     "texture": "#rosewood"
+    }
+   }
+  },
+  {
+   "from": [
+    3,
+    3,
+    9
+   ],
+   "to": [
+    13,
+    14,
+    11
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#mirror"
+    },
+    "south": {
+     "uv": [
+      3,
+      2,
+      13,
+      13
+     ],
+     "texture": "#gold"
+    },
+    "west": {
+     "uv": [
+      9,
+      2,
+      11,
+      13
+     ],
+     "texture": "#gold"
+    },
+    "east": {
+     "uv": [
+      5,
+      2,
+      7,
+      13
+     ],
+     "texture": "#gold"
+    },
+    "up": {
+     "uv": [
+      3,
+      9,
+      13,
+      11
+     ],
+     "texture": "#gold"
+    },
+    "down": {
+     "uv": [
+      3,
+      5,
+      13,
+      7
+     ],
+     "texture": "#gold"
+    }
+   }
+  },
+  {
+   "from": [
+    6,
+    14,
+    9
+   ],
+   "to": [
+    10,
+    16,
+    11
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      6,
+      0,
+      10,
+      2
+     ],
+     "texture": "#gold"
+    },
+    "south": {
+     "uv": [
+      6,
+      0,
+      10,
+      2
+     ],
+     "texture": "#gold"
+    },
+    "west": {
+     "uv": [
+      9,
+      0,
+      11,
+      2
+     ],
+     "texture": "#gold"
+    },
+    "east": {
+     "uv": [
+      5,
+      0,
+      7,
+      2
+     ],
+     "texture": "#gold"
+    },
+    "up": {
+     "uv": [
+      6,
+      9,
+      10,
+      11
+     ],
+     "texture": "#gold"
+    },
+    "down": {
+     "uv": [
+      6,
+      5,
+      10,
+      7
+     ],
+     "texture": "#gold"
+    }
+   }
+  },
+  {
+   "from": [
+    3,
+    3,
+    5
+   ],
+   "to": [
+    5,
+    5,
+    7
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      11,
+      11,
+      13,
+      13
+     ],
+     "texture": "#jade"
+    },
+    "south": {
+     "uv": [
+      3,
+      11,
+      5,
+      13
+     ],
+     "texture": "#jade"
+    },
+    "west": {
+     "uv": [
+      5,
+      11,
+      7,
+      13
+     ],
+     "texture": "#jade"
+    },
+    "east": {
+     "uv": [
+      9,
+      11,
+      11,
+      13
+     ],
+     "texture": "#jade"
+    },
+    "up": {
+     "uv": [
+      3,
+      5,
+      5,
+      7
+     ],
+     "texture": "#jade"
+    },
+    "down": {
+     "uv": [
+      3,
+      9,
+      5,
+      11
+     ],
+     "texture": "#jade"
+    }
+   }
+  },
+  {
+   "from": [
+    11,
+    3,
+    5
+   ],
+   "to": [
+    13,
+    6,
+    7
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      3,
+      10,
+      5,
+      13
+     ],
+     "texture": "#cloisonne"
+    },
+    "south": {
+     "uv": [
+      11,
+      10,
+      13,
+      13
+     ],
+     "texture": "#cloisonne"
+    },
+    "west": {
+     "uv": [
+      5,
+      10,
+      7,
+      13
+     ],
+     "texture": "#cloisonne"
+    },
+    "east": {
+     "uv": [
+      9,
+      10,
+      11,
+      13
+     ],
+     "texture": "#cloisonne"
+    },
+    "up": {
+     "uv": [
+      11,
+      5,
+      13,
+      7
+     ],
+     "texture": "#cloisonne"
+    },
+    "down": {
+     "uv": [
+      11,
+      9,
+      13,
+      11
+     ],
+     "texture": "#cloisonne"
+    }
+   }
+  }
+ ]
+}

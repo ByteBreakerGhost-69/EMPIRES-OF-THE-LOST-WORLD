@@ -1,0 +1,19 @@
+{
+ "variants": {
+  "facing=north": {
+   "model": "empires:block/palace/robe_rack"
+  },
+  "facing=east": {
+   "model": "empires:block/palace/robe_rack",
+   "y": 90
+  },
+  "facing=south": {
+   "model": "empires:block/palace/robe_rack",
+   "y": 180
+  },
+  "facing=west": {
+   "model": "empires:block/palace/robe_rack",
+   "y": 270
+  }
+ }
+}

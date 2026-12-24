@@ -28,7 +28,7 @@ def elevation(s, C, face, X, Y, c, y0, y1, cut=None, us=None, fade=.35):
     for (u, y), L in col.items():
         L.sort(); stop = next((i for i, (d, q) in enumerate(L) if solid(q)), len(L)-1); depth[u, y] = L[0][0]; it = []
         for d, q in L[:stop+1][::-1]:
-            strong = cut is not None and d == cut; t = 1 if strong else 1-fade*min(1, (d-near)/max(12, far-near))-.06*(cut is not None); cc = hx(sh(colour(q), t)); it += [(*flat(b, face), cc, strong and solid(q)) for b in boxes(q)]
+            strong = cut is not None and d == cut; t = 1 if strong else 1-fade*min(1, (d-near)/max(12, far-near))-.06*(cut is not None); cc = hx(sh(colour(q), t)); bc = v.box_colours(q); it += [(*flat(b, face), hx(sh(bc[i], t)) if bc else cc, strong and solid(q)) for i, b in sorted(enumerate(boxes(q)), key=lambda e: dict(south=e[1][5], north=-e[1][2], east=e[1][3], west=-e[1][0])[face])]
             if '_trapdoor[' in q and split(q)[1]['open'] == 'true' and min(flat(boxes(q)[0], face)[2]-flat(boxes(q)[0], face)[0], 16) == 16: it.append((5, 5, 11, 11, hx(sh((236, 232, 218), t)), False))
         runs[y].append((u, tuple(it)))
     for y, r in runs.items():
@@ -60,7 +60,7 @@ def plan(s, C, X, Y, c, top, us=(0, 79), zs=(0, 95), poche=None, low=56, fade=.0
             L = sorted(col.get((x, z), [])); it = []
             if L:
                 stop = next((i for i, (d, q) in enumerate(L) if solid(q)), len(L)-1)
-                for d, q in L[:stop+1][::-1]: cc = (52, 44, 40) if poche == -d and solid(q) else sh(colour(q), 1-fade*min(1, (top+d)/20)); it += [(b[0], b[2], b[3], b[5], hx(cc)) for b in sorted(boxes(q), key=lambda b: b[4])]
+                for d, q in L[:stop+1][::-1]: cc = (52, 44, 40) if poche == -d and solid(q) else sh(colour(q), 1-fade*min(1, (top+d)/20)); bc = v.box_colours(q); it += [(max(0, b[0]), max(0, b[2]), min(16, b[3]), min(16, b[5]), hx(bc[i] if bc else cc)) for i, b in sorted(enumerate(boxes(q)), key=lambda e: e[1][4]) if min(16, b[3]) > max(0, b[0]) and min(16, b[5]) > max(0, b[2])]
             it = tuple(it)
             if prev and prev[1] == it and it and all(b[0] == 0 and b[2] == 16 for b in it): prev[2] += 1; continue
             if prev:
@@ -100,8 +100,8 @@ def sheets(P):
     [s.dim(X+(19.5+a)*c, Y+36*c, X+(27.5+a)*c, Y+36*c, '8') for a in range(0, 40, 8)]
     for i, (t, d) in enumerate((('Kolom', 'kotak merah; aula utama dan belakang memakai modul 8'), ('Umpak kolom', 'Y 61–62, batu andesit'), ('Lapisan dasar', 'Y 63, bata batu atau kerikil'), ('Saluran', 'garis biru; setengah blok lebih rendah dari halaman'), ('Lubang keluar', 'empat, di tembok selatan pada Y 64'), ('Sumur', 'air Y 60–62, sama dengan muka air acuan Y 62'), ('Titik terdalam', 'Y 59, di atas batas Y 57'))): s.text(q, Y+92+i*42, t, 12.5, w=1); s.text(q, Y+109+i*42, d, 11.5, '#444')
     s.save(P/'S-01-FOUNDATION-COLUMNS-DRAINAGE.svg')
-    s = full('Rangka kayu atap, tampak atas', 'R-01', NOTE+' Genteng dan papan dilepas.'); plan(s, {p: q for p, q in C.items() if V[p][2] in (3, 4) and V[p][0].find('warped') < 0 and V[p][0].find('bamboo') < 0}, X, Y, c, 99, low=66, fade=.12); base(s)
-    for i, (t, d) in enumerate((('Balok melintang', 'di setiap garis kolom, membawa atap ke kolom'), ('Gording', 'searah bubungan; jarak bebas paling lebar 3 blok'), ('Balok bertingkat', 'aula utama: Y 74, 76, dan 78'), ('Balok lukis', 'biru, hijau, dan emas di dua aula; hijau-kelabu di sayap'))): s.text(q, Y+92+i*42, t, 12.5, w=1); s.text(q, Y+109+i*42, d, 11.5, '#444')
+    s = full('Rangka kayu atap, tampak atas', 'R-01', NOTE+' Genteng dan papan dilepas.'); plan(s, {p: q for p, q in C.items() if V[p][2] in (3, 4) and 'dragon_ceiling' not in V[p][0]}, X, Y, c, 99, low=66, fade=.12); base(s)
+    for i, (t, d) in enumerate((('Balok melintang', 'di setiap garis kolom, membawa atap ke kolom'), ('Gording', 'searah bubungan; jarak bebas paling lebar 3 blok'), ('Balok bertingkat', 'aula utama: Y 74, 76, dan 78'), ('Balok lukis', 'naga emas di dua aula; pusaran biru-hijau di sayap'))): s.text(q, Y+92+i*42, t, 12.5, w=1); s.text(q, Y+109+i*42, d, 11.5, '#444')
     s.save(P/'R-01-ROOF-FRAME.svg')
     s = full('Peta NPC: titik kegiatan dan jalur', 'N-01', NOTE+' Semua jalur dihitung untuk tubuh 0,6 × 1,95 blok, tanpa melompat.'); plan(s, C, X, Y, c, 69, poche=68); s.rect(X, Y, W, Hh, '#fff', op=.55); base(s); pc = ['#c62828', '#1565c0', '#2e7d32', '#6a1b9a', '#00838f', '#ef6c00', '#5d4037', '#ad1457', '#37474f', '#827717']
     for i, r in enumerate(o.routes()): s.t.append(f'<path d="M'+'L'.join(f'{X+(x+.5)*c+(i%3-1)*1.6:.1f} {Y+(z+.5)*c+(i%3-1)*1.6:.1f}' for x, z, y in r[5])+f'" fill="none" stroke="{pc[i]}" stroke-width="2.2" opacity=".85"/>'); s.rect(q, Y+84+i*20, 18, 4, pc[i]); s.text(q+26, Y+91+i*20, f'{r[0]}  {r[1]}', 12); s.text(q+298, Y+91+i*20, f'{r[4]}', 12, an='end')
@@ -113,7 +113,7 @@ def sheets(P):
         if y < 68: g = L.get((x, y+1, z), 0); s.rect(X+x*c, Y+z*c, c, c, '#b3001b' if (x, y, z) in bad else '#5b6f8f' if g == 0 else hx((int(70+g*13), int(50+g*13), 40)), op=.62)
     base(s)
     for i, g in enumerate((0, 1, 4, 8, 11, 14)): s.rect(q, Y+84+i*22, 18, 15, '#5b6f8f' if g == 0 else hx((int(70+g*13), int(50+g*13), 40))); s.text(q+26, Y+96+i*22, f'cahaya {g}'+(' (pelat saluran; monster tidak bisa muncul)' if g == 0 else ''), 12)
-    s.text(q, Y+240, f'Lentera: {sum(":lantern" in t for t in C.values())}, lilin: {sum("candle" in t for t in C.values())}', 12.5, w=1); s.text(q, Y+262, f'Lantai tempat monster bisa muncul: {len(bad)}', 12.5, w=1); s.save(P/'L-01-LIGHTING.svg')
+    s.text(q, Y+240, f'Sumber cahaya: {sum(k.light(t) > 0 for t in C.values())}', 12.5, w=1); s.text(q, Y+262, f'Lantai tempat monster bisa muncul: {len(bad)}', 12.5, w=1); s.save(P/'L-01-LIGHTING.svg')
     # elevations of the whole compound
     s = Sheet(1180, 1330, 'B-01  Tampak keseluruhan kompleks', NOTE); mk = [(65, 'halaman, blok Y 64'), (73, 'puncak tembok, Y 72'), (86, 'puncak aula, Y 85')]
     for i, (f, t) in enumerate((('south', 'Tampak depan (selatan)'), ('north', 'Tampak belakang (utara)'), ('west', 'Tampak samping (barat)'), ('east', 'Tampak samping (timur)'))): yb = 330+i*315; s.text(170, yb-30*8.6-6+6, t, 14, w=1); elevation(s, C, f, 170, yb, 8.6, 60, 88); levels(s, 170, yb, 8.6, 60, mk, VIEW[f][1]*8.6); s.dim(170, yb+16, 170+VIEW[f][1]*8.6, yb+16, str(VIEW[f][1]))
@@ -144,12 +144,12 @@ def roof_detail(P, V):
     s.text(T_, 90, 'Susunan dari luar ke dalam', 14.5, w=1)
     for i, (r, t, y) in enumerate((('10', 'Tepi atap (eave), dengan lidah tetesan', 75), ('9', 'Genteng penuh; di bawahnya braket (dougong)', 75), ('8', 'Pelat genteng, tepat di atas kolom depan', 76), ('7', 'Genteng penuh', 76), ('6–2', 'Tangga genteng, naik satu blok tiap baris', '77–81'), ('1', 'Genteng penuh dan tangga, naik dua blok', '82–83'), ('0', 'Genteng penuh, lalu bubungan utama', '84–85'))): s.text(T_, 118+i*22, r, 12.5, w=1); s.text(T_+46, 118+i*22, t, 12.5); s.text(T_+400, 118+i*22, f'Y {y}', 12.5, '#0b57c9')
     s.text(T_, 300, 'Struktur', 14.5, w=1)
-    for i, t in enumerate(('Papan atap (spruce) langsung di bawah genteng', 'Gording pada baris 4, 2, dan 0; jarak bebas 3, 1, dan 1 blok', 'Balok melintang Y 74, lalu Y 76 dan Y 78 di atas tiang pendek', 'Langit-langit Y 75, pelat hijau dengan medali kuning', 'Balok lukis Y 74–75: biru, hijau, dan emas')): s.text(T_, 326+i*21, '• '+t, 12.5)
+    for i, t in enumerate(('Papan atap (spruce) langsung di bawah genteng', 'Gording pada baris 4, 2, dan 0; jarak bebas 3, 1, dan 1 blok', 'Balok melintang Y 74, lalu Y 76 dan Y 78 di atas tiang pendek', 'Langit-langit Y 75: panel naga', 'Balok lukis Y 74–75: naga emas di atas hijau dan biru')): s.text(T_, 326+i*21, '• '+t, 12.5)
     s.text(T_, 460, 'Sudut dan ujung', 14.5, w=1)
     for i, t in enumerate(('Lima patung kecil di tiap sudut (lima hewan atap, sumber [1])', 'Ornamen ujung di kedua ujung bubungan', 'Segitiga atap merah dengan aksen emas, baris ke-5 dari sisi', 'Kemiringan: 0,5 di tepi, 1 di tengah, 2 di dekat bubungan')): s.text(T_, 486+i*21, '• '+t, 12.5)
     s.text(90, 700, 'Sisi samping aula utama', 14.5, w=1); Q = {p: q[0] for p, q in V.items() if q[1] == 'main'}; elevation(s, Q, 'west', 90, 980, 11, 64, 87, us=(37, 60)); s.text(420, 700, 'Atap dari atas, sudut barat daya', 14.5, w=1); plan(s, Q, 420, 716, 20, 99, (17, 36), (46, 59)); s.text(850, 700, 'Atap sayap depan, potongan Z 72', 14.5, w=1); Q = {p: q[0] for p, q in V.items() if q[1] == 'front_B'}; elevation(s, Q, 'south', 850, 980, 17, 64, 79, cut=22, us=(3, 18)); s.save(P/'T-01-ROOF-DETAIL.svg')
 def palette(P, V):
-    r = o.materials(); s = Sheet(1180, 130+(len(r)+1)//2*21+30, 'P-01  Palet blok dan jumlahnya', f'{sum(q[2] for q in r):,} blok, {len(r)} jenis. Genteng kustom ditandai K.'.replace(',', '.', 1))
+    r = o.materials(); s = Sheet(1180, 130+(len(r)+1)//2*21+30, 'P-01  Palet blok dan jumlahnya', f'{sum(q[2] for q in r):,} blok, {len(r)} jenis. Blok kustom ditandai K.'.replace(',', '.', 1))
     for i, q in enumerate(r): x, y = 30+(i // ((len(r)+1)//2))*580, 86+(i % ((len(r)+1)//2))*21; s.rect(x, y-12, 26, 16, hx(colour(q[0])), '#555', .7); s.text(x+36, y, q[0].replace('minecraft:', ''), 12.5, w=q[1] == 'kustom'); s.text(x+400, y, f'{q[2]:,}'.replace(',', '.'), 12.5, an='end'); q[1] == 'kustom' and s.text(x+414, y, 'K', 12.5, '#a3271f', w=1)
     s.save(P/'P-01-BLOCK-PALETTE.svg')
 def pictures(P):
@@ -166,6 +166,7 @@ def pictures(P):
     d.text((24, 592), 'Tekstur asli 16 × 16', font=f(16), fill='#1d1d1d')
     for i, (n, t) in enumerate(tx.items()): im.paste(t.resize((64, 64), 0), (210+i*190, 590)); d.text((210+i*190+32, 658), n.replace('yellow_glazed_', ''), font=f(13), fill='#444', anchor='ma')
     im.save(P/'K-01-CUSTOM-BLOCKS.png', optimize=True)
+    import palace_catalog as pc; pc.sheet(list(pc.pb.DEF), P/'K-02-PALACE-BLOCKS.png', title=f'K-02  Keluarga blok istana: {len(pc.pb.DEF)} blok bergaya Minecraft')
 def iso_small(cells, s):
     import tempfile, os; from PIL import Image
     p = os.path.join(tempfile.mkdtemp(), 'a.png'); v.iso(cells, p, s=s, bg='#ffffff'); return Image.open(p).convert('RGB')

@@ -1,0 +1,214 @@
+{
+ "parent": "minecraft:block/block",
+ "textures": {
+  "wicker": "empires:block/palace/wicker",
+  "cotton": "empires:block/palace/cotton",
+  "particle": "empires:block/palace/wicker"
+ },
+ "elements": [
+  {
+   "from": [
+    2,
+    0,
+    2
+   ],
+   "to": [
+    14,
+    9,
+    14
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      2,
+      7,
+      14,
+      16
+     ],
+     "texture": "#wicker"
+    },
+    "south": {
+     "uv": [
+      2,
+      7,
+      14,
+      16
+     ],
+     "texture": "#wicker"
+    },
+    "west": {
+     "uv": [
+      2,
+      7,
+      14,
+      16
+     ],
+     "texture": "#wicker"
+    },
+    "east": {
+     "uv": [
+      2,
+      7,
+      14,
+      16
+     ],
+     "texture": "#wicker"
+    },
+    "up": {
+     "uv": [
+      2,
+      2,
+      14,
+      14
+     ],
+     "texture": "#wicker"
+    },
+    "down": {
+     "uv": [
+      2,
+      2,
+      14,
+      14
+     ],
+     "texture": "#wicker"
+    }
+   }
+  },
+  {
+   "from": [
+    1,
+    9,
+    1
+   ],
+   "to": [
+    15,
+    11,
+    15
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      1,
+      5,
+      15,
+      7
+     ],
+     "texture": "#wicker"
+    },
+    "south": {
+     "uv": [
+      1,
+      5,
+      15,
+      7
+     ],
+     "texture": "#wicker"
+    },
+    "west": {
+     "uv": [
+      1,
+      5,
+      15,
+      7
+     ],
+     "texture": "#wicker"
+    },
+    "east": {
+     "uv": [
+      1,
+      5,
+      15,
+      7
+     ],
+     "texture": "#wicker"
+    },
+    "up": {
+     "uv": [
+      1,
+      1,
+      15,
+      15
+     ],
+     "texture": "#wicker"
+    },
+    "down": {
+     "uv": [
+      1,
+      1,
+      15,
+      15
+     ],
+     "texture": "#wicker"
+    }
+   }
+  },
+  {
+   "from": [
+    3,
+    11,
+    3
+   ],
+   "to": [
+    13,
+    12,
+    13
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      3,
+      4,
+      13,
+      5
+     ],
+     "texture": "#cotton"
+    },
+    "south": {
+     "uv": [
+      3,
+      4,
+      13,
+      5
+     ],
+     "texture": "#cotton"
+    },
+    "west": {
+     "uv": [
+      3,
+      4,
+      13,
+      5
+     ],
+     "texture": "#cotton"
+    },
+    "east": {
+     "uv": [
+      3,
+      4,
+      13,
+      5
+     ],
+     "texture": "#cotton"
+    },
+    "up": {
+     "uv": [
+      3,
+      3,
+      13,
+      13
+     ],
+     "texture": "#cotton"
+    },
+    "down": {
+     "uv": [
+      3,
+      3,
+      13,
+      13
+     ],
+     "texture": "#cotton"
+    }
+   }
+  }
+ ]
+}

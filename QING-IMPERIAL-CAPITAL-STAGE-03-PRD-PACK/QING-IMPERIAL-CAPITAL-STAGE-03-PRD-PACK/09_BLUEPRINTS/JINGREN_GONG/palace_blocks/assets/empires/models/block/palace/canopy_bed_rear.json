@@ -1,0 +1,352 @@
+{
+ "parent": "minecraft:block/block",
+ "textures": {
+  "rosewood": "empires:block/palace/rosewood",
+  "silk_red": "empires:block/palace/silk_red",
+  "silk_yellow": "empires:block/palace/silk_yellow",
+  "rosewood_carved": "empires:block/palace/rosewood_carved",
+  "particle": "empires:block/palace/rosewood"
+ },
+ "elements": [
+  {
+   "from": [
+    0,
+    0,
+    0
+   ],
+   "to": [
+    16,
+    7,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      0,
+      9,
+      16,
+      16
+     ],
+     "texture": "#rosewood"
+    },
+    "south": {
+     "uv": [
+      0,
+      9,
+      16,
+      16
+     ],
+     "texture": "#rosewood"
+    },
+    "west": {
+     "uv": [
+      0,
+      9,
+      16,
+      16
+     ],
+     "texture": "#rosewood"
+    },
+    "east": {
+     "uv": [
+      0,
+      9,
+      16,
+      16
+     ],
+     "texture": "#rosewood"
+    },
+    "up": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#rosewood"
+    },
+    "down": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#rosewood"
+    }
+   }
+  },
+  {
+   "from": [
+    0,
+    7,
+    0
+   ],
+   "to": [
+    16,
+    10,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      0,
+      6,
+      16,
+      9
+     ],
+     "texture": "#silk_red"
+    },
+    "south": {
+     "uv": [
+      0,
+      6,
+      16,
+      9
+     ],
+     "texture": "#silk_red"
+    },
+    "west": {
+     "uv": [
+      0,
+      6,
+      16,
+      9
+     ],
+     "texture": "#silk_red"
+    },
+    "east": {
+     "uv": [
+      0,
+      6,
+      16,
+      9
+     ],
+     "texture": "#silk_red"
+    },
+    "up": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#silk_red"
+    },
+    "down": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#silk_red"
+    }
+   }
+  },
+  {
+   "from": [
+    2,
+    10,
+    9
+   ],
+   "to": [
+    14,
+    14,
+    14
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      2,
+      2,
+      14,
+      6
+     ],
+     "texture": "#silk_yellow"
+    },
+    "south": {
+     "uv": [
+      2,
+      2,
+      14,
+      6
+     ],
+     "texture": "#silk_yellow"
+    },
+    "west": {
+     "uv": [
+      9,
+      2,
+      14,
+      6
+     ],
+     "texture": "#silk_yellow"
+    },
+    "east": {
+     "uv": [
+      2,
+      2,
+      7,
+      6
+     ],
+     "texture": "#silk_yellow"
+    },
+    "up": {
+     "uv": [
+      2,
+      9,
+      14,
+      14
+     ],
+     "texture": "#silk_yellow"
+    },
+    "down": {
+     "uv": [
+      2,
+      2,
+      14,
+      7
+     ],
+     "texture": "#silk_yellow"
+    }
+   }
+  },
+  {
+   "from": [
+    0,
+    7,
+    15
+   ],
+   "to": [
+    16,
+    28,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#rosewood_carved"
+    },
+    "south": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#rosewood_carved"
+    },
+    "west": {
+     "uv": [
+      15,
+      0,
+      16,
+      16
+     ],
+     "texture": "#rosewood_carved"
+    },
+    "east": {
+     "uv": [
+      0,
+      0,
+      1,
+      16
+     ],
+     "texture": "#rosewood_carved"
+    },
+    "up": {
+     "uv": [
+      0,
+      15,
+      16,
+      16
+     ],
+     "texture": "#rosewood_carved"
+    },
+    "down": {
+     "uv": [
+      0,
+      0,
+      16,
+      1
+     ],
+     "texture": "#rosewood_carved"
+    }
+   }
+  },
+  {
+   "from": [
+    0,
+    28,
+    0
+   ],
+   "to": [
+    16,
+    31,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      0,
+      1,
+      16,
+      4
+     ],
+     "texture": "#rosewood_carved"
+    },
+    "south": {
+     "uv": [
+      0,
+      1,
+      16,
+      4
+     ],
+     "texture": "#rosewood_carved"
+    },
+    "west": {
+     "uv": [
+      0,
+      1,
+      16,
+      4
+     ],
+     "texture": "#rosewood_carved"
+    },
+    "east": {
+     "uv": [
+      0,
+      1,
+      16,
+      4
+     ],
+     "texture": "#rosewood_carved"
+    },
+    "up": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#rosewood_carved"
+    },
+    "down": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#rosewood_carved"
+    }
+   }
+  }
+ ]
+}

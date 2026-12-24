@@ -35,3 +35,6 @@ E33,Tinggi asli setiap bangunan,BELUM_DIKETAHUI,Belum ada sumber primer atau gam
 E34,Rupa gerbang dan paviliun sumur pada 1790,BELUM_DIKETAHUI,Belum ada sumber primer atau gambar ukur,belum,perlu riset museum
 E35,Pembagian ruang dan perabot asli,BELUM_DIKETAHUI,Belum ada sumber primer atau gambar ukur,belum,perlu riset museum
 E36,Letak pemanas lantai dan cerobong,BELUM_DIKETAHUI,Belum ada sumber primer atau gambar ukur,belum,perlu riset museum
+E37,"Bentuk ke-107 blok istana, termasuk singgasana, ranjang, jam, dan jubah",ASUMSI_DESAIN,Gaya umum Qing yang disederhanakan ke 16 piksel; tidak meniru artefak tertentu,tidak berlaku,semua ruang
+E38,Papan nama 景仁門 dan 景仁宮 hanya beraksara Han,ASUMSI_DESAIN,"Papan asli istana Qing umumnya dua aksara, Manchu dan Han; bentuk pada 1790 belum diperiksa",tidak berlaku,"gate, main"
+E39,Kertas dinding krem dan panel kayu di dinding dalam,ASUMSI_DESAIN,Kebutuhan terang dan suasana; belum ada sumber untuk Jingren Gong,tidak berlaku,semua aula

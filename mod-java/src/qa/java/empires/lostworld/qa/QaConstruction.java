@@ -9,6 +9,7 @@ import empires.lostworld.construction.Site;
 import empires.lostworld.construction.Snapshot;
 import empires.lostworld.construction.Survey;
 import empires.lostworld.registry.GlazedRoofBlocks;
+import empires.lostworld.registry.PalaceBlocks;
 import java.io.IOException;
 import java.lang.management.ManagementFactory;
 import java.lang.reflect.Field;
@@ -105,6 +106,7 @@ final class QaConstruction {
         BakedModel missing = mc.getModelManager().getMissingModel(); Set<BlockState> all = new HashSet<>(); int tiles = 0; Set<String> bad = new TreeSet<>(), sprites = new TreeSet<>();
         for (Block b : GlazedRoofBlocks.all()) { all.addAll(b.getStateDefinition().getPossibleStates()); tiles += b.getStateDefinition().getPossibleStates().size(); }
         for (Blueprint.Unit u : blueprint().units) all.addAll(List.of(u.states()));
+        for (Block b : PalaceBlocks.ALL.values()) all.addAll(b.getStateDefinition().getPossibleStates());
         for (BlockState s : all) {
             if (s.isAir() || s.is(Blocks.WATER)) continue; BakedModel m = mc.getBlockRenderer().getBlockModel(s); if (m == missing) { bad.add("no model: " + s); continue; }
             List<BakedQuad> q = new ArrayList<>(m.getQuads(s, null, RandomSource.create(1))); for (Direction d : Direction.values()) q.addAll(m.getQuads(s, d, RandomSource.create(1)));
@@ -112,9 +114,10 @@ final class QaConstruction {
             for (BakedQuad k : q) { if (k.getSprite().contents().name().equals(MissingTextureAtlasSprite.getLocation())) bad.add("no texture: " + s); if (k.getSprite().contents().name().getNamespace().equals("empires")) sprites.add(k.getSprite().contents().name().getPath()); }
             if (m.getParticleIcon().contents().name().equals(MissingTextureAtlasSprite.getLocation())) bad.add("no particle texture: " + s);
         }
-        for (Block b : GlazedRoofBlocks.all()) if (mc.getItemRenderer().getItemModelShaper().getItemModel(b.asItem()) == missing) bad.add("no item model: " + b);
-        for (Block b : GlazedRoofBlocks.all()) if (b.getName().getString().startsWith("block.")) bad.add("no name: " + b);
-        JsonObject o = new JsonObject(); o.addProperty("states_checked", all.size()); o.addProperty("roof_tile_states", tiles); JsonArray p = new JsonArray(); bad.forEach(p::add); o.add("problems", p); JsonArray sp = new JsonArray(); sprites.forEach(sp::add); o.add("own_textures_used", sp); qa.report.add("models", o); need(bad.isEmpty(), "models: " + bad);
+        List<Block> own = new ArrayList<>(GlazedRoofBlocks.all()); own.addAll(PalaceBlocks.ALL.values());
+        for (Block b : own) if (mc.getItemRenderer().getItemModelShaper().getItemModel(b.asItem()) == missing) bad.add("no item model: " + b);
+        for (Block b : own) if (b.getName().getString().startsWith("block.")) bad.add("no name: " + b);
+        JsonObject o = new JsonObject(); o.addProperty("states_checked", all.size()); o.addProperty("roof_tile_states", tiles); o.addProperty("palace_blocks", PalaceBlocks.ALL.size()); JsonArray p = new JsonArray(); bad.forEach(p::add); o.add("problems", p); JsonArray sp = new JsonArray(); sprites.forEach(sp::add); o.add("own_textures_used", sp); qa.report.add("models", o); need(bad.isEmpty(), "models: " + bad);
     }
 
     private void survey() {
@@ -139,11 +142,14 @@ final class QaConstruction {
         qa.step(0, () -> { qa.timing = false; need(project().state == Project.State.COMPLETE, project().state + " " + project().note); JsonObject o = figures(); o.addProperty("seconds", Math.round((System.nanoTime() - began) / 1e8) / 10.0); o.add("tool", project().report()); qa.report.add("placement", o); need(project().worldDigest().equals(blueprint().sha256), "not as in the blueprint"); });
         qa.step(40, () -> mc.options.fov().set(60));
         picture("10_compound_southeast", 100, 42, 122, 39, 2, 50); picture("11_compound_southwest", -24, 34, 120, 40, 2, 48); picture("12_top", 39, 95, 47.6, 39, 0, 47.5);
-        picture("20_gate_from_street", 39.5, 2.4, 108, 39.5, 5, 92); picture("21_front_court", 23, 3, 88, 44, 8, 56); picture("22_main_hall_front", 39.5, 4, 80, 39.5, 9, 56); picture("23_main_hall_corner", 72, 20, 66, 56, 12, 54); picture("24_roof_hip_and_ridge", 68, 24, 52, 54, 16, 49); picture("25_roof_wing_and_wall", 22, 14, 82, 6, 9, 72); picture("26_eaves_from_below", 30, 2, 63, 40, 11, 55);
-        picture("30_throne", 39.5, 4.2, 54.5, 39.5, 4.5, 44); picture("31_main_west_room", 26, 4.4, 42, 21, 3, 54); picture("32_bedroom", 34, 4.6, 19.5, 22, 3, 12); picture("33_dining", 13, 3.4, 82, 6, 2.4, 66); picture("34_roof_timbers_wing", 12, 3, 82, 9, 8, 70);
-        picture("40_rear_court_well", 44, 6, 36, 20, 3, 30); picture("41_north_lane", 78, 9, 1, 40, 5, 10); picture("42_well_from_above", 24, 14, 38, 21, 3, 34);
+        double[][] v = {{39.5, 2.4, 106, 39.5, 5, 92}, {23, 3, 88, 44, 8, 56}, {39.5, 4, 78, 39.5, 8.5, 56}, {72, 20, 66, 56, 12, 54}, {68, 24, 52, 54, 16, 49}, {33, 2.4, 63, 39.5, 8.5, 57}, {29.5, 2.2, 82, 26, 6, 77},
+            {39.5, 4.4, 55, 39.5, 4.6, 44}, {29.5, 4.6, 54.5, 40, 3, 44}, {26, 4.8, 42, 21.5, 2.6, 54}, {52.8, 4.8, 53, 58, 2.6, 43}, {33.5, 4.8, 19.5, 21, 2.8, 12}, {45, 4.8, 19.8, 56, 2.8, 12}, {39.5, 4.4, 20.4, 39.5, 3.4, 12},
+            {13, 3.8, 82, 6.5, 1.8, 67}, {65.5, 3.8, 65, 73, 2, 77}, {13, 3.8, 22.8, 5.5, 1.6, 35}, {65.5, 3.8, 22.8, 73.5, 1.6, 34}, {9.2, 3.4, 61, 5.8, 1.8, 54}, {69.6, 3.4, 53.5, 73.5, 2, 60}, {17.2, 3.6, 15, 6, 1.4, 11.5}, {61.6, 3.6, 15.4, 73, 2, 11}, {9.4, 3.4, 87.5, 5.4, 1.5, 86.8}, {69.4, 3.4, 87.5, 73.4, 1.4, 86.8},
+            {44, 6, 36, 20, 3, 30}, {21.5, 4.4, 29.6, 21.5, 1.6, 34}, {25.6, 4.4, 18.6, 21, 2.6, 12.6}, {48.5, 4.6, 54.5, 38, 3, 45}};
+        String[] n = {"20_gate", "21_front_court", "22_main_hall_front", "23_main_hall_corner", "24_roof", "25_name_board_and_eaves", "26_blossom_tree", "30_throne", "31_throne_room", "32_study", "33_tea_and_music", "34_bedroom", "35_dressing_and_sewing", "36_sitting_room", "40_dining", "41_painting", "42_maids", "43_textiles", "44_kitchen", "45_medicine", "46_bath", "47_wardrobe", "48_night_watch", "49_store", "50_rear_court", "51_well", "34_canopy_bed", "31_antiques_and_screen"};
+        for (int i = 0; i < n.length; i++) picture(n[i], v[i][0], v[i][1], v[i][2], v[i][3], v[i][4], v[i][5]);
         measureViews("0_npc"); qa.step(60, () -> type("empires construct npc place " + project().id)); qa.step(0, () -> need(project().characters().size() == 8, "characters " + project().characters().size()));
-        picture("50_characters_court", 33, 2.6, 81, 41, 1.4, 73); picture("51_characters_hall", 39.5, 4.4, 55.5, 37, 3, 47); picture("52_character_kitchen", 9.5, 3, 53.5, 6.5, 1.5, 57); measureViews("8_npc");
+        picture("52_characters_hall", 39.5, 4.4, 55, 37.5, 3, 46); picture("53_character_kitchen", 9.2, 3.4, 61, 6.5, 1.5, 55); measureViews("8_npc");
         qa.step(60, () -> server(() -> { try { for (int i = 0; i < 17; i++) manager().spawn(project(), blueprint().anchors.get(i)); } catch (ConstructionManager.Refusal e) { throw new IllegalStateException(e); } })); measureViews("25_npc");
         memory("memory_with_building"); qa.step(20, () -> qa.command("time set midnight")); picture("60_night", 100, 42, 122, 39, 2, 50); picture("61_night_court", 23, 3, 88, 44, 8, 56); qa.step(0, () -> qa.command("time set noon"));
         // leave the world, open it again: the building must be there, and the tool must know it
@@ -154,7 +160,7 @@ final class QaConstruction {
         picture("70_after_rollback", 100, 42, 122, 39, 2, 50);
     }
 
-    private void measureViews(String name) { qa.step(40, () -> look(100, 42, 122, 39, 2, 50)); measure("fps_air_" + name, 5); qa.step(40, () -> look(20, 3, 89, 44, 6, 52)); measure("fps_court_" + name, 5); if (name.equals("25_npc")) qa.step(0, () -> qa.shot("53_fps_court_view")); qa.step(40, () -> look(39.5, 4.2, 54.5, 39.5, 4.5, 44)); measure("fps_hall_" + name, 5); }
+    private void measureViews(String name) { qa.step(40, () -> look(100, 42, 122, 39, 2, 50)); measure("fps_air_" + name, 5); qa.step(40, () -> look(20, 3, 89, 44, 6, 52)); measure("fps_court_" + name, 5); if (name.equals("25_npc")) qa.step(0, () -> qa.shot("54_fps_court_view")); qa.step(40, () -> look(39.5, 4.2, 54.5, 39.5, 4.5, 44)); measure("fps_hall_" + name, 5); }
 
     private void open() { qa.step(0, () -> mc.createWorldOpenFlows().openWorld(WORLD, () -> { throw new IllegalStateException("world did not open"); })); qa.enter(); }
 

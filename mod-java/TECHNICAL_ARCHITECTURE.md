@@ -54,4 +54,6 @@ Profesi, perdagangan, dan jadwal bisa ditambahkan sebagai data per `character_id
 | `GhostPreview` | Preview yang hanya dikirim ke satu pemain |
 | `ConstructionCommand` | Perintah `/empires construct` |
 
+`registry/PalaceBlocks` mendaftarkan perabot dan ornamen dari `data/empires/palace_blocks.json`: satu kelas untuk semuanya, dengan satu sifat `facing`. Perabot ditandai sebagai rintangan bagi pencari jalan NPC, sehingga NPC tidak menembus atau menaikinya.
+
 Urutan di disk selalu backup, berkas proyek, blok, lalu catatan. Setelah crash, isi dunia yang menentukan apa yang sudah selesai. Blok dipasang tanpa pembaruan tetangga, sehingga setiap keadaan tetap seperti di blueprint. Sumber blueprint dan aset genteng adalah folder `09_BLUEPRINTS/JINGREN_GONG`; `build.gradle` menyalinnya ke dalam jar.

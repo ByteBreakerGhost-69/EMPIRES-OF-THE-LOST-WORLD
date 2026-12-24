@@ -1,0 +1,19 @@
+{
+ "variants": {
+  "facing=north": {
+   "model": "empires:block/palace/eave_rafters"
+  },
+  "facing=east": {
+   "model": "empires:block/palace/eave_rafters",
+   "y": 90
+  },
+  "facing=south": {
+   "model": "empires:block/palace/eave_rafters",
+   "y": 180
+  },
+  "facing=west": {
+   "model": "empires:block/palace/eave_rafters",
+   "y": 270
+  }
+ }
+}

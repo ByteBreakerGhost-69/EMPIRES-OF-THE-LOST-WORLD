@@ -1,0 +1,692 @@
+{
+ "parent": "minecraft:block/block",
+ "textures": {
+  "marble": "empires:block/palace/marble",
+  "gold": "empires:block/palace/gold",
+  "water": "empires:block/palace/water",
+  "gold_carved": "empires:block/palace/gold_carved",
+  "particle": "empires:block/palace/marble"
+ },
+ "elements": [
+  {
+   "from": [
+    4,
+    0,
+    4
+   ],
+   "to": [
+    12,
+    2,
+    12
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      4,
+      14,
+      12,
+      16
+     ],
+     "texture": "#marble"
+    },
+    "south": {
+     "uv": [
+      4,
+      14,
+      12,
+      16
+     ],
+     "texture": "#marble"
+    },
+    "west": {
+     "uv": [
+      4,
+      14,
+      12,
+      16
+     ],
+     "texture": "#marble"
+    },
+    "east": {
+     "uv": [
+      4,
+      14,
+      12,
+      16
+     ],
+     "texture": "#marble"
+    },
+    "up": {
+     "uv": [
+      4,
+      4,
+      12,
+      12
+     ],
+     "texture": "#marble"
+    },
+    "down": {
+     "uv": [
+      4,
+      4,
+      12,
+      12
+     ],
+     "texture": "#marble"
+    }
+   }
+  },
+  {
+   "from": [
+    2,
+    2,
+    2
+   ],
+   "to": [
+    14,
+    5,
+    14
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      2,
+      11,
+      14,
+      14
+     ],
+     "texture": "#gold"
+    },
+    "south": {
+     "uv": [
+      2,
+      11,
+      14,
+      14
+     ],
+     "texture": "#gold"
+    },
+    "west": {
+     "uv": [
+      2,
+      11,
+      14,
+      14
+     ],
+     "texture": "#gold"
+    },
+    "east": {
+     "uv": [
+      2,
+      11,
+      14,
+      14
+     ],
+     "texture": "#gold"
+    },
+    "up": {
+     "uv": [
+      2,
+      2,
+      14,
+      14
+     ],
+     "texture": "#gold"
+    },
+    "down": {
+     "uv": [
+      2,
+      2,
+      14,
+      14
+     ],
+     "texture": "#gold"
+    }
+   }
+  },
+  {
+   "from": [
+    0,
+    5,
+    0
+   ],
+   "to": [
+    16,
+    14,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      0,
+      2,
+      16,
+      11
+     ],
+     "texture": "#gold"
+    },
+    "south": {
+     "uv": [
+      0,
+      2,
+      16,
+      11
+     ],
+     "texture": "#gold"
+    },
+    "west": {
+     "uv": [
+      0,
+      2,
+      16,
+      11
+     ],
+     "texture": "#gold"
+    },
+    "east": {
+     "uv": [
+      0,
+      2,
+      16,
+      11
+     ],
+     "texture": "#gold"
+    },
+    "up": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#gold"
+    },
+    "down": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#gold"
+    }
+   }
+  },
+  {
+   "from": [
+    -1,
+    14,
+    -1
+   ],
+   "to": [
+    17,
+    16,
+    2
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      0,
+      0,
+      16,
+      2
+     ],
+     "texture": "#gold"
+    },
+    "south": {
+     "uv": [
+      0,
+      0,
+      16,
+      2
+     ],
+     "texture": "#gold"
+    },
+    "west": {
+     "uv": [
+      0,
+      0,
+      3,
+      2
+     ],
+     "texture": "#gold"
+    },
+    "east": {
+     "uv": [
+      0,
+      0,
+      3,
+      2
+     ],
+     "texture": "#gold"
+    },
+    "up": {
+     "uv": [
+      0,
+      0,
+      16,
+      3
+     ],
+     "texture": "#gold"
+    },
+    "down": {
+     "uv": [
+      0,
+      0,
+      16,
+      3
+     ],
+     "texture": "#gold"
+    }
+   }
+  },
+  {
+   "from": [
+    -1,
+    14,
+    14
+   ],
+   "to": [
+    17,
+    16,
+    17
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      0,
+      0,
+      16,
+      2
+     ],
+     "texture": "#gold"
+    },
+    "south": {
+     "uv": [
+      0,
+      0,
+      16,
+      2
+     ],
+     "texture": "#gold"
+    },
+    "west": {
+     "uv": [
+      0,
+      0,
+      3,
+      2
+     ],
+     "texture": "#gold"
+    },
+    "east": {
+     "uv": [
+      0,
+      0,
+      3,
+      2
+     ],
+     "texture": "#gold"
+    },
+    "up": {
+     "uv": [
+      0,
+      0,
+      16,
+      3
+     ],
+     "texture": "#gold"
+    },
+    "down": {
+     "uv": [
+      0,
+      0,
+      16,
+      3
+     ],
+     "texture": "#gold"
+    }
+   }
+  },
+  {
+   "from": [
+    -1,
+    14,
+    2
+   ],
+   "to": [
+    2,
+    16,
+    14
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      0,
+      0,
+      3,
+      2
+     ],
+     "texture": "#gold"
+    },
+    "south": {
+     "uv": [
+      0,
+      0,
+      3,
+      2
+     ],
+     "texture": "#gold"
+    },
+    "west": {
+     "uv": [
+      2,
+      0,
+      14,
+      2
+     ],
+     "texture": "#gold"
+    },
+    "east": {
+     "uv": [
+      2,
+      0,
+      14,
+      2
+     ],
+     "texture": "#gold"
+    },
+    "up": {
+     "uv": [
+      0,
+      2,
+      3,
+      14
+     ],
+     "texture": "#gold"
+    },
+    "down": {
+     "uv": [
+      0,
+      2,
+      3,
+      14
+     ],
+     "texture": "#gold"
+    }
+   }
+  },
+  {
+   "from": [
+    14,
+    14,
+    2
+   ],
+   "to": [
+    17,
+    16,
+    14
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      0,
+      0,
+      3,
+      2
+     ],
+     "texture": "#gold"
+    },
+    "south": {
+     "uv": [
+      0,
+      0,
+      3,
+      2
+     ],
+     "texture": "#gold"
+    },
+    "west": {
+     "uv": [
+      2,
+      0,
+      14,
+      2
+     ],
+     "texture": "#gold"
+    },
+    "east": {
+     "uv": [
+      2,
+      0,
+      14,
+      2
+     ],
+     "texture": "#gold"
+    },
+    "up": {
+     "uv": [
+      0,
+      2,
+      3,
+      14
+     ],
+     "texture": "#gold"
+    },
+    "down": {
+     "uv": [
+      0,
+      2,
+      3,
+      14
+     ],
+     "texture": "#gold"
+    }
+   }
+  },
+  {
+   "from": [
+    2,
+    14,
+    2
+   ],
+   "to": [
+    14,
+    15,
+    14
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      2,
+      1,
+      14,
+      2
+     ],
+     "texture": "#water"
+    },
+    "south": {
+     "uv": [
+      2,
+      1,
+      14,
+      2
+     ],
+     "texture": "#water"
+    },
+    "west": {
+     "uv": [
+      2,
+      1,
+      14,
+      2
+     ],
+     "texture": "#water"
+    },
+    "east": {
+     "uv": [
+      2,
+      1,
+      14,
+      2
+     ],
+     "texture": "#water"
+    },
+    "up": {
+     "uv": [
+      2,
+      2,
+      14,
+      14
+     ],
+     "texture": "#water"
+    },
+    "down": {
+     "uv": [
+      2,
+      2,
+      14,
+      14
+     ],
+     "texture": "#water"
+    }
+   }
+  },
+  {
+   "from": [
+    -2,
+    8,
+    6
+   ],
+   "to": [
+    0,
+    12,
+    10
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      0,
+      4,
+      2,
+      8
+     ],
+     "texture": "#gold_carved"
+    },
+    "south": {
+     "uv": [
+      14,
+      4,
+      16,
+      8
+     ],
+     "texture": "#gold_carved"
+    },
+    "west": {
+     "uv": [
+      6,
+      4,
+      10,
+      8
+     ],
+     "texture": "#gold_carved"
+    },
+    "east": {
+     "uv": [
+      6,
+      4,
+      10,
+      8
+     ],
+     "texture": "#gold_carved"
+    },
+    "up": {
+     "uv": [
+      14,
+      6,
+      16,
+      10
+     ],
+     "texture": "#gold_carved"
+    },
+    "down": {
+     "uv": [
+      14,
+      6,
+      16,
+      10
+     ],
+     "texture": "#gold_carved"
+    }
+   }
+  },
+  {
+   "from": [
+    16,
+    8,
+    6
+   ],
+   "to": [
+    18,
+    12,
+    10
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      14,
+      4,
+      16,
+      8
+     ],
+     "texture": "#gold_carved"
+    },
+    "south": {
+     "uv": [
+      0,
+      4,
+      2,
+      8
+     ],
+     "texture": "#gold_carved"
+    },
+    "west": {
+     "uv": [
+      6,
+      4,
+      10,
+      8
+     ],
+     "texture": "#gold_carved"
+    },
+    "east": {
+     "uv": [
+      6,
+      4,
+      10,
+      8
+     ],
+     "texture": "#gold_carved"
+    },
+    "up": {
+     "uv": [
+      0,
+      6,
+      2,
+      10
+     ],
+     "texture": "#gold_carved"
+    },
+    "down": {
+     "uv": [
+      0,
+      6,
+      2,
+      10
+     ],
+     "texture": "#gold_carved"
+    }
+   }
+  }
+ ]
+}

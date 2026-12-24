@@ -1,0 +1,283 @@
+{
+ "parent": "minecraft:block/block",
+ "textures": {
+  "jar": "empires:block/palace/jar",
+  "water": "empires:block/palace/water",
+  "bark": "empires:block/palace/bark",
+  "particle": "empires:block/palace/jar"
+ },
+ "elements": [
+  {
+   "from": [
+    4,
+    0,
+    4
+   ],
+   "to": [
+    12,
+    2,
+    12
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      4,
+      14,
+      12,
+      16
+     ],
+     "texture": "#jar"
+    },
+    "south": {
+     "uv": [
+      4,
+      14,
+      12,
+      16
+     ],
+     "texture": "#jar"
+    },
+    "west": {
+     "uv": [
+      4,
+      14,
+      12,
+      16
+     ],
+     "texture": "#jar"
+    },
+    "east": {
+     "uv": [
+      4,
+      14,
+      12,
+      16
+     ],
+     "texture": "#jar"
+    },
+    "up": {
+     "uv": [
+      4,
+      4,
+      12,
+      12
+     ],
+     "texture": "#jar"
+    },
+    "down": {
+     "uv": [
+      4,
+      4,
+      12,
+      12
+     ],
+     "texture": "#jar"
+    }
+   }
+  },
+  {
+   "from": [
+    1,
+    2,
+    1
+   ],
+   "to": [
+    15,
+    12,
+    15
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      1,
+      4,
+      15,
+      14
+     ],
+     "texture": "#jar"
+    },
+    "south": {
+     "uv": [
+      1,
+      4,
+      15,
+      14
+     ],
+     "texture": "#jar"
+    },
+    "west": {
+     "uv": [
+      1,
+      4,
+      15,
+      14
+     ],
+     "texture": "#jar"
+    },
+    "east": {
+     "uv": [
+      1,
+      4,
+      15,
+      14
+     ],
+     "texture": "#jar"
+    },
+    "up": {
+     "uv": [
+      1,
+      1,
+      15,
+      15
+     ],
+     "texture": "#jar"
+    },
+    "down": {
+     "uv": [
+      1,
+      1,
+      15,
+      15
+     ],
+     "texture": "#jar"
+    }
+   }
+  },
+  {
+   "from": [
+    2,
+    12,
+    2
+   ],
+   "to": [
+    14,
+    14,
+    14
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      2,
+      2,
+      14,
+      4
+     ],
+     "texture": "#jar"
+    },
+    "south": {
+     "uv": [
+      2,
+      2,
+      14,
+      4
+     ],
+     "texture": "#jar"
+    },
+    "west": {
+     "uv": [
+      2,
+      2,
+      14,
+      4
+     ],
+     "texture": "#jar"
+    },
+    "east": {
+     "uv": [
+      2,
+      2,
+      14,
+      4
+     ],
+     "texture": "#jar"
+    },
+    "up": {
+     "uv": [
+      2,
+      2,
+      14,
+      14
+     ],
+     "texture": "#water"
+    },
+    "down": {
+     "uv": [
+      2,
+      2,
+      14,
+      14
+     ],
+     "texture": "#jar"
+    }
+   }
+  },
+  {
+   "from": [
+    9,
+    13,
+    9
+   ],
+   "to": [
+    11,
+    20,
+    11
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      5,
+      0,
+      7,
+      7
+     ],
+     "texture": "#bark"
+    },
+    "south": {
+     "uv": [
+      9,
+      0,
+      11,
+      7
+     ],
+     "texture": "#bark"
+    },
+    "west": {
+     "uv": [
+      9,
+      0,
+      11,
+      7
+     ],
+     "texture": "#bark"
+    },
+    "east": {
+     "uv": [
+      5,
+      0,
+      7,
+      7
+     ],
+     "texture": "#bark"
+    },
+    "up": {
+     "uv": [
+      9,
+      9,
+      11,
+      11
+     ],
+     "texture": "#bark"
+    },
+    "down": {
+     "uv": [
+      9,
+      5,
+      11,
+      7
+     ],
+     "texture": "#bark"
+    }
+   }
+  }
+ ]
+}

@@ -1,8 +1,18 @@
 # Blueprint Jingren Gong (景仁宫)
 
-Tanggal: 24 Desember 2026. Revisi geometri 1. Status: **disetujui pemilik sebagai spesifikasi prototipe, 24 Desember 2026**. Belum ada yang dibangun di dunia utama. Hasil uji di dalam gim: [laporan alat konstruksi](JINGREN-GONG-CONSTRUCTION-TOOL-REPORT.md).
+Tanggal: 24 Desember 2026. **Revisi geometri 2.** Revisi 1 disetujui pemilik sebagai spesifikasi prototipe; revisi 2 dibuat atas permintaan pemilik untuk merinci bangunan dan interiornya, dan **menunggu tinjauan**. Belum ada yang dibangun di dunia utama. Hasil uji di dalam gim: [laporan alat konstruksi](JINGREN-GONG-CONSTRUCTION-TOOL-REPORT.md).
 
 ![Kompleks dari tenggara](drawings/VIEW-01-COMPOUND.png)
+
+## 0. Yang berubah di revisi 2
+
+- **107 blok baru bergaya Minecraft**: jendela kisi, balok lukis naga, braket, papan nama, singgasana, ranjang, lemari, tungku, dan lain-lain. Lihat bagian 4.
+- **Ke-17 ruang diisi ulang** sesuai fungsinya, dan dinding dalamnya dilapisi kertas dinding dengan panel kayu.
+- **Papan nama** 景仁門 di gerbang, 景仁宮 di aula utama, dan 贊德宮闈 di atas singgasana.
+- **Halaman:** lentera batu, tempayan emas, pedupaan perunggu, pot bunga, dan dua pohon bersemi.
+- **Tidak berubah:** ukuran, letak, elevasi, bentuk atap, 13 bangunan, 17 ruang, serta titik dan jalur NPC.
+
+![Ruang takhta](../../../../mod-java/QA/acceptance/construct/30_throne.jpg)
 
 ## 1. Ringkasan
 
@@ -12,7 +22,7 @@ Tanggal: 24 Desember 2026. Revisi geometri 1. Status: **disetujui pemilik sebaga
 | Rentang tinggi | Y 59 sampai Y 85; halaman Y 64 |
 | Bangunan | 13 bangunan beratap, teras, paviliun sumur, tembok layar, tembok keliling |
 | Ruang | 17, semuanya berperabot dan bisa dicapai dari gerbang |
-| Bahan | **40.170 blok, 65 jenis**; 4.962 di antaranya genteng kustom |
+| Bahan | **40.006 blok, 137 jenis**; 14.085 di antaranya blok kustom |
 | Arah | Sejajar grid; tidak ada bangunan yang diputar |
 | Pemeriksaan | Dimuat dengan kelas Minecraft 1.21.1 asli tanpa satu pun blok ditolak. Diuji di dunia terpisah; lihat laporan alat konstruksi |
 
@@ -39,6 +49,7 @@ Tanggal: 24 Desember 2026. Revisi geometri 1. Status: **disetujui pemilik sebaga
 | [N-01](drawings/N-01-NPC-MAP.svg) | Titik kegiatan dan jalur NPC |
 | [P-01](drawings/P-01-BLOCK-PALETTE.svg) | Palet blok |
 | [K-01](drawings/K-01-CUSTOM-BLOCKS.png) | Keluarga genteng kuning |
+| [K-02](drawings/K-02-PALACE-BLOCKS.png) | Keluarga blok istana |
 | [Interior](drawings/VIEW-02-INTERIOR-CUTAWAY.png), [aula utama terbuka](drawings/VIEW-03-MAIN-HALL-CUTAWAY.png) | Gambar tiga dimensi |
 
 Setiap lembar H memuat empat tampak, dua potongan, denah lantai, dan denah atap. Bangunan timur adalah cermin bangunan barat, kecuali perabotnya.
@@ -66,7 +77,19 @@ Setiap lembar H memuat empat tampak, dua potongan, denah lantai, dan denah atap.
 
 ![Aula utama terbuka](drawings/VIEW-03-MAIN-HALL-CUTAWAY.png)
 
-## 4. Genteng kuning
+## 4. Blok kustom
+
+### Blok istana
+Ke-107 blok memakai tekstur 16 × 16 piksel yang digambar sendiri dan model kotak seperti blok Minecraft biasa. Semuanya punya satu sifat, yaitu arah hadap.
+
+- [Daftar dan bentuknya](palace_blocks.py), [teksturnya](palace_textures.py), dan aset jadinya di `palace_blocks/`.
+- Huruf pada papan nama berasal dari GNU Unifont 15.1.05, lisensi SIL OFL 1.1.
+- Rancangannya umum bergaya Qing, **bukan tiruan artefak tertentu**.
+- NPC tidak berjalan menembus atau naik ke atas perabot ini.
+
+![Blok istana](drawings/K-02-PALACE-BLOCKS.png)
+
+### Genteng kuning
 
 Keluarga ini terdiri dari delapan blok: genteng penuh, tangga, pelat, tepi atap, bubungan utama, ujung bubungan, bubungan lereng, dan bubungan sudut dengan lima patung kecil.
 
@@ -80,13 +103,13 @@ Keluarga ini terdiri dari delapan blok: genteng penuh, tangga, pelat, tepi atap,
 
 | Blok | Jumlah | | Blok | Jumlah |
 |---|---|---|---|---|
-| Bata batu | 15.224 | | Genteng penuh kuning | 1.355 |
-| Terakota merah | 3.808 | | Kuarsa halus | 1.344 |
+| Bata batu | 14.494 | | Genteng penuh kuning | 1.355 |
 | Kerikil | 3.182 | | Andesit poles | 1.281 |
-| Tangga genteng kuning | 1.930 | | Kayu cemara kupas | 957 |
-| Tuf poles | 1.854 | | Kayu bakau kupas | 620 |
-| Pelat warped | 1.567 | | Pintu kisi bakau | 564 |
-| Papan cemara | 1.468 | | Tepi atap kuning | 548 |
+| Terakota merah | 2.258 | | Dinding aula | 1.201 |
+| Tangga genteng kuning | 1.930 | | Langit-langit naga | 923 |
+| Bata lantai istana | 1.854 | | Kasau tepi atap | 710 |
+| Papan cemara | 1.468 | | Jendela kisi istana | 686 |
+| Kuarsa halus | 1.370 | | Tepi atap kuning | 548 |
 
 Jumlah ini dihitung dari model voxel, bukan perkiraan. Daftar lengkap per tahap: [`MATERIALS.csv`](MATERIALS.csv).
 
@@ -119,12 +142,12 @@ Jumlah ini dihitung dari model voxel, bukan perkiraan. Daftar lengkap per tahap:
 |---|---|---|---|
 | 0 | Dunia uji, cadangan, dan petak datar pada Y 64 | 0 | Cadangan bisa dipulihkan |
 | 1 | Pondasi dan drainase | 13.830 | Kedalaman; saluran sampai ke luar |
-| 2 | Pelataran, teras, dan tangga | 6.668 | Elevasi lantai; bisa dilewati tanpa melompat |
+| 2 | Pelataran, teras, dan tangga | 6.636 | Elevasi lantai; bisa dilewati tanpa melompat |
 | 3 | Kolom, balok, dan rangka atap | 3.268 | Kolom lurus; tidak ada yang melayang |
-| 4 | Dinding, sekat, pintu, dan jendela | 8.332 | Ukuran pintu |
-| 5 | Genteng kuning dan ornamen atap | 7.300 | Tidak ada lubang; sudut tangga benar |
-| 6 | Interior dan furnitur | 412 | Semua ruang bisa dicapai |
-| 7 | Pencahayaan dan taman | 360 | Tidak ada lantai gelap |
+| 4 | Dinding, sekat, pintu, dan jendela | 7.872 | Ukuran pintu |
+| 5 | Genteng kuning dan ornamen atap | 7.324 | Tidak ada lubang; sudut tangga benar |
+| 6 | Interior dan furnitur | 584 | Semua ruang bisa dicapai |
+| 7 | Pencahayaan dan taman | 492 | Tidak ada lantai gelap |
 | 8 | NPC, uji FPS, simpan dan buka lagi | 0 | Tinjauan pemilik |
 
 Pemasangan dibagi menjadi 36 petak 16 × 16. Batas, jumlah blok, dan sidik jari tiap petak ada di [`BATCHES.csv`](BATCHES.csv).
@@ -136,7 +159,7 @@ Pemasangan dibagi menjadi 36 petak 16 × 16. Batas, jumlah blok, dan sidik jari 
 | [`jingren_gong.voxels.json`](jingren_gong.voxels.json) | Sumber resmi: setiap blok, bagian, dan tahapnya |
 | `nbt/*.nbt` | 36 struktur Minecraft standar, satu per petak; semua tahap sekaligus |
 
-Sel kosong mulai Y 65 berarti udara. Sel kosong di bawah Y 65 tidak disentuh. Berkas NBT memerlukan delapan blok kustom terdaftar lebih dulu.
+Sel kosong mulai Y 65 berarti udara. Sel kosong di bawah Y 65 tidak disentuh. Berkas NBT memerlukan blok kustom di mod versi 0.5.0.
 
 ## 9. Yang terverifikasi dan yang diasumsikan
 
@@ -145,22 +168,22 @@ Sel kosong mulai Y 65 berarti udara. Sel kosong di bawah Y 65 tidak disentuh. Be
 | **Keputusan pemilik** | Lokasi prototipe, ukuran area, arah grid, elevasi, genteng kuning |
 | **Data peta masa kini** | Letak dan ukuran atap; selisih rancangan paling jauh 2,5 blok |
 | **Sumber sekunder** [1], belum dicocokkan dengan museum | Dua halaman, jumlah petak, bentuk atap, tembok layar, teras, sumur, lima hewan atap, papan nama, dan catatan Selir Ying tahun 1776 |
-| **Asumsi desain** | Semua tinggi, kelengkungan atap, bentuk gerbang, fungsi ruang, perabot, warna, pohon, lampu, dan drainase |
+| **Asumsi desain** | Semua tinggi, kelengkungan atap, bentuk gerbang, fungsi ruang, seluruh perabot dan ornamen kustom, kertas dinding, warna, pohon, lampu, dan drainase |
 | **Belum diketahui** | Penghuni 1790, tinggi asli, rupa gerbang dan sumur pada 1790, perabot asli |
 
-Belum ada sumber primer atau gambar ukur. Karena itu blueprint ini **bukan rekonstruksi 1790 yang terbukti**. Ke-36 klaim dan dasarnya: [`EVIDENCE.csv`](EVIDENCE.csv).
+Belum ada sumber primer atau gambar ukur. Karena itu blueprint ini **bukan rekonstruksi 1790 yang terbukti**. Ke-39 klaim dan dasarnya: [`EVIDENCE.csv`](EVIDENCE.csv).
 
-Disederhanakan karena batas blok: braket hanya satu lapis, motif naga di langit-langit menjadi medali kuning, dan lima petak dibuat sama lebar.
+Disederhanakan karena batas blok: braket hanya satu lapis, motif naga disederhanakan menjadi 16 piksel, dan lima petak dibuat sama lebar.
 
 ## 10. Hasil pemeriksaan
 
 | Pemeriksaan | Hasil |
 |---|---|
-| Kelas Minecraft 1.21.1: blok ditolak | 0 dari 152 keadaan |
+| Kelas Minecraft 1.21.1: blok ditolak | 0 dari 327 keadaan |
 | Kelas Minecraft 1.21.1: berkas struktur sama dengan blueprint | 36 berkas, 182.668 sel, sama persis |
-| Sudut tangga yang akan berubah sendiri | 0 dari 2.112 |
+| Sudut tangga yang akan berubah sendiri | 0 dari 2.030 |
 | Blok yang akan lepas atau melayang | 0 |
-| Lantai tempat monster bisa muncul | 0 dari 5.281 |
+| Lantai tempat monster bisa muncul | 0 dari 5.027 |
 | Ruang yang bisa dicapai tanpa melompat | 17 dari 17 |
 | Atap berlubang | 0 |
 
@@ -175,7 +198,7 @@ Dua uji kontrol memastikan pemeriksanya memang bisa menemukan kesalahan. Hasil m
 | 3 | Genteng kustom | Sudah ada di mod 0.4.0 | Selesai |
 | 4 | **Drive C: tersisa sekitar 0,7 GB** | Build dan uji gim bisa gagal | Perlu tindakan pemilik |
 | 5 | Pintu digambar terbuka dan tidak bisa ditutup | NPC sekarang belum bisa membuka pintu | Sesudah prototipe |
-| 6 | NPC belum punya jadwal; titik dan jalur baru berupa data | NPC masih berjalan acak | Sesudah prototipe |
+| 6 | NPC belum punya jadwal; titik dan jalur baru berupa data | NPC masih berjalan acak, tetapi tidak lagi naik ke perabot | Sesudah prototipe |
 | 7 | Air hujan tidak mengalir di Minecraft | Drainase hanya bentuk | Batas gim |
 | 8 | Belum ada sumber primer | Beberapa bentuk bisa berubah | Riset terpisah, tidak menghalangi |
 | 9 | Belum masuk registri struktur; lahan asli belum disurvei | Belum bisa ditempatkan di ibu kota | Sesudah prototipe disetujui |
@@ -184,6 +207,6 @@ Bedrock ditunda sesuai keputusan pemilik.
 
 ## 12. Menghitung ulang
 
-Dari folder ini: `python jingren_outputs.py --out .`, `python jingren_drawings.py --out drawings --png`, `python custom_blocks.py --out custom_blocks`, lalu `python test_jingren.py`. Mengubah rancangan cukup di `jingren_model.py`; semua gambar dan daftar mengikutinya.
+Dari folder ini: `python jingren_outputs.py --out .`, `python jingren_drawings.py --out drawings --png`, `python custom_blocks.py --out custom_blocks`, `python palace_blocks.py --out palace_blocks`, lalu `python test_jingren.py`. Mengubah rancangan cukup di `jingren_model.py`; semua gambar dan daftar mengikutinya.
 
 1. 景仁宮, Wikipedia bahasa Mandarin, dibaca 24 Desember 2026: https://zh.wikipedia.org/wiki/景仁宫.
