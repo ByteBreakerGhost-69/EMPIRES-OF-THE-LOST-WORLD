@@ -12,8 +12,8 @@ Status: **PROPOSED**. 23 Desember 2026, versi rekonsiliasi. Pemilik sudah memili
 | 3b | X2, klep O1–O3, serta W24, W27, dan W28 | `MITIGATED IN PROPOSED REVISION — PENDING OWNER REVIEW`. Lihat [revisi 1](SYSTEM_C_REVISION_1/REVISION-REPORT.md) |
 | 3c | **BLOCKER ADR-007 yang terbuka:** hujan 200 mm dalam 6 jam, badai kedua, katup sungai dan redundansinya, kapasitas Sungai Timur dan pengalihan banjirnya | Keputusan pemilik; lihat audit akhir, bagian 13 |
 | 3d | Debit Sungai Timur | **Ditetapkan pemilik, 24 Desember 2026:** normal 15 dan puncak 250 m³/detik; uji Sungai Y 64 tetap wajib. Lihat [laporan debit](EAST_RIVER_FLOOD/EAST-RIVER-FLOOD-REPORT.md) |
-| 3e | Banjir di atas 250 m³/detik dan batas luar peta | Alternatif D direkomendasikan, **belum disahkan**. Perlu keputusan tentang lahan 110 km² di dunia Java, penerima di hilir, dan batas Bedrock. Lihat [studi pengalihan](EXTREME_FLOOD_DIVERSION/EXTREME-FLOOD-DIVERSION-REPORT.md) |
-| 3f | Lahan pengalihan bertabrakan dengan rencana 24–36 permukiman Java yang belum punya koordinat | Tempatkan permukiman di luar lahan itu, atau di atas Y 65 |
+| 3e | Banjir di atas 250 m³/detik dan batas luar peta | Alternatif D direkomendasikan, **belum disahkan**. Lahan 110 km² **dicadangkan sementara oleh pemilik**, hanya di dunia Java ([proposal](FLOOD_RESERVATION_PROPOSAL/FLOOD-RESERVATION-PROPOSAL.md)). Masih terbuka: survei tanah, dua skenario wajib, penerima di hilir, dan batas Bedrock. Lihat [studi pengalihan](EXTREME_FLOOD_DIVERSION/EXTREME-FLOOD-DIVERSION-REPORT.md) |
+| 3f | Lahan pengalihan berpotensi berbenturan dengan rencana 24–36 permukiman Java yang belum punya koordinat | Rencananya tetap utuh. Penempatan final ditunda di 155,5 km²; calon lokasi boleh dicari di 94,5 km² |
 | 4 | Lima jembatan tidak bisa memenuhi ruang bebas 5 blok | Pengecualian untuk lantai rendah tanpa perahu |
 | 5 | Dinding Jingshan di ADR-008 gagal pada daya dukung | Sudah direvisi menjadi dinding bertangga; penurunan dan survei tanah masih **BLOCKER** |
 | 6 | Halaman Shouhuang belum punya drainase di ADR-008 | Tambahkan dua saluran tertutup |

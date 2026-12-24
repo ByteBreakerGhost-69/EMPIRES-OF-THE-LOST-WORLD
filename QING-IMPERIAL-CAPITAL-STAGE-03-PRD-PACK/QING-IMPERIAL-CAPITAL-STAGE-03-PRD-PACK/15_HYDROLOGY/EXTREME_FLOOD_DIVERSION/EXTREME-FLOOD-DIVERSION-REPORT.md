@@ -158,7 +158,7 @@ Kota, sungai, dan wilayah luar dihitung sebagai **satu jaringan dengan satu nera
 
 - Tidak ada bangunan atau koordinat kanonis yang dipindahkan.
 - **Jalan baru ke utara** dari Deshengmen dan Andingmen akan melewati retensi barat. Jalan itu perlu tanggul jalan dan jembatan, dan belum dirancang.
-- **Permukiman Java** tidak boleh ditempatkan di 110 km² itu, atau harus di atas Y 65.
+- **Permukiman Java:** rencana 24–36 permukiman tetap utuh. Penempatan finalnya ditunda di kawasan yang berpotensi berbenturan.
 
 ## 11. Risiko kegagalan
 
@@ -200,7 +200,7 @@ Jadi pola **pelimpah, kanal, dan tanah rendah penampung** dikenal pada zaman Qin
 
 ## 14. Yang perlu diputuskan pemilik
 
-1. **Lahan:** apakah 110 km² di luar peta kota boleh dicadangkan sebagai tanah rendah di dunia Java.
+1. **Lahan:** sudah dijawab pemilik. 110 km² dicadangkan sementara di dunia Java; lihat [proposal reservasi](../FLOOD_RESERVATION_PROPOSAL/FLOOD-RESERVATION-PROPOSAL.md). Kecocokan tanahnya belum diverifikasi.
 2. **Hilir:** apakah penerima di selatan dirancang, atau tepi dunia diterima sebagai batas simulasi.
 3. **Bedrock:** apakah pembatasan 250 m³/detik diterima sebagai syarat batas resmi.
 

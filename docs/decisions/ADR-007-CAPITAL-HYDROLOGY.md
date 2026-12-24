@@ -2,7 +2,7 @@
 
 - Status: **Proposed**, menunggu persetujuan pemilik proyek
 - Kesiapan: **REQUIRES REVISION** menurut [audit akhir](../../QING-IMPERIAL-CAPITAL-STAGE-03-PRD-PACK/QING-IMPERIAL-CAPITAL-STAGE-03-PRD-PACK/15_HYDROLOGY/SYSTEM_C_FINAL_REVIEW/ADR-007-DECISION-READINESS-REPORT.md). Tiga dari tujuh BLOCKER sudah dimitigasi dalam usulan revisi; empat masih terbuka. Debit Sungai Timur sudah ditetapkan pemilik
-- Riwayat, 23 Desember 2026: draf satu muka air Y 62 tidak disetujui; Sistem C dan D dibandingkan; **pemilik memilih Sistem C bertingkat sebagai dasar pengembangan**; pemilik lalu meminta cadangan banjir diperbesar; audit akhir menemukan tujuh BLOCKER; 24 Desember, pemilik meminta tiga kelompok perbaikan dimasukkan ke draf, lalu **menetapkan debit Sungai Timur: normal 15 dan puncak 250 m³/detik**. Tidak satu pun arahan itu mengesahkan ADR ini
+- Riwayat, 23 Desember 2026: draf satu muka air Y 62 tidak disetujui; Sistem C dan D dibandingkan; **pemilik memilih Sistem C bertingkat sebagai dasar pengembangan**; pemilik lalu meminta cadangan banjir diperbesar; audit akhir menemukan tujuh BLOCKER; 24 Desember, pemilik meminta tiga kelompok perbaikan dimasukkan ke draf, lalu **menetapkan debit Sungai Timur: normal 15 dan puncak 250 m³/detik**, dan mencadangkan 110 km² di dunia Java sebagai kawasan kandidat. Tidak satu pun arahan itu mengesahkan ADR ini
 - Tanggal: 2026-12-23
 - Pemilik keputusan: pemilik proyek
 - PRD terkait: Stage 03 PRD 07, 08, 19, 31; ADR-001, 002, 005, 012, 015; ADR-004 (belum ditulis); ADR-008 (Proposed)
@@ -98,6 +98,7 @@ Untuk banjir di atas 250 m³/detik, [studi pengalihan](../../QING-IMPERIAL-CAPIT
 - Semuanya di luar peta kota tetapi di dalam batas dunia Java. **Di dunia Bedrock wilayah itu tidak ada**, jadi pengalihan hanya syarat batas.
 - Letak, ukuran, dan ketinggian tanahnya asumsi rancangan, bukan hasil survei dan bukan fakta sejarah.
 - Penerima air sesudah tepi selatan dunia Java tidak ada dalam data proyek.
+- Pemilik mencadangkan 110 km² itu sebagai `PROVISIONAL FLOOD MANAGEMENT RESERVATION`, hanya di dunia Java, lewat [proposal terpisah](../../QING-IMPERIAL-CAPITAL-STAGE-03-PRD-PACK/QING-IMPERIAL-CAPITAL-STAGE-03-PRD-PACK/15_HYDROLOGY/FLOOD_RESERVATION_PROPOSAL/FLOOD-RESERVATION-PROPOSAL.md). Reservasi itu tidak mengesahkan alternatif D.
 
 ![Peta pengalihan](../../QING-IMPERIAL-CAPITAL-STAGE-03-PRD-PACK/QING-IMPERIAL-CAPITAL-STAGE-03-PRD-PACK/15_HYDROLOGY/EXTREME_FLOOD_DIVERSION/DIVERSION-MAP.svg)
 
@@ -168,7 +169,7 @@ Rincian: [laporan revisi 1](../../QING-IMPERIAL-CAPITAL-STAGE-03-PRD-PACK/QING-I
 - Pengaman banjir memerlukan galian sekitar 9,3 juta blok, ditambah 368.334 blok untuk W24, W27, dan W28 (audit semula menghitung 391.734), dan memakai 18% Perluasan Utara serta 6% Perluasan Selatan. Tidak ada bangunan atau jalan kanonis yang tertimpa.
 - Dua koridor di utara disisakan untuk jalan Deshengmen dan Andingmen, yang letaknya masih perkiraan. W28 memotong koridor Andingmen, jadi jembatannya harus dibangun bersama W28.
 - Air banjir di bawah Y 62,02, sampai 4,39 juta m³, tidak bisa keluar lewat gravitasi dan harus meresap. Sesudah badai rancangan dengan puncak 250, isinya 2,3 juta m³ dan seluruhnya di bawah ambang itu.
-- Banjir sungai di atas 250 m³/detik memerlukan pengalihan di luar peta. Alternatif D memakai 110 km², atau 44% tanah Java di luar peta kota. Permukiman Java yang direncanakan dan jalan ke utara harus menyesuaikan.
+- Banjir sungai di atas 250 m³/detik memerlukan pengalihan di luar peta. Alternatif D memakai 110 km², atau 44% tanah Java di luar peta kota. Rencana 24–36 permukiman Java tetap utuh; penempatan finalnya ditunda di kawasan yang berpotensi berbenturan. Jalan ke utara belum ditetapkan.
 - Validator proyek hanya menerima muka air Y 62. Shichahai dan reservoir memerlukan perluasan aturan itu.
 - Lima jembatan tetap tidak punya ruang 5 blok di bawah lantainya; jembatan Andingmen menjadi yang keenam.
 - Kompleks bawah tanah tetap memerlukan pengangkatan air.

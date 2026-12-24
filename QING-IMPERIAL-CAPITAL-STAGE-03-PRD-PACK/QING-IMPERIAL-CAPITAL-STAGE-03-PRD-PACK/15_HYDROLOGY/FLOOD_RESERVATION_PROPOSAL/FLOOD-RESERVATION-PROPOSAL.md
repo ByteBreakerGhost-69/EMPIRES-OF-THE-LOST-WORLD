@@ -1,0 +1,125 @@
+# Usulan reservasi pengendalian banjir di dunia Java
+
+Tanggal: 24 Desember 2026. Status dokumen: **proposal terpisah, menunggu tinjauan pemilik proyek**. Masterplan dan koordinat kanonis tidak diubah.
+
+## 1. Keputusan pemilik
+
+Pemilik memilih mencadangkan 110 km² tanah rendah di luar peta kota sebagai kawasan kandidat. Statusnya:
+
+**PROVISIONAL FLOOD MANAGEMENT RESERVATION**
+
+| Yang diputuskan | Yang tidak diputuskan |
+|---|---|
+| Lahan R1–R4 dicadangkan sementara di dunia Java | Lahan itu cocok menampung air |
+| Penempatan final permukiman ditunda di kawasan yang berpotensi berbenturan | Permukiman dihapus, dipindah, atau dikurangi |
+| Usulan ditinjau sebagai proposal | Alternatif D disahkan |
+
+- **ADR-007 tetap PROPOSED / REQUIRES REVISION.** Alternatif D belum memenuhi dua dari sepuluh skenario wajib: kegagalan hulu total, dan kegagalan hulu bersama jalur timur.
+- **Reservasi ini tidak berlaku di Bedrock.** Wilayahnya berada di luar batas dunia Bedrock.
+
+## 2. Peta dan penggunaan lahan
+
+![Peta reservasi](RESERVATION-MAP.svg)
+
+| Penggunaan | Luas, km² | Bagian dari tanah di luar kota | Permukiman |
+|---|---|---|---|
+| **Lahan kandidat dalam reservasi (R1–R4)** | **109,8** | 43,9% | Penempatan final ditunda |
+| Koridor pengalihan kandidat (J1–J5) | 5,1 | 2,0% | Penempatan final ditunda |
+| Jalur limpasan (L1–L3) | 6,2 | 2,5% | Penempatan final ditunda |
+| Belum dapat dipastikan (U1–U5) | 34,5 | 13,8% | Penempatan final ditunda |
+| **Masih dapat dikembangkan (D1–D2)** | **94,5** | 37,8% | Calon lokasi boleh dicari |
+| Peta kota | 50,0 | – | Tidak berlaku |
+| **Jumlah dunia Java wilayah Qing** | **300,0** | | |
+
+- **110 km² adalah pembulatan dari 109,8**, dan hanya mencakup tampungan. Koridor dan jalur limpasan, 11,2 km², berada di luarnya. Statusnya usulan, belum termasuk reservasi.
+- **"Masih dapat dikembangkan" bukan "aman dari banjir".** Artinya hanya tidak dipakai alternatif D. Model tidak menghitung banjir di D1 dan D2.
+
+## 3. Kawasan kandidat
+
+| Zona | Fungsi | Lokal X | Lokal Z | Dunia X | Dunia Z | km² |
+|---|---|---|---|---|---|---|
+| R1 | Calon retensi barat | −2300–4300 | −9700 – −2700 | 19200–25800 | −14700 – −7700 | 46,2 |
+| R2 | Calon retensi timur | 5200–7400 | −9700 – −2700 | 26700–28900 | −14700 – −7700 | 15,4 |
+| R3 | Calon dataran banjir timur | 5200–7400 | −2500–9900 | 26700–28900 | −7500–4900 | 27,3 |
+| R4 | Calon telaga tenggara | 5200–7400 | 10200–19700 | 26700–28900 | 5200–14700 | 20,9 |
+
+**Jalur pengalihan:** kolam bendung dan ambangnya (J1), sungai ke kota (J2), penghubung antartampungan (J3, J4), dan sungai hilir (J5).
+
+**Jalur limpasan:** di atas tanggul utara (L1), tepi timur sungai (L2), dan pelimpah telaga ke selatan (L3). L1 dan L2 bekerja saat pengalihan gagal atau tampungan penuh. **Keduanya bukan jalur aman.**
+
+Semua batas zona: [`RESERVATION_ZONES.csv`](RESERVATION_ZONES.csv).
+
+## 4. Mengapa sebagian lahan belum bisa dipastikan
+
+| Zona | km² | Yang belum diketahui |
+|---|---|---|
+| U1, hulu bendung | 5,4 | Tanggul pengarah yang membawa 2.200 m³/detik ke bendung belum dirancang |
+| U2, antara bendung dan kota | 18,9 | Sebaran air bila bendung gagal, dan letak jalan dari Deshengmen dan Andingmen |
+| U3, pinggiran tampungan dan tepi dunia | 7,7 | Tapak tanggul Y 65 |
+| U4, tepi barat sungai hilir | 2,0 | Lebar sempadan |
+| U5, jalur air masuk dari barat | 0,5 | Rute pasokan di luar peta |
+
+Batas zona J, L, U, dan D adalah asumsi kerja proposal ini, bukan hasil survei.
+
+## 5. Permukiman Java
+
+Rencana **24–36 permukiman tetap berlaku seluruhnya**. Tidak satu pun punya koordinat, jadi jumlah yang berbenturan belum bisa dihitung. Yang bisa ditandai hanya kawasannya.
+
+| Kawasan | Potensi benturan | Perlakuan sekarang |
+|---|---|---|
+| R1–R4, 109,8 km² | **Tinggi.** Terendam saat banjir ekstrem | Tunda penempatan final |
+| J dan L, 11,2 km² | **Tinggi.** Bendung, sungai, atau limpasan | Tunda penempatan final |
+| U1–U5, 34,5 km² | Belum diketahui | Tunda penempatan final |
+| D1–D2, 94,5 km² | Tidak berbenturan dengan alternatif D | Calon lokasi boleh dicari; final menunggu survei |
+
+Total kawasan yang ditunda: **155,5 km²**.
+
+## 6. Yang harus diverifikasi
+
+Ketinggian dan kondisi tanah **belum diperiksa di zona mana pun**. Uji tambahan memberi batas awal untuk survei, dengan seluruh tanah luar dinaikkan merata:
+
+| Tanah di atas andaian | Pengalihan bekerja | Pengalihan hulu gagal |
+|---|---|---|
+| 0 | Terpenuhi; sungai 63,22 | Sungai meluap; moat 62,88 |
+| 0,5 blok | Terpenuhi; 63,22 | Sungai meluap; moat 62,88 |
+| **1 blok** | **Terpenuhi; 63,22** | **Sungai meluap; moat 62,89** |
+| 1,5 blok | Terpenuhi; 63,32 | **Moat 63,53, melewati batas** |
+| 2 blok | **Sungai meluap; 64,20** | **Moat 64,07, melewati batas** |
+
+Karena itu, patokan survei yang diusulkan adalah **paling banyak 1 blok di atas andaian**:
+
+| Zona | Andaian | Rata-rata tanah paling tinggi |
+|---|---|---|
+| R1, R2 | Y 60,5 | Y 61,5 |
+| R3 | Y 61,5 di utara, 60,5 di selatan | Y 62,5 dan 61,5 |
+| R4 | Y 60 | Y 61 |
+
+| Pemeriksaan | Mengapa perlu |
+|---|---|
+| Ketinggian tanah pada medan Java yang sebenarnya | Menentukan daya tampung |
+| Relief paling banyak 6 blok per 128 dan 12 per 512 | Syarat kanonis tanah rendah |
+| Muka air tanah, acuan Y 58 | Air yang sudah ada mengurangi daya tampung |
+| Resapan tanah | Menentukan berapa lama air tertinggal |
+| Kekuatan tanah di bawah tanggul | Tanggul belum punya rancangan |
+| Penerima air sesudah tepi selatan | Tidak ada dalam data |
+
+**Bila tanahnya ternyata lebih tinggi, reservasi harus ditinjau ulang**, bukan otomatis digali.
+
+## 7. Kapan reservasi berubah
+
+| Kejadian | Akibat |
+|---|---|
+| Survei memenuhi patokan, dan dua skenario yang gagal teratasi | Pemilik dapat mempertimbangkan pengesahan |
+| Survei tidak memenuhi patokan | Batas zona atau alternatifnya ditinjau ulang |
+| Pemilik memilih alternatif lain | Reservasi dilepas; penundaan permukiman dicabut |
+
+## 8. Yang ditinjau pemilik
+
+1. Apakah koridor dan jalur limpasan, 11,2 km², ikut dicadangkan di luar 109,8 km².
+2. Apakah patokan survei 1 blok diterima.
+
+Hilir dan syarat batas resmi Bedrock juga masih menunggu keputusan.
+
+## 9. Data
+
+[Zona](RESERVATION_ZONES.csv), [penggunaan lahan](LAND_USE.csv), [uji ketinggian tanah](GROUND_SENSITIVITY.csv), dan [cara menjalankan](README.md). Dasar hitungan: [studi pengalihan](../EXTREME_FLOOD_DIVERSION/EXTREME-FLOOD-DIVERSION-REPORT.md).
