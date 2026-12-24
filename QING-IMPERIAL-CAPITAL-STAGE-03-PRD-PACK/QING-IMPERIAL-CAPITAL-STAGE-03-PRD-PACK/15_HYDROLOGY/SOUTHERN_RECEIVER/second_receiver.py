@@ -12,18 +12,19 @@ def channel(up, dn, width, bed, length, n):
     if dn > up: return -channel(dn, up, width, bed, length, n)
     d = max(0., up-bed); A = width*d; return 0. if d <= 0 else A*(A/(width+2*d))**(2/3)/n*math.sqrt((up-dn)/length)
 opening = lambda up, dn, A: math.copysign(.6*A*math.sqrt(2*G*abs(up-dn)), up-dn)
-def solve(alt, arrive, hours, cap=1., start=None, outlet=True, rain=.2, storm=24., loss=0., y=None, river=62., limit=None, size=r.OPENING):
+def solve(alt, arrive, hours, cap=1., start=None, outlet=True, rain=.2, storm=24., loss=0., y=None, river=62., limit=None, size=r.OPENING, far=62., trace=None):
     """arrive(t): flow into the southern river in m3/s. loss: seepage and evaporation of the basins in mm a day. Returns levels, volumes and the hour of the peak."""
     a = r.ALT[alt]; A1, A2 = r.size(a['s1'])*cap, (r.size(a['s2']) if a['s2'] else 0.)*cap; g1, g2 = a['y1'], a['y2']; h1, h2 = y or (max(start or 0, g1), max(start or 0, g2)); z, c = river, 62.; AC = r.size(a['canal']) if 'canal' in a else 0.; top, inn, out, peak, hour = [h1, h2], 0., 0., 0., 0.; when = 0.; empty = None; first = (h1, h2)
     for i in range(int(hours*3600/DT)):
         t = (i+.5)*DT/3600; q = arrive(t); p = 2*rain/(storm*3600)*(1-abs(t-storm/2)/(storm/2)) if t < storm else 0.
-        w1 = weir(z, h1, (a.get('i1', 0)+a.get('i3', 0))*cap, r.CREST); w2 = weir(z, h2, a.get('i2', 0)*cap, a['crest2']) if A2 else 0.; wc = weir(z, c, a['ic']*cap, r.CREST+.05) if AC else 0.; sc = channel(c, h2, 81*cap, 57., 4700., .03) if AC else 0.; b1 = max(0., weir(h1, z, 35., r.RETURN)); b2 = max(0., weir(h2, z, 35., r.RETURN)) if A2 else 0.; o = opening(z, 62., size) if outlet else 0.; o = o if limit is None else max(0., min(o, limit))
+        w1 = weir(z, h1, (a.get('i1', 0)+a.get('i3', 0))*cap, r.CREST); w2 = weir(z, h2, a.get('i2', 0)*cap, a['crest2']) if A2 else 0.; wc = weir(z, c, a['ic']*cap, r.CREST+.05) if AC else 0.; sc = channel(c, h2, 81*cap, 57., 4700., .03) if AC else 0.; b1 = max(0., weir(h1, z, 35., r.RETURN)); b2 = max(0., weir(h2, z, 35., r.RETURN)) if A2 else 0.; o = opening(z, far, size) if outlet else 0.; o = o if limit is None else max(0., min(o, limit))
         if AC: lim = abs(c-h2)*AC/DT/4; sc = max(-lim, min(lim, sc))          # small canal: never more than a quarter of the gap in one step
         lk = 0. if not A2 else (h1-h2)*min(A1, A2)/DT/600 if a['link'] == 'plain' else weir(h1, h2, 500., 62.3); inn += (w1+w2+wc)*DT; out += o*DT; hour += (w1+w2+wc)*DT/3600
         if (i+1)%int(3600/DT) == 0: peak = max(peak, hour); hour = 0.        # hourly mean: single steps swing while the weirs are drowned
         z += (q-w1-w2-wc+b1+b2-o)*DT/AREA_RIVER+p*DT; h1 += (w1-b1-lk)*DT/A1+p*DT-loss/1000/86400*DT*(h1 > g1)
         if A2: h2 += (w2+sc-b2+lk)*DT/A2+p*DT-loss/1000/86400*DT*(h2 > g2)
         if AC: c += (wc-sc)*DT/AC
+        if trace is not None and (i+1)%int(86400/DT) == 0: trace.append((round(t/24), ((h1-first[0])*A1+(h2-first[1])*A2)/1e6, z, out/1e6))
         if h1 > top[0]+1e-6: top[0], when = h1, t
         top[1] = max(top[1], h2)
     return dict(top1=round(top[0], 3), top2=round(top[1], 3) if A2 else '', hour_of_peak=round(when, 1), in_Mm3=round(inn/1e6, 2), out_Mm3=round(out/1e6, 2), in_peak=round(peak, 1), river=z, end=(h1, h2), kept=((h1-first[0])*A1+(h2-first[1])*A2)/1e6)

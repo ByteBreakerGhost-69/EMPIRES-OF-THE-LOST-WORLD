@@ -11,15 +11,15 @@ Pemilik memutuskan merancang penerima air di selatan, bukan membiarkan air mengh
 | Apakah kapasitasnya cukup untuk banjir dari alternatif D? | **Ya, dalam hitungan.** Seluruh air 168 jam tertampung walau tepi selatan ditutup penuh |
 | Apakah muat di dunia Java yang sekarang? | **Ya.** Batas dunia tidak perlu diperluas untuk banjir |
 | Alternatif yang disarankan | **Bertingkat:** kanal, telaga, dan dataran banjir, 53,8 km² |
-| Apakah penerima juga menampung aliran normal sungai selamanya? | **Tidak.** Pemilik menyetujui 15 m³/detik melewati batas keluar terkendali |
-| Apakah dua skenario yang gagal pada alternatif D teratasi? | **Tidak.** Bila pengalihan hulu gagal, sungai di kota meluap dan moat mencapai 63,04 |
+| Apakah penerima juga menampung aliran normal sungai selamanya? | **Tidak.** Pemilik menyetujui 17 m³/detik melewati batas keluar terkendali |
+| Apakah dua skenario yang gagal pada alternatif D teratasi? | **Tidak.** Bila pengalihan hulu gagal, sungai di kota meluap dan moat mencapai 63,03 |
 
 ## 2. Keputusan pemilik, 24 Desember 2026
 
 | Keputusan | Status |
 |---|---|
 | Alternatif 3 dicadangkan di dunia Java, 53,8 km² (tepat 53,750) | `PROVISIONAL SOUTHERN FLOOD RECEIVER RESERVATION` |
-| Aliran normal Sungai Timur, 15 m³/detik, terus melewati tepi selatan | `CONTROLLED EXTERNAL OUTFLOW BOUNDARY` |
+| Aliran normal terus melewati tepi selatan. Batasnya semula 15, lalu **dinaikkan menjadi 17 m³/detik** | `CONTROLLED EXTERNAL OUTFLOW BOUNDARY` |
 
 **Yang tidak diputuskan:** alternatif 3 tetap proposal desain. Tanah dan elevasinya belum disurvei. Kegagalan pengalihan hulu, hujan 200 mm dalam 6 jam, dan kegagalan gabungan tetap terbuka.
 
@@ -27,7 +27,7 @@ Pemilik memutuskan merancang penerima air di selatan, bukan membiarkan air mengh
 
 | | Banjir | Aliran normal |
 |---|---|---|
-| Jumlah | 78,8 juta m³ dalam 168 jam, sudah termasuk 9,1 aliran normal. Studi sebelumnya mencatat 81,7 dengan tepi selatan Y 62 | 15 m³/detik, atau 1,3 juta m³ per hari |
+| Jumlah | 78,8 juta m³ dalam 168 jam, sudah termasuk 9,1 aliran normal. Studi sebelumnya mencatat 81,7 dengan tepi selatan Y 62 | 15 m³/detik dari hulu, atau 1,3 juta m³ per hari; 17 m³/detik di batas selatan |
 | Sifat | Sekali datang, lalu surut | Tidak pernah berhenti; 473 juta m³ per tahun |
 | Penanganan | **Ditampung penerima** | **Lewat batas keluar terkendali di tepi selatan** |
 
@@ -37,43 +37,74 @@ Perhitungan ini tidak menganggap air di tepi selatan hilang: yang lewat dicatat 
 
 ## 4. Batas keluar terkendali
 
-![Batas keluar](BOUNDARY-BALANCE.svg)
+**Tiga debit normal yang berbeda, jangan tertukar:**
 
-**Bangunannya, sebagai usulan:** bukaan 30 m², pembatas 15 m³/detik, dan katup satu arah yang menahan air dari luar. Muka air di luar tepi dihitung dari hambatan sungai luar sepanjang 10.000 blok (asumsi) dan muka air di ujungnya.
+| Parameter | Nilai | Tepatnya |
+|---|---|---|
+| Debit normal Sungai Timur yang masuk dari hulu | **15 m³/detik** | 15,00 |
+| Tambahan aliran dari drainase kota | **2 m³/detik** | 1,96: pasokan barat 2,2 dikurangi penguapan |
+| Total aliran normal yang tiba di batas selatan | **17 m³/detik** | 16,96 |
 
-| Keadaan hilir saat banjir | Keluar, m³/detik | Diserahkan ke hilir eksternal, juta m³ | Penerima | Moat |
+Debit puncak badai rancangan tetap **250 m³/detik**, dan uji ekstrem Sungai Y 64 tetap wajib. Keduanya tidak berubah.
+
+![Neraca batas](BOUNDARY-BALANCE.svg)
+
+**Bangunannya, sebagai usulan:** bukaan 30 m², pembatas 17 m³/detik, dan katup satu arah yang menahan air dari luar. **17 adalah debit paling besar, bukan debit yang dipaksakan.** Yang benar-benar keluar mengikuti beda muka air. Muka air di luar tepi dihitung dari hambatan sungai luar sepanjang 10.000 blok (asumsi) dan muka air di ujungnya.
+
+**Saat banjir, 168 jam:**
+
+| Keadaan hilir | Keluar, m³/detik | Diserahkan ke hilir eksternal, juta m³ | Penerima | Moat |
 |---|---|---|---|---|
-| Normal, Y 62 | 15 | 9,07 | 62,26 | 62,66 |
+| Normal, Y 62 | 17 | 10,28 | 62,25 | 62,66 |
 | Tinggi, Y 62,5 / 63 / 64 | **0** | 0 | 62,28 | 62,66 |
 | Bukaan tersumbat 75% | Paling banyak 10,2 | 5,58 | 62,27 | 62,66 |
 | Tertutup | 0 | 0 | 62,28 | 62,66 |
 | Pembatas gagal terbuka, hilir Y 62 | 36,8 | 20,59 | 62,22 | 62,66 |
 | Pembatas dan katup gagal terbuka, hilir Y 64 | **110 masuk dari luar** | 0; 60,31 masuk | 62,85 | 62,66 |
 
-- **Tekanan balik sangat menentukan.** Sungai di tepi hanya berdiri sekitar Y 62,2 sampai 62,3, dan 15 m³/detik memerlukan beda muka air 4 cm. Hilir yang lebih tinggi dari sekitar Y 62,2 menghentikan aliran keluar, sampai muka penerima melampauinya.
-- Selama banjir 168 jam, semua keadaan hilir itu tertampung. Batasnya baru terasa dalam jangka panjang.
+**Aliran normal saja, 15 hari:**
 
-**Yang tiba di selatan bukan 15, melainkan 17 m³/detik.** Sebanyak 15 datang dari hulu. Kota menambahkan 2 lagi, dari pasokan barat 2,2 dikurangi penguapan. Dengan batas 15, kelebihan 2 m³/detik masuk ke penerima setiap hari:
+| Keadaan hilir | Keluar pada akhir | Masuk ke penerima pada akhir | Tersimpan, juta m³ |
+|---|---|---|---|
+| **Normal, Y 62, batas 17** | **17,0** | **0,0** | **0,08** |
+| Pembanding: normal, Y 62, batas 15 | 15,0 | 2,0 | 2,58 |
+| Sedikit tinggi, Y 62,05 | 17,0 | 0,0 | 0,10 |
+| Sedikit tinggi, Y 62,1 | 9,4 | 7,6 | 9,81 |
+| Tinggi, Y 62,5 sampai 64 | 0 | 17,0 | 21,94 |
+| Tersumbat 75% | 6,8 | 10,1 | 13,12 |
+| Tertutup | 0 | 17,0 | 21,94 |
+
+- **Batas 17 menghilangkan penumpukan normal.** Angka 0,08 hanya air awal di sungai yang menyesuaikan diri, lalu berhenti.
+- **Syaratnya ketat:** hilir eksternal harus tetap di sekitar **Y 62,05 atau lebih rendah**. Pada Y 62,1 aliran keluar tinggal separuhnya.
+
+![Penumpukan](NORMAL-ACCUMULATION.svg)
+
+**Jangka panjang, penerima mulai kosong:**
 
 | Keadaan tetap, hanya aliran normal | Tanpa resapan | Resapan dan penguapan 5 mm per hari | 10 mm per hari |
 |---|---|---|---|
-| Hilir normal, 15 keluar: sampai Y 63 | 879 hari | Tidak pernah penuh | Tidak pernah penuh |
-| Tertutup atau hilir tinggi: sampai Y 63 | **103 hari** | 126 hari | 162 hari |
-| Tertutup atau hilir tinggi: sampai Y 64 | 140 hari | 171 hari | 219 hari |
-| Tertutup sesudah banjir yang tertahan penuh: sampai Y 63 | **43 hari** | 52 hari | 67 hari |
+| **Hilir normal, batas 17: sampai Y 63** | **Tidak pernah penuh** | Tidak pernah penuh | Tidak pernah penuh |
+| Pembanding, batas 15: sampai Y 63 | 897 hari | Tidak pernah penuh | Tidak pernah penuh |
+| Tertutup atau hilir tinggi: sampai Y 63 | **104 hari** | 127 hari | 163 hari |
+| Tertutup atau hilir tinggi: sampai Y 64 | 140 hari | 171 hari | 220 hari |
+| Tertutup sesudah banjir yang tertahan penuh: sampai Y 63 | **43 hari** | 53 hari | 68 hari |
 
-- Jadi penerima **tidak bisa menyerap 15 m³/detik terus-menerus**. Ia hanya memberi waktu untuk memperbaiki batas yang tersumbat.
-- Kelebihan 2 m³/detik terimbangi bila resapan dan penguapan sedikitnya 3,2 mm per hari. Laju itu belum diukur.
-- **Batas 15 punya harga.** Bila pengalihan hulu gagal, moat mencapai **63,04, dan 47 jam di atas 63**. Dengan bukaan tanpa pembatas, hasilnya 62,92.
+- Penerima **tidak bisa menyerap aliran normal terus-menerus**. Bila batas tersumbat atau hilir naik, ia hanya memberi waktu untuk memperbaikinya.
+- Batas 17 tidak mengosongkan penerima sesudah banjir. Aliran normal sudah memakai seluruh 17, jadi air simpanan hanya meresap dan menguap.
 
-| Alternatif D dengan batas 15 m³/detik | Hasil |
-|---|---|
-| Delapan skenario wajib yang terpenuhi | **Tetap terpenuhi.** Paling tipis saat tampungan luar penuh: penerima 63,81, sungai di kota 63,92 |
-| Pengalihan hulu gagal total | **Gagal.** Sungai di kota 65,22 dan moat 63,04 |
-| Hulu dan jalur timur gagal | **Gagal.** Moat 64,56 |
-| Hujan 200 mm dalam 6 jam, puncak bersamaan | **Gagal.** Moat 63,11; tetap BLOCKER |
+**Alternatif D dengan batas 17 m³/detik:**
 
-**Sistem hilir eksternal tidak dirancang.** Yang dicatat hanyalah volume yang diserahkan dan syarat muka airnya: paling tinggi sekitar Y 62,2.
+| Skenario | Batas 15 | Batas 17 |
+|---|---|---|
+| Delapan skenario wajib yang terpenuhi | Tetap terpenuhi | **Tetap terpenuhi** |
+| Paling tipis, tampungan luar penuh: penerima / sungai di kota | 63,81 / 63,92 | 63,80 / 63,92 |
+| Pengalihan hulu gagal total, moat | 63,04; 47,0 jam di atas 63 | **63,03; 44,8 jam di atas 63. Gagal** |
+| Hulu dan jalur timur gagal, moat | 64,56 | **64,56. Gagal** |
+| Hujan 200 mm dalam 6 jam, puncak bersamaan, moat | 63,11 | **63,11. Tetap BLOCKER** |
+
+Kenaikan batas menyelesaikan penumpukan normal, **tetapi hampir tidak berpengaruh pada banjir**. Tanpa pembatas, moat pada kegagalan hulu total 62,92.
+
+**Sistem hilir eksternal tidak dirancang.** Yang dicatat hanyalah volume yang diserahkan dan syarat muka airnya.
 
 ## 5. Letak
 
@@ -143,7 +174,7 @@ Tabel: [penggunaan lahan](COMBINED_LAND_USE.csv), [total](COMBINED_TOTALS.csv), 
 
 ![Perbandingan](RECEIVER-COMPARISON.svg)
 
-Perbandingan ini memakai bukaan tanpa pembatas, agar ketiga alternatif setara. Hasil alternatif 3 dengan batas 15 m³/detik ada di bagian 4.
+Perbandingan ini memakai bukaan tanpa pembatas, agar ketiga alternatif setara. Hasil alternatif 3 dengan batas 17 m³/detik ada di bagian 4.
 
 **Penerimanya sendiri bertahan di bawah Y 64 pada kelima belas keadaan, di ketiga alternatif.** Yang gagal adalah kota, karena sungai di hulu:
 
@@ -196,12 +227,12 @@ Jadi angka lama 62,88 untuk kegagalan hulu **hanya berlaku bila ada penerima yan
 | Pelimpah telaga R4 (L3) | Dalam hitungan ini diarahkan ke ujung sungai, bukan langsung ke tepi selatan |
 | Permukiman Java | Rencana 24–36 tetap utuh. Penempatan final di 53,8 km² ini ikut ditunda; tersisa 40,8 km² |
 | Sungai Timur | Ujung sungai naik ke 62,22 saat banjir. Moat berubah paling banyak 3 cm pada kasus yang terpenuhi |
-| Alternatif D | Kesepuluh skenario wajib diuji ulang: **8 dari 10 tetap terpenuhi**. Yang paling berkurang cadangannya adalah tampungan luar penuh: sungai 63,92 dengan batas 15 m³/detik, dari 63,67 |
+| Alternatif D | Kesepuluh skenario wajib diuji ulang: **8 dari 10 tetap terpenuhi**. Yang paling berkurang cadangannya adalah tampungan luar penuh: sungai 63,92 dengan batas 17 m³/detik, dari 63,67 |
 | Bangunan, jalan, koordinat kanonis | Tidak ada yang tersentuh |
 
 ## 12. Perluasan batas dunia
 
-**Untuk banjir, tidak diperlukan dan tidak diusulkan.** Hanya bila aliran normal juga harus berakhir di dalam dunia, diperlukan sekitar 130 km² danau, lebih luas daripada lahan yang tersisa. Itu tidak disarankan. Menerima 15 m³/detik melewati tepi selatan sebagai aliran sungai biasa jauh lebih masuk akal.
+**Untuk banjir, tidak diperlukan dan tidak diusulkan.** Hanya bila aliran normal juga harus berakhir di dalam dunia, diperlukan sekitar 130 km² danau, lebih luas daripada lahan yang tersisa. Itu tidak disarankan. Melewatkan aliran normal, 17 m³/detik, lewat batas keluar terkendali jauh lebih masuk akal.
 
 ## 13. Yang belum bisa dibuktikan
 
@@ -215,13 +246,12 @@ Jadi angka lama 62,88 untuk kegagalan hulu **hanya berlaku bila ada penerima yan
 
 ## 14. Yang diputuskan pemilik
 
-1. Apakah batas keluar dinaikkan dari 15 menjadi 17 m³/detik, agar air yang dilewatkan kota tidak menumpuk di penerima.
-2. Apakah pembatas boleh dibuka lebih besar saat darurat. Itu menurunkan moat dari 63,04 ke 62,92 bila pengalihan hulu gagal, tetapi mengirim sampai 71 m³/detik ke luar.
-3. Apakah lahan ambang masuk, 3,33 km², ikut dicadangkan.
-4. Syarat batas resmi untuk Bedrock.
+1. Apakah pembatas boleh dibuka lebih besar saat darurat. Itu menurunkan moat dari 63,03 ke 62,92 bila pengalihan hulu gagal, tetapi mengirim sampai 71 m³/detik ke luar.
+2. Apakah lahan ambang masuk, 3,33 km², ikut dicadangkan.
+3. Syarat batas resmi untuk Bedrock.
 
 ## 15. Data
 
-95 simulasi: 66 untuk penerima dan 29 untuk batas keluar. Selisih neraca seluruh domain paling besar 1 per 10 juta. Hitungan kedua dengan rumus sendiri memberi muka air dalam 1 cm pada dua belas kasus penerima, dan dalam 5 cm pada lima kasus batas keluar.
+113 simulasi: 66 untuk penerima dan 47 untuk batas keluar, termasuk 16 pembanding dengan batas 15. Selisih neraca seluruh domain paling besar 1 per 10 juta, kecuali satu kasus aliran normal (hilir Y 62,05) dengan 2 per 10 juta, atau 5 m³ dari 23 juta m³. Hitungan kedua dengan rumus sendiri memberi muka air dalam 1 cm pada dua belas kasus penerima, dan dalam 5 cm pada enam kasus batas keluar.
 
-[Skenario](RECEIVER_SCENARIOS.csv), [neraca](RECEIVER_BALANCE.csv), [alternatif](RECEIVER_ALTERNATIVES.csv), [lahan](RECEIVER_LAND.csv), [pengaruh pada alternatif D](EFFECT_ON_CONCEPT_D.csv), [pengosongan](EMPTYING.csv), [lima belas hari](RECEIVER_HYDROGRAPH.csv), [hitungan kedua](SECOND_RECEIVER.csv), [batas keluar](BOUNDARY_SCENARIOS.csv), [neraca batas](BOUNDARY_BALANCE.csv), [batas pada alternatif D](BOUNDARY_ON_CONCEPT_D.csv), [aliran normal jangka panjang](NORMAL_FLOW_LONG_RUN.csv), [hitungan kedua batas](SECOND_BOUNDARY.csv), dan [cara menjalankan](README.md).
+[Skenario](RECEIVER_SCENARIOS.csv), [neraca](RECEIVER_BALANCE.csv), [alternatif](RECEIVER_ALTERNATIVES.csv), [lahan](RECEIVER_LAND.csv), [pengaruh pada alternatif D](EFFECT_ON_CONCEPT_D.csv), [pengosongan](EMPTYING.csv), [lima belas hari](RECEIVER_HYDROGRAPH.csv), [hitungan kedua](SECOND_RECEIVER.csv), [batas keluar](BOUNDARY_SCENARIOS.csv), [neraca batas](BOUNDARY_BALANCE.csv), [batas pada alternatif D](BOUNDARY_ON_CONCEPT_D.csv), [bagian aliran normal](NORMAL_FLOW_PARTS.csv), [jangka panjang](NORMAL_FLOW_LONG_RUN.csv), [120 hari](NORMAL_FLOW_120_DAYS.csv), [hitungan kedua batas](SECOND_BOUNDARY.csv), dan [cara menjalankan](README.md).

@@ -1,5 +1,5 @@
 ﻿id,scenario,arrived_by_river_Mm3,arrived_from_R4_Mm3,rain_on_receiver_Mm3,rain_on_southern_river_and_canal_Mm3,entered_from_external_Mm3,stored_in_receiver_Mm3,stored_in_southern_river_Mm3,delivered_to_external_Mm3,unbooked_whole_domain_Mm3
-B01,"Banjir, hilir normal Y 62",78.409,0.0,10.656,0.285,0.0,80.066,0.214,9.071,0.0
+B01,"Banjir, hilir normal Y 62",78.444,0.0,10.656,0.285,0.0,78.894,0.213,10.279,0.0
 B02,"Banjir, hilir tinggi Y 62,5",78.151,0.0,10.656,0.285,0.0,88.865,0.227,0.0,-0.0
 B03,"Banjir, hilir tinggi Y 63",78.151,0.0,10.656,0.285,0.0,88.865,0.227,0.0,-0.0
 B04,"Banjir, hilir tinggi Y 64",78.151,0.0,10.656,0.285,0.0,88.865,0.227,0.0,-0.0
@@ -7,24 +7,42 @@ B05,"Banjir, bukaan tersumbat 75%",78.306,0.0,10.656,0.285,0.0,83.444,0.219,5.58
 B06,"Banjir, tepi selatan tertutup",78.151,0.0,10.656,0.285,0.0,88.865,0.227,0.0,-0.0
 B07,"Banjir, pengendali gagal terbuka, hilir Y 62",78.745,0.0,10.656,0.285,0.0,68.902,0.193,20.592,-0.0
 B08,"Banjir, pengendali dan katup gagal terbuka, hilir Y 64",74.115,0.0,10.656,0.285,60.312,144.548,0.82,0.0,0.0
-B09,"Lima belas hari sejak banjir, hilir normal",109.807,0.0,10.656,0.285,0.0,101.128,0.181,19.439,-0.0
+B09,"Lima belas hari sejak banjir, hilir normal",109.854,0.0,10.656,0.285,0.0,98.587,0.178,22.03,0.0
 B10,"Kapasitas penerima 50%, hilir Y 64",71.283,0.0,5.328,0.285,0.0,75.956,0.94,0.0,0.0
-B11,"Pengalihan hulu gagal, hilir normal",99.826,53.774,10.656,0.285,0.0,154.476,0.993,9.071,0.0
+B11,"Pengalihan hulu gagal, hilir normal",99.912,54.014,10.656,0.285,0.0,153.609,0.979,10.279,0.0
 B12,"Pengalihan hulu gagal, hilir Y 64",99.4,52.056,10.656,0.285,0.0,161.282,1.115,0.0,0.0
-B13,"Hulu dan jalur timur gagal, hilir normal",187.442,0.0,10.656,0.285,0.0,187.727,1.586,9.071,0.0
-B14,"Kota sudah basah, hilir normal",81.549,0.0,10.656,0.285,0.0,83.203,0.216,9.071,0.0
-B15,"Hujan 200 mm dalam 6 jam, puncak bersamaan",68.457,0.0,10.656,0.285,0.0,71.095,0.204,8.1,0.0
+B13,"Hulu dan jalur timur gagal, hilir normal",187.52,0.0,10.656,0.285,0.0,186.616,1.566,10.279,0.0
+B14,"Kota sudah basah, hilir normal",81.584,0.0,10.656,0.285,0.0,82.032,0.215,10.279,0.0
+B15,"Hujan 200 mm dalam 6 jam, puncak bersamaan",68.494,0.0,10.656,0.285,0.0,70.055,0.201,9.179,-0.0
 B16,"Penerima terisi sampai Y 62, hilir Y 64",56.379,0.0,10.656,0.285,0.0,66.143,1.178,0.0,0.0
-B17,"Alternatif D: Kapasitas pengalihan 75%, hilir normal",77.62,0.0,10.656,0.285,0.0,79.281,0.208,9.071,-0.0
-B18,"Alternatif D: Kapasitas pengalihan 50%, hilir normal",77.223,0.0,10.656,0.285,0.0,78.891,0.201,9.071,-0.0
-B19,"Alternatif D: Jalur timur tersumbat, hilir normal",97.121,0.0,10.656,0.285,0.0,98.75,0.242,9.071,0.0
-B20,"Alternatif D: Tampungan luar sudah penuh, hilir normal",63.968,131.79,10.656,0.285,0.0,195.896,1.731,9.072,-0.0
-B21,"Alternatif D: Kapasitas palung kota 231, hilir normal",70.504,0.0,10.656,0.285,0.0,72.158,0.217,9.07,0.0
+B17,"Alternatif D: Kapasitas pengalihan 75%, hilir normal",77.656,0.0,10.656,0.285,0.0,78.111,0.207,10.279,-0.0
+B18,"Alternatif D: Kapasitas pengalihan 50%, hilir normal",77.265,0.0,10.656,0.285,0.0,77.727,0.2,10.279,0.0
+B19,"Alternatif D: Jalur timur tersumbat, hilir normal",97.15,0.0,10.656,0.285,0.0,97.571,0.24,10.279,0.0
+B20,"Alternatif D: Tampungan luar sudah penuh, hilir normal",64.157,132.405,10.656,0.285,0.0,195.498,1.725,10.282,0.0
+B21,"Alternatif D: Kapasitas palung kota 231, hilir normal",70.539,0.0,10.656,0.285,0.0,70.987,0.215,10.278,0.0
 B22,Alternatif D: Sungai dan hilir di Y 64,78.782,0.0,10.656,0.285,0.0,91.197,-1.474,0.0,-0.0
-B23,"Alternatif D: Banjir surut dua kali lebih lambat, hilir normal",116.526,53.722,10.656,0.285,0.0,167.013,1.217,12.959,0.0
-B24,"Alternatif D: Tampungan luar sudah penuh, hilir Y 63",63.459,130.161,10.656,0.285,0.0,196.926,1.749,5.885,0.0
-F01,"Aliran normal 15 hari, hilir normal Y 62",22.124,0.0,0.0,0.0,0.0,2.584,0.101,19.439,0.0
+B23,"Alternatif D: Banjir surut dua kali lebih lambat, hilir normal",117.083,54.165,10.656,0.285,0.0,166.299,1.205,14.686,-0.0
+B24,"Alternatif D: Tampungan luar sudah penuh, hilir Y 63",63.576,130.557,10.656,0.285,0.0,196.669,1.745,6.661,-0.0
+F01,"Aliran normal 15 hari, hilir normal Y 62",22.194,0.0,0.0,0.0,0.0,0.083,0.082,22.03,0.0
 F02,"Aliran normal 15 hari, hilir tinggi Y 62,5",22.056,0.0,0.0,0.0,0.0,21.937,0.119,0.0,0.0
 F03,"Aliran normal 15 hari, hilir tinggi Y 64",22.056,0.0,0.0,0.0,0.0,21.937,0.119,0.0,0.0
 F04,"Aliran normal 15 hari, bukaan tersumbat 75%",22.082,0.0,0.0,0.0,0.0,13.123,0.113,8.847,-0.0
 F05,"Aliran normal 15 hari, tepi selatan tertutup",22.056,0.0,0.0,0.0,0.0,21.937,0.119,0.0,0.0
+F06,"Aliran normal 15 hari, hilir sedikit tinggi Y 62,05",22.153,0.0,0.0,0.0,0.0,0.098,0.093,21.963,0.0
+F07,"Aliran normal 15 hari, hilir sedikit tinggi Y 62,1",22.093,0.0,0.0,0.0,0.0,9.811,0.109,12.173,0.0
+B01-15,"Banjir, hilir normal Y 62 (pembanding, batas 15)",78.409,0.0,10.656,0.285,0.0,80.066,0.214,9.071,0.0
+B05-15,"Banjir, bukaan tersumbat 75% (pembanding, batas 15)",78.306,0.0,10.656,0.285,0.0,83.444,0.219,5.585,-0.0
+B09-15,"Lima belas hari sejak banjir, hilir normal (pembanding, batas 15)",109.807,0.0,10.656,0.285,0.0,101.128,0.181,19.439,-0.0
+B11-15,"Pengalihan hulu gagal, hilir normal (pembanding, batas 15)",99.826,53.774,10.656,0.285,0.0,154.476,0.993,9.071,0.0
+B13-15,"Hulu dan jalur timur gagal, hilir normal (pembanding, batas 15)",187.442,0.0,10.656,0.285,0.0,187.727,1.586,9.071,0.0
+B14-15,"Kota sudah basah, hilir normal (pembanding, batas 15)",81.549,0.0,10.656,0.285,0.0,83.203,0.216,9.071,0.0
+B15-15,"Hujan 200 mm dalam 6 jam, puncak bersamaan (pembanding, batas 15)",68.457,0.0,10.656,0.285,0.0,71.095,0.204,8.1,0.0
+B17-15,"Alternatif D: Kapasitas pengalihan 75%, hilir normal (pembanding, batas 15)",77.62,0.0,10.656,0.285,0.0,79.281,0.208,9.071,-0.0
+B18-15,"Alternatif D: Kapasitas pengalihan 50%, hilir normal (pembanding, batas 15)",77.223,0.0,10.656,0.285,0.0,78.891,0.201,9.071,-0.0
+B19-15,"Alternatif D: Jalur timur tersumbat, hilir normal (pembanding, batas 15)",97.121,0.0,10.656,0.285,0.0,98.75,0.242,9.071,0.0
+B20-15,"Alternatif D: Tampungan luar sudah penuh, hilir normal (pembanding, batas 15)",63.968,131.79,10.656,0.285,0.0,195.896,1.731,9.072,-0.0
+B21-15,"Alternatif D: Kapasitas palung kota 231, hilir normal (pembanding, batas 15)",70.504,0.0,10.656,0.285,0.0,72.158,0.217,9.07,0.0
+B23-15,"Alternatif D: Banjir surut dua kali lebih lambat, hilir normal (pembanding, batas 15)",116.526,53.722,10.656,0.285,0.0,167.013,1.217,12.959,0.0
+B24-15,"Alternatif D: Tampungan luar sudah penuh, hilir Y 63 (pembanding, batas 15)",63.459,130.161,10.656,0.285,0.0,196.926,1.749,5.885,0.0
+F01-15,"Aliran normal 15 hari, hilir normal Y 62 (pembanding, batas 15)",22.124,0.0,0.0,0.0,0.0,2.584,0.101,19.439,0.0
+F04-15,"Aliran normal 15 hari, bukaan tersumbat 75% (pembanding, batas 15)",22.082,0.0,0.0,0.0,0.0,13.123,0.113,8.847,-0.0

@@ -7,7 +7,7 @@ Status: **proposal terpisah, PROPOSED**, hanya untuk dunia Java. Mulai dari [pro
 | `receiver.py` | Penerima sebagai bagian jaringan kota, sungai, dan alternatif D; 66 simulasi |
 | `second_receiver.py` | Hitungan kedua dengan rumus sendiri, dan pengosongan jangka panjang |
 | `receiver_tables.py`, `receiver_drawings.py` | Tabel dan gambar |
-| `boundary.py` | Batas keluar terkendali: 29 simulasi, neraca, dan aliran normal jangka panjang |
+| `boundary.py` | Batas keluar terkendali 17 m³/detik, dengan pembanding 15: 47 simulasi, neraca, dan aliran normal jangka panjang |
 | `southern_reservation.py` | Reservasi penerima, penggunaan lahan gabungan, dan peta |
 | `test_receiver.py` | Tes |
 
@@ -42,4 +42,4 @@ python southern_reservation.py --out .
 python test_receiver.py
 ```
 
-Huruf pada nomor skenario: P dataran, W telaga, T bertingkat, N tanpa penerima, Z pemeriksaan ketelitian, B batas keluar saat banjir, F aliran normal.
+Huruf pada nomor skenario: P dataran, W telaga, T bertingkat, N tanpa penerima, Z pemeriksaan ketelitian, B batas keluar saat banjir, F aliran normal, akhiran `-15` pembanding dengan batas 15.
