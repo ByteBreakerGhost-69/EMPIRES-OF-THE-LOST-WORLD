@@ -1,0 +1,4 @@
+﻿zone,name,status,local_x0,local_x1,local_z0,local_z1,world_x0,world_x1,world_z0,world_z1,net_km2,taken_from,settlements,note
+H1,Calon telaga penerima,PROVISIONAL SOUTHERN FLOOD RECEIVER RESERVATION,-500,4300,10200,14700,21000,25800,5200,9700,21.6,D2,penempatan final ditunda,"Muka normal Y 60, dasar Y 57"
+H2,Calon dataran penerima,PROVISIONAL SOUTHERN FLOOD RECEIVER RESERVATION,-2300,4300,14900,19700,19200,25800,9900,14700,31.68,D2,penempatan final ditunda,"Tanah diandaikan Y 60,25"
+H3,Calon kanal pembagi,PROVISIONAL SOUTHERN FLOOD RECEIVER RESERVATION,4350,4450,10200,14900,25850,25950,5200,9900,0.47,D2,penempatan final ditunda,"Lebar air 81, dasar Y 57"
