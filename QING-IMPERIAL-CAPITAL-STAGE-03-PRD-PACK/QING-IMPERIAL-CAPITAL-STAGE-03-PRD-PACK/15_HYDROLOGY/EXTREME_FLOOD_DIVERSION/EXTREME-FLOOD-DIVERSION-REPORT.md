@@ -200,7 +200,7 @@ Jadi pola **pelimpah, kanal, dan tanah rendah penampung** dikenal pada zaman Qin
 
 ## 14. Yang perlu diputuskan pemilik
 
-1. **Lahan:** sudah dijawab pemilik. 110 km² tampungan, ditambah 11,2 km² koridor dan jalur limpasan, dicadangkan sementara di dunia Java; lihat [proposal reservasi](../FLOOD_RESERVATION_PROPOSAL/FLOOD-RESERVATION-PROPOSAL.md). Kecocokan tanahnya belum diverifikasi.
+1. **Lahan:** sudah dijawab pemilik. 110 km² tampungan, ditambah 11,2 km² koridor dan jalur limpasan (jumlah bersih 120,995, dibulatkan 121,0 km²), dicadangkan sementara di dunia Java; lihat [proposal reservasi](../FLOOD_RESERVATION_PROPOSAL/FLOOD-RESERVATION-PROPOSAL.md). Kecocokan tanahnya belum diverifikasi.
 2. **Hilir:** apakah penerima di selatan dirancang, atau tepi dunia diterima sebagai batas simulasi.
 3. **Bedrock:** apakah pembatasan 250 m³/detik diterima sebagai syarat batas resmi.
 

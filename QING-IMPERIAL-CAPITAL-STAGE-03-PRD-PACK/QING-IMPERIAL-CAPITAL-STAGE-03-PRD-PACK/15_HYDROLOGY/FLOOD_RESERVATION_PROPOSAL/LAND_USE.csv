@@ -1,4 +1,4 @@
-﻿class,name,status,km2,share_of_java_pct,share_outside_city_pct,settlements,ground_verified
+﻿class,name,status,net_km2,share_of_java_pct,share_outside_city_pct,settlements,ground_verified
 K,Peta kota,kanonis,50.0,16.7,,tidak berlaku,
 R,Tampungan kandidat,PROVISIONAL FLOOD MANAGEMENT RESERVATION,109.78,36.6,43.9,penempatan final ditunda,belum
 J,Koridor pengalihan kandidat,PROVISIONAL FLOOD MANAGEMENT RESERVATION,5.055,1.7,2.0,penempatan final ditunda,belum

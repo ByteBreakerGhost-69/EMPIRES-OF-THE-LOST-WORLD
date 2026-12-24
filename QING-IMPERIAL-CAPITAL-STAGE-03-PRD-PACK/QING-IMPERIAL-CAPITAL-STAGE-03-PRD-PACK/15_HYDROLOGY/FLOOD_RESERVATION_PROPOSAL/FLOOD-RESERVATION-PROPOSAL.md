@@ -32,12 +32,40 @@ Pemilik memilih mencadangkan 110 km² tanah rendah di luar peta kota sebagai kaw
 | Peta kota | 50,0 | – | Tidak berlaku |
 | **Jumlah dunia Java wilayah Qing** | **300,0** | | |
 
+- **Luas di tabel ini dibulatkan untuk dibaca.** Jumlahnya dihitung dari luas tepat; lihat bagian 3.
 - **110 km² adalah pembulatan dari 109,8**, yaitu tampungannya saja. Koridor dan jalur limpasan ditambahkan pemilik sesudahnya.
 - **Batas koridor dan jalur limpasan masih asumsi kerja.** Mencadangkannya tidak membuat letak atau lebarnya sudah pasti.
 - **Zona U di luar reservasi**, tetapi penempatan final permukiman di sana tetap ditunda.
 - **"Masih dapat dikembangkan" bukan "aman dari banjir".** Artinya hanya tidak dipakai alternatif D. Model tidak menghitung banjir di D1 dan D2.
 
-## 3. Kawasan kandidat
+## 3. Aturan Penghitungan Luas, Tumpang Tindih, dan Pembulatan
+
+1. **Total dihitung dari geometri bersih.** Area yang sama tidak pernah dihitung dua kali.
+2. **Setiap petak dihitung satu kali.** Seluruh 300 km² dibagi menjadi 120.000 petak berukuran 50 × 50 blok. Setiap petak masuk ke tepat satu zona. Bila beberapa zona menutupinya, petak itu milik zona yang lebih dulu dalam urutan: peta kota, R, J, L, U, lalu D.
+3. **Presisi penuh sampai akhir.** Luas zona disimpan tanpa pembulatan. Pembulatan hanya dilakukan sesudah seluruh luas bersih dijumlahkan.
+4. **Angka zona yang sudah dibulatkan tidak boleh dijumlahkan** untuk memperoleh total resmi.
+
+**Tumpang tindih di dalam reservasi hanya satu:** koridor J2 melintasi jalur limpasan L1 seluas **0,4 km²**. Area itu dihitung satu kali, sebagai bagian koridor pengalihan.
+
+| Zona | Luas bruto, km² | Dihitung di zona lain | Luas bersih, km² |
+|---|---|---|---|
+| J2, sungai dari bendung ke kota | 0,4 | 0 | 0,4 |
+| L1, limpasan di atas tanggul utara | 1,5 | 0,4 di J2 | **1,1** |
+
+**Total resmi:**
+
+| Bagian | Luas bersih tepat, km² | Dibulatkan untuk dibaca |
+|---|---|---|
+| Tampungan, R | 109,780 | 109,8 |
+| Koridor pengalihan, J | 5,055 | 5,1 |
+| Jalur limpasan, L | 6,160 | 6,2 |
+| **Jumlah** | **120,995** | **121,0** |
+
+Kolom terakhir bila dijumlahkan memberi 121,1. **Angka itu bukan total resmi**; selisih 0,1 km² berasal dari pembulatan, bukan dari lahan.
+
+Zona di luar reservasi mengikuti aturan yang sama. Semua tumpang tindih ada di [`ZONE_OVERLAPS.csv`](ZONE_OVERLAPS.csv), dan totalnya di [`AREA_TOTALS.csv`](AREA_TOTALS.csv).
+
+## 4. Kawasan kandidat
 
 | Zona | Fungsi | Lokal X | Lokal Z | Dunia X | Dunia Z | km² |
 |---|---|---|---|---|---|---|
@@ -52,7 +80,7 @@ Pemilik memilih mencadangkan 110 km² tanah rendah di luar peta kota sebagai kaw
 
 Semua batas zona: [`RESERVATION_ZONES.csv`](RESERVATION_ZONES.csv).
 
-## 4. Mengapa sebagian lahan belum bisa dipastikan
+## 5. Mengapa sebagian lahan belum bisa dipastikan
 
 | Zona | km² | Yang belum diketahui |
 |---|---|---|
@@ -64,7 +92,7 @@ Semua batas zona: [`RESERVATION_ZONES.csv`](RESERVATION_ZONES.csv).
 
 Batas zona J, L, U, dan D adalah asumsi kerja proposal ini, bukan hasil survei.
 
-## 5. Permukiman Java
+## 6. Permukiman Java
 
 Rencana **24–36 permukiman tetap berlaku seluruhnya**. Tidak satu pun punya koordinat, jadi jumlah yang berbenturan belum bisa dihitung. Yang bisa ditandai hanya kawasannya.
 
@@ -77,7 +105,7 @@ Rencana **24–36 permukiman tetap berlaku seluruhnya**. Tidak satu pun punya ko
 
 Total kawasan yang ditunda: **155,5 km²**.
 
-## 6. Yang harus diverifikasi
+## 7. Yang harus diverifikasi
 
 Ketinggian dan kondisi tanah **belum diperiksa di zona mana pun**. Uji tambahan memberi batas awal untuk survei, dengan seluruh tanah luar dinaikkan merata:
 
@@ -108,7 +136,7 @@ Karena itu, patokan survei yang diusulkan adalah **paling banyak 1 blok di atas 
 
 **Bila tanahnya ternyata lebih tinggi, reservasi harus ditinjau ulang**, bukan otomatis digali.
 
-## 7. Kapan reservasi berubah
+## 8. Kapan reservasi berubah
 
 | Kejadian | Akibat |
 |---|---|
@@ -116,12 +144,12 @@ Karena itu, patokan survei yang diusulkan adalah **paling banyak 1 blok di atas 
 | Survei tidak memenuhi patokan | Batas zona atau alternatifnya ditinjau ulang |
 | Pemilik memilih alternatif lain | Reservasi dilepas; penundaan permukiman dicabut |
 
-## 8. Yang ditinjau pemilik
+## 9. Yang ditinjau pemilik
 
 - Apakah patokan survei 1 blok diterima.
 
 Hilir dan syarat batas resmi Bedrock juga masih menunggu keputusan.
 
-## 9. Data
+## 10. Data
 
-[Zona](RESERVATION_ZONES.csv), [penggunaan lahan](LAND_USE.csv), [uji ketinggian tanah](GROUND_SENSITIVITY.csv), dan [cara menjalankan](README.md). Dasar hitungan: [studi pengalihan](../EXTREME_FLOOD_DIVERSION/EXTREME-FLOOD-DIVERSION-REPORT.md).
+[Zona](RESERVATION_ZONES.csv), [penggunaan lahan](LAND_USE.csv), [tumpang tindih](ZONE_OVERLAPS.csv), [total luas](AREA_TOTALS.csv), [uji ketinggian tanah](GROUND_SENSITIVITY.csv), dan [cara menjalankan](README.md). Dasar hitungan: [studi pengalihan](../EXTREME_FLOOD_DIVERSION/EXTREME-FLOOD-DIVERSION-REPORT.md).

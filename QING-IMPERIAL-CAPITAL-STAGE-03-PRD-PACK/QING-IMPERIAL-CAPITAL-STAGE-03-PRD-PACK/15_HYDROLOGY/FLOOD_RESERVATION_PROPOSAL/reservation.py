@@ -2,6 +2,7 @@
 """PROVISIONAL FLOOD MANAGEMENT RESERVATION (proposal, Java world only): divides the canonical Java envelope of the Qing region into land-use zones and draws them.
 Reads project data; changes none of it. Zone limits outside the reserved land are WORKING ASSUMPTIONS, no ground was surveyed. Usage: reservation.py --out FOLDER"""
 import csv, sys
+from decimal import Decimal, ROUND_HALF_UP
 from pathlib import Path
 import numpy as np
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]/'EXTREME_FLOOD_DIVERSION'))
@@ -22,14 +23,27 @@ def grid():
     for i, (_, _, B, _) in enumerate(Z):
         for a, b, c, d in B: m = np.zeros(g.shape, bool); m[(c-JAVA[2])//DX:(d-JAVA[2])//DX, (a-JAVA[0])//DX:(b-JAVA[0])//DX] = True; g[m & (g < 0)] = i
     return g
-def areas(): g = grid(); return {k: float((g == i).sum())*DX*DX/1e6 for i, k in enumerate(IDS)}
-def total(): a = areas(); return {c: sum(v for k, v in a.items() if k[0] == c) for c in CLASS}
+KM2 = 1_000_000//(DX*DX)                                                     # cells in one km2; areas stay whole cells until the last step
+def cells(): g = grid(); return {k: int((g == i).sum()) for i, k in enumerate(IDS)}
+def covers():
+    """For every zone the cells inside its own boxes, split by the zone that owns them: {zone: {owner: cells}}. The sum is the gross area, the part owned by the zone itself the net area."""
+    g, out = grid(), {}
+    for k, _, B, _ in Z:
+        m = np.zeros(g.shape, bool)
+        for a, b, c, d in B: m[(c-JAVA[2])//DX:(d-JAVA[2])//DX, (a-JAVA[0])//DX:(b-JAVA[0])//DX] = True
+        out[k] = {IDS[i]: int((g[m] == i).sum()) for i in np.unique(g[m])}
+    return out
+def areas(): return {k: n/KM2 for k, n in cells().items()}
+def total(): a = cells(); return {c: sum(n for k, n in a.items() if k[0] == c)/KM2 for c in CLASS}
+def reserved(): return sum(n for k, n in cells().items() if k[0] in RESERVED)/KM2            # official total: whole net cells first, rounding afterwards
 rule = lambda k: 'tidak berlaku' if k == 'K' else LOOK if k[0] == 'D' else HOLD
-num = lambda q, d=1: f'{q:.{d}f}'.replace('.', ',')
+num = lambda q, d=1: str(Decimal(repr(float(q))).quantize(Decimal(1).scaleb(-d), ROUND_HALF_UP)).replace('.', ',')
 def tables(P):
-    a, t = areas(), total(); out = lambda f, h, r: (lambda p: (csv.writer(p).writerow(h), csv.writer(p).writerows(r), p.close()))(open(P/f, 'w', encoding='utf-8-sig', newline=''))
-    out('RESERVATION_ZONES.csv', ['zone', 'class', 'name', 'status', 'part', *[f'local_{q}' for q in ('x0', 'x1', 'z0', 'z1')], *[f'world_{q}' for q in ('x0', 'x1', 'z0', 'z1')], 'zone_km2', 'settlements', 'note'], [[k, CLASS[k[0]], n, STATUS if k[0] in RESERVED else 'kanonis' if k == 'K' else 'di luar reservasi', j, *map(int, b), *map(int, world(b)), round(a[k], 3), rule(k), s] for k, n, B, s in Z for j, b in enumerate(B, 1)])
-    out('LAND_USE.csv', ['class', 'name', 'status', 'km2', 'share_of_java_pct', 'share_outside_city_pct', 'settlements', 'ground_verified'], [[c, n, STATUS if c in RESERVED else 'kanonis' if c == 'K' else 'di luar reservasi', round(t[c], 3), round(t[c]/3, 1), '' if c == 'K' else round(t[c]/2.5, 1), rule(c), '' if c == 'K' else 'belum'] for c, n in CLASS.items()]); return a, t
+    a, t, v = areas(), total(), covers(); gross = {k: sum(o.values())/KM2 for k, o in v.items()}; out = lambda f, h, r: (lambda p: (csv.writer(p).writerow(h), csv.writer(p).writerows(r), p.close()))(open(P/f, 'w', encoding='utf-8-sig', newline=''))
+    out('RESERVATION_ZONES.csv', ['zone', 'class', 'name', 'status', 'part', *[f'local_{q}' for q in ('x0', 'x1', 'z0', 'z1')], *[f'world_{q}' for q in ('x0', 'x1', 'z0', 'z1')], 'zone_gross_km2', 'zone_net_km2', 'counted_in_other_zones_km2', 'settlements', 'note'], [[k, CLASS[k[0]], n, STATUS if k[0] in RESERVED else 'kanonis' if k == 'K' else 'di luar reservasi', j, *map(int, b), *map(int, world(b)), gross[k], a[k], sum(n for o, n in v[k].items() if o != k)/KM2, rule(k), s] for k, n, B, s in Z for j, b in enumerate(B, 1)])
+    out('LAND_USE.csv', ['class', 'name', 'status', 'net_km2', 'share_of_java_pct', 'share_outside_city_pct', 'settlements', 'ground_verified'], [[c, n, STATUS if c in RESERVED else 'kanonis' if c == 'K' else 'di luar reservasi', t[c], round(t[c]/3, 1), '' if c == 'K' else round(t[c]/2.5, 1), rule(c), '' if c == 'K' else 'belum'] for c, n in CLASS.items()])
+    out('ZONE_OVERLAPS.csv', ['zone', 'counted_in', 'overlap_km2', 'both_reserved'], [[k, o, n/KM2, 'ya' if k[0] in RESERVED and o[0] in RESERVED else 'tidak'] for k in IDS for o, n in v[k].items() if o != k])
+    c = cells(); s = lambda f: sum(n for k, n in c.items() if f(k))/KM2; out('AREA_TOTALS.csv', ['total', 'exact_km2', 'rounded_km2'], [[n, q, str(num(q)).replace(',', '.')] for n, q in ((STATUS, reserved()), ('Koridor pengalihan dan jalur limpasan', s(lambda k: k[0] in 'JL')), ('Penempatan final permukiman ditunda', s(lambda k: k[0] in 'RJLU')), ('Di luar peta kota', s(lambda k: k != 'K')), ('Dunia Java wilayah Qing', s(lambda k: True)))]); return a, t
 def draw(P):
     a, tot = areas(), total(); t, T, R, L = dr.pen(); k = .034; X, Y = lambda q: 50+(q+2500)*k, lambda q: 92+(q+10000)*k; INK, SOFT, RED = dr.INK, dr.SOFT, dr.RED
     t.append('<defs><pattern id="u" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)"><rect width="8" height="8" fill="#ececec"/><path d="M0 0V8" stroke="#8c8c8c" stroke-width="1.4"/></pattern><pattern id="l" width="6" height="6" patternUnits="userSpaceOnUse"><rect width="6" height="6" fill="#fbd9c2"/><path d="M0 3H6" stroke="#c4501a" stroke-width="1.5"/></pattern></defs>')
@@ -49,9 +63,9 @@ def draw(P):
     T(X(2300), Y(4200), 'PETA KOTA', 12.5, INK, 'middle', True); L([(X(JAVA[0]), 1130), (X(JAVA[0]+5000), 1130)], INK, 3); T(X(JAVA[0]), 1150, '5.000 blok', 12); T(X(7500), 1130, 'Utara di atas', 12, SOFT, 'end'); T(X(7500), 1147, 'Dunia X 19000–29000, Z −15000–15000', 12, SOFT, 'end')
     p = 440; T(p, 104, 'Penggunaan lahan di dunia Java, 300 km²', 15, INK, 'start', True); say = {'K': 'Tidak diubah', 'R': 'Reservasi sementara; permukiman ditunda', 'J': 'Reservasi sementara; permukiman ditunda', 'L': 'Reservasi sementara; bukan jalur aman', 'U': 'Di luar reservasi; permukiman ditunda', 'D': 'Calon lokasi permukiman boleh dicari'}
     for i, (c, n) in enumerate(CLASS.items()): y = 122+i*46; R(p, y, 32, 24, F[c], INK, 1.2); T(p+44, y+11, n, 13.5, INK, 'start', True); T(p+44, y+28, say[c], 12, SOFT); T(p+440, y+18, f'{num(tot[c])} km²', 14, INK, 'end', True)
-    y = 428; T(p, y, 'Zona', 15, INK, 'start', True)
-    for i, z in enumerate(q for q in IDS if q != 'K'): T(p, y+24+i*21, z, 13, INK, 'start', True); T(p+34, y+24+i*21, NOTE[z][1], 13); T(p+440, y+24+i*21, num(a[z], 2), 13, INK, 'end')
+    y = 428; T(p, y, 'Zona', 15, INK, 'start', True); T(p+440, y, 'luas bersih, km²', 12, SOFT, 'end')
+    for i, z in enumerate(q for q in IDS if q != 'K'): T(p, y+24+i*21, z, 13, INK, 'start', True); T(p+34, y+24+i*21, NOTE[z][1], 13); T(p+440, y+24+i*21, num(a[z], 3), 13, INK, 'end')
     y = 862
-    for i, (s, c) in enumerate(((STATUS, RED), (f'Zona R, J, dan L: {num(sum(tot[c] for c in RESERVED))} km², hanya di dunia Java.', INK), ('Tidak berlaku di Bedrock: di sana wilayah ini tidak ada.', INK), ('Ketinggian dan jenis tanah belum diverifikasi di zona mana pun.', INK), ('Alternatif D tetap PROPOSED; 2 dari 10 skenario wajib belum terpenuhi.', INK), ('"Masih dapat dikembangkan" berarti tidak dipakai alternatif D,', INK), ('bukan terbukti aman dari banjir.', INK))): T(p, y+i*21, s, 13.5 if i == 0 else 13, c, 'start', i == 0)
+    for i, (s, c) in enumerate(((STATUS, RED), (f'Zona R, J, dan L: {num(reserved(), 3)} km², dibulatkan {num(reserved())}; hanya di dunia Java.', INK), ('Setiap petak dihitung satu kali. J2 dan L1 bertumpang tindih 0,4 km²,', INK), ('dihitung sebagai J2. L1 bruto 1,5 km², bersih 1,1 km².', INK), ('Tidak berlaku di Bedrock: di sana wilayah ini tidak ada.', INK), ('Ketinggian dan jenis tanah belum diverifikasi di zona mana pun.', INK), ('Alternatif D tetap PROPOSED; 2 dari 10 skenario wajib belum terpenuhi.', INK), ('"Masih dapat dikembangkan" berarti tidak dipakai alternatif D,', INK), ('bukan terbukti aman dari banjir.', INK))): T(p, y+i*21, s, 13.5 if i == 0 else 13, c, 'start', i == 0)
     dr.save(P, 'RESERVATION-MAP.svg', 920, 1170, 'Usulan reservasi pengendalian banjir di dunia Java', 'Proposal terpisah untuk ditinjau pemilik. Masterplan dan koordinat kanonis tidak diubah.', t)
 if __name__ == '__main__': sys.stdout.reconfigure(encoding='utf-8'); P = Path(sys.argv[sys.argv.index('--out')+1]); a, t = tables(P); draw(P); print('sel tanpa zona', int((grid() < 0).sum())); print({k: round(v, 3) for k, v in a.items()}); print({k: round(v, 3) for k, v in t.items()}, sum(t.values()))
