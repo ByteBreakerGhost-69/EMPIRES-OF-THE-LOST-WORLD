@@ -1,6 +1,6 @@
 # Blueprint Jingren Gong (景仁宫)
 
-Tanggal: 25 Desember 2026. **Revisi 3.** Revisi 1 disetujui pemilik sebagai spesifikasi prototipe. Revisi 2 (rincian interior) dan revisi 3 (semua perabot bisa dipakai) dibuat atas permintaan pemilik dan **menunggu tinjauan**. Belum ada yang dibangun di dunia utama. Hasil uji di dalam gim: [laporan alat konstruksi](JINGREN-GONG-CONSTRUCTION-TOOL-REPORT.md).
+Tanggal: 25 Desember 2026. **Revisi 3.** Revisi 1 disetujui pemilik sebagai spesifikasi prototipe. Revisi 2 (rincian interior) dan revisi 3 (semua perabot bisa dipakai) dibuat atas permintaan pemilik. **Tampilan revisi 3 disetujui pemilik pada 25 Desember 2026**; izin membangun di dunia utama belum diberikan. Belum ada yang dibangun di dunia utama. Hasil uji di dalam gim: [laporan alat konstruksi](JINGREN-GONG-CONSTRUCTION-TOOL-REPORT.md).
 
 ![Kompleks dari tenggara](drawings/VIEW-01-COMPOUND.png)
 

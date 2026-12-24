@@ -1,6 +1,6 @@
 # Laporan Alat Konstruksi Jingren Gong
 
-Tanggal: 25 Desember 2026. Mod 0.6.0 untuk Minecraft 1.21.1, blueprint revisi 3. Status: **siap ditinjau pemilik**.
+Tanggal: 25 Desember 2026. Mod 0.6.0 untuk Minecraft 1.21.1, blueprint revisi 3. Status: **tampilan disetujui pemilik pada 25 Desember 2026; izin konstruksi belum diberikan**.
 
 Bangunan ini hanya pernah didirikan di dunia uji yang dibuat dan dihapus oleh pengujian. **Dunia utama tidak disentuh.** Koordinat calon (24009, −2359) tidak ada di kode mod.
 
@@ -16,7 +16,7 @@ Bangunan ini hanya pernah didirikan di dunia uji yang dibuat dan dihapus oleh pe
 | Apakah aman bila gim mati mendadak? | Ya. Proses dimatikan pada 62%, lalu dilanjutkan sampai selesai |
 | Apakah rollback mengembalikan lahan? | Ya, sama persis, termasuk isi peti |
 | Apakah PC ini kuat? | Ya. 140 FPS atau lebih dengan 25 NPC, tanpa shader |
-| Apakah prototipe siap? | **Siap secara teknis.** Menunggu penilaian tampilan dan izin konstruksi dari pemilik |
+| Apakah prototipe siap? | **Siap secara teknis.** Tampilan sudah disetujui; menunggu izin konstruksi dari pemilik |
 
 ## 2. Fitur alat pemasang
 
@@ -218,7 +218,7 @@ Status sejarah tidak berubah. Tinggi, fungsi ruang, perabot, dan ornamen tetap *
 | Bangunan sama dengan blueprint | Lulus |
 | Jalur NPC | Lulus |
 | Performa di PC ini | Lulus |
-| Penilaian tampilan oleh pemilik | **Menunggu** |
+| Penilaian tampilan oleh pemilik | Disetujui, 25 Desember 2026 |
 | Izin konstruksi | **Menunggu** |
 
 Belum ada pembangunan di dunia utama sampai pemilik memberi izin.
