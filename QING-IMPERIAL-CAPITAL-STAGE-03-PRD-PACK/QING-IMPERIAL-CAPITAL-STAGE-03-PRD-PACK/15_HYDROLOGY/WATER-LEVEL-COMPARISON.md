@@ -45,6 +45,8 @@ Rincian keempat sistem: [GRAVITY_FLOW_PROOF.csv](GRAVITY_FLOW_PROOF.csv).
 
 Setelah batas itu, air kota tidak langsung berbalik karena ada pintu satu arah. Air naik dulu sampai melewati muka sungai, lalu mengalir lagi.
 
+**Debit yang dipakai sekarang**, menurut keputusan pemilik: normal 15 m³/detik, dengan muka sungai paling tinggi 62,01, dan puncak badai rancangan 250. Lihat [laporan debit](EAST_RIVER_FLOOD/EAST-RIVER-FLOOD-REPORT.md).
+
 ## 4. Arah Sungai Timur: utara ke selatan
 Data kanonis tidak menyebut arah. Usulan ini didasarkan pada empat hal:
 

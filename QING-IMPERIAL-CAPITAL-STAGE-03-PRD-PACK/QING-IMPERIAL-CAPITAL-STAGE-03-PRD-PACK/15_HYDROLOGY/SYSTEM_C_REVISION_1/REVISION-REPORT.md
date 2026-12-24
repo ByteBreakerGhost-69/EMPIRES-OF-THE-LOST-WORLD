@@ -10,6 +10,8 @@ Tanggal: 24 Desember 2026. Dasar: keputusan pemilik untuk memasukkan ketiga kelo
 | 2. Klep O1–O3 | `MITIGATED IN PROPOSED REVISION — PENDING OWNER REVIEW` | 63,38 akibat klep macet tidak mungkin lagi | Paling sedikit satu mulut sungai bisa dibuka pada badai kedua |
 | 3. W24, W27, W28 | `MITIGATED IN PROPOSED REVISION — PENDING OWNER REVIEW` | Seluruh volume tercatat sampai ke sungai | W27 hanya bekerja bila debit sungai di bawah 99 m³/detik |
 
+> **Sesudah laporan ini**, pemilik menetapkan debit normal 15 dan puncak 250 m³/detik. Syarat W27 terpenuhi pada debit normal. Hasilnya: [debit dan luapan Sungai Timur](../EAST_RIVER_FLOOD/EAST-RIVER-FLOOD-REPORT.md).
+
 **Empat BLOCKER lain tetap terbuka:** hujan 200 mm dalam 6 jam (63,18), badai kedua (63,34), katup sungai (64,00 tanpa cadangan), serta kapasitas dan debit Sungai Timur.
 
 ![Sebelum dan sesudah](BEFORE-AFTER.svg)

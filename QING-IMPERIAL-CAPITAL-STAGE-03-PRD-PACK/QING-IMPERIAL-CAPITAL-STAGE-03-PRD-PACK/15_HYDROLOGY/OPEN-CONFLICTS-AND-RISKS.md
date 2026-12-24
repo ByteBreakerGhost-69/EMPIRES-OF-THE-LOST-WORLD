@@ -10,7 +10,8 @@ Status: **PROPOSED**. 23 Desember 2026, versi rekonsiliasi. Pemilik sudah memili
 | 2 | Sungai Timur tidak punya arah, dan garisnya berhenti di dalam batas kota | Utara ke selatan; sambungkan kedua ujungnya lewat diff terpisah |
 | 3 | Standar banjir | **200 mm dalam 24 jam**, juga dengan semua pintu tertutup, menurut arahan pemilik setelah perbandingan C dan D. Saran lama, 100 mm dengan pintu tertutup, tidak berlaku lagi. Durasi 6 jam dan jarak antarbadai belum diputuskan |
 | 3b | X2, klep O1–O3, serta W24, W27, dan W28 | `MITIGATED IN PROPOSED REVISION — PENDING OWNER REVIEW`. Lihat [revisi 1](SYSTEM_C_REVISION_1/REVISION-REPORT.md) |
-| 3c | **BLOCKER ADR-007 yang terbuka:** hujan 200 mm dalam 6 jam, badai kedua, katup sungai dan redundansinya, kapasitas dan debit Sungai Timur | Keputusan pemilik; lihat audit akhir, bagian 13 |
+| 3c | **BLOCKER ADR-007 yang terbuka:** hujan 200 mm dalam 6 jam, badai kedua, katup sungai dan redundansinya, kapasitas Sungai Timur dan pengalihan banjirnya | Keputusan pemilik; lihat audit akhir, bagian 13 |
+| 3d | Debit Sungai Timur | **Ditetapkan pemilik, 24 Desember 2026:** normal 15 dan puncak 250 m³/detik; uji Sungai Y 64 tetap wajib. Lihat [laporan debit](EAST_RIVER_FLOOD/EAST-RIVER-FLOOD-REPORT.md) |
 | 4 | Lima jembatan tidak bisa memenuhi ruang bebas 5 blok | Pengecualian untuk lantai rendah tanpa perahu |
 | 5 | Dinding Jingshan di ADR-008 gagal pada daya dukung | Sudah direvisi menjadi dinding bertangga; penurunan dan survei tanah masih **BLOCKER** |
 | 6 | Halaman Shouhuang belum punya drainase di ADR-008 | Tambahkan dua saluran tertutup |
@@ -42,8 +43,10 @@ Status: **PROPOSED**. 23 Desember 2026, versi rekonsiliasi. Pemilik sudah memili
 | Katup W21 macet, X2 terbuka | Air sungai ke arah istana, 80 m³/detik; 64,00 tanpa cadangan | Dua katup berurutan; balok penutup hanya mengulur waktu |
 | Kelima mulut sungai tertutup pada badai kedua | Moat 63,32 tanpa O1–O3 | Pintu sorong W17 dan W21 terbuka sebagai keadaan biasa |
 | Moat kota timur laut tersumbat penuh | Moat 63,13 | Jeruji, pemeriksaan sebelum musim hujan |
-| Debit sungai di atas 99 m³/detik sesudah badai | Petak utara tidak bisa dikosongkan lewat W27 | Tetapkan debit sungai |
-| Sungai melewati sekitar 306 m³/detik | Luapan di utara; pada Y 64,3 seluruh kota tergenang 29 cm | Debit sungai harus ditetapkan |
+| Debit sungai di atas 99 m³/detik sesudah badai | Petak utara tidak bisa dikosongkan lewat W27 | Debit normal 15 memenuhi syarat; W27 menunggu sungai surut |
+| Sungai melewati kapasitasnya, 231 sampai 365 m³/detik | Luapan mulai di ujung utara; pada Y 64,3 seluruh kota tergenang 29 cm | Puncak rancangan 250; sisanya dialihkan di luar peta |
+| Pengalihan banjir 2.200 di luar peta gagal | 130,5 juta m³ harus pergi ke timur; bila tidak bisa, seluruh kota terendam | Belum dirancang; perlu keputusan |
+| Puncak sungai bersamaan dengan hujan 6 jam | Moat 63,11 | Selang waktunya asumsi; tetap BLOCKER |
 | Got jalan tersumbat | Sebagian besar jalan basah | Jalur perawatan dan jeruji |
 | Lumpur, karena air bergerak sangat lambat | Kanal mendangkal | Jadwal pengerukan |
 | Tanah lebih lemah daripada asumsi | Dinding gagal | Survei sebelum blueprint |

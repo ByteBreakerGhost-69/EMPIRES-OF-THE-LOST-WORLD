@@ -1,8 +1,8 @@
 # ADR-007 — Sistem air ibu kota Qing
 
 - Status: **Proposed**, menunggu persetujuan pemilik proyek
-- Kesiapan: **REQUIRES REVISION** menurut [audit akhir](../../QING-IMPERIAL-CAPITAL-STAGE-03-PRD-PACK/QING-IMPERIAL-CAPITAL-STAGE-03-PRD-PACK/15_HYDROLOGY/SYSTEM_C_FINAL_REVIEW/ADR-007-DECISION-READINESS-REPORT.md). Tiga dari tujuh BLOCKER sudah dimitigasi dalam usulan revisi; empat masih terbuka
-- Riwayat, 23 Desember 2026: draf satu muka air Y 62 tidak disetujui; Sistem C dan D dibandingkan; **pemilik memilih Sistem C bertingkat sebagai dasar pengembangan**; pemilik lalu meminta cadangan banjir diperbesar; audit akhir menemukan tujuh BLOCKER; 24 Desember, pemilik meminta tiga kelompok perbaikan dimasukkan ke draf. Tidak satu pun arahan itu mengesahkan ADR ini
+- Kesiapan: **REQUIRES REVISION** menurut [audit akhir](../../QING-IMPERIAL-CAPITAL-STAGE-03-PRD-PACK/QING-IMPERIAL-CAPITAL-STAGE-03-PRD-PACK/15_HYDROLOGY/SYSTEM_C_FINAL_REVIEW/ADR-007-DECISION-READINESS-REPORT.md). Tiga dari tujuh BLOCKER sudah dimitigasi dalam usulan revisi; empat masih terbuka. Debit Sungai Timur sudah ditetapkan pemilik
+- Riwayat, 23 Desember 2026: draf satu muka air Y 62 tidak disetujui; Sistem C dan D dibandingkan; **pemilik memilih Sistem C bertingkat sebagai dasar pengembangan**; pemilik lalu meminta cadangan banjir diperbesar; audit akhir menemukan tujuh BLOCKER; 24 Desember, pemilik meminta tiga kelompok perbaikan dimasukkan ke draf, lalu **menetapkan debit Sungai Timur: normal 15 dan puncak 250 m³/detik**. Tidak satu pun arahan itu mengesahkan ADR ini
 - Tanggal: 2026-12-23
 - Pemilik keputusan: pemilik proyek
 - PRD terkait: Stage 03 PRD 07, 08, 19, 31; ADR-001, 002, 005, 012, 015; ADR-004 (belum ditulis); ADR-008 (Proposed)
@@ -75,6 +75,23 @@ Sambungan yang diusulkan: hulu dari (26300, −4500) ke (26300, −5000), dan hi
 - Badai rancangan: hujan 200 mm dalam 24 jam, dengan semua pintu sungai tertutup atau sungai di Y 64. Batasnya Y 63 di danau kekaisaran dan moat istana.
 - Lantai dan ambang pintu masuk bangunan rendah serta ruang bawah tanah paling rendah Y 65.
 
+### 5. Debit Sungai Timur
+Ditetapkan pemilik pada 24 Desember 2026 untuk draf ini:
+
+| Parameter | Nilai |
+|---|---|
+| Debit normal | **15 m³/detik** |
+| Debit puncak badai rancangan | **250 m³/detik**, sebagai puncak gelombang, bukan debit tetap |
+| Uji sensitivitas | Puncak 150 dan 75; kapasitas palung 231, 306, dan 365 |
+| Uji ekstrem Sungai Y 64 | **Tetap wajib** |
+| Banjir terbesar yang terukur di Tongzhou, 27 Juli 1939 | 2.200 m³/detik, sebagai acuan ekstrem |
+
+- **Palung kanonis tidak menampung 2.200.** Yang masuk peta dibatasi 250; sisanya dianggap dialihkan di hulu, di luar batas model.
+- Nilai 15 dan 250 adalah keputusan proyek, bukan fakta sejarah. Bentuk gelombangnya asumsi.
+- Lebar, dasar, muka air normal, dan koordinat sungai kanonis tidak berubah.
+
+![Gelombang banjir](../../QING-IMPERIAL-CAPITAL-STAGE-03-PRD-PACK/QING-IMPERIAL-CAPITAL-STAGE-03-PRD-PACK/15_HYDROLOGY/EAST_RIVER_FLOOD/HYDROGRAPH.svg)
+
 ### Yang tidak diputuskan di sini
 Bentuk akhir danau, lebar akhir moat, bentuk moat di Wumen, letak sumur dan got jalan, gambar rinci katup ganda, arti aturan ruang bebas jembatan, kedalaman kompleks bawah tanah (ADR-004), dan dinding Jingshan (ADR-008). Keputusan ini bukan izin membangun.
 
@@ -102,7 +119,20 @@ Bentuk akhir danau, lebar akhir moat, bentuk moat di Wumen, letak sumur dan got 
 - Dua belas rancangan dibandingkan. Memperbesar padang selatan saja tidak menambah cadangan; petak di utara yang paling efisien.
 - Arah aliran normal sesuai rancangan, dan neraca air menutup di semua simulasi.
 - **Ini hitungan dengan asumsi, bukan bukti bahwa kota bebas banjir.**
-- Hasil dengan pintu terbuka yang menahan sungai di Y 62 terlalu optimistis. Sungai meluap di atas sekitar 306 m³/detik, dan debit sungainya sendiri belum ditetapkan.
+- Hasil dengan pintu terbuka yang menahan sungai di Y 62 terlalu optimistis. Tabel berikut memakai gelombang banjir yang ditetapkan.
+
+| Gelombang sungai, revisi 1 | 24 jam | Badai kedua | 6 jam, puncak sungai 6 jam sesudahnya | 6 jam, puncak bersamaan |
+|---|---|---|---|---|
+| **Puncak 250, kapasitas 306** | **62,55** | **62,66** | **62,64** | **63,11** |
+| Kapasitas 231 | 62,59 | 62,75 | 62,74 | **63,17** |
+| Kapasitas 365 | 62,52 | 62,59 | 62,57 | 63,00 |
+| Puncak 150 | 62,41 | 62,42 | 62,63 | 62,90 |
+| Puncak 75 | 62,30 | 62,30 | 62,63 | 62,74 |
+
+- Dengan debit tetap 250, hasilnya 62,66 (24 jam), 62,90 (badai kedua), dan **63,11** (6 jam). Angka itu tetap tercatat.
+- **Kapasitas nominal 306 tidak meluap.** Pada kapasitas 231, sungai meluap 4 sampai 6 jam di ujung utara, ke ladang di barat dan ke luar peta di timur. Tidak ada bangunan bernama yang terkena.
+- **Bila pengalihan 2.200 di luar peta gagal, 130,5 juta m³ harus pergi lewat tepi timur.** Bila lahan di timur tidak bisa menampungnya, seluruh kota terendam.
+- Rincian: [laporan debit dan luapan](../../QING-IMPERIAL-CAPITAL-STAGE-03-PRD-PACK/QING-IMPERIAL-CAPITAL-STAGE-03-PRD-PACK/15_HYDROLOGY/EAST_RIVER_FLOOD/EAST-RIVER-FLOOD-REPORT.md).
 - Rincian: [laporan cadangan banjir](../../QING-IMPERIAL-CAPITAL-STAGE-03-PRD-PACK/QING-IMPERIAL-CAPITAL-STAGE-03-PRD-PACK/15_HYDROLOGY/SYSTEM_C_RESERVE/FLOOD-RESERVE-REPORT.md), [rancangan Sistem C](../../QING-IMPERIAL-CAPITAL-STAGE-03-PRD-PACK/QING-IMPERIAL-CAPITAL-STAGE-03-PRD-PACK/15_HYDROLOGY/SYSTEM_C_FLOOD_RELIEF/SYSTEM-C-DESIGN-REPORT.md), dan [asumsinya](../../QING-IMPERIAL-CAPITAL-STAGE-03-PRD-PACK/QING-IMPERIAL-CAPITAL-STAGE-03-PRD-PACK/15_HYDROLOGY/SYSTEM_C_RESERVE/README.md).
 
 ![Muka air tertinggi](../../QING-IMPERIAL-CAPITAL-STAGE-03-PRD-PACK/QING-IMPERIAL-CAPITAL-STAGE-03-PRD-PACK/15_HYDROLOGY/SYSTEM_C_RESERVE/RESERVE-PEAKS.svg)
@@ -114,19 +144,20 @@ Bentuk akhir danau, lebar akhir moat, bentuk moat di Wumen, letak sumur dan got 
 | 1 | Pintu X2 | `MITIGATED IN PROPOSED REVISION — PENDING OWNER REVIEW` | 63,50 menjadi 62,69. Lengan utara harus tetap bersih, dan W21 memerlukan katup ganda |
 | 2 | Klep O1–O3 | `MITIGATED IN PROPOSED REVISION — PENDING OWNER REVIEW` | Ketiganya dihapus. Paling sedikit satu mulut sungai harus bisa dibuka pada badai kedua |
 | 3 | W24, W27, dan petak utara barat | `MITIGATED IN PROPOSED REVISION — PENDING OWNER REVIEW` | Air terbukti sampai ke sungai dalam hitungan. W27 berhenti bila debit sungai di atas 99 m³/detik |
-| 4 | 200 mm dalam 6 jam | **BLOCKER** | 63,18 tanpa kegagalan apa pun |
-| 5 | Badai kedua saat padang masih berisi | **BLOCKER** | 63,34 |
-| 6 | Katup sungai dan redundansinya | **BLOCKER** | 64,00 tanpa cadangan. Dua katup berurutan di setiap mulut belum digambar |
-| 7 | Kapasitas dan debit Sungai Timur | **BLOCKER** | Meluap di atas sekitar 306 m³/detik. Debitnya sendiri belum ditetapkan |
+| 4 | 200 mm dalam 6 jam | **BLOCKER** | 63,18 pada uji Y 64, dan 63,11 bila puncak sungai 250 datang bersamaan. Hanya 62,64 bila puncaknya datang 6 jam sesudah puncak hujan; selang itu asumsi |
+| 5 | Badai kedua saat padang masih berisi | **BLOCKER** | 63,34 pada uji Y 64. Pada gelombang 250: 62,66 untuk hujan 24 jam, tetapi 63,13 untuk hujan 6 jam |
+| 6 | Katup sungai dan redundansinya | **BLOCKER** | 64,00 tanpa cadangan pada uji Y 64; 62,63 pada gelombang 250. Dua katup berurutan di setiap mulut belum digambar |
+| 7 | Kapasitas dan debit Sungai Timur | **BLOCKER** | Debit sudah ditetapkan. Masih terbuka: kapasitas palung yang tidak pasti (231 sampai 365), muka air di hilir peta, serta pengalihan di luar peta dan lahan di timur yang hanya diandaikan |
 
-**ADR-007 belum selesai.** Mitigasi 1 bergantung pada blocker 6, dan mitigasi 3 bergantung pada blocker 7. Durasi hujan, jarak antarbadai, dan debit sungai tetap keputusan pemilik.
+**ADR-007 belum selesai.** Mitigasi 1 bergantung pada blocker 6. Syarat mitigasi 3, debit di bawah 99 m³/detik, terpenuhi pada debit normal 15; selama gelombang banjir, W27 menunggu sungai surut. Durasi hujan dan jarak antarbadai tetap keputusan pemilik.
 
 Rincian: [laporan revisi 1](../../QING-IMPERIAL-CAPITAL-STAGE-03-PRD-PACK/QING-IMPERIAL-CAPITAL-STAGE-03-PRD-PACK/15_HYDROLOGY/SYSTEM_C_REVISION_1/REVISION-REPORT.md) dan [laporan kesiapan](../../QING-IMPERIAL-CAPITAL-STAGE-03-PRD-PACK/QING-IMPERIAL-CAPITAL-STAGE-03-PRD-PACK/15_HYDROLOGY/SYSTEM_C_FINAL_REVIEW/ADR-007-DECISION-READINESS-REPORT.md).
 
 ## Akibat
 - Pengaman banjir memerlukan galian sekitar 9,3 juta blok, ditambah 368.334 blok untuk W24, W27, dan W28 (audit semula menghitung 391.734), dan memakai 18% Perluasan Utara serta 6% Perluasan Selatan. Tidak ada bangunan atau jalan kanonis yang tertimpa.
 - Dua koridor di utara disisakan untuk jalan Deshengmen dan Andingmen, yang letaknya masih perkiraan. W28 memotong koridor Andingmen, jadi jembatannya harus dibangun bersama W28.
-- Air banjir di bawah Y 62,02, sampai 4,39 juta m³, tidak bisa keluar lewat gravitasi dan harus meresap.
+- Air banjir di bawah Y 62,02, sampai 4,39 juta m³, tidak bisa keluar lewat gravitasi dan harus meresap. Sesudah badai rancangan dengan puncak 250, isinya 2,3 juta m³ dan seluruhnya di bawah ambang itu.
+- Banjir sungai di atas 250 m³/detik memerlukan pengalihan di luar peta. Proyek belum merancangnya.
 - Validator proyek hanya menerima muka air Y 62. Shichahai dan reservoir memerlukan perluasan aturan itu.
 - Lima jembatan tetap tidak punya ruang 5 blok di bawah lantainya; jembatan Andingmen menjadi yang keenam.
 - Kompleks bawah tanah tetap memerlukan pengangkatan air.
@@ -146,7 +177,8 @@ Rincian: [laporan revisi 1](../../QING-IMPERIAL-CAPITAL-STAGE-03-PRD-PACK/QING-I
 - Tidak ada satu pintu, klep, atau saluran yang kegagalannya sendiri membawa danau atau moat istana melewati Y 63.
 - Setiap padang punya jalur keluar yang terpetakan sampai sungai, dan pengosongannya terbukti pada debit sungai yang ditetapkan.
 - Kriteria kegagalan tunggal di atas **belum terpenuhi** untuk moat kota timur laut dan katup sungai.
-- Debit Sungai Timur ditetapkan, dan muka sungai dihitung, bukan dianggap tetap.
+- Muka Sungai Timur dihitung dari gelombang banjir yang ditetapkan, bukan dianggap tetap. Uji Sungai Y 64 tetap dijalankan.
+- Pengalihan banjir di atas 250 m³/detik punya jalur, atau dinyatakan sebagai batas simulasi yang disetujui pemilik.
 - Padang tahan banjir kosong sebelum musim hujan, dan lama pengosongannya sudah diuji.
 - Arti "muka air Y" dan "ruang bebas jembatan" sudah ditetapkan.
 - Air, ambang, pintu, dan padang sudah diuji di dunia uji Java dan Bedrock.

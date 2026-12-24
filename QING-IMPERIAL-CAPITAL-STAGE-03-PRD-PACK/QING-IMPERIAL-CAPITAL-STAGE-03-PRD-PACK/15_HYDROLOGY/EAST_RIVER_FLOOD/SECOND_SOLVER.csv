@@ -1,0 +1,9 @@
+﻿id,scenario,moat_max,south_meadow,east_meadow,river_highest,river_at_W17,spill_Mm3,hours_moat_above_63,balance_error
+P01,200 mm dalam 24 jam,62.57,60.76,61.3,63.48,62.94,0.0,0.0,9e-15
+P02,200 mm dalam 6 jam,62.7,60.62,60.89,63.45,62.9,0.0,0.0,1e-13
+P03,"Badai kedua 200 mm, padang berisi sampai Y 62",62.68,62.49,62.7,63.5,62.97,0.0,0.0,1e-14
+P11,"200 mm dalam 24 jam, kapasitas palung 231",62.6,61.32,61.57,64.06,63.34,0.185,0.0,4e-14
+P52,"6 jam, puncak sungai bersamaan dengan puncak hujan",63.16,61.18,61.95,63.73,63.23,0.0,2.7,2e-14
+P60,"Pembanding lama: 24 jam, debit tetap 250",62.67,61.52,62.21,63.7,63.19,0.0,0.0,6e-13
+P61,"Pembanding lama: 6 jam, debit tetap 250",63.16,61.44,62.0,63.73,63.23,0.0,2.7,9e-13
+P71,"Satu bukaan W21 macet, tanpa cadangan",62.65,60.65,61.78,63.4,62.84,0.0,0.0,2e-14

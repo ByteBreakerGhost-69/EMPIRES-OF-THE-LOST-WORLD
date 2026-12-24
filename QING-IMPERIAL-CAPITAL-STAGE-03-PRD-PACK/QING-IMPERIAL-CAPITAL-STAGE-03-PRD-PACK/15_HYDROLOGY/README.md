@@ -4,11 +4,12 @@ Status: **PROPOSED**. Folder ini mendukung [ADR-007](../../../docs/decisions/ADR
 
 ## Mulai membaca
 1. **[Sistem C revisi 1](SYSTEM_C_REVISION_1/REVISION-REPORT.md)**, rancangan draf yang terbaru
-2. **[Audit akhir dan kesiapan ADR-007](SYSTEM_C_FINAL_REVIEW/ADR-007-DECISION-READINESS-REPORT.md): REQUIRES REVISION**
-3. [Cadangan banjir yang diperbesar](SYSTEM_C_RESERVE/FLOOD-RESERVE-REPORT.md), rancangan yang diaudit
-4. [Rancangan Sistem C](SYSTEM_C_FLOOD_RELIEF/SYSTEM-C-DESIGN-REPORT.md)
-5. [Perbandingan Sistem C dan D](SYSTEM_C_VS_D/C-VS-D-COMPARATIVE-REPORT.md)
-6. [Rencana induk](CAPITAL-HYDROLOGY-MASTERPLAN.md), dengan daftar dokumen lainnya
+2. **[Debit dan luapan Sungai Timur](EAST_RIVER_FLOOD/EAST-RIVER-FLOOD-REPORT.md)**
+3. **[Audit akhir dan kesiapan ADR-007](SYSTEM_C_FINAL_REVIEW/ADR-007-DECISION-READINESS-REPORT.md): REQUIRES REVISION**
+4. [Cadangan banjir yang diperbesar](SYSTEM_C_RESERVE/FLOOD-RESERVE-REPORT.md), rancangan yang diaudit
+5. [Rancangan Sistem C](SYSTEM_C_FLOOD_RELIEF/SYSTEM-C-DESIGN-REPORT.md)
+6. [Perbandingan Sistem C dan D](SYSTEM_C_VS_D/C-VS-D-COMPARATIVE-REPORT.md)
+7. [Rencana induk](CAPITAL-HYDROLOGY-MASTERPLAN.md), dengan daftar dokumen lainnya
 
 ## Yang diperlukan skrip
 Semuanya ada di repository. Tidak ada file dari luar.
@@ -58,7 +59,7 @@ python water_maps.py --cache D:\hasil-dasar --out .
 
 Simulasi badai adalah langkah yang paling lama, beberapa menit pada komputer dengan 8 inti. Folder hasilnya tidak disimpan di Git karena bisa dibuat ulang; ringkasannya ada di `FLOOD_SCENARIOS.csv`.
 
-Studi lanjutan punya perintahnya sendiri: [C dan D](SYSTEM_C_VS_D/README.md), [Sistem C](SYSTEM_C_FLOOD_RELIEF/README.md), [cadangan banjir](SYSTEM_C_RESERVE/README.md), [audit akhir](SYSTEM_C_FINAL_REVIEW/README.md), dan [revisi 1](SYSTEM_C_REVISION_1/README.md).
+Studi lanjutan punya perintahnya sendiri: [C dan D](SYSTEM_C_VS_D/README.md), [Sistem C](SYSTEM_C_FLOOD_RELIEF/README.md), [cadangan banjir](SYSTEM_C_RESERVE/README.md), [audit akhir](SYSTEM_C_FINAL_REVIEW/README.md), [revisi 1](SYSTEM_C_REVISION_1/README.md), dan [Sungai Timur](EAST_RIVER_FLOOD/README.md).
 
 ## Tes
 | Folder | Berkas tes | Jumlah |
@@ -71,7 +72,8 @@ Studi lanjutan punya perintahnya sendiri: [C dan D](SYSTEM_C_VS_D/README.md), [S
 | `15_HYDROLOGY/SYSTEM_C_RESERVE` | `test_reserve.py` | 18 |
 | `15_HYDROLOGY/SYSTEM_C_FINAL_REVIEW` | `test_final_review.py` | 18 |
 | `15_HYDROLOGY/SYSTEM_C_REVISION_1` | `test_revision.py` | 17 |
-| **Jumlah** | | **218** |
+| `15_HYDROLOGY/EAST_RIVER_FLOOD` | `test_river.py` | 17 |
+| **Jumlah** | | **235** |
 
 Setiap berkas dijalankan dengan `python nama_berkas.py` dari foldernya. Validator proyek dijalankan dari akar repository:
 

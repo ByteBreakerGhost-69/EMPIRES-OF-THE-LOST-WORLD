@@ -8,6 +8,7 @@ Air masuk di barat laut dan turun bertahap ke Sungai Timur. Kota tidak memakai s
 
 ## Dokumen
 - **[Sistem C revisi 1](SYSTEM_C_REVISION_1/REVISION-REPORT.md)**, rancangan draf yang terbaru
+- **[Debit dan luapan Sungai Timur](EAST_RIVER_FLOOD/EAST-RIVER-FLOOD-REPORT.md)**, dengan keputusan pemilik
 - **[Audit akhir dan kesiapan ADR-007](SYSTEM_C_FINAL_REVIEW/ADR-007-DECISION-READINESS-REPORT.md): REQUIRES REVISION**
 - [Cadangan banjir yang diperbesar](SYSTEM_C_RESERVE/FLOOD-RESERVE-REPORT.md), rancangan yang diaudit
 - [Rancangan Sistem C dan pengaman banjir pertama](SYSTEM_C_FLOOD_RELIEF/SYSTEM-C-DESIGN-REPORT.md)
@@ -41,7 +42,8 @@ Rincian jaringan normal ada di [WATER_REGISTER.csv](WATER_REGISTER.csv). Untuk p
 | **Fakta dari sumber sekunder** | Urutan aliran: parit utara, Tielingzha, Shichahai, Sanhaizha, Beihai, Shuangpaiguanzha, moat, lalu Changpu dan Tonghui |
 | | Pintu Chengqing atas berada di Jembatan Wanning; ruas sampai pintu bawah turun sekitar 2 m |
 | | Kota miring dari barat laut ke tenggara; tanah istana turun dari 46,05 m ke 44,28 m |
-| **Asumsi desain** | Debit 2 m³/detik, kekasaran, penguapan 5 mm dan rembesan 2 mm per hari, bentuk kotak danau |
+| **Keputusan pemilik** | Debit Sungai Timur: normal 15 dan puncak 250 m³/detik |
+| **Asumsi desain** | Pasokan kota 2 m³/detik, bentuk gelombang banjir, kekasaran, penguapan 5 mm dan rembesan 2 mm per hari, bentuk kotak danau |
 | **Usulan proyek** | Reservoir bertanggul, sekat moat di Shenwumen, irigasi, kolam selatan, pelimpah darurat, buangan ke Sungai Timur |
 
 Elevasi mutlak muka air danau dan moat yang asli **tidak ditemukan**. Selisih antartingkat di sini adalah rancangan, bukan rekonstruksi.
