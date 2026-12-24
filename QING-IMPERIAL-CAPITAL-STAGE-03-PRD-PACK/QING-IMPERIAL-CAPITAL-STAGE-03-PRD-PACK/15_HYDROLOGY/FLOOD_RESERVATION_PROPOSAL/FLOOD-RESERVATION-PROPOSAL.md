@@ -152,7 +152,7 @@ Ketinggian dan kondisi tanah **belum diperiksa di zona mana pun**. Uji tambahan 
 
 Reservasi, koridor, jalur limpasan, dan patokan survei sudah diputuskan. Yang masih menunggu keputusan:
 
-- Penerima air di hilir, atau tepi dunia sebagai batas simulasi.
+- Pengesahan penerima air di hilir. Pemilik memutuskan merancangnya; [usulannya](../SOUTHERN_RECEIVER/SOUTHERN-RECEIVER-PROPOSAL.md) memakai 53,8 km² di D2 dan belum termasuk reservasi. Tunggu keputusan itu sebelum memilih lokasi permukiman di D2.
 - Syarat batas resmi untuk Bedrock.
 
 ## 10. Data

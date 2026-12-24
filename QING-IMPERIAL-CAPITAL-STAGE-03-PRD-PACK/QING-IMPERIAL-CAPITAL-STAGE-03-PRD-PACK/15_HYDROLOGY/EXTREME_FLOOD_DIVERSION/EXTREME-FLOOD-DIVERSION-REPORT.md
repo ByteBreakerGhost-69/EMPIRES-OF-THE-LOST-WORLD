@@ -2,6 +2,8 @@
 
 Tanggal: 24 Desember 2026. Status: **PROPOSED**. ADR-007 tetap **Proposed** dan **REQUIRES REVISION**. Dasar: commit `1905bfb`, [laporan debit Sungai Timur](../EAST_RIVER_FLOOD/EAST-RIVER-FLOOD-REPORT.md). Data kanonis, bangunan, dan ADR yang sudah diterima tidak diubah.
 
+> **Sesudah laporan ini:** angka di bawah mengandaikan tepi selatan selalu Y 62, jadi air bisa keluar tanpa batas. [Proposal penerima hilir](../SOUTHERN_RECEIVER/SOUTHERN-RECEIVER-PROPOSAL.md) menggantikan andaian itu. Tanpa penerima, kegagalan hulu total menaikkan moat ke 64,40, bukan 62,88. Hasil di bawah tetap tersimpan.
+
 ## 1. Jawaban singkat
 
 | Pertanyaan | Jawaban |

@@ -7,11 +7,12 @@ Status: **PROPOSED**. Folder ini mendukung [ADR-007](../../../docs/decisions/ADR
 2. **[Debit dan luapan Sungai Timur](EAST_RIVER_FLOOD/EAST-RIVER-FLOOD-REPORT.md)**
 3. **[Pengalihan banjir ekstrem dan batas luar peta](EXTREME_FLOOD_DIVERSION/EXTREME-FLOOD-DIVERSION-REPORT.md)**
 4. **[Usulan reservasi lahan di dunia Java](FLOOD_RESERVATION_PROPOSAL/FLOOD-RESERVATION-PROPOSAL.md)**
-5. **[Audit akhir dan kesiapan ADR-007](SYSTEM_C_FINAL_REVIEW/ADR-007-DECISION-READINESS-REPORT.md): REQUIRES REVISION**
-6. [Cadangan banjir yang diperbesar](SYSTEM_C_RESERVE/FLOOD-RESERVE-REPORT.md), rancangan yang diaudit
-7. [Rancangan Sistem C](SYSTEM_C_FLOOD_RELIEF/SYSTEM-C-DESIGN-REPORT.md)
-8. [Perbandingan Sistem C dan D](SYSTEM_C_VS_D/C-VS-D-COMPARATIVE-REPORT.md)
-9. [Rencana induk](CAPITAL-HYDROLOGY-MASTERPLAN.md), dengan daftar dokumen lainnya
+5. **[Penerima air di hilir](SOUTHERN_RECEIVER/SOUTHERN-RECEIVER-PROPOSAL.md)**
+6. **[Audit akhir dan kesiapan ADR-007](SYSTEM_C_FINAL_REVIEW/ADR-007-DECISION-READINESS-REPORT.md): REQUIRES REVISION**
+7. [Cadangan banjir yang diperbesar](SYSTEM_C_RESERVE/FLOOD-RESERVE-REPORT.md), rancangan yang diaudit
+8. [Rancangan Sistem C](SYSTEM_C_FLOOD_RELIEF/SYSTEM-C-DESIGN-REPORT.md)
+9. [Perbandingan Sistem C dan D](SYSTEM_C_VS_D/C-VS-D-COMPARATIVE-REPORT.md)
+10. [Rencana induk](CAPITAL-HYDROLOGY-MASTERPLAN.md), dengan daftar dokumen lainnya
 
 ## Yang diperlukan skrip
 Semuanya ada di repository. Tidak ada file dari luar.
@@ -61,7 +62,7 @@ python water_maps.py --cache D:\hasil-dasar --out .
 
 Simulasi badai adalah langkah yang paling lama, beberapa menit pada komputer dengan 8 inti. Folder hasilnya tidak disimpan di Git karena bisa dibuat ulang; ringkasannya ada di `FLOOD_SCENARIOS.csv`.
 
-Studi lanjutan punya perintahnya sendiri: [C dan D](SYSTEM_C_VS_D/README.md), [Sistem C](SYSTEM_C_FLOOD_RELIEF/README.md), [cadangan banjir](SYSTEM_C_RESERVE/README.md), [audit akhir](SYSTEM_C_FINAL_REVIEW/README.md), [revisi 1](SYSTEM_C_REVISION_1/README.md), [Sungai Timur](EAST_RIVER_FLOOD/README.md), [pengalihan banjir ekstrem](EXTREME_FLOOD_DIVERSION/README.md), dan [reservasi lahan](FLOOD_RESERVATION_PROPOSAL/README.md).
+Studi lanjutan punya perintahnya sendiri: [C dan D](SYSTEM_C_VS_D/README.md), [Sistem C](SYSTEM_C_FLOOD_RELIEF/README.md), [cadangan banjir](SYSTEM_C_RESERVE/README.md), [audit akhir](SYSTEM_C_FINAL_REVIEW/README.md), [revisi 1](SYSTEM_C_REVISION_1/README.md), [Sungai Timur](EAST_RIVER_FLOOD/README.md), [pengalihan banjir ekstrem](EXTREME_FLOOD_DIVERSION/README.md), [reservasi lahan](FLOOD_RESERVATION_PROPOSAL/README.md), dan [penerima hilir](SOUTHERN_RECEIVER/README.md).
 
 ## Tes
 | Folder | Berkas tes | Jumlah |
@@ -77,7 +78,8 @@ Studi lanjutan punya perintahnya sendiri: [C dan D](SYSTEM_C_VS_D/README.md), [S
 | `15_HYDROLOGY/EAST_RIVER_FLOOD` | `test_river.py` | 17 |
 | `15_HYDROLOGY/EXTREME_FLOOD_DIVERSION` | `test_diversion.py` | 17 |
 | `15_HYDROLOGY/FLOOD_RESERVATION_PROPOSAL` | `test_reservation.py` | 18 |
-| **Jumlah** | | **270** |
+| `15_HYDROLOGY/SOUTHERN_RECEIVER` | `test_receiver.py` | 18 |
+| **Jumlah** | | **288** |
 
 Setiap berkas dijalankan dengan `python nama_berkas.py` dari foldernya. Validator proyek dijalankan dari akar repository:
 

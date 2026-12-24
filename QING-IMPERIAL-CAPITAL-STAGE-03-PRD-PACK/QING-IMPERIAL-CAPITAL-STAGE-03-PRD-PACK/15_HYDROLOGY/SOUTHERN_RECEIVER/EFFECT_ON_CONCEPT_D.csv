@@ -1,0 +1,13 @@
+﻿case_of_D,scenario,moat_edge_at_62,moat_with_receiver,river_edge_at_62,river_with_receiver,verdict_before,verdict_with_receiver
+D01,Pengalihan bekerja,62.64,62.66,63.22,63.23,TERPENUHI,TERPENUHI
+D02,Kapasitas pengalihan 75%,62.64,62.66,63.29,63.3,TERPENUHI,TERPENUHI
+D03,Kapasitas pengalihan 50%,62.64,62.66,63.42,63.43,TERPENUHI,TERPENUHI
+D04,Pengalihan hulu gagal total,62.88,62.92,65.22,65.22,MELUAP,MELUAP
+D05,Jalur timur tersumbat,62.64,62.66,63.29,63.3,TERPENUHI,TERPENUHI
+D06,Tampungan luar sudah penuh,62.66,62.68,63.67,63.89,TERPENUHI,TERPENUHI
+D07,Pengalihan hulu dan jalur timur gagal bersamaan,64.61,64.56,67.34,67.33,"GAGAL, moat di atas 63","GAGAL, moat di atas 63"
+D08,Kapasitas palung kota 231,62.65,62.66,63.43,63.44,TERPENUHI,TERPENUHI
+D09,Sungai dan hilir di Y 64,62.69,62.66,64.0,64.0,TERPENUHI,TERPENUHI
+D10,"Kota sudah basah: padang terisi, limpasan naik 20%, got setengah tersumbat",62.91,62.93,63.29,63.31,TERPENUHI,TERPENUHI
+D11,Banjir surut dua kali lebih lambat,62.64,62.66,63.22,63.23,TERPENUHI,TERPENUHI
+D21,Badai rancangan 250 dengan bendung,62.56,62.59,62.88,62.9,TERPENUHI,TERPENUHI

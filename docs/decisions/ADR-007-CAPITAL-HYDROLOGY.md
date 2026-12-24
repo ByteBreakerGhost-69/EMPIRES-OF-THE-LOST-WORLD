@@ -97,7 +97,7 @@ Untuk banjir di atas 250 m³/detik, [studi pengalihan](../../QING-IMPERIAL-CAPIT
 
 - Semuanya di luar peta kota tetapi di dalam batas dunia Java. **Di dunia Bedrock wilayah itu tidak ada**, jadi pengalihan hanya syarat batas.
 - Letak, ukuran, dan ketinggian tanahnya asumsi rancangan, bukan hasil survei dan bukan fakta sejarah.
-- Penerima air sesudah tepi selatan dunia Java tidak ada dalam data proyek.
+- Penerima air sesudah tepi selatan dunia Java tidak ada dalam data proyek. Pemilik memutuskan merancangnya; [proposal penerima hilir](../../QING-IMPERIAL-CAPITAL-STAGE-03-PRD-PACK/QING-IMPERIAL-CAPITAL-STAGE-03-PRD-PACK/15_HYDROLOGY/SOUTHERN_RECEIVER/SOUTHERN-RECEIVER-PROPOSAL.md) menyarankan kanal, telaga, dan dataran seluas 53,8 km² di dalam batas Java. Belum disahkan.
 - Pemilik mencadangkan 110 km² itu, ditambah 11,2 km² koridor dan jalur limpasan (jumlah bersih 120,995, dibulatkan 121,0 km²), sebagai `PROVISIONAL FLOOD MANAGEMENT RESERVATION`, hanya di dunia Java, lewat [proposal terpisah](../../QING-IMPERIAL-CAPITAL-STAGE-03-PRD-PACK/QING-IMPERIAL-CAPITAL-STAGE-03-PRD-PACK/15_HYDROLOGY/FLOOD_RESERVATION_PROPOSAL/FLOOD-RESERVATION-PROPOSAL.md). Reservasi itu tidak mengesahkan alternatif D.
 - Patokan survei yang diterima pemilik: tanah tampungan paling banyak 1 blok di atas andaian. Surveinya belum dilakukan.
 
@@ -144,6 +144,7 @@ Bentuk akhir danau, lebar akhir moat, bentuk moat di Wumen, letak sumur dan got 
 - **Kapasitas nominal 306 tidak meluap.** Pada kapasitas 231, sungai meluap 4 sampai 6 jam di ujung utara, ke ladang di barat dan ke luar peta di timur. Tidak ada bangunan bernama yang terkena.
 - **Bila pengalihan 2.200 di luar peta gagal, 130,5 juta m³ harus pergi lewat tepi timur.** Bila lahan di timur tidak bisa menampungnya, seluruh kota terendam.
 - **Studi pengalihan, alternatif D, banjir 2.200:** moat 62,64 dan sungai 63,22 bila pengalihan bekerja, juga pada kapasitas 50% (62,64 dan 63,42). Delapan dari sepuluh skenario wajib terpenuhi.
+- **Dengan penerima hilir, delapan skenario itu tetap terpenuhi.** Tanpa penerima, dan bila tepi selatan hanya dilewati aliran normal, kegagalan hulu menaikkan moat ke 64,40.
 - **Dua tidak teratasi.** Bila pengalihan hulu gagal total, sungai naik ke 65,22 dan 156,8 juta m³ melewati tepi timur dalam 168 jam. Bila jalur timur ikut gagal, moat naik ke 64,61 dan seluruh kota terendam.
 - Rincian: [laporan debit dan luapan](../../QING-IMPERIAL-CAPITAL-STAGE-03-PRD-PACK/QING-IMPERIAL-CAPITAL-STAGE-03-PRD-PACK/15_HYDROLOGY/EAST_RIVER_FLOOD/EAST-RIVER-FLOOD-REPORT.md).
 - Rincian: [laporan cadangan banjir](../../QING-IMPERIAL-CAPITAL-STAGE-03-PRD-PACK/QING-IMPERIAL-CAPITAL-STAGE-03-PRD-PACK/15_HYDROLOGY/SYSTEM_C_RESERVE/FLOOD-RESERVE-REPORT.md), [rancangan Sistem C](../../QING-IMPERIAL-CAPITAL-STAGE-03-PRD-PACK/QING-IMPERIAL-CAPITAL-STAGE-03-PRD-PACK/15_HYDROLOGY/SYSTEM_C_FLOOD_RELIEF/SYSTEM-C-DESIGN-REPORT.md), dan [asumsinya](../../QING-IMPERIAL-CAPITAL-STAGE-03-PRD-PACK/QING-IMPERIAL-CAPITAL-STAGE-03-PRD-PACK/15_HYDROLOGY/SYSTEM_C_RESERVE/README.md).
@@ -160,7 +161,7 @@ Bentuk akhir danau, lebar akhir moat, bentuk moat di Wumen, letak sumur dan got 
 | 4 | 200 mm dalam 6 jam | **BLOCKER** | 63,18 pada uji Y 64, dan 63,11 bila puncak sungai 250 datang bersamaan. Hanya 62,64 bila puncaknya datang 6 jam sesudah puncak hujan; selang itu asumsi |
 | 5 | Badai kedua saat padang masih berisi | **BLOCKER** | 63,34 pada uji Y 64. Pada gelombang 250: 62,66 untuk hujan 24 jam, tetapi 63,13 untuk hujan 6 jam |
 | 6 | Katup sungai dan redundansinya | **BLOCKER** | 64,00 tanpa cadangan pada uji Y 64; 62,63 pada gelombang 250. Dua katup berurutan di setiap mulut belum digambar |
-| 7 | Kapasitas dan debit Sungai Timur | **BLOCKER** | Debit sudah ditetapkan. Masih terbuka: kapasitas palung yang tidak pasti (231 sampai 365), muka air di hilir peta, serta pengalihan ekstrem. Alternatif D sudah direkomendasikan, tetapi tanahnya belum disurvei, penerima di hilir tidak ada, dan kegagalan hulu total belum teratasi |
+| 7 | Kapasitas dan debit Sungai Timur | **BLOCKER** | Debit sudah ditetapkan. Masih terbuka: kapasitas palung yang tidak pasti (231 sampai 365), muka air di hilir peta, serta pengalihan ekstrem. Alternatif D sudah direkomendasikan, tetapi tanahnya belum disurvei, penerima di hilir baru berupa proposal, dan kegagalan hulu total belum teratasi |
 
 **ADR-007 belum selesai.** Mitigasi 1 bergantung pada blocker 6. Syarat mitigasi 3, debit di bawah 99 m³/detik, terpenuhi pada debit normal 15; selama gelombang banjir, W27 menunggu sungai surut. Durasi hujan dan jarak antarbadai tetap keputusan pemilik.
 

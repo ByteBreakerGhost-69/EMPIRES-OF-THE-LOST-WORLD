@@ -290,7 +290,7 @@ Baris 100 mm di daftar konflik adalah saran lama yang tidak ikut diperbarui. **Y
 - [ ] Durasi badai rancangan: 24 jam saja, atau juga 6 jam. Dan jarak antarbadai
 - [x] Debit Sungai Timur sendiri: normal 15, puncak 250 (24 Desember 2026)
 - [ ] Muka air di hilir peta, sekarang diandaikan tetap Y 62
-- [ ] Pengalihan banjir di atas 250 m³/detik di luar peta. [Alternatif D](../EXTREME_FLOOD_DIVERSION/EXTREME-FLOOD-DIVERSION-REPORT.md) direkomendasikan; lahannya [dicadangkan sementara](../FLOOD_RESERVATION_PROPOSAL/FLOOD-RESERVATION-PROPOSAL.md). Survei tanah, penerima di hilir, dan batas Bedrock belum selesai
+- [ ] Pengalihan banjir di atas 250 m³/detik di luar peta. [Alternatif D](../EXTREME_FLOOD_DIVERSION/EXTREME-FLOOD-DIVERSION-REPORT.md) direkomendasikan; lahannya [dicadangkan sementara](../FLOOD_RESERVATION_PROPOSAL/FLOOD-RESERVATION-PROPOSAL.md). [Penerima di hilir](../SOUTHERN_RECEIVER/SOUTHERN-RECEIVER-PROPOSAL.md) baru diusulkan. Survei tanah dan batas Bedrock belum selesai
 - [ ] Dua katup berurutan di W17, W21, D05, I1b, I03, W24, dan W27
 - [ ] Dua saluran tertutup halaman Shouhuang masuk ADR-008
 - [ ] Pelimpah kedua untuk reservoir
