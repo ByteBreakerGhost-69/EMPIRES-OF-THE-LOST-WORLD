@@ -1,28 +1,28 @@
 ﻿zone,class,name,status,part,local_x0,local_x1,local_z0,local_z1,world_x0,world_x1,world_z0,world_z1,zone_km2,settlements,note
 K,Peta kota,"Peta kota, sama dengan dunia Bedrock",kanonis,1,0,5000,0,10000,21500,26500,-5000,5000,50.0,tidak berlaku,Tidak diubah oleh proposal ini
-R1,Lahan kandidat dalam reservasi,Calon retensi barat,PROVISIONAL FLOOD MANAGEMENT RESERVATION,1,-2300,4300,-9700,-2700,19200,25800,-14700,-7700,46.2,penempatan final ditunda,"Tanah diandaikan Y 60,5"
-R2,Lahan kandidat dalam reservasi,Calon retensi timur,PROVISIONAL FLOOD MANAGEMENT RESERVATION,1,5200,7400,-9700,-2700,26700,28900,-14700,-7700,15.4,penempatan final ditunda,"Tanah diandaikan Y 60,5"
-R3,Lahan kandidat dalam reservasi,Calon dataran banjir timur,PROVISIONAL FLOOD MANAGEMENT RESERVATION,1,5200,7400,-2500,9900,26700,28900,-7500,4900,27.28,penempatan final ditunda,"Tanah diandaikan Y 61,5 turun ke 60,5"
-R4,Lahan kandidat dalam reservasi,Calon telaga tenggara,PROVISIONAL FLOOD MANAGEMENT RESERVATION,1,5200,7400,10200,19700,26700,28900,5200,14700,20.9,penempatan final ditunda,Tanah diandaikan Y 60
-J1,Koridor pengalihan kandidat,Kolam bendung utara dan ambangnya,"usulan, bukan reservasi",1,4650,4950,-4000,-2000,26150,26450,-9000,-7000,1.555,penempatan final ditunda,"Pembagi air ke R1, R2, dan R3"
-J1,Koridor pengalihan kandidat,Kolam bendung utara dan ambangnya,"usulan, bukan reservasi",2,4300,4650,-4000,-2700,25800,26150,-9000,-7700,1.555,penempatan final ditunda,"Pembagi air ke R1, R2, dan R3"
-J1,Koridor pengalihan kandidat,Kolam bendung utara dan ambangnya,"usulan, bukan reservasi",3,4950,5200,-4000,-2000,26450,26700,-9000,-7000,1.555,penempatan final ditunda,"Pembagi air ke R1, R2, dan R3"
-J2,Koridor pengalihan kandidat,Sungai dari bendung ke peta kota,"usulan, bukan reservasi",1,4700,4900,-2000,0,26200,26400,-7000,-5000,0.4,penempatan final ditunda,"Perpanjangan sungai, belum kanonis"
-J3,Koridor pengalihan kandidat,Penghubung R2 ke R3,"usulan, bukan reservasi",1,5200,7400,-2700,-2500,26700,28900,-7700,-7500,0.44,penempatan final ditunda,Pengosongan retensi timur
-J4,Koridor pengalihan kandidat,Penghubung R3 ke R4,"usulan, bukan reservasi",1,5200,7400,9900,10200,26700,28900,4900,5200,0.66,penempatan final ditunda,Aliran dataran ke telaga
-J5,Koridor pengalihan kandidat,Sungai hilir,"usulan, bukan reservasi",1,4700,4900,10000,20000,26200,26400,5000,15000,2.0,penempatan final ditunda,Lebar air 81 ditambah tepi; penerima sesudah tepi selatan tidak ada datanya
-L1,Jalur limpasan,Limpasan di atas tanggul utara,"usulan, bukan reservasi",1,4450,5200,-2000,0,25950,26700,-7000,-5000,1.1,penempatan final ditunda,"Bekerja bila pengalihan hulu gagal; menuju kota, bukan jalur aman"
-L2,Jalur limpasan,Limpasan tepi timur sungai,"usulan, bukan reservasi",1,5000,5200,0,10000,26500,26700,-5000,5000,5.0,penempatan final ditunda,Air di atas Y 64 menuju R3 dan R4
-L2,Jalur limpasan,Limpasan tepi timur sungai,"usulan, bukan reservasi",2,4900,5200,10000,20000,26400,26700,5000,15000,5.0,penempatan final ditunda,Air di atas Y 64 menuju R3 dan R4
-L3,Jalur limpasan,Pelimpah telaga ke tepi selatan,"usulan, bukan reservasi",1,6800,7000,19700,20000,28300,28500,14700,15000,0.06,penempatan final ditunda,Ambang Y 62 selebar 130
-U1,Belum dapat dipastikan,Hulu bendung,"usulan, bukan reservasi",1,4300,5200,-10000,-4000,25800,26700,-15000,-9000,5.4,penempatan final ditunda,Tanggul pengarah banjir belum dirancang
-U2,Belum dapat dipastikan,"Antara bendung, retensi, dan kota","usulan, bukan reservasi",1,-2500,5200,-2700,0,19000,26700,-7700,-5000,18.905,penempatan final ditunda,Sebaran air bila bendung gagal belum dimodelkan; jalan ke utara belum ditetapkan
-U3,Belum dapat dipastikan,Pinggiran tampungan dan tepi dunia,"usulan, bukan reservasi",1,-2500,-2300,-10000,-2700,19000,19200,-15000,-7700,7.7,penempatan final ditunda,Tapak tanggul Y 65 belum dirancang
-U3,Belum dapat dipastikan,Pinggiran tampungan dan tepi dunia,"usulan, bukan reservasi",2,-2300,4300,-10000,-9700,19200,25800,-15000,-14700,7.7,penempatan final ditunda,Tapak tanggul Y 65 belum dirancang
-U3,Belum dapat dipastikan,Pinggiran tampungan dan tepi dunia,"usulan, bukan reservasi",3,5200,7500,-10000,-9700,26700,29000,-15000,-14700,7.7,penempatan final ditunda,Tapak tanggul Y 65 belum dirancang
-U3,Belum dapat dipastikan,Pinggiran tampungan dan tepi dunia,"usulan, bukan reservasi",4,7400,7500,-10000,20000,28900,29000,-15000,15000,7.7,penempatan final ditunda,Tapak tanggul Y 65 belum dirancang
-U3,Belum dapat dipastikan,Pinggiran tampungan dan tepi dunia,"usulan, bukan reservasi",5,5200,7400,19700,20000,26700,28900,14700,15000,7.7,penempatan final ditunda,Tapak tanggul Y 65 belum dirancang
-U4,Belum dapat dipastikan,Tepi barat sungai hilir,"usulan, bukan reservasi",1,4500,4700,10000,20000,26000,26200,5000,15000,2.0,penempatan final ditunda,Lebar sempadan belum ditetapkan
-U5,Belum dapat dipastikan,Jalur air masuk dari barat,"usulan, bukan reservasi",1,-2500,0,1550,1750,19000,21500,-3450,-3250,0.5,penempatan final ditunda,Rute pasokan ke W01 di luar peta belum digambar
-D1,Masih dapat dikembangkan,Barat kota,"usulan, bukan reservasi",1,-2500,0,0,10000,19000,21500,-5000,5000,24.5,calon lokasi boleh dicari; final menunggu survei,Tidak dipakai alternatif D
-D2,Masih dapat dikembangkan,Barat daya,"usulan, bukan reservasi",1,-2500,4500,10000,20000,19000,26000,5000,15000,70.0,calon lokasi boleh dicari; final menunggu survei,Tidak dipakai alternatif D
+R1,Tampungan kandidat,Calon retensi barat,PROVISIONAL FLOOD MANAGEMENT RESERVATION,1,-2300,4300,-9700,-2700,19200,25800,-14700,-7700,46.2,penempatan final ditunda,"Tanah diandaikan Y 60,5"
+R2,Tampungan kandidat,Calon retensi timur,PROVISIONAL FLOOD MANAGEMENT RESERVATION,1,5200,7400,-9700,-2700,26700,28900,-14700,-7700,15.4,penempatan final ditunda,"Tanah diandaikan Y 60,5"
+R3,Tampungan kandidat,Calon dataran banjir timur,PROVISIONAL FLOOD MANAGEMENT RESERVATION,1,5200,7400,-2500,9900,26700,28900,-7500,4900,27.28,penempatan final ditunda,"Tanah diandaikan Y 61,5 turun ke 60,5"
+R4,Tampungan kandidat,Calon telaga tenggara,PROVISIONAL FLOOD MANAGEMENT RESERVATION,1,5200,7400,10200,19700,26700,28900,5200,14700,20.9,penempatan final ditunda,Tanah diandaikan Y 60
+J1,Koridor pengalihan kandidat,Kolam bendung utara dan ambangnya,PROVISIONAL FLOOD MANAGEMENT RESERVATION,1,4650,4950,-4000,-2000,26150,26450,-9000,-7000,1.555,penempatan final ditunda,"Pembagi air ke R1, R2, dan R3"
+J1,Koridor pengalihan kandidat,Kolam bendung utara dan ambangnya,PROVISIONAL FLOOD MANAGEMENT RESERVATION,2,4300,4650,-4000,-2700,25800,26150,-9000,-7700,1.555,penempatan final ditunda,"Pembagi air ke R1, R2, dan R3"
+J1,Koridor pengalihan kandidat,Kolam bendung utara dan ambangnya,PROVISIONAL FLOOD MANAGEMENT RESERVATION,3,4950,5200,-4000,-2000,26450,26700,-9000,-7000,1.555,penempatan final ditunda,"Pembagi air ke R1, R2, dan R3"
+J2,Koridor pengalihan kandidat,Sungai dari bendung ke peta kota,PROVISIONAL FLOOD MANAGEMENT RESERVATION,1,4700,4900,-2000,0,26200,26400,-7000,-5000,0.4,penempatan final ditunda,"Perpanjangan sungai, belum kanonis"
+J3,Koridor pengalihan kandidat,Penghubung R2 ke R3,PROVISIONAL FLOOD MANAGEMENT RESERVATION,1,5200,7400,-2700,-2500,26700,28900,-7700,-7500,0.44,penempatan final ditunda,Pengosongan retensi timur
+J4,Koridor pengalihan kandidat,Penghubung R3 ke R4,PROVISIONAL FLOOD MANAGEMENT RESERVATION,1,5200,7400,9900,10200,26700,28900,4900,5200,0.66,penempatan final ditunda,Aliran dataran ke telaga
+J5,Koridor pengalihan kandidat,Sungai hilir,PROVISIONAL FLOOD MANAGEMENT RESERVATION,1,4700,4900,10000,20000,26200,26400,5000,15000,2.0,penempatan final ditunda,Lebar air 81 ditambah tepi; penerima sesudah tepi selatan tidak ada datanya
+L1,Jalur limpasan,Limpasan di atas tanggul utara,PROVISIONAL FLOOD MANAGEMENT RESERVATION,1,4450,5200,-2000,0,25950,26700,-7000,-5000,1.1,penempatan final ditunda,"Bekerja bila pengalihan hulu gagal; menuju kota, bukan jalur aman"
+L2,Jalur limpasan,Limpasan tepi timur sungai,PROVISIONAL FLOOD MANAGEMENT RESERVATION,1,5000,5200,0,10000,26500,26700,-5000,5000,5.0,penempatan final ditunda,Air di atas Y 64 menuju R3 dan R4
+L2,Jalur limpasan,Limpasan tepi timur sungai,PROVISIONAL FLOOD MANAGEMENT RESERVATION,2,4900,5200,10000,20000,26400,26700,5000,15000,5.0,penempatan final ditunda,Air di atas Y 64 menuju R3 dan R4
+L3,Jalur limpasan,Pelimpah telaga ke tepi selatan,PROVISIONAL FLOOD MANAGEMENT RESERVATION,1,6800,7000,19700,20000,28300,28500,14700,15000,0.06,penempatan final ditunda,Ambang Y 62 selebar 130
+U1,Belum dapat dipastikan,Hulu bendung,di luar reservasi,1,4300,5200,-10000,-4000,25800,26700,-15000,-9000,5.4,penempatan final ditunda,Tanggul pengarah banjir belum dirancang
+U2,Belum dapat dipastikan,"Antara bendung, retensi, dan kota",di luar reservasi,1,-2500,5200,-2700,0,19000,26700,-7700,-5000,18.905,penempatan final ditunda,Sebaran air bila bendung gagal belum dimodelkan; jalan ke utara belum ditetapkan
+U3,Belum dapat dipastikan,Pinggiran tampungan dan tepi dunia,di luar reservasi,1,-2500,-2300,-10000,-2700,19000,19200,-15000,-7700,7.7,penempatan final ditunda,Tapak tanggul Y 65 belum dirancang
+U3,Belum dapat dipastikan,Pinggiran tampungan dan tepi dunia,di luar reservasi,2,-2300,4300,-10000,-9700,19200,25800,-15000,-14700,7.7,penempatan final ditunda,Tapak tanggul Y 65 belum dirancang
+U3,Belum dapat dipastikan,Pinggiran tampungan dan tepi dunia,di luar reservasi,3,5200,7500,-10000,-9700,26700,29000,-15000,-14700,7.7,penempatan final ditunda,Tapak tanggul Y 65 belum dirancang
+U3,Belum dapat dipastikan,Pinggiran tampungan dan tepi dunia,di luar reservasi,4,7400,7500,-10000,20000,28900,29000,-15000,15000,7.7,penempatan final ditunda,Tapak tanggul Y 65 belum dirancang
+U3,Belum dapat dipastikan,Pinggiran tampungan dan tepi dunia,di luar reservasi,5,5200,7400,19700,20000,26700,28900,14700,15000,7.7,penempatan final ditunda,Tapak tanggul Y 65 belum dirancang
+U4,Belum dapat dipastikan,Tepi barat sungai hilir,di luar reservasi,1,4500,4700,10000,20000,26000,26200,5000,15000,2.0,penempatan final ditunda,Lebar sempadan belum ditetapkan
+U5,Belum dapat dipastikan,Jalur air masuk dari barat,di luar reservasi,1,-2500,0,1550,1750,19000,21500,-3450,-3250,0.5,penempatan final ditunda,Rute pasokan ke W01 di luar peta belum digambar
+D1,Masih dapat dikembangkan,Barat kota,di luar reservasi,1,-2500,0,0,10000,19000,21500,-5000,5000,24.5,calon lokasi boleh dicari; final menunggu survei,Tidak dipakai alternatif D
+D2,Masih dapat dikembangkan,Barat daya,di luar reservasi,1,-2500,4500,10000,20000,19000,26000,5000,15000,70.0,calon lokasi boleh dicari; final menunggu survei,Tidak dipakai alternatif D

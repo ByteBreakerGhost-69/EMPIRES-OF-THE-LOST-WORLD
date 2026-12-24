@@ -2,7 +2,7 @@
 
 - Status: **Proposed**, menunggu persetujuan pemilik proyek
 - Kesiapan: **REQUIRES REVISION** menurut [audit akhir](../../QING-IMPERIAL-CAPITAL-STAGE-03-PRD-PACK/QING-IMPERIAL-CAPITAL-STAGE-03-PRD-PACK/15_HYDROLOGY/SYSTEM_C_FINAL_REVIEW/ADR-007-DECISION-READINESS-REPORT.md). Tiga dari tujuh BLOCKER sudah dimitigasi dalam usulan revisi; empat masih terbuka. Debit Sungai Timur sudah ditetapkan pemilik
-- Riwayat, 23 Desember 2026: draf satu muka air Y 62 tidak disetujui; Sistem C dan D dibandingkan; **pemilik memilih Sistem C bertingkat sebagai dasar pengembangan**; pemilik lalu meminta cadangan banjir diperbesar; audit akhir menemukan tujuh BLOCKER; 24 Desember, pemilik meminta tiga kelompok perbaikan dimasukkan ke draf, lalu **menetapkan debit Sungai Timur: normal 15 dan puncak 250 m³/detik**, dan mencadangkan 110 km² di dunia Java sebagai kawasan kandidat. Tidak satu pun arahan itu mengesahkan ADR ini
+- Riwayat, 23 Desember 2026: draf satu muka air Y 62 tidak disetujui; Sistem C dan D dibandingkan; **pemilik memilih Sistem C bertingkat sebagai dasar pengembangan**; pemilik lalu meminta cadangan banjir diperbesar; audit akhir menemukan tujuh BLOCKER; 24 Desember, pemilik meminta tiga kelompok perbaikan dimasukkan ke draf, lalu **menetapkan debit Sungai Timur: normal 15 dan puncak 250 m³/detik**, dan mencadangkan 121 km² di dunia Java sebagai kawasan kandidat. Tidak satu pun arahan itu mengesahkan ADR ini
 - Tanggal: 2026-12-23
 - Pemilik keputusan: pemilik proyek
 - PRD terkait: Stage 03 PRD 07, 08, 19, 31; ADR-001, 002, 005, 012, 015; ADR-004 (belum ditulis); ADR-008 (Proposed)
@@ -98,7 +98,7 @@ Untuk banjir di atas 250 m³/detik, [studi pengalihan](../../QING-IMPERIAL-CAPIT
 - Semuanya di luar peta kota tetapi di dalam batas dunia Java. **Di dunia Bedrock wilayah itu tidak ada**, jadi pengalihan hanya syarat batas.
 - Letak, ukuran, dan ketinggian tanahnya asumsi rancangan, bukan hasil survei dan bukan fakta sejarah.
 - Penerima air sesudah tepi selatan dunia Java tidak ada dalam data proyek.
-- Pemilik mencadangkan 110 km² itu sebagai `PROVISIONAL FLOOD MANAGEMENT RESERVATION`, hanya di dunia Java, lewat [proposal terpisah](../../QING-IMPERIAL-CAPITAL-STAGE-03-PRD-PACK/QING-IMPERIAL-CAPITAL-STAGE-03-PRD-PACK/15_HYDROLOGY/FLOOD_RESERVATION_PROPOSAL/FLOOD-RESERVATION-PROPOSAL.md). Reservasi itu tidak mengesahkan alternatif D.
+- Pemilik mencadangkan 110 km² itu, ditambah 11,2 km² koridor dan jalur limpasan, sebagai `PROVISIONAL FLOOD MANAGEMENT RESERVATION`, hanya di dunia Java, lewat [proposal terpisah](../../QING-IMPERIAL-CAPITAL-STAGE-03-PRD-PACK/QING-IMPERIAL-CAPITAL-STAGE-03-PRD-PACK/15_HYDROLOGY/FLOOD_RESERVATION_PROPOSAL/FLOOD-RESERVATION-PROPOSAL.md). Reservasi itu tidak mengesahkan alternatif D.
 
 ![Peta pengalihan](../../QING-IMPERIAL-CAPITAL-STAGE-03-PRD-PACK/QING-IMPERIAL-CAPITAL-STAGE-03-PRD-PACK/15_HYDROLOGY/EXTREME_FLOOD_DIVERSION/DIVERSION-MAP.svg)
 

@@ -4,13 +4,13 @@ Tanggal: 24 Desember 2026. Status dokumen: **proposal terpisah, menunggu tinjaua
 
 ## 1. Keputusan pemilik
 
-Pemilik memilih mencadangkan 110 km² tanah rendah di luar peta kota sebagai kawasan kandidat. Statusnya:
+Pemilik memilih mencadangkan 110 km² tanah rendah di luar peta kota sebagai kawasan kandidat, lalu menambahkan koridor pengalihan dan jalur limpasan, 11,2 km². Jumlahnya **121,0 km²**, dengan status:
 
 **PROVISIONAL FLOOD MANAGEMENT RESERVATION**
 
 | Yang diputuskan | Yang tidak diputuskan |
 |---|---|
-| Lahan R1–R4 dicadangkan sementara di dunia Java | Lahan itu cocok menampung air |
+| Zona R, J, dan L dicadangkan sementara di dunia Java | Lahan itu cocok menampung atau mengalirkan air |
 | Penempatan final permukiman ditunda di kawasan yang berpotensi berbenturan | Permukiman dihapus, dipindah, atau dikurangi |
 | Usulan ditinjau sebagai proposal | Alternatif D disahkan |
 
@@ -23,15 +23,18 @@ Pemilik memilih mencadangkan 110 km² tanah rendah di luar peta kota sebagai kaw
 
 | Penggunaan | Luas, km² | Bagian dari tanah di luar kota | Permukiman |
 |---|---|---|---|
-| **Lahan kandidat dalam reservasi (R1–R4)** | **109,8** | 43,9% | Penempatan final ditunda |
+| Tampungan kandidat (R1–R4) | 109,8 | 43,9% | Penempatan final ditunda |
 | Koridor pengalihan kandidat (J1–J5) | 5,1 | 2,0% | Penempatan final ditunda |
 | Jalur limpasan (L1–L3) | 6,2 | 2,5% | Penempatan final ditunda |
+| **Jumlah reservasi sementara** | **121,0** | **48,4%** | |
 | Belum dapat dipastikan (U1–U5) | 34,5 | 13,8% | Penempatan final ditunda |
 | **Masih dapat dikembangkan (D1–D2)** | **94,5** | 37,8% | Calon lokasi boleh dicari |
 | Peta kota | 50,0 | – | Tidak berlaku |
 | **Jumlah dunia Java wilayah Qing** | **300,0** | | |
 
-- **110 km² adalah pembulatan dari 109,8**, dan hanya mencakup tampungan. Koridor dan jalur limpasan, 11,2 km², berada di luarnya. Statusnya usulan, belum termasuk reservasi.
+- **110 km² adalah pembulatan dari 109,8**, yaitu tampungannya saja. Koridor dan jalur limpasan ditambahkan pemilik sesudahnya.
+- **Batas koridor dan jalur limpasan masih asumsi kerja.** Mencadangkannya tidak membuat letak atau lebarnya sudah pasti.
+- **Zona U di luar reservasi**, tetapi penempatan final permukiman di sana tetap ditunda.
 - **"Masih dapat dikembangkan" bukan "aman dari banjir".** Artinya hanya tidak dipakai alternatif D. Model tidak menghitung banjir di D1 dan D2.
 
 ## 3. Kawasan kandidat
@@ -45,7 +48,7 @@ Pemilik memilih mencadangkan 110 km² tanah rendah di luar peta kota sebagai kaw
 
 **Jalur pengalihan:** kolam bendung dan ambangnya (J1), sungai ke kota (J2), penghubung antartampungan (J3, J4), dan sungai hilir (J5).
 
-**Jalur limpasan:** di atas tanggul utara (L1), tepi timur sungai (L2), dan pelimpah telaga ke selatan (L3). L1 dan L2 bekerja saat pengalihan gagal atau tampungan penuh. **Keduanya bukan jalur aman.**
+**Jalur limpasan:** di atas tanggul utara (L1), tepi timur sungai (L2), dan pelimpah telaga ke selatan (L3). L1 dan L2 bekerja saat pengalihan gagal atau tampungan penuh. **Keduanya bukan jalur aman**, dan L1 menuju kota. Mencadangkan lahannya tidak mengatasi dua skenario yang gagal.
 
 Semua batas zona: [`RESERVATION_ZONES.csv`](RESERVATION_ZONES.csv).
 
@@ -115,8 +118,7 @@ Karena itu, patokan survei yang diusulkan adalah **paling banyak 1 blok di atas 
 
 ## 8. Yang ditinjau pemilik
 
-1. Apakah koridor dan jalur limpasan, 11,2 km², ikut dicadangkan di luar 109,8 km².
-2. Apakah patokan survei 1 blok diterima.
+- Apakah patokan survei 1 blok diterima.
 
 Hilir dan syarat batas resmi Bedrock juga masih menunggu keputusan.
 
