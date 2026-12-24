@@ -1,0 +1,24 @@
+﻿zone,class,km2,possible_conflict,treatment
+R1,Tampungan kandidat,46.2,tinggi: terendam saat banjir ekstrem,penempatan final ditunda
+R2,Tampungan kandidat,15.4,tinggi: terendam saat banjir ekstrem,penempatan final ditunda
+R3,Tampungan kandidat,27.28,tinggi: terendam saat banjir ekstrem,penempatan final ditunda
+R4,Tampungan kandidat,20.9,tinggi: terendam saat banjir ekstrem,penempatan final ditunda
+J1,Koridor pengalihan kandidat,1.555,tinggi: bendung atau sungai,penempatan final ditunda
+J2,Koridor pengalihan kandidat,0.4,tinggi: bendung atau sungai,penempatan final ditunda
+J3,Koridor pengalihan kandidat,0.44,tinggi: bendung atau sungai,penempatan final ditunda
+J4,Koridor pengalihan kandidat,0.66,tinggi: bendung atau sungai,penempatan final ditunda
+J5,Koridor pengalihan kandidat,2.0,tinggi: bendung atau sungai,penempatan final ditunda
+L1,Jalur limpasan,1.1,tinggi: limpasan,penempatan final ditunda
+L2,Jalur limpasan,5.0,tinggi: limpasan,penempatan final ditunda
+L3,Jalur limpasan,0.06,tinggi: limpasan,penempatan final ditunda
+U1,Belum dapat dipastikan,5.4,belum diketahui,penempatan final ditunda
+U2,Belum dapat dipastikan,18.905,belum diketahui,penempatan final ditunda
+U3,Belum dapat dipastikan,7.7,belum diketahui,penempatan final ditunda
+U4,Belum dapat dipastikan,0.1,belum diketahui,penempatan final ditunda
+U5,Belum dapat dipastikan,0.5,belum diketahui,penempatan final ditunda
+D1,Masih dapat dikembangkan,24.5,tidak dengan rancangan ini,calon lokasi boleh dicari; final menunggu survei
+D2,Masih dapat dikembangkan,14.82,tidak dengan rancangan ini,calon lokasi boleh dicari; final menunggu survei
+H1,Kawasan penerima hilir,21.6,tinggi: terendam saat banjir ekstrem,penempatan final ditunda
+H2,Kawasan penerima hilir,31.68,tinggi: terendam saat banjir ekstrem,penempatan final ditunda
+H3,Kawasan penerima hilir,0.47,tinggi: terendam saat banjir ekstrem,penempatan final ditunda
+A1,Ambang masuk penerima,3.33,tinggi: ambang masuk,penempatan final ditunda

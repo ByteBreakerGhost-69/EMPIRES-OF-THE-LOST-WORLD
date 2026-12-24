@@ -1,0 +1,281 @@
+{
+ "parent": "minecraft:block/block",
+ "textures": {
+  "porcelain": "empires:block/palace/porcelain",
+  "particle": "empires:block/palace/porcelain"
+ },
+ "elements": [
+  {
+   "from": [
+    1,
+    0,
+    1
+   ],
+   "to": [
+    7,
+    1,
+    7
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      9,
+      15,
+      15,
+      16
+     ],
+     "texture": "#porcelain"
+    },
+    "south": {
+     "uv": [
+      1,
+      15,
+      7,
+      16
+     ],
+     "texture": "#porcelain"
+    },
+    "west": {
+     "uv": [
+      1,
+      15,
+      7,
+      16
+     ],
+     "texture": "#porcelain"
+    },
+    "east": {
+     "uv": [
+      9,
+      15,
+      15,
+      16
+     ],
+     "texture": "#porcelain"
+    },
+    "up": {
+     "uv": [
+      1,
+      1,
+      7,
+      7
+     ],
+     "texture": "#porcelain"
+    },
+    "down": {
+     "uv": [
+      1,
+      9,
+      7,
+      15
+     ],
+     "texture": "#porcelain"
+    }
+   }
+  },
+  {
+   "from": [
+    9,
+    0,
+    1
+   ],
+   "to": [
+    15,
+    1,
+    7
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      1,
+      15,
+      7,
+      16
+     ],
+     "texture": "#porcelain"
+    },
+    "south": {
+     "uv": [
+      9,
+      15,
+      15,
+      16
+     ],
+     "texture": "#porcelain"
+    },
+    "west": {
+     "uv": [
+      1,
+      15,
+      7,
+      16
+     ],
+     "texture": "#porcelain"
+    },
+    "east": {
+     "uv": [
+      9,
+      15,
+      15,
+      16
+     ],
+     "texture": "#porcelain"
+    },
+    "up": {
+     "uv": [
+      9,
+      1,
+      15,
+      7
+     ],
+     "texture": "#porcelain"
+    },
+    "down": {
+     "uv": [
+      9,
+      9,
+      15,
+      15
+     ],
+     "texture": "#porcelain"
+    }
+   }
+  },
+  {
+   "from": [
+    1,
+    0,
+    9
+   ],
+   "to": [
+    7,
+    1,
+    15
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      9,
+      15,
+      15,
+      16
+     ],
+     "texture": "#porcelain"
+    },
+    "south": {
+     "uv": [
+      1,
+      15,
+      7,
+      16
+     ],
+     "texture": "#porcelain"
+    },
+    "west": {
+     "uv": [
+      9,
+      15,
+      15,
+      16
+     ],
+     "texture": "#porcelain"
+    },
+    "east": {
+     "uv": [
+      1,
+      15,
+      7,
+      16
+     ],
+     "texture": "#porcelain"
+    },
+    "up": {
+     "uv": [
+      1,
+      9,
+      7,
+      15
+     ],
+     "texture": "#porcelain"
+    },
+    "down": {
+     "uv": [
+      1,
+      1,
+      7,
+      7
+     ],
+     "texture": "#porcelain"
+    }
+   }
+  },
+  {
+   "from": [
+    9,
+    0,
+    9
+   ],
+   "to": [
+    15,
+    1,
+    15
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      1,
+      15,
+      7,
+      16
+     ],
+     "texture": "#porcelain"
+    },
+    "south": {
+     "uv": [
+      9,
+      15,
+      15,
+      16
+     ],
+     "texture": "#porcelain"
+    },
+    "west": {
+     "uv": [
+      9,
+      15,
+      15,
+      16
+     ],
+     "texture": "#porcelain"
+    },
+    "east": {
+     "uv": [
+      1,
+      15,
+      7,
+      16
+     ],
+     "texture": "#porcelain"
+    },
+    "up": {
+     "uv": [
+      9,
+      9,
+      15,
+      15
+     ],
+     "texture": "#porcelain"
+    },
+    "down": {
+     "uv": [
+      9,
+      1,
+      15,
+      7
+     ],
+     "texture": "#porcelain"
+    }
+   }
+  }
+ ]
+}

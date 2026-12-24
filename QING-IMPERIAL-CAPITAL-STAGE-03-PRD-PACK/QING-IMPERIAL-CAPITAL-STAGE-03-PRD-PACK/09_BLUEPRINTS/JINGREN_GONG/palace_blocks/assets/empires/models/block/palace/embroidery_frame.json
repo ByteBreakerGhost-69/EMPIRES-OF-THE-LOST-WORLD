@@ -1,0 +1,350 @@
+{
+ "parent": "minecraft:block/block",
+ "textures": {
+  "rosewood": "empires:block/palace/rosewood",
+  "embroidery": "empires:block/palace/embroidery",
+  "particle": "empires:block/palace/rosewood"
+ },
+ "elements": [
+  {
+   "from": [
+    1,
+    0,
+    2
+   ],
+   "to": [
+    3,
+    10,
+    4
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      13,
+      6,
+      15,
+      16
+     ],
+     "texture": "#rosewood"
+    },
+    "south": {
+     "uv": [
+      1,
+      6,
+      3,
+      16
+     ],
+     "texture": "#rosewood"
+    },
+    "west": {
+     "uv": [
+      2,
+      6,
+      4,
+      16
+     ],
+     "texture": "#rosewood"
+    },
+    "east": {
+     "uv": [
+      12,
+      6,
+      14,
+      16
+     ],
+     "texture": "#rosewood"
+    },
+    "up": {
+     "uv": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "texture": "#rosewood"
+    },
+    "down": {
+     "uv": [
+      1,
+      12,
+      3,
+      14
+     ],
+     "texture": "#rosewood"
+    }
+   }
+  },
+  {
+   "from": [
+    1,
+    0,
+    12
+   ],
+   "to": [
+    3,
+    10,
+    14
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      13,
+      6,
+      15,
+      16
+     ],
+     "texture": "#rosewood"
+    },
+    "south": {
+     "uv": [
+      1,
+      6,
+      3,
+      16
+     ],
+     "texture": "#rosewood"
+    },
+    "west": {
+     "uv": [
+      12,
+      6,
+      14,
+      16
+     ],
+     "texture": "#rosewood"
+    },
+    "east": {
+     "uv": [
+      2,
+      6,
+      4,
+      16
+     ],
+     "texture": "#rosewood"
+    },
+    "up": {
+     "uv": [
+      1,
+      12,
+      3,
+      14
+     ],
+     "texture": "#rosewood"
+    },
+    "down": {
+     "uv": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "texture": "#rosewood"
+    }
+   }
+  },
+  {
+   "from": [
+    13,
+    0,
+    2
+   ],
+   "to": [
+    15,
+    10,
+    4
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      1,
+      6,
+      3,
+      16
+     ],
+     "texture": "#rosewood"
+    },
+    "south": {
+     "uv": [
+      13,
+      6,
+      15,
+      16
+     ],
+     "texture": "#rosewood"
+    },
+    "west": {
+     "uv": [
+      2,
+      6,
+      4,
+      16
+     ],
+     "texture": "#rosewood"
+    },
+    "east": {
+     "uv": [
+      12,
+      6,
+      14,
+      16
+     ],
+     "texture": "#rosewood"
+    },
+    "up": {
+     "uv": [
+      13,
+      2,
+      15,
+      4
+     ],
+     "texture": "#rosewood"
+    },
+    "down": {
+     "uv": [
+      13,
+      12,
+      15,
+      14
+     ],
+     "texture": "#rosewood"
+    }
+   }
+  },
+  {
+   "from": [
+    13,
+    0,
+    12
+   ],
+   "to": [
+    15,
+    10,
+    14
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      1,
+      6,
+      3,
+      16
+     ],
+     "texture": "#rosewood"
+    },
+    "south": {
+     "uv": [
+      13,
+      6,
+      15,
+      16
+     ],
+     "texture": "#rosewood"
+    },
+    "west": {
+     "uv": [
+      12,
+      6,
+      14,
+      16
+     ],
+     "texture": "#rosewood"
+    },
+    "east": {
+     "uv": [
+      2,
+      6,
+      4,
+      16
+     ],
+     "texture": "#rosewood"
+    },
+    "up": {
+     "uv": [
+      13,
+      12,
+      15,
+      14
+     ],
+     "texture": "#rosewood"
+    },
+    "down": {
+     "uv": [
+      13,
+      2,
+      15,
+      4
+     ],
+     "texture": "#rosewood"
+    }
+   }
+  },
+  {
+   "from": [
+    0,
+    10,
+    1
+   ],
+   "to": [
+    16,
+    12,
+    15
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      0,
+      4,
+      16,
+      6
+     ],
+     "texture": "#rosewood"
+    },
+    "south": {
+     "uv": [
+      0,
+      4,
+      16,
+      6
+     ],
+     "texture": "#rosewood"
+    },
+    "west": {
+     "uv": [
+      1,
+      4,
+      15,
+      6
+     ],
+     "texture": "#rosewood"
+    },
+    "east": {
+     "uv": [
+      1,
+      4,
+      15,
+      6
+     ],
+     "texture": "#rosewood"
+    },
+    "up": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#embroidery"
+    },
+    "down": {
+     "uv": [
+      0,
+      1,
+      16,
+      15
+     ],
+     "texture": "#rosewood"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,10 @@
+﻿case,from,to,clear_grid_body,clear_axis_body,required,ok
+utama,Tembok kota,Menara Lonceng,131,130,32,ya
+utama,Menara Lonceng,Menara Genderang,81,78,64,ya
+utama,Menara Genderang,"Jalan lingkar, koridor",50,48,32,ya
+utama,"Jalan lingkar, koridor",Di'anmen,61,60,32,ya
+utama,Di'anmen,Shouhuang Dian,36,32,32,ya
+utama,Shouhuang Dian,Gerbang Shouhuang,24,20,24,ya
+utama,Gerbang Shouhuang,Dinding penahan Jingshan,12,11,12,ya
+utama,Dinding penahan Jingshan,Qiwang Lou,3,2,3,ya
+utama,Qiwang Lou,Moat,36,35,36,ya

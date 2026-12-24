@@ -1,0 +1,24 @@
+﻿node,name,area_m2,volume_m3,through_flow_m3s,days
+R1,Reservoir Barat Laut,138000,966212,2.0,6
+J1,Pintu air barat laut,4030,20161,1.42,0
+S1,Jishuitan,68110,340729,0.916,4
+S2,Houhai,111170,556137,0.91,7
+S3,Qianhai,80000,400202,0.901,5
+L1,Beihai,183060,1007250,0.575,20
+L2,Zhonghai,221320,1217765,0.292,48
+L3,Nanhai,94050,517487,0.275,22
+MW,"Moat istana, sisi barat",239972,1272567,0.267,55
+IG,Air Emas Dalam,26896,140019,0.092,18
+ME,"Moat istana, sisi timur",239361,1246092,0.154,94
+J2,"Air Emas Luar, hulu",7424,37903,0.359,1
+J3,"Air Emas Luar, hilir",33168,169338,0.493,4
+JY,"Yuhe, hulu",65091,338726,0.32,12
+J4,Yuhe hilir dan kanal buangan utama,35616,181835,0.803,3
+G1,Lingkar Taman Timur,28305,147296,0.088,19
+J5,Moat kota barat dan selatan,166488,850490,0.226,44
+J6,Moat kota utara dan timur,182095,930214,0.491,22
+J7,"Drainase selatan, barat",41230,210004,0.1,24
+J8,"Drainase selatan, timur",73360,373657,0.197,22
+B1,Kolam pengendap selatan,773033,4710448,0.191,286
+J9,Irigasi selatan,107937,551350,0.36,18
+JN,Irigasi utara,47043,240136,0.208,13

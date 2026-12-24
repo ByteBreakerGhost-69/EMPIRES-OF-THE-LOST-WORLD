@@ -1,0 +1,18 @@
+﻿id,character,place,x,foot_y,z,facing,activity,time,tile_x,tile_z
+A01,CHR-B2D3E956,MH-1,39,67,49,south,Menerima tamu,pagi,63,65
+A02,CHR-B2D3E956,RH-2,29,67,16,south,Berias dan beristirahat,malam,53,32
+A03,CHR-B2D3E956,MH-3,55,67,51,west,Minum teh,sore,79,67
+A04,GEN-PAL-01,MH-1,34,67,48,east,Mengatur audiensi,pagi,58,64
+A05,GEN-PAL-02,GB,39,66,90,south,Menjaga gerbang,siang,63,106
+A06,GEN-PAL-02,KS-B,8,66,87,east,Jaga malam,malam,32,103
+A07,GEN-PAL-04,KU-B,7,66,56,west,Menyiapkan teh,pagi,31,72
+A08,GEN-PAL-04,SD-B,12,66,70,west,Menyajikan makanan,siang,36,86
+A09,GEN-PAL-05,SB-B,9,66,30,east,Beristirahat,malam,33,46
+A10,GEN-PAL-05,RH-3,48,67,14,north,Menenun,siang,72,30
+A11,GEN-PAL-05,KB-B,9,66,13,north,Menyiapkan air mandi,sore,33,29
+A12,GEN-PAL-06,KS-T,70,66,87,east,Memeriksa persediaan,siang,94,103
+A13,GEN-OTH-04,KU-B,7,66,55,west,Memasak makanan ringan,siang,31,71
+A14,GEN-OTH-07,KU-T,71,66,56,east,Meracik obat,pagi,95,72
+A15,GEN-PAL-05,well,26,65,34,west,Mengambil air sumur,pagi,50,50
+A16,GEN-PAL-04,court,39,65,75,north,Menyapu halaman,pagi,63,91
+A17,GEN-PAL-05,RH-1,41,67,15,south,Merapikan ruang duduk,pagi,65,31

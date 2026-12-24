@@ -1,0 +1,9 @@
+﻿wall,height,steps_bottom_to_top,base,stone_area,seven_states_phi_30_and_28
+utara,7,13 11 10 8 6 5 3,15,86,memenuhi
+utara,6,11 10 8 6 5 3,13,69,memenuhi
+utara,5,10 8 6 5 3,12,56,memenuhi
+utara,4,8 6 5 3,10,42,memenuhi
+selatan,5,11 9 7 4 2,13,59,memenuhi
+selatan,4,9 7 4 2,11,44,memenuhi
+selatan,3,7 4 2,9,31,memenuhi
+selatan,2,4 2,6,18,memenuhi

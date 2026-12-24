@@ -1,0 +1,5 @@
+﻿option,name,north_wall_height,south_wall_height,wall_limit,cut_blocks,fill_blocks,climb_per_2_blocks,stair_cells_cut,walk_gate_to_wanchun,walk_moat_to_wanchun,water_pits,longest_drain,summits,saddles
+0,Usulan sekarang,0,0,8,0,147358,1,0,102,128,0,276,10/14/18/14/10,7/9/9/7
+1,Satu ceruk di selatan,0,9,8,3608,143750,1,0,103,116,0,264,10/14/18/14/10,7/9/9/7
+2,"Dua ceruk, bukit tetap",7,5,8,3024,144334,1,0,96,128,0,276,10/14/18/14/10,7/9/9/7
+3,"Dua ceruk, halaman 32",7,7,8,4148,143210,1,0,96,120,0,268,10/14/18/14/10,7/9/9/7

@@ -1,0 +1,85 @@
+﻿direction,height,place,distance,visible_building_or_summit_ground,visible_pavilion_roof,within_32_chunks
+dari puncak,18,Shenwumen,203,ya,-,ya
+dari puncak,18,Kunning Gong,481,tidak,-,ya
+dari puncak,18,Qianqing Gong,593,tidak,-,tidak
+dari puncak,18,Baohe Dian,904,tidak,-,tidak
+dari puncak,18,Taihe Dian,1103,tidak,-,tidak
+dari puncak,18,Menara Lonceng,491,tidak,-,ya
+dari puncak,18,Menara Genderang,353,tidak,-,ya
+dari puncak,18,Di'anmen,170,tidak,-,ya
+dari puncak,18,Shouhuang Dian,103,ya,-,ya
+dari puncak,18,Gerbang Shouhuang,47,ya,-,ya
+dari puncak,18,Qiwang Lou,38,ya,-,ya
+dari puncak Guanmiao,18,Kunning Gong,484,tidak,-,ya
+dari puncak Guanmiao,18,Baohe Dian,905,tidak,-,tidak
+dari puncak Guanmiao,18,Taihe Dian,1104,ya,-,tidak
+dari puncak Guanmiao,18,Menara Genderang,362,tidak,-,ya
+dari puncak Zhoushang,18,Kunning Gong,489,ya,-,ya
+dari puncak Zhoushang,18,Baohe Dian,908,ya,-,tidak
+dari puncak Zhoushang,18,Taihe Dian,1107,ya,-,tidak
+dari puncak Zhoushang,18,Menara Genderang,372,tidak,-,ya
+menuju puncak,18,"Halaman dalam istana, di poros",498,tidak,tidak,ya
+menuju puncak,18,"Halaman dalam istana, 300 blok ke timur",591,tidak,ya,tidak
+menuju puncak,18,"Tepi moat utara, di poros",73,tidak,tidak,ya
+menuju puncak,18,"Jalan di kaki selatan, 150 blok ke timur",167,ya,ya,ya
+menuju puncak,18,Halaman depan Di'anmen,222,tidak,tidak,ya
+menuju puncak,18,"Jalan lingkar, 300 blok ke timur",396,tidak,ya,ya
+menuju puncak,18,Alun-alun antara kedua menara,434,tidak,tidak,ya
+menuju puncak,18,Lantai atas Menara Genderang (+45),335,tidak,ya,ya
+menuju puncak,18,Tepi danau barat,386,ya,ya,ya
+dari puncak,24,Shenwumen,203,ya,-,ya
+dari puncak,24,Kunning Gong,481,tidak,-,ya
+dari puncak,24,Qianqing Gong,593,tidak,-,tidak
+dari puncak,24,Baohe Dian,904,tidak,-,tidak
+dari puncak,24,Taihe Dian,1103,tidak,-,tidak
+dari puncak,24,Menara Lonceng,491,tidak,-,ya
+dari puncak,24,Menara Genderang,353,ya,-,ya
+dari puncak,24,Di'anmen,170,tidak,-,ya
+dari puncak,24,Shouhuang Dian,103,ya,-,ya
+dari puncak,24,Gerbang Shouhuang,47,ya,-,ya
+dari puncak,24,Qiwang Lou,38,ya,-,ya
+dari puncak Guanmiao,24,Kunning Gong,484,tidak,-,ya
+dari puncak Guanmiao,24,Baohe Dian,905,ya,-,tidak
+dari puncak Guanmiao,24,Taihe Dian,1104,ya,-,tidak
+dari puncak Guanmiao,24,Menara Genderang,362,tidak,-,ya
+dari puncak Zhoushang,24,Kunning Gong,489,ya,-,ya
+dari puncak Zhoushang,24,Baohe Dian,908,ya,-,tidak
+dari puncak Zhoushang,24,Taihe Dian,1107,ya,-,tidak
+dari puncak Zhoushang,24,Menara Genderang,372,tidak,-,ya
+menuju puncak,24,"Halaman dalam istana, di poros",498,tidak,tidak,ya
+menuju puncak,24,"Halaman dalam istana, 300 blok ke timur",591,tidak,ya,tidak
+menuju puncak,24,"Tepi moat utara, di poros",73,tidak,tidak,ya
+menuju puncak,24,"Jalan di kaki selatan, 150 blok ke timur",167,ya,ya,ya
+menuju puncak,24,Halaman depan Di'anmen,222,tidak,tidak,ya
+menuju puncak,24,"Jalan lingkar, 300 blok ke timur",396,tidak,ya,ya
+menuju puncak,24,Alun-alun antara kedua menara,434,tidak,tidak,ya
+menuju puncak,24,Lantai atas Menara Genderang (+45),335,tidak,ya,ya
+menuju puncak,24,Tepi danau barat,386,ya,ya,ya
+dari puncak,46,Shenwumen,203,ya,-,ya
+dari puncak,46,Kunning Gong,481,tidak,-,ya
+dari puncak,46,Qianqing Gong,593,tidak,-,tidak
+dari puncak,46,Baohe Dian,904,tidak,-,tidak
+dari puncak,46,Taihe Dian,1103,tidak,-,tidak
+dari puncak,46,Menara Lonceng,491,tidak,-,ya
+dari puncak,46,Menara Genderang,353,ya,-,ya
+dari puncak,46,Di'anmen,170,tidak,-,ya
+dari puncak,46,Shouhuang Dian,103,ya,-,ya
+dari puncak,46,Gerbang Shouhuang,47,tidak,-,ya
+dari puncak,46,Qiwang Lou,38,tidak,-,ya
+dari puncak Guanmiao,46,Kunning Gong,484,tidak,-,ya
+dari puncak Guanmiao,46,Baohe Dian,905,ya,-,tidak
+dari puncak Guanmiao,46,Taihe Dian,1104,ya,-,tidak
+dari puncak Guanmiao,46,Menara Genderang,362,ya,-,ya
+dari puncak Zhoushang,46,Kunning Gong,489,ya,-,ya
+dari puncak Zhoushang,46,Baohe Dian,908,ya,-,tidak
+dari puncak Zhoushang,46,Taihe Dian,1107,ya,-,tidak
+dari puncak Zhoushang,46,Menara Genderang,372,ya,-,ya
+menuju puncak,46,"Halaman dalam istana, di poros",498,tidak,tidak,ya
+menuju puncak,46,"Halaman dalam istana, 300 blok ke timur",591,ya,ya,tidak
+menuju puncak,46,"Tepi moat utara, di poros",73,tidak,tidak,ya
+menuju puncak,46,"Jalan di kaki selatan, 150 blok ke timur",167,tidak,ya,ya
+menuju puncak,46,Halaman depan Di'anmen,222,tidak,tidak,ya
+menuju puncak,46,"Jalan lingkar, 300 blok ke timur",396,ya,ya,ya
+menuju puncak,46,Alun-alun antara kedua menara,434,tidak,tidak,ya
+menuju puncak,46,Lantai atas Menara Genderang (+45),335,ya,ya,ya
+menuju puncak,46,Tepi danau barat,386,tidak,ya,ya

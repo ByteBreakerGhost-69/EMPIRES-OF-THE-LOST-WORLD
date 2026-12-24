@@ -1,0 +1,21 @@
+diff --git a/WORLD_LAYOUT_MASTER.json b/WORLD_LAYOUT_MASTER.json
+--- a/WORLD_LAYOUT_MASTER.json
++++ b/WORLD_LAYOUT_MASTER.json
+@@ -106,6 +106,17 @@
+     "edge_to_edge_empire_separation_java_blocks": 38000,
+     "edge_to_edge_empire_separation_bedrock_blocks": 43000,
+     "minimum_major_landmark_clearance_blocks": 64,
++    "approved_site_specific_clearance_exceptions": {
++      "qing:complex/shouhuang": {
++        "decision": "ADR-008",
++        "applies_only_to_pair": ["Shouhuang Dian (寿皇殿), main hall", "Shouhuang Men (寿皇门), gate"],
++        "minimum_clearance_blocks": 23,
++        "measured_as": "Empty blocks between the outer faces of the two footprints, after rotation and rasterisation.",
++        "rationale": "The hall and its gate share one courtyard inside one walled complex.",
++        "general_limit_unchanged": "minimum_major_building_clearance_blocks stays 32 for every other pair, including this complex and any building outside it. Not a precedent.",
++        "approval_required_before_build": true
++      }
++    },
+     "minimum_major_building_clearance_blocks": 32
+   },
+   "edition_rules": {

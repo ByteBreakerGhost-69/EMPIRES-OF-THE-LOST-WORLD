@@ -1,0 +1,49 @@
+﻿alternative,case,start,loss_mm_per_day,basin1_level,basin2_level,days_until_level_with_river,days_until_empty
+P,01,Sesudah banjir normal,0,61.93,61.93,0.0,tidak pernah
+P,01,Sesudah banjir normal,5,61.93,61.93,0.0,276
+P,01,Sesudah banjir normal,10,61.93,61.93,0.0,138
+P,01,Sesudah banjir normal,20,61.93,61.93,0.0,69
+P,04,Penerima sudah terisi sampai Y 62,0,62.73,62.73,33.2,tidak pernah
+P,04,Penerima sudah terisi sampai Y 62,5,62.73,62.73,22.8,330
+P,04,Penerima sudah terisi sampai Y 62,10,62.73,62.73,18.2,172
+P,04,Penerima sudah terisi sampai Y 62,20,62.73,62.73,13.2,90
+P,10,Pengalihan hulu gagal,0,62.85,62.85,35.0,tidak pernah
+P,10,Pengalihan hulu gagal,5,62.85,62.85,24.5,331
+P,10,Pengalihan hulu gagal,10,62.85,62.85,19.8,174
+P,10,Pengalihan hulu gagal,20,62.85,62.85,14.8,92
+P,63,Penuh sampai Y 63,0,63.0,63.0,37.0,tidak pernah
+P,63,Penuh sampai Y 63,5,63.0,63.0,26.2,333
+P,63,Penuh sampai Y 63,10,63.0,63.0,21.5,176
+P,63,Penuh sampai Y 63,20,63.0,63.0,16.2,94
+W,01,Sesudah banjir normal,0,61.74,,0.0,tidak pernah
+W,01,Sesudah banjir normal,5,61.74,,0.0,337
+W,01,Sesudah banjir normal,10,61.74,,0.0,168
+W,01,Sesudah banjir normal,20,61.74,,0.0,84
+W,04,Penerima sudah terisi sampai Y 62,0,62.84,,43.2,tidak pernah
+W,04,Penerima sudah terisi sampai Y 62,5,62.84,,27.2,434
+W,04,Penerima sudah terisi sampai Y 62,10,62.84,,21.2,225
+W,04,Penerima sudah terisi sampai Y 62,20,62.84,,15.5,118
+W,10,Pengalihan hulu gagal,0,62.97,,44.8,tidak pernah
+W,10,Pengalihan hulu gagal,5,62.97,,28.8,435
+W,10,Pengalihan hulu gagal,10,62.97,,22.8,226
+W,10,Pengalihan hulu gagal,20,62.97,,16.8,118
+W,63,Penuh sampai Y 63,0,63.0,,45.0,tidak pernah
+W,63,Penuh sampai Y 63,5,63.0,,29.0,435
+W,63,Penuh sampai Y 63,10,63.0,,23.0,226
+W,63,Penuh sampai Y 63,20,63.0,,17.0,119
+T,01,Sesudah banjir normal,0,62.2,60.93,12.2,tidak pernah
+T,01,Sesudah banjir normal,5,62.2,60.93,7.5,413
+T,01,Sesudah banjir normal,10,62.2,60.93,5.5,208
+T,01,Sesudah banjir normal,20,62.2,60.93,3.5,105
+T,04,Penerima sudah terisi sampai Y 62,0,62.77,62.77,34.5,tidak pernah
+T,04,Penerima sudah terisi sampai Y 62,5,62.77,62.77,23.5,424
+T,04,Penerima sudah terisi sampai Y 62,10,62.77,62.77,18.8,219
+T,04,Penerima sudah terisi sampai Y 62,20,62.77,62.77,14.0,114
+T,10,Pengalihan hulu gagal,0,62.73,62.73,34.0,tidak pernah
+T,10,Pengalihan hulu gagal,5,62.73,62.73,23.0,424
+T,10,Pengalihan hulu gagal,10,62.73,62.73,18.2,218
+T,10,Pengalihan hulu gagal,20,62.73,62.73,13.5,113
+T,63,Penuh sampai Y 63,0,63.0,63.0,37.2,tidak pernah
+T,63,Penuh sampai Y 63,5,63.0,63.0,26.2,427
+T,63,Penuh sampai Y 63,10,63.0,63.0,21.2,221
+T,63,Penuh sampai Y 63,20,63.0,63.0,16.2,116

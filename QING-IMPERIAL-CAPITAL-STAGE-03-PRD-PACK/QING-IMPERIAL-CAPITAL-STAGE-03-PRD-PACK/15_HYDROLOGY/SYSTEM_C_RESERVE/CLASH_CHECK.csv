@@ -1,0 +1,15 @@
+﻿work,buildings_and_blueprints,canonical_roads,city_walls_crossed,channels_without_joint,archived_wall_line,northern_gate_corridors,nearest_building_blocks,nearest_building,nearest_road_blocks,nearest_road
+Padang selatan,tidak ada,tidak ada,tidak ada,tidak ada,tidak ada,tidak ada,166.1,Yongdingmen,814.4,qing:road/south_ceremonial_approach
+Jalur timur W22,tidak ada,tidak ada,Outer City selatan,tidak ada,sudut moat,tidak ada,137.9,History Hall,46.0,qing:road/south_cross_avenue
+Jalur barat W25,tidak ada,tidak ada,Outer City selatan,tidak ada,sudut moat,tidak ada,179.0,admin,5.0,qing:road/west_inner_ring
+Masukan padang selatan W23,tidak ada,tidak ada,tidak ada,tidak ada,tidak ada,tidak ada,400.7,"Altar Pertanian, perkiraan titik",729.0,qing:road/south_inner_ring
+Limpasan irigasi selatan I04,tidak ada,tidak ada,tidak ada,tidak ada,tidak ada,tidak ada,1277.2,"Altar Pertanian, perkiraan titik",1349.0,qing:road/south_inner_ring
+Padang utara 1,tidak ada,tidak ada,tidak ada,tidak ada,tidak ada,tidak ada,993.6,Menara Lonceng,2134.5,qing:road/north_inner_ring
+"Masukan padang utara 1, W26",tidak ada,tidak ada,tidak ada,tidak ada,tidak ada,tidak ada,1622.3,Tembok luar Shouhuang,2118.5,qing:road/north_inner_ring
+"Limpasan irigasi utara 1, I05",tidak ada,tidak ada,tidak ada,tidak ada,tidak ada,tidak ada,1479.9,Menara Lonceng,2734.0,qing:road/north_inner_ring
+Padang utara 2,tidak ada,tidak ada,tidak ada,tidak ada,tidak ada,tidak ada,206.0,Menara Lonceng,2134.5,qing:road/north_inner_ring
+"Masukan padang utara 2, W26",tidak ada,tidak ada,tidak ada,tidak ada,tidak ada,tidak ada,228.3,Menara Lonceng,2118.5,qing:road/north_inner_ring
+"Limpasan irigasi utara 2, I05",tidak ada,tidak ada,tidak ada,tidak ada,tidak ada,tidak ada,805.5,Menara Lonceng,2734.0,qing:road/north_inner_ring
+Pelimpah sungai O1,tidak ada,tidak ada,tidak ada,tidak ada,tidak ada,tidak ada,229.0,History Hall,185.5,qing:road/east_inner_ring
+Pelimpah sungai O2,tidak ada,tidak ada,tidak ada,tidak ada,tidak ada,tidak ada,251.6,History Hall,184.9,qing:road/south_cross_avenue
+Pelimpah sungai O3,tidak ada,tidak ada,tidak ada,tidak ada,tidak ada,tidak ada,1180.8,"Temple of Heaven, perkiraan",1068.7,qing:road/south_inner_ring

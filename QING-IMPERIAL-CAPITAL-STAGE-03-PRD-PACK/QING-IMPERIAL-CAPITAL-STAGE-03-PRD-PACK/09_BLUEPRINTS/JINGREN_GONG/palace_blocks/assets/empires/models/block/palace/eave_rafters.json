@@ -1,0 +1,215 @@
+{
+ "parent": "minecraft:block/block",
+ "textures": {
+  "rafter": "empires:block/palace/rafter",
+  "roof_board": "empires:block/palace/roof_board",
+  "rafter_end": "empires:block/palace/rafter_end",
+  "particle": "empires:block/palace/rafter"
+ },
+ "elements": [
+  {
+   "from": [
+    0,
+    12,
+    0
+   ],
+   "to": [
+    16,
+    16,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      0,
+      0,
+      16,
+      4
+     ],
+     "texture": "#rafter"
+    },
+    "south": {
+     "uv": [
+      0,
+      0,
+      16,
+      4
+     ],
+     "texture": "#rafter"
+    },
+    "west": {
+     "uv": [
+      0,
+      0,
+      16,
+      4
+     ],
+     "texture": "#rafter"
+    },
+    "east": {
+     "uv": [
+      0,
+      0,
+      16,
+      4
+     ],
+     "texture": "#rafter"
+    },
+    "up": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#rafter"
+    },
+    "down": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#roof_board"
+    }
+   }
+  },
+  {
+   "from": [
+    2,
+    8,
+    0
+   ],
+   "to": [
+    6,
+    12,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#rafter_end"
+    },
+    "south": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#rafter_end"
+    },
+    "west": {
+     "uv": [
+      0,
+      4,
+      16,
+      8
+     ],
+     "texture": "#rafter"
+    },
+    "east": {
+     "uv": [
+      0,
+      4,
+      16,
+      8
+     ],
+     "texture": "#rafter"
+    },
+    "up": {
+     "uv": [
+      2,
+      0,
+      6,
+      16
+     ],
+     "texture": "#rafter"
+    },
+    "down": {
+     "uv": [
+      2,
+      0,
+      6,
+      16
+     ],
+     "texture": "#rafter"
+    }
+   }
+  },
+  {
+   "from": [
+    10,
+    8,
+    0
+   ],
+   "to": [
+    14,
+    12,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#rafter_end"
+    },
+    "south": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#rafter_end"
+    },
+    "west": {
+     "uv": [
+      0,
+      4,
+      16,
+      8
+     ],
+     "texture": "#rafter"
+    },
+    "east": {
+     "uv": [
+      0,
+      4,
+      16,
+      8
+     ],
+     "texture": "#rafter"
+    },
+    "up": {
+     "uv": [
+      10,
+      0,
+      14,
+      16
+     ],
+     "texture": "#rafter"
+    },
+    "down": {
+     "uv": [
+      10,
+      0,
+      14,
+      16
+     ],
+     "texture": "#rafter"
+    }
+   }
+  }
+ ]
+}

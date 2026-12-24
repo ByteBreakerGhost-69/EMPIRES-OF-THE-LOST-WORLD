@@ -47,6 +47,8 @@ loom {
             server(); name = 'Game Test'; source sourceSets.qa; runDir 'build/run/gametest'; vmArg '-Xmx1G'
             vmArg '-Dfabric-api.gametest'
             vmArg "-Dfabric-api.gametest.report-file=${file('QA/logs/gametest-junit.xml')}"
+            vmArg "-Dempires.qa.construction=${file('QA/construction/gametest-figures.json')}"
+            vmArg '-Djava.io.tmpdir=' + file('build/tmp').absolutePath
         }
     }
 }
@@ -87,6 +89,11 @@ tasks.register('prodClient', net.fabricmc.loom.task.prod.ClientProductionRunTask
 
 processResources {
     from('CHARACTER_REGISTRY.json') { into 'data/empires'; rename { 'character_registry.json' } }
+    // The approved blueprint is the only source of the structure files, the lists and the roof tile resources.
+    def blueprint = "$rootDir/../QING-IMPERIAL-CAPITAL-STAGE-03-PRD-PACK/QING-IMPERIAL-CAPITAL-STAGE-03-PRD-PACK/09_BLUEPRINTS/JINGREN_GONG"
+    from(blueprint) { include 'jingren_gong.voxels.json', 'nbt/*.nbt', 'BATCHES.csv', 'MATERIALS.csv', 'ROOMS.csv', 'NPC_ANCHORS.csv', 'NPC_ROUTES.csv'; into 'data/empires/construction/jingren_gong' }
+    from("$blueprint/custom_blocks") { include 'assets/**', 'data/**' }
+    from("$blueprint/palace_blocks") { include 'assets/**', 'data/**' }
     inputs.property 'version', project.version
     filesMatching('fabric.mod.json') {
         expand version: project.version, minecraft: project.minecraft_version, loader: project.loader_version, geckolib: project.geckolib_version

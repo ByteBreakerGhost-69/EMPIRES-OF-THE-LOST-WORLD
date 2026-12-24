@@ -1,0 +1,9 @@
+﻿id,hour,place,level,ground,above_outlet_62_02,below_outlet,days_at_5mm,days_at_10mm,days_at_20mm
+D01,168,"Retensi utara, barat sungai",62.88,60.5,0.86,1.52,304,152,76
+D01,168,"Retensi utara, timur sungai",62.42,60.5,0.4,1.52,304,152,76
+D01,168,"Dataran timur, ruas 3",61.9,61.1,0,0.8,160,80,40
+D01,168,Telaga tenggara,61.9,60.0,0,1.9,380,190,95
+D22,360,"Retensi utara, barat sungai",62.46,60.5,0.44,1.52,304,152,76
+D22,360,"Retensi utara, timur sungai",62.14,60.5,0.12,1.52,304,152,76
+D22,360,"Dataran timur, ruas 3",61.99,61.1,0,0.89,178,89,45
+D22,360,Telaga tenggara,61.99,60.0,0,1.99,398,199,100

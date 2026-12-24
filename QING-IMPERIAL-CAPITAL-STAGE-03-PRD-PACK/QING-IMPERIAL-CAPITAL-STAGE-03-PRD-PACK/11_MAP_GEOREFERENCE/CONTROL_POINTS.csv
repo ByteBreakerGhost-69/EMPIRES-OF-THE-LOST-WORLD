@@ -1,0 +1,31 @@
+﻿id,name_en,name_zh,east_m,north_m,modern_source,modern_quality,axis_group,map_a_px_x,map_a_px_y,map_b_px_x,map_b_px_y
+CP-01,Yongdingmen,永定门,197.9,-5078.8,OpenStreetMap building outline,SURVIVING STRUCTURE,axis,,,,
+CP-02,Zhengyangmen,正阳门,69.9,-1956.0,OpenStreetMap building outline,SURVIVING STRUCTURE,axis,3914,6492,3280,6710
+CP-03,Tian'anmen,天安门,39.7,-1050.6,OpenStreetMap building outline,SURVIVING STRUCTURE,axis,3913,5380,3310,5728
+CP-04,Duanmen,端门,32.6,-865.8,OpenStreetMap building outline,SURVIVING STRUCTURE,axis,3937,5018,,
+CP-05,Wumen,午门,17.7,-504.0,OpenStreetMap building outline,SURVIVING STRUCTURE,palace+axis,3929,4563,3310,5135
+CP-06,Taihemen,太和门,7.9,-315.3,OpenStreetMap building outline,SURVIVING STRUCTURE,palace+axis,,,,
+CP-07,Taihe Dian,太和殿,1.2,-100.4,OpenStreetMap building outline,SURVIVING STRUCTURE,palace+axis,,,,
+CP-08,Zhonghe Dian,中和殿,-0.8,-36.0,OpenStreetMap building outline,SURVIVING STRUCTURE,palace+axis,,,,
+CP-09,Baohe Dian,保和殿,-2.6,22.8,OpenStreetMap building outline,SURVIVING STRUCTURE,palace+axis,,,,
+CP-10,Qianqingmen,乾清门,-8.2,115.4,OpenStreetMap building outline,SURVIVING STRUCTURE,palace+axis,,,,
+CP-11,Qianqing Gong,乾清宫,-11.5,216.2,OpenStreetMap building outline,SURVIVING STRUCTURE,palace+axis,,,,
+CP-12,Jiaotai Dian,交泰殿,-13.2,253.4,OpenStreetMap building outline,SURVIVING STRUCTURE,palace+axis,,,,
+CP-13,Kunning Gong,坤宁宫,-13.5,285.5,OpenStreetMap building outline,SURVIVING STRUCTURE,palace+axis,,,,
+CP-14,Qin'an Dian,钦安殿,-17.1,392.4,OpenStreetMap building outline,SURVIVING STRUCTURE,palace+axis,,,,
+CP-15,Shenwumen,神武门,-18.6,457.9,OpenStreetMap building outline,SURVIVING STRUCTURE,palace+axis,3913,3538,3310,4355
+CP-16,"Wanchun Ting, Jingshan",万春亭,-26.2,746.5,OpenStreetMap building outline,SURVIVING STRUCTURE,axis,3924,3066,3321,4108
+CP-17,Shouhuang Dian,寿皇殿,-39.8,1079.2,OpenStreetMap building outline,SURVIVING STRUCTURE,axis,3924,2886,,
+CP-18,Drum Tower,鼓楼,-90.2,2503.8,OpenStreetMap building outline,SURVIVING STRUCTURE,axis,3914,1194,,
+CP-19,Bell Tower,钟楼,-99.1,2689.5,OpenStreetMap building outline,SURVIVING STRUCTURE,axis,3922,974,,
+CP-20,Donghuamen,东华门,375.5,-343.6,OpenStreetMap building outline,SURVIVING STRUCTURE,,4272,4212,3623,4778
+CP-21,Xihuamen,西华门,-349.3,-374.2,OpenStreetMap building outline,SURVIVING STRUCTURE,,3506,4230,2992,4778
+CP-22,Deshengmen arrow tower,德胜门,-1497.5,3522.0,OpenStreetMap building outline,SURVIVING STRUCTURE,,2391,147,,
+CP-23,Andingmen,安定门,963.3,3427.7,OpenStreetMap subway station near demolished gate,PROXY about 150 m,,5416,161,4271,1544
+CP-24,Dongzhimen,东直门,3153.1,2542.7,OpenStreetMap subway station near demolished gate,PROXY about 150 m,,7680,1224,5984,2719
+CP-25,Chaoyangmen,朝阳门,3128.3,699.5,OpenStreetMap subway station near demolished gate,PROXY about 150 m,,7702,3217,5984,4372
+CP-26,Xizhimen,西直门,-3544.6,2479.4,OpenStreetMap subway station near demolished gate,PROXY about 150 m,,171,1260,670,2681
+CP-27,Fuchengmen,阜成门,-3483.1,611.8,OpenStreetMap subway station near demolished gate,PROXY about 150 m,,179,3275,659,4344
+CP-28,Xuanwumen,宣武门,-1946.2,-2044.2,OpenStreetMap subway station near demolished gate,PROXY about 150 m,,1878,6484,,
+CP-29,Chongwenmen,崇文门,1700.9,-1900.9,OpenStreetMap subway station near demolished gate,PROXY about 150 m,,5914,6484,4752,6710
+CP-30,Inner City south-east corner tower,东南角楼,3273.6,-1848.7,OpenStreetMap building outline,SURVIVING STRUCTURE,,7650,6470,,

@@ -1,0 +1,3 @@
+﻿road,deck_width_with_parapets,x_first,x_last,gate_positions_that_fit,deck_top_y,underside_y,clear_span,slope,north_south_full_width,north_south_npc_5,upkeep_strip_north,upkeep_strip_south,crossing_without_bridge,air_under_deck_design_storm,air_under_deck_300mm,air_under_deck_second_storm
+jalan utama 41 + bahu 2 × 2,47,3082,3297,216 dari 221,64,63,9,0,ya,ya,ya,ya,tidak,0.66,0.08,-0.34
+jalan sekunder 25 + bahu 2 × 2,31,3080,3300,221 dari 221,64,63,9,0,ya,ya,ya,ya,tidak,0.66,0.08,-0.34

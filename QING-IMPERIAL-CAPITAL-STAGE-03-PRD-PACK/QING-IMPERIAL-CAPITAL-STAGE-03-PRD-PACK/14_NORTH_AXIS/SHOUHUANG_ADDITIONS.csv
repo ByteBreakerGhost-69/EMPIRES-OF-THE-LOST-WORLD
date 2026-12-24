@@ -1,0 +1,10 @@
+﻿part,state,name_basis,size_basis,position_basis,width_x,depth_z,centre_x,centre_z,to_hall,to_gate,to_dianmen,to_qiwang,conflicts
+"Dapur suci (神厨), barat",Masuk rancangan,sumber sekunder,peta modern,sumber sekunder,9,35,2226,1949,34,90,84,168,0
+"Gudang suci (神库), timur",Masuk rancangan,sumber sekunder,peta modern,sumber sekunder,9,35,2446,1949,34,86,87,161,0
+Paviliun sumur barat (井亭),Masuk rancangan,sumber sekunder,asumsi desain,sumber sekunder,9,9,2226,1922,34,108,78,202,0
+Paviliun sumur timur (井亭),Masuk rancangan,sumber sekunder,asumsi desain,sumber sekunder,9,9,2446,1922,34,105,82,196,0
+Bangunan sudut barat daya,Masuk rancangan,asumsi desain,peta modern,peta modern,13,29,2226,1985,32,84,107,141,0
+Bangunan sudut tenggara,Masuk rancangan,asumsi desain,peta modern,peta modern,13,29,2446,1985,32,80,110,132,0
+Paviliun kurban (宰牲亭),Masuk rancangan,sumber sekunder,asumsi desain,sumber sekunder,9,9,2466,1984,55,102,132,154,0
+Gapura barat (牌坊),OPTIONAL / UNRESOLVED,sumber sekunder,peta modern,asumsi desain,5,27,2208,2019,66,106,148,137,0
+Gapura timur (牌坊),OPTIONAL / UNRESOLVED,sumber sekunder,peta modern,asumsi desain,5,27,2472,2019,73,110,156,131,0

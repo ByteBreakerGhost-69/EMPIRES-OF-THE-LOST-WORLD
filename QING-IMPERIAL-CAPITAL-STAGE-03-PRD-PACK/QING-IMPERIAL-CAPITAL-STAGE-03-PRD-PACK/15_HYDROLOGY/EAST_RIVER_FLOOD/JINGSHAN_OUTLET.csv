@@ -1,0 +1,66 @@
+﻿id,scenario,moat_max,hours_moat_above_outlet,foot_channel_max,spill_over_bank_m3,court_drain_max,court_pond_cm,hill_runoff_m3,court_runoff_m3
+P01,200 mm dalam 24 jam,62.55,0.0,63.03,0,63.06,0.0,2011,4001
+P02,200 mm dalam 6 jam,62.63,0.0,63.07,0,63.14,0.0,2011,4001
+P03,"Badai kedua 200 mm, padang berisi sampai Y 62",62.66,0.0,63.03,0,63.06,0.0,2011,4001
+P04,300 mm dalam 24 jam,62.68,0.0,63.04,0,63.07,0.0,3016,6001
+P05,"Badai kedua, 200 mm dalam 6 jam",62.63,0.0,63.07,0,63.14,0.0,2011,4001
+P11,"200 mm dalam 24 jam, kapasitas palung 231",62.59,0.0,63.03,0,63.06,0.0,2011,4001
+P12,"200 mm dalam 6 jam, kapasitas palung 231",62.73,0.0,63.07,0,63.14,0.0,2011,4001
+P13,"Badai kedua, kapasitas palung 231",62.75,0.0,63.03,0,63.06,0.0,2011,4001
+P21,"200 mm dalam 24 jam, kapasitas palung 365",62.51,0.0,63.03,0,63.06,0.0,2011,4001
+P22,"200 mm dalam 6 jam, kapasitas palung 365",62.57,0.0,63.07,0,63.14,0.0,2011,4001
+P23,"Badai kedua, kapasitas palung 365",62.59,0.0,63.03,0,63.06,0.0,2011,4001
+P31,"200 mm dalam 24 jam, puncak 150",62.41,0.0,63.03,0,63.06,0.0,2011,4001
+P32,"200 mm dalam 6 jam, puncak 150",62.63,0.0,63.07,0,63.14,0.0,2011,4001
+P33,"Badai kedua, puncak 150",62.42,0.0,63.03,0,63.06,0.0,2011,4001
+P41,"200 mm dalam 24 jam, puncak 75",62.26,0.0,63.03,0,63.06,0.0,2011,4001
+P42,"200 mm dalam 6 jam, puncak 75",62.63,0.0,63.07,0,63.14,0.0,2011,4001
+P43,"Badai kedua, puncak 75",62.26,0.0,63.03,0,63.06,0.0,2011,4001
+P51,"24 jam, puncak sungai bersamaan dengan puncak hujan",62.64,0.0,63.03,0,63.06,0.0,2011,4001
+P52,"6 jam, puncak sungai bersamaan dengan puncak hujan",63.1,2.1,63.1,0,63.14,0.0,2011,4001
+P53,"24 jam, puncak sungai 12 jam sesudah hujan",62.37,0.0,63.03,0,63.06,0.0,2011,4001
+P54,"24 jam, sungai surut dua kali lebih lambat",62.55,0.0,63.03,0,63.06,0.0,2011,4001
+P55,"24 jam, hilir peta Y 63",62.69,0.0,63.03,0,63.06,0.0,2011,4001
+P56,"6 jam, hilir peta Y 63",63.11,2.5,63.12,0,63.14,0.0,2011,4001
+P57,"24 jam, kapasitas 231, hilir peta Y 63",62.69,0.0,63.03,0,63.06,0.0,2011,4001
+P14,"6 jam, puncak bersamaan, kapasitas 231",63.15,2.6,63.15,0,63.17,0.0,2011,4001
+P24,"6 jam, puncak bersamaan, kapasitas 365",62.99,0.0,63.07,0,63.14,0.0,2011,4001
+P34,"6 jam, puncak bersamaan, puncak 150",62.89,0.0,63.07,0,63.14,0.0,2011,4001
+P44,"6 jam, puncak bersamaan, puncak 75",62.74,0.0,63.07,0,63.14,0.0,2011,4001
+P58,"6 jam, puncak bersamaan, badai kedua",63.11,2.9,63.12,0,63.14,0.0,2011,4001
+P59,"6 jam, puncak bersamaan, kapasitas 231, badai kedua",63.19,4.4,63.19,0,63.19,0.0,2011,4001
+P60,"Pembanding lama: 24 jam, debit tetap 250",62.66,0.0,63.03,0,63.06,0.0,2011,4001
+P61,"Pembanding lama: 6 jam, debit tetap 250",63.11,2.2,63.11,0,63.14,0.0,2011,4001
+P62,"Pembanding lama: badai kedua, debit tetap 250",62.9,0.0,63.03,0,63.06,0.0,2011,4001
+P70,"Satu bukaan W21 macet, pintu cadangan 2 jam",62.55,0.0,63.03,0,63.06,0.0,2011,4001
+P71,"Satu bukaan W21 macet, tanpa cadangan",62.63,0.0,63.03,0,63.06,0.0,2011,4001
+P72,"Satu bukaan W17 macet, tanpa cadangan",62.66,0.0,63.03,0,63.06,0.0,2011,4001
+P73,Kedua lengan X2 tersumbat penuh,62.97,0.0,63.03,0,63.06,0.0,2011,4001
+P74,Lengan utara tersumbat penuh,62.74,0.0,63.03,0,63.06,0.0,2011,4001
+P75,Kedua petak utara gagal,62.78,0.0,63.03,0,63.06,0.0,2011,4001
+P76,Satu jalur selatan gagal,62.58,0.0,63.03,0,63.06,0.0,2011,4001
+P77,Kelima mulut sungai tertutup,62.69,0.0,63.03,0,63.06,0.0,2011,4001
+P78,"Kelima mulut sungai tertutup, badai kedua",63.32,26.7,63.22,0,63.3,0.0,2011,4001
+P79,"W24 terbuka, kedua katupnya macet",62.55,0.0,63.03,0,63.06,0.0,2011,4001
+P80,"W27 terbuka, kedua katupnya macet",62.53,0.0,63.03,0,63.06,0.0,2011,4001
+P81,"6 jam, satu bukaan W21 macet, tanpa cadangan",62.63,0.0,63.07,0,63.14,0.0,2011,4001
+P82,"6 jam, satu jalur selatan gagal",62.64,0.0,63.07,0,63.14,0.0,2011,4001
+P83,"Kapasitas 231, satu bukaan W21 macet, tanpa cadangan",62.76,0.0,63.03,0,63.06,0.0,2011,4001
+P84,"6 jam, kelima mulut sungai tertutup",63.16,2.8,63.16,0,63.18,0.0,2011,4001
+P85,"6 jam, puncak bersamaan, satu bukaan W21 macet tanpa cadangan",63.1,2.1,63.11,0,63.14,0.0,2011,4001
+P86,"6 jam, puncak bersamaan, satu jalur selatan gagal",63.12,2.4,63.13,0,63.15,0.0,2011,4001
+P87,"6 jam, puncak bersamaan, kedua petak utara gagal",63.31,4.4,63.32,0,63.32,0.0,2011,4001
+P88,"6 jam, puncak bersamaan, lengan utara tersumbat",63.24,3.8,63.24,0,63.25,0.0,2011,4001
+P90,"Pengosongan: 24 jam, lalu lima hari tanpa hujan",62.55,0.0,63.03,0,63.06,0.0,2011,4001
+P91,"Pengosongan, kapasitas palung 231",62.59,0.0,63.03,0,63.06,0.0,2011,4001
+P92,"Pengosongan sesudah badai kedua, tanpa W28",62.66,0.0,63.03,0,63.06,0.0,2011,4001
+P93,Pengosongan sesudah badai kedua,62.66,0.0,63.03,0,63.06,0.0,2011,4001
+P94,"Pengosongan sesudah badai kedua, kapasitas 231",62.75,0.0,63.03,0,63.06,0.0,2011,4001
+P95,Pengosongan: kelima mulut sungai tertutup,62.69,0.0,63.03,0,63.06,0.0,2011,4001
+H01,"Banjir alami 2.200, hanya 250 masuk peta",62.62,0.0,63.03,0,63.06,0.0,2011,4001
+H02,"Banjir alami 2.200, hanya 250 masuk peta, kapasitas 231",62.64,0.0,63.03,0,63.06,0.0,2011,4001
+H03,Pengalihan di luar peta gagal: 2.200 masuk peta,62.67,0.0,63.03,0,63.06,0.0,2011,4001
+P16,"Kapasitas 231, lahan di timur peta tidak bisa menampung air",62.59,0.0,63.03,0,63.06,0.0,2011,4001
+P17,"Kapasitas 231, hilir Y 63, lahan di timur tidak bisa menampung air",62.69,0.0,63.03,0,63.06,0.0,2011,4001
+P98,"24 jam, langkah waktu sepertiga",62.55,0.0,63.03,0,63.06,0.0,2011,4001
+P99,"24 jam, sel 100 blok",62.55,0.0,63.03,0,63.06,0.0,2011,4001

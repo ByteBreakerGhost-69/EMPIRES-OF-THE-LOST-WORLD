@@ -1,0 +1,216 @@
+{
+ "parent": "minecraft:block/block",
+ "textures": {
+  "stove": "empires:block/palace/stove",
+  "clay": "empires:block/palace/clay",
+  "iron": "empires:block/palace/iron",
+  "food": "empires:block/palace/food",
+  "particle": "empires:block/palace/stove"
+ },
+ "elements": [
+  {
+   "from": [
+    0,
+    0,
+    0
+   ],
+   "to": [
+    16,
+    13,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#stove"
+    },
+    "south": {
+     "uv": [
+      0,
+      3,
+      16,
+      16
+     ],
+     "texture": "#clay"
+    },
+    "west": {
+     "uv": [
+      0,
+      3,
+      16,
+      16
+     ],
+     "texture": "#clay"
+    },
+    "east": {
+     "uv": [
+      0,
+      3,
+      16,
+      16
+     ],
+     "texture": "#clay"
+    },
+    "up": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#clay"
+    },
+    "down": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#clay"
+    }
+   }
+  },
+  {
+   "from": [
+    1,
+    13,
+    1
+   ],
+   "to": [
+    15,
+    15,
+    15
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      1,
+      1,
+      15,
+      3
+     ],
+     "texture": "#iron"
+    },
+    "south": {
+     "uv": [
+      1,
+      1,
+      15,
+      3
+     ],
+     "texture": "#iron"
+    },
+    "west": {
+     "uv": [
+      1,
+      1,
+      15,
+      3
+     ],
+     "texture": "#iron"
+    },
+    "east": {
+     "uv": [
+      1,
+      1,
+      15,
+      3
+     ],
+     "texture": "#iron"
+    },
+    "up": {
+     "uv": [
+      1,
+      1,
+      15,
+      15
+     ],
+     "texture": "#iron"
+    },
+    "down": {
+     "uv": [
+      1,
+      1,
+      15,
+      15
+     ],
+     "texture": "#iron"
+    }
+   }
+  },
+  {
+   "from": [
+    2,
+    15,
+    2
+   ],
+   "to": [
+    14,
+    16,
+    14
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      2,
+      0,
+      14,
+      1
+     ],
+     "texture": "#food"
+    },
+    "south": {
+     "uv": [
+      2,
+      0,
+      14,
+      1
+     ],
+     "texture": "#food"
+    },
+    "west": {
+     "uv": [
+      2,
+      0,
+      14,
+      1
+     ],
+     "texture": "#food"
+    },
+    "east": {
+     "uv": [
+      2,
+      0,
+      14,
+      1
+     ],
+     "texture": "#food"
+    },
+    "up": {
+     "uv": [
+      2,
+      2,
+      14,
+      14
+     ],
+     "texture": "#food"
+    },
+    "down": {
+     "uv": [
+      2,
+      2,
+      14,
+      14
+     ],
+     "texture": "#food"
+    }
+   }
+  }
+ ]
+}

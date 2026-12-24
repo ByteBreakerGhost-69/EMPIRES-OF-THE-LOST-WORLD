@@ -1,5 +1,7 @@
 # Blueprint 13 — Imperial Bell and Signal Tower
 
+> **ARCHIVED_LEGACY (ADR-016, 2026-12-23).** Kept unchanged as a design reference; do not build at this location. Content below is the original text.
+
 **ID:** `qing:palace/imperial_bell_tower` · **Centre:** (24,000,−395) · **Envelope:** 33×33 · **Footprint:** 1,089 blocks² · **Maximum height:** 73 · **Levels:** 5 · **Wall thickness:** 3 nominal.
 
 ## Site fit

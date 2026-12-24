@@ -1,0 +1,64 @@
+{
+ "variants": {
+  "facing=north,servings=0": {
+   "model": "empires:block/palace/food_dishes_empty"
+  },
+  "facing=east,servings=0": {
+   "model": "empires:block/palace/food_dishes_empty",
+   "y": 90
+  },
+  "facing=south,servings=0": {
+   "model": "empires:block/palace/food_dishes_empty",
+   "y": 180
+  },
+  "facing=west,servings=0": {
+   "model": "empires:block/palace/food_dishes_empty",
+   "y": 270
+  },
+  "facing=north,servings=1": {
+   "model": "empires:block/palace/food_dishes"
+  },
+  "facing=east,servings=1": {
+   "model": "empires:block/palace/food_dishes",
+   "y": 90
+  },
+  "facing=south,servings=1": {
+   "model": "empires:block/palace/food_dishes",
+   "y": 180
+  },
+  "facing=west,servings=1": {
+   "model": "empires:block/palace/food_dishes",
+   "y": 270
+  },
+  "facing=north,servings=2": {
+   "model": "empires:block/palace/food_dishes"
+  },
+  "facing=east,servings=2": {
+   "model": "empires:block/palace/food_dishes",
+   "y": 90
+  },
+  "facing=south,servings=2": {
+   "model": "empires:block/palace/food_dishes",
+   "y": 180
+  },
+  "facing=west,servings=2": {
+   "model": "empires:block/palace/food_dishes",
+   "y": 270
+  },
+  "facing=north,servings=3": {
+   "model": "empires:block/palace/food_dishes"
+  },
+  "facing=east,servings=3": {
+   "model": "empires:block/palace/food_dishes",
+   "y": 90
+  },
+  "facing=south,servings=3": {
+   "model": "empires:block/palace/food_dishes",
+   "y": 180
+  },
+  "facing=west,servings=3": {
+   "model": "empires:block/palace/food_dishes",
+   "y": 270
+  }
+ }
+}

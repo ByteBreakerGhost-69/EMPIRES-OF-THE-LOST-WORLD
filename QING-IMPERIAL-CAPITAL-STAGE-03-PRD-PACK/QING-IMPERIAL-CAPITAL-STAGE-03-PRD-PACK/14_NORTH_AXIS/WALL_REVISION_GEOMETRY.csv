@@ -1,0 +1,31 @@
+﻿wall,check,value
+utara,face,2027
+utara,heights,7 4
+utara,length,57
+utara,base,2027 2042
+utara,pad,2025 2044
+utara,terrace_gap,5
+utara,building_gap,12
+utara,pad_gap,10
+utara,cut_edge,2020
+utara,cut_hits,0
+utara,poke,0
+utara,stone,4180
+utara,stone_before,2313
+utara,pad_blocks,3009
+selatan,face,2102
+selatan,heights,5 2
+selatan,length,57
+selatan,base,2089 2102
+selatan,pad,2087 2102
+selatan,terrace_gap,11
+selatan,building_gap,3
+selatan,pad_gap,3
+selatan,cut_edge,2107
+selatan,cut_hits,2
+selatan,poke,0
+selatan,stone,2757
+selatan,stone_before,1512
+selatan,pad_blocks,2307
+,between_pads,43
+,moat_gap,50

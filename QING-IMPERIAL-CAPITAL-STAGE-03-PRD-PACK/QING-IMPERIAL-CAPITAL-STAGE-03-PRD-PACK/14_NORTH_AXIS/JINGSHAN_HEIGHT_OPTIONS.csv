@@ -1,0 +1,4 @@
+﻿option,height,top_y,slope,hill_depth,depth_available,north_wall,south_wall,fits,relief_128,relief_512,hill_width,area_blocks2,fill_blocks,blocks2_on_shouhuang_dian,blocks2_on_shouhuang_gate,blocks2_on_qiwang_lou,blocks2_in_moat
++18,18,82,1:2,95,95,7,5,ya,18,18,247,16755,144334,0,0,0,0
++24,24,88,1:2,119,95,13,11,TIDAK,24,24,263,21277,240970,0,0,0,0
++46,46,110,1:2,207,95,35,33,TIDAK,46,46,315,40903,771376,122,0,0,125

@@ -1,0 +1,9 @@
+{
+ "parent": "minecraft:block/slab",
+ "textures": {
+  "bottom": "empires:block/yellow_glazed_tile_side",
+  "top": "empires:block/yellow_glazed_tile_top",
+  "side": "empires:block/yellow_glazed_tile_side",
+  "particle": "empires:block/yellow_glazed_tile_side"
+ }
+}

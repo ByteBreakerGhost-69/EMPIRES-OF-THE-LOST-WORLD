@@ -82,6 +82,16 @@ if outer and compound and museum:
     check(ox['x_min'] <= mbb['x_min'] and mbb['x_max_exclusive'] <= ox['x_max_exclusive'] and ox['z_min'] <= mbb['z_min'] and mbb['z_max_exclusive'] <= ox['z_max_exclusive'], 'History Hall fits within outer wall')
     check(mbb['x_min'] >= cb['x_max_exclusive'], 'History Hall is east of and does not overlap Forbidden City')
 
+# ADR-016 / ADR-017: the old palace and outer wall stay in the data unchanged, marked as archived and not buildable.
+ARCHIVED = {'qing:capital/outer_wall': 'ADR-017', **{i: 'ADR-016' for i in ('qing:palace/forbidden_city_compound', 'qing:palace/meridian_gate', 'qing:palace/hall_supreme_harmony', 'qing:palace/hall_central_harmony', 'qing:palace/hall_preserving_harmony', 'qing:palace/palace_heavenly_purity', 'qing:palace/imperial_bell_tower')}}
+ARCHIVE_FIELDS = ('lifecycle_status', 'buildable', 'geometry_revision', 'archived_by')
+check({s['id']: s.get('archived_by') for s in structures if s.get('lifecycle_status') == 'ARCHIVED_LEGACY'} == ARCHIVED, 'Archived legacy structures are exactly those of ADR-016 and ADR-017')
+check(all(struct(i).get('buildable') is False for i in ARCHIVED if struct(i)), 'Archived legacy structures are not buildable')
+snapshots = list(ROOT.glob('QING-*/QING-*/08_DATA/LEGACY_PALACE_AND_WALL_SNAPSHOT.json'))
+if snapshots:
+    original = {r['id']: r for r in json.loads(snapshots[0].read_text(encoding='utf-8'))['registry']}
+    check(all(struct(i) and {k: v for k, v in struct(i).items() if k not in ARCHIVE_FIELDS} == original.get(i) for i in ARCHIVED), 'Archived legacy records keep every original value')
+
 # Fixed placements: recalculate bounds and detect parcel clashes within each region.
 fixed = placements.get('fixed_placements', [])
 for p in fixed:

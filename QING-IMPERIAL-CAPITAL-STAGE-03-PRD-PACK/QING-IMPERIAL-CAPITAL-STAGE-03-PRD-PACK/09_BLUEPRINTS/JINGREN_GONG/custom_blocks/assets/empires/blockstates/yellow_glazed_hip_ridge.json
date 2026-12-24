@@ -1,0 +1,274 @@
+{
+ "variants": {
+  "corner=ne,figure=0,profile=stairs": {
+   "model": "empires:block/yellow_glazed_hip_ridge_stairs_0"
+  },
+  "corner=ne,figure=0,profile=lower": {
+   "model": "empires:block/yellow_glazed_hip_ridge_lower_0"
+  },
+  "corner=ne,figure=0,profile=upper": {
+   "model": "empires:block/yellow_glazed_hip_ridge_upper_0"
+  },
+  "corner=ne,figure=1,profile=stairs": {
+   "model": "empires:block/yellow_glazed_hip_ridge_stairs_1"
+  },
+  "corner=ne,figure=1,profile=lower": {
+   "model": "empires:block/yellow_glazed_hip_ridge_lower_1"
+  },
+  "corner=ne,figure=1,profile=upper": {
+   "model": "empires:block/yellow_glazed_hip_ridge_upper_1"
+  },
+  "corner=ne,figure=2,profile=stairs": {
+   "model": "empires:block/yellow_glazed_hip_ridge_stairs_2"
+  },
+  "corner=ne,figure=2,profile=lower": {
+   "model": "empires:block/yellow_glazed_hip_ridge_lower_2"
+  },
+  "corner=ne,figure=2,profile=upper": {
+   "model": "empires:block/yellow_glazed_hip_ridge_upper_2"
+  },
+  "corner=ne,figure=3,profile=stairs": {
+   "model": "empires:block/yellow_glazed_hip_ridge_stairs_3"
+  },
+  "corner=ne,figure=3,profile=lower": {
+   "model": "empires:block/yellow_glazed_hip_ridge_lower_3"
+  },
+  "corner=ne,figure=3,profile=upper": {
+   "model": "empires:block/yellow_glazed_hip_ridge_upper_3"
+  },
+  "corner=ne,figure=4,profile=stairs": {
+   "model": "empires:block/yellow_glazed_hip_ridge_stairs_4"
+  },
+  "corner=ne,figure=4,profile=lower": {
+   "model": "empires:block/yellow_glazed_hip_ridge_lower_4"
+  },
+  "corner=ne,figure=4,profile=upper": {
+   "model": "empires:block/yellow_glazed_hip_ridge_upper_4"
+  },
+  "corner=ne,figure=5,profile=stairs": {
+   "model": "empires:block/yellow_glazed_hip_ridge_stairs_5"
+  },
+  "corner=ne,figure=5,profile=lower": {
+   "model": "empires:block/yellow_glazed_hip_ridge_lower_5"
+  },
+  "corner=ne,figure=5,profile=upper": {
+   "model": "empires:block/yellow_glazed_hip_ridge_upper_5"
+  },
+  "corner=se,figure=0,profile=stairs": {
+   "model": "empires:block/yellow_glazed_hip_ridge_stairs_0",
+   "y": 90
+  },
+  "corner=se,figure=0,profile=lower": {
+   "model": "empires:block/yellow_glazed_hip_ridge_lower_0",
+   "y": 90
+  },
+  "corner=se,figure=0,profile=upper": {
+   "model": "empires:block/yellow_glazed_hip_ridge_upper_0",
+   "y": 90
+  },
+  "corner=se,figure=1,profile=stairs": {
+   "model": "empires:block/yellow_glazed_hip_ridge_stairs_1",
+   "y": 90
+  },
+  "corner=se,figure=1,profile=lower": {
+   "model": "empires:block/yellow_glazed_hip_ridge_lower_1",
+   "y": 90
+  },
+  "corner=se,figure=1,profile=upper": {
+   "model": "empires:block/yellow_glazed_hip_ridge_upper_1",
+   "y": 90
+  },
+  "corner=se,figure=2,profile=stairs": {
+   "model": "empires:block/yellow_glazed_hip_ridge_stairs_2",
+   "y": 90
+  },
+  "corner=se,figure=2,profile=lower": {
+   "model": "empires:block/yellow_glazed_hip_ridge_lower_2",
+   "y": 90
+  },
+  "corner=se,figure=2,profile=upper": {
+   "model": "empires:block/yellow_glazed_hip_ridge_upper_2",
+   "y": 90
+  },
+  "corner=se,figure=3,profile=stairs": {
+   "model": "empires:block/yellow_glazed_hip_ridge_stairs_3",
+   "y": 90
+  },
+  "corner=se,figure=3,profile=lower": {
+   "model": "empires:block/yellow_glazed_hip_ridge_lower_3",
+   "y": 90
+  },
+  "corner=se,figure=3,profile=upper": {
+   "model": "empires:block/yellow_glazed_hip_ridge_upper_3",
+   "y": 90
+  },
+  "corner=se,figure=4,profile=stairs": {
+   "model": "empires:block/yellow_glazed_hip_ridge_stairs_4",
+   "y": 90
+  },
+  "corner=se,figure=4,profile=lower": {
+   "model": "empires:block/yellow_glazed_hip_ridge_lower_4",
+   "y": 90
+  },
+  "corner=se,figure=4,profile=upper": {
+   "model": "empires:block/yellow_glazed_hip_ridge_upper_4",
+   "y": 90
+  },
+  "corner=se,figure=5,profile=stairs": {
+   "model": "empires:block/yellow_glazed_hip_ridge_stairs_5",
+   "y": 90
+  },
+  "corner=se,figure=5,profile=lower": {
+   "model": "empires:block/yellow_glazed_hip_ridge_lower_5",
+   "y": 90
+  },
+  "corner=se,figure=5,profile=upper": {
+   "model": "empires:block/yellow_glazed_hip_ridge_upper_5",
+   "y": 90
+  },
+  "corner=sw,figure=0,profile=stairs": {
+   "model": "empires:block/yellow_glazed_hip_ridge_stairs_0",
+   "y": 180
+  },
+  "corner=sw,figure=0,profile=lower": {
+   "model": "empires:block/yellow_glazed_hip_ridge_lower_0",
+   "y": 180
+  },
+  "corner=sw,figure=0,profile=upper": {
+   "model": "empires:block/yellow_glazed_hip_ridge_upper_0",
+   "y": 180
+  },
+  "corner=sw,figure=1,profile=stairs": {
+   "model": "empires:block/yellow_glazed_hip_ridge_stairs_1",
+   "y": 180
+  },
+  "corner=sw,figure=1,profile=lower": {
+   "model": "empires:block/yellow_glazed_hip_ridge_lower_1",
+   "y": 180
+  },
+  "corner=sw,figure=1,profile=upper": {
+   "model": "empires:block/yellow_glazed_hip_ridge_upper_1",
+   "y": 180
+  },
+  "corner=sw,figure=2,profile=stairs": {
+   "model": "empires:block/yellow_glazed_hip_ridge_stairs_2",
+   "y": 180
+  },
+  "corner=sw,figure=2,profile=lower": {
+   "model": "empires:block/yellow_glazed_hip_ridge_lower_2",
+   "y": 180
+  },
+  "corner=sw,figure=2,profile=upper": {
+   "model": "empires:block/yellow_glazed_hip_ridge_upper_2",
+   "y": 180
+  },
+  "corner=sw,figure=3,profile=stairs": {
+   "model": "empires:block/yellow_glazed_hip_ridge_stairs_3",
+   "y": 180
+  },
+  "corner=sw,figure=3,profile=lower": {
+   "model": "empires:block/yellow_glazed_hip_ridge_lower_3",
+   "y": 180
+  },
+  "corner=sw,figure=3,profile=upper": {
+   "model": "empires:block/yellow_glazed_hip_ridge_upper_3",
+   "y": 180
+  },
+  "corner=sw,figure=4,profile=stairs": {
+   "model": "empires:block/yellow_glazed_hip_ridge_stairs_4",
+   "y": 180
+  },
+  "corner=sw,figure=4,profile=lower": {
+   "model": "empires:block/yellow_glazed_hip_ridge_lower_4",
+   "y": 180
+  },
+  "corner=sw,figure=4,profile=upper": {
+   "model": "empires:block/yellow_glazed_hip_ridge_upper_4",
+   "y": 180
+  },
+  "corner=sw,figure=5,profile=stairs": {
+   "model": "empires:block/yellow_glazed_hip_ridge_stairs_5",
+   "y": 180
+  },
+  "corner=sw,figure=5,profile=lower": {
+   "model": "empires:block/yellow_glazed_hip_ridge_lower_5",
+   "y": 180
+  },
+  "corner=sw,figure=5,profile=upper": {
+   "model": "empires:block/yellow_glazed_hip_ridge_upper_5",
+   "y": 180
+  },
+  "corner=nw,figure=0,profile=stairs": {
+   "model": "empires:block/yellow_glazed_hip_ridge_stairs_0",
+   "y": 270
+  },
+  "corner=nw,figure=0,profile=lower": {
+   "model": "empires:block/yellow_glazed_hip_ridge_lower_0",
+   "y": 270
+  },
+  "corner=nw,figure=0,profile=upper": {
+   "model": "empires:block/yellow_glazed_hip_ridge_upper_0",
+   "y": 270
+  },
+  "corner=nw,figure=1,profile=stairs": {
+   "model": "empires:block/yellow_glazed_hip_ridge_stairs_1",
+   "y": 270
+  },
+  "corner=nw,figure=1,profile=lower": {
+   "model": "empires:block/yellow_glazed_hip_ridge_lower_1",
+   "y": 270
+  },
+  "corner=nw,figure=1,profile=upper": {
+   "model": "empires:block/yellow_glazed_hip_ridge_upper_1",
+   "y": 270
+  },
+  "corner=nw,figure=2,profile=stairs": {
+   "model": "empires:block/yellow_glazed_hip_ridge_stairs_2",
+   "y": 270
+  },
+  "corner=nw,figure=2,profile=lower": {
+   "model": "empires:block/yellow_glazed_hip_ridge_lower_2",
+   "y": 270
+  },
+  "corner=nw,figure=2,profile=upper": {
+   "model": "empires:block/yellow_glazed_hip_ridge_upper_2",
+   "y": 270
+  },
+  "corner=nw,figure=3,profile=stairs": {
+   "model": "empires:block/yellow_glazed_hip_ridge_stairs_3",
+   "y": 270
+  },
+  "corner=nw,figure=3,profile=lower": {
+   "model": "empires:block/yellow_glazed_hip_ridge_lower_3",
+   "y": 270
+  },
+  "corner=nw,figure=3,profile=upper": {
+   "model": "empires:block/yellow_glazed_hip_ridge_upper_3",
+   "y": 270
+  },
+  "corner=nw,figure=4,profile=stairs": {
+   "model": "empires:block/yellow_glazed_hip_ridge_stairs_4",
+   "y": 270
+  },
+  "corner=nw,figure=4,profile=lower": {
+   "model": "empires:block/yellow_glazed_hip_ridge_lower_4",
+   "y": 270
+  },
+  "corner=nw,figure=4,profile=upper": {
+   "model": "empires:block/yellow_glazed_hip_ridge_upper_4",
+   "y": 270
+  },
+  "corner=nw,figure=5,profile=stairs": {
+   "model": "empires:block/yellow_glazed_hip_ridge_stairs_5",
+   "y": 270
+  },
+  "corner=nw,figure=5,profile=lower": {
+   "model": "empires:block/yellow_glazed_hip_ridge_lower_5",
+   "y": 270
+  },
+  "corner=nw,figure=5,profile=upper": {
+   "model": "empires:block/yellow_glazed_hip_ridge_upper_5",
+   "y": 270
+  }
+ }
+}

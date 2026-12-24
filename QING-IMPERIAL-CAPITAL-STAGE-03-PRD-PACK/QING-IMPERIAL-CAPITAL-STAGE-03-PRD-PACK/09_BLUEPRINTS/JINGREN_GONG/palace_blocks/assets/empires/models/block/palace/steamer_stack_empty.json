@@ -1,0 +1,214 @@
+{
+ "parent": "minecraft:block/block",
+ "textures": {
+  "steamer": "empires:block/palace/steamer",
+  "steamer_top": "empires:block/palace/steamer_top",
+  "particle": "empires:block/palace/steamer"
+ },
+ "elements": [
+  {
+   "from": [
+    2,
+    0,
+    2
+   ],
+   "to": [
+    14,
+    5,
+    14
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      2,
+      11,
+      14,
+      16
+     ],
+     "texture": "#steamer"
+    },
+    "south": {
+     "uv": [
+      2,
+      11,
+      14,
+      16
+     ],
+     "texture": "#steamer"
+    },
+    "west": {
+     "uv": [
+      2,
+      11,
+      14,
+      16
+     ],
+     "texture": "#steamer"
+    },
+    "east": {
+     "uv": [
+      2,
+      11,
+      14,
+      16
+     ],
+     "texture": "#steamer"
+    },
+    "up": {
+     "uv": [
+      2,
+      2,
+      14,
+      14
+     ],
+     "texture": "#steamer_top"
+    },
+    "down": {
+     "uv": [
+      2,
+      2,
+      14,
+      14
+     ],
+     "texture": "#steamer"
+    }
+   }
+  },
+  {
+   "from": [
+    2,
+    5,
+    2
+   ],
+   "to": [
+    14,
+    10,
+    14
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      2,
+      6,
+      14,
+      11
+     ],
+     "texture": "#steamer"
+    },
+    "south": {
+     "uv": [
+      2,
+      6,
+      14,
+      11
+     ],
+     "texture": "#steamer"
+    },
+    "west": {
+     "uv": [
+      2,
+      6,
+      14,
+      11
+     ],
+     "texture": "#steamer"
+    },
+    "east": {
+     "uv": [
+      2,
+      6,
+      14,
+      11
+     ],
+     "texture": "#steamer"
+    },
+    "up": {
+     "uv": [
+      2,
+      2,
+      14,
+      14
+     ],
+     "texture": "#steamer_top"
+    },
+    "down": {
+     "uv": [
+      2,
+      2,
+      14,
+      14
+     ],
+     "texture": "#steamer"
+    }
+   }
+  },
+  {
+   "from": [
+    3,
+    10,
+    3
+   ],
+   "to": [
+    13,
+    12,
+    13
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      3,
+      4,
+      13,
+      6
+     ],
+     "texture": "#steamer"
+    },
+    "south": {
+     "uv": [
+      3,
+      4,
+      13,
+      6
+     ],
+     "texture": "#steamer"
+    },
+    "west": {
+     "uv": [
+      3,
+      4,
+      13,
+      6
+     ],
+     "texture": "#steamer"
+    },
+    "east": {
+     "uv": [
+      3,
+      4,
+      13,
+      6
+     ],
+     "texture": "#steamer"
+    },
+    "up": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#steamer_top"
+    },
+    "down": {
+     "uv": [
+      3,
+      3,
+      13,
+      13
+     ],
+     "texture": "#steamer"
+    }
+   }
+  }
+ ]
+}

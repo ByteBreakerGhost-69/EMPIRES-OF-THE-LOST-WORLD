@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="1480" viewBox="0 0 760 1480">
+<rect width="760" height="1480" fill="#f5f1e8"/>
+<text x="380" y="42" font-family="sans-serif" font-size="26" font-weight="bold" text-anchor="middle" fill="#302a23">QING IMPERIAL CAPITAL — 5,000 × 10,000</text>
+<text x="380" y="70" font-family="sans-serif" font-size="14" text-anchor="middle" fill="#62584d">Conceptual zoning diagram · local coordinates · north at top</text>
+<g transform="translate(130,120)">
+  <rect width="500" height="1000" fill="#e9e3d8" stroke="#342f29" stroke-width="4"/>
+  <rect x="10" y="10" width="480" height="165" fill="#b9c9bd" stroke="#65796d" stroke-width="2"/>
+  <text x="250" y="45" font-family="sans-serif" font-size="20" font-weight="bold" text-anchor="middle" fill="#24463a">NORTHERN EXPANSION</text>
+  <text x="250" y="68" font-family="sans-serif" font-size="12" text-anchor="middle" fill="#24463a">Gardens · temples · water · open landscape</text>
+  <rect x="60" y="175" width="380" height="295" fill="#d9cbb2" stroke="#806d52" stroke-width="3"/>
+  <text x="250" y="205" font-family="sans-serif" font-size="19" font-weight="bold" text-anchor="middle" fill="#493a28">INNER CITY</text>
+  <text x="250" y="225" font-family="sans-serif" font-size="12" text-anchor="middle" fill="#493a28">Banner quarters · residences · government · institutions</text>
+  <rect x="140" y="210" width="220" height="235" fill="#c5aa7c" stroke="#775a36" stroke-width="3"/>
+  <text x="250" y="242" font-family="sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#3f2d19">IMPERIAL CITY</text>
+  <text x="250" y="260" font-family="sans-serif" font-size="11" text-anchor="middle" fill="#3f2d19">皇城 · proposed envelope</text>
+  <g transform="rotate(-2.5 260 335)">
+    <rect x="200" y="258" width="120" height="155" fill="#a65343" stroke="#5f2922" stroke-width="4"/>
+    <text x="260" y="281" font-family="sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#fff4e7">FORBIDDEN</text>
+    <text x="260" y="296" font-family="sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#fff4e7">CITY</text>
+    <rect x="209" y="306" width="102" height="32" fill="#c58a45" stroke="#704820"/>
+    <text x="260" y="327" font-family="sans-serif" font-size="9" text-anchor="middle" fill="#fff">OUTER COURT</text>
+    <rect x="209" y="341" width="102" height="34" fill="#a87556" stroke="#704820"/>
+    <text x="260" y="362" font-family="sans-serif" font-size="9" text-anchor="middle" fill="#fff">INNER COURT</text>
+    <rect x="213" y="378" width="94" height="28" fill="#657d69" stroke="#304d3b"/>
+    <text x="260" y="396" font-family="sans-serif" font-size="9" text-anchor="middle" fill="#fff">IMPERIAL GARDEN</text>
+    <rect x="194" y="255" width="132" height="161" fill="none" stroke="#4a7691" stroke-width="3" stroke-dasharray="7 4"/>
+    <text x="260" y="249" font-family="sans-serif" font-size="8" text-anchor="middle" fill="#365e76">MOAT BUFFER (SCHEMATIC)</text>
+  </g>
+  <rect x="10" y="175" width="50" height="295" fill="#b7c6b3" stroke="#65796d" stroke-width="2"/>
+  <text x="35" y="315" transform="rotate(-90 35 315)" font-family="sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#28483a">WEST EXPANSION</text>
+  <rect x="440" y="175" width="50" height="295" fill="#b5c8d0" stroke="#607c88" stroke-width="2"/>
+  <text x="465" y="315" transform="rotate(90 465 315)" font-family="sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#2c4b59">EAST EXPANSION</text>
+  <rect x="40" y="470" width="420" height="160" fill="#cba78e" stroke="#825b45" stroke-width="3"/>
+  <text x="250" y="502" font-family="sans-serif" font-size="19" font-weight="bold" text-anchor="middle" fill="#563a2a">OUTER CITY</text>
+  <text x="250" y="524" font-family="sans-serif" font-size="12" text-anchor="middle" fill="#563a2a">Southern historic extension · market · temples · residences</text>
+  <rect x="10" y="470" width="30" height="160" fill="#b7c6b3" stroke="#65796d" stroke-width="1"/>
+  <rect x="460" y="470" width="30" height="160" fill="#b5c8d0" stroke="#607c88" stroke-width="1"/>
+  <rect x="10" y="630" width="480" height="360" fill="#d5b99d" stroke="#825b45" stroke-width="3"/>
+  <text x="250" y="680" font-family="sans-serif" font-size="22" font-weight="bold" text-anchor="middle" fill="#583e2c">SOUTHERN EXPANSION</text>
+  <text x="250" y="705" font-family="sans-serif" font-size="13" text-anchor="middle" fill="#583e2c">Grand market · artisan quarter · transport · logistics</text>
+  <g fill="none" stroke="#8a6a4d" stroke-width="3" stroke-dasharray="8 5">
+    <path d="M250 0 L250 1000"/>
+    <path d="M0 500 L500 500"/>
+  </g>
+  <g fill="#f8f4eb" stroke="#584b3e" stroke-width="2">
+    <rect x="240" y="-11" width="20" height="22"/><rect x="240" y="989" width="20" height="22"/>
+    <rect x="-11" y="490" width="22" height="20"/><rect x="489" y="490" width="22" height="20"/>
+  </g>
+  <text x="250" y="-22" font-family="sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#302a23">NORTH</text>
+</g>
+<g font-family="sans-serif" fill="#302a23">
+  <text x="380" y="1160" font-size="15" font-weight="bold" text-anchor="middle">Planning envelope: local X 0–5,000; local Z 0–10,000</text>
+  <text x="380" y="1186" font-size="12" text-anchor="middle">Historical core is a north/south urban hierarchy, not perfect concentric rings.</text>
+  <text x="380" y="1210" font-size="12" text-anchor="middle">Palace alone is shown rotated 2.5° west of north; city grid remains cardinal.</text>
+  <text x="380" y="1246" font-size="12" text-anchor="middle">World mapping proposal: worldX = 21,500 + localX; worldZ = -5000 + localZ.</text>
+  <text x="380" y="1270" font-size="12" text-anchor="middle">Schematic only — not a surveyed historical map or final placement drawing.</text>
+  <text x="380" y="1315" font-size="14" font-weight="bold" text-anchor="middle">Do not build until legacy conflicts, map overlay and owner approval pass.</text>
+</g>
+</svg>

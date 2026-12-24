@@ -1,0 +1,21 @@
+﻿state,moat,class,wall,phi,sliding,overturning,bearing,targets
+"Drainase bekerja, badai rancangan",62.69,terganggu,utara,30,1.75,5.09,4.24,memenuhi
+"Drainase bekerja, badai rancangan",62.69,terganggu,utara,28,1.75,5.09,3.25,memenuhi
+"Drainase bekerja, badai rancangan",62.69,terganggu,selatan,30,1.79,5.32,4.36,memenuhi
+"Drainase bekerja, badai rancangan",62.69,terganggu,selatan,28,1.79,5.32,3.34,memenuhi
+"Drainase bekerja, hujan 6 jam",63.19,terganggu,utara,30,1.74,4.9,4.17,memenuhi
+"Drainase bekerja, hujan 6 jam",63.19,terganggu,utara,28,1.74,4.9,3.19,memenuhi
+"Drainase bekerja, hujan 6 jam",63.19,terganggu,selatan,30,1.77,5.06,4.25,memenuhi
+"Drainase bekerja, hujan 6 jam",63.19,terganggu,selatan,28,1.77,5.06,3.26,memenuhi
+"Setengah tersumbat, kedua petak utara gagal",63.27,ekstrem,utara,30,1.57,3.75,3.79,memenuhi
+"Setengah tersumbat, kedua petak utara gagal",63.27,ekstrem,utara,28,1.57,3.75,2.9,memenuhi
+"Setengah tersumbat, kedua petak utara gagal",63.27,ekstrem,selatan,30,1.62,3.97,4.07,memenuhi
+"Setengah tersumbat, kedua petak utara gagal",63.27,ekstrem,selatan,28,1.62,3.97,3.13,memenuhi
+"Jenuh penuh, moat Y 63,27",63.27,ekstrem,utara,30,1.28,2.75,2.79,memenuhi
+"Jenuh penuh, moat Y 63,27",63.27,ekstrem,utara,28,1.28,2.75,2.14,memenuhi
+"Jenuh penuh, moat Y 63,27",63.27,ekstrem,selatan,30,1.34,2.92,3.14,memenuhi
+"Jenuh penuh, moat Y 63,27",63.27,ekstrem,selatan,28,1.34,2.92,2.42,memenuhi
+"Jenuh penuh, moat Y 64",64.0,ekstrem,utara,30,1.27,2.7,2.8,memenuhi
+"Jenuh penuh, moat Y 64",64.0,ekstrem,utara,28,1.27,2.7,2.15,memenuhi
+"Jenuh penuh, moat Y 64",64.0,ekstrem,selatan,30,1.33,2.85,3.18,memenuhi
+"Jenuh penuh, moat Y 64",64.0,ekstrem,selatan,28,1.33,2.85,2.45,memenuhi

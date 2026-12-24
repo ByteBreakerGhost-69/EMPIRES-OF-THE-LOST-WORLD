@@ -1,0 +1,5 @@
+﻿moat_y,outlet_freeboard,water_in_wall_drain,water_above_slab_underside,below_weep_holes,north_sliding,north_overturning,south_sliding,south_overturning,state
+61,1,0,0,3,1.72,5.05,1.71,5.12,mengalir bebas
+62,0,0,0,2,1.72,5.05,1.71,5.12,batas: muka air rata dengan dasar saluran
+63,-1,0,1,1,1.66,4.33,1.63,4.22,air balik sampai kaki dinding
+64,-2,1,2,0,1.6,3.78,1.56,3.6,air rata dengan tanah: banjir

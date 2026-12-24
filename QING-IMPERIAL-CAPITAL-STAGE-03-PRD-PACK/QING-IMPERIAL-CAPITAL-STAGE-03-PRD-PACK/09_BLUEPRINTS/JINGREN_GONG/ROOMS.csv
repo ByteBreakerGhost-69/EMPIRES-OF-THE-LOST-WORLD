@@ -1,0 +1,18 @@
+﻿id,name,use,size_x,size_z,area,walkable,floor_y,min_clear_height,min_light,basis
+MH-1,"Ruang tengah, singgasana",Penerimaan tamu dan upacara keluarga,23,15,345,291,66,6,5,asumsi desain
+MH-2,Kamar barat,Ruang baca dan menulis,7,15,105,76,66,8,5,asumsi desain
+MH-3,Kamar timur,Ruang teh dan musik,7,15,105,77,66,8,5,asumsi desain
+RH-1,Ruang duduk,Ruang keluarga harian,7,9,63,52,66,7,7,asumsi desain
+RH-2,Kamar tidur selir,Tidur dan berias,15,9,135,95,66,6,4,asumsi desain
+RH-3,Ruang pakaian dan kerja tangan,"Pakaian, menjahit, bersantai",15,9,135,105,66,6,4,asumsi desain
+SD-B,Ruang makan,Makan bersama,9,19,171,136,65,5,6,asumsi desain
+SB-B,Kamar dayang,Tidur dan istirahat dayang,9,17,153,129,65,5,6,asumsi desain
+KU-B,Dapur teh,"Air panas, teh, makanan ringan",5,9,45,31,65,4,8,asumsi desain
+KS-B,Ruang jaga kasim,Jaga gerbang siang dan malam,5,5,25,16,65,4,9,asumsi desain
+KB-B,Ruang mandi,Mandi dan mencuci,13,5,65,50,65,4,8,asumsi desain
+SD-T,Ruang lukis dan kaligrafi,Melukis dan menulis,9,19,171,145,65,5,6,asumsi desain
+SB-T,Ruang tekstil,Menjahit dan menyimpan kain,9,17,153,131,65,5,6,asumsi desain
+KU-T,Ruang obat,Menyiapkan obat,5,9,45,31,65,4,8,asumsi desain
+KS-T,Gudang perlengkapan,Alat kebersihan dan persediaan,5,5,25,17,65,4,9,asumsi desain
+KB-T,Gudang pakaian,Peti pakaian musiman,13,5,65,49,65,4,8,asumsi desain
+GB,Gerbang Jingrenmen,Satu-satunya jalan masuk,5,5,25,21,65,4,6,asumsi desain

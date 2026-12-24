@@ -1,0 +1,50 @@
+﻿id,scenario,x2_to_city_moat_m3s,x2_back_to_palace_m3s,x2_back_hours,x2_back_Mm3,W21_from_river_m3s,W17_from_river_m3s,W24_from_river_m3s,W27_from_river_m3s
+N01,"200 mm, sungai Y 64 (badai rancangan)",50.0,0,0.0,0.0,0,0,0,0
+N02,"200 mm, semua pintu tertutup, sungai Y 62",50.0,0,0.0,0.0,0,0,0,0
+N03,"100 mm, semua pintu tertutup, sungai Y 62",50.0,0,0.0,0.0,0,0,0,0
+N04,"300 mm, sungai Y 64",49.9,0,0.0,0.0,0,0,0,0
+N05,"300 mm, semua pintu tertutup, sungai Y 62",49.9,0,0.0,0.0,0,0,0,0
+N06,"200 mm dalam 6 jam, sungai Y 64",77.6,0.3,0.3,0.0,0,0,0,0
+N07,"Badai kedua 200 mm, padang masih berisi sampai Y 62",50.0,0.2,18.5,0.009,0,0,0,0
+N08,"Badai kedua 100 mm, padang masih berisi sampai Y 62",50.0,0,0.0,0.0,0,0,0,0
+N09,Limpasan 20% lebih besar,50.0,0,0.0,0.0,0,0,0,0
+N10,"200 mm, pintu terbuka, sungai Y 62",40.0,0,0.0,0.0,0,0,0,0
+N11,"50 mm, pintu terbuka, sungai Y 62",40.0,0,0.0,0.0,0,0,0,0
+N12,"200 mm, pintu sungai terbuka, debit sungai 150 m3/detik",56.5,0.2,1.2,0.001,0,0,0,0
+N13,"200 mm dalam 6 jam, pintu sungai terbuka, debit sungai 150",123.8,4.8,0.3,0.005,0,0,0,0
+N14,Sungai tetap Y 64 empat hari sesudah hujan,50.0,0,0.0,0.0,0,0,0,0
+N15,"Terburuk yang masuk akal: sungai naik ke Y 64 lalu surut, mulut dan got setengah tersumbat",43.6,3.7,3.8,0.035,0,0,0,0
+N16,"Badai kedua 200 mm, pintu tertutup, sungai Y 62, tanpa O1-O3",50.0,0.1,18.2,0.007,0,0,0,0
+N17,"Pembanding: badai kedua yang sama, dengan O1-O3",50.0,2.1,5.5,0.018,0,0,0,0
+N18,"Badai kedua 200 mm, hanya W21 masih terbuka, sungai Y 62, tanpa O1-O3",104.6,0,0.0,0.0,0,0,0,0
+N19,"Badai kedua 200 mm, hanya satu dari lima bukaan W21 masih terbuka, tanpa O1-O3",70.3,0,0.0,0.0,0,0,0,0
+N33,"Pembanding: badai kedua, pintu tertutup, sungai Y 62, hanya O2 dipertahankan",50.0,0,0.0,0.0,0,0,0,0
+N34,"Pembanding: satu klep O2 macet, hanya O2 dipertahankan",33.9,15.4,25.3,0.668,0,0,0,0
+N35,"Badai kedua 100 mm, pintu tertutup, sungai Y 62, tanpa O1-O3",50.0,0,0.0,0.0,0,0,0,0
+N20,Sambungan X2 tersumbat tiga perempat,38.9,0,0.0,0.0,0,0,0,0
+N21,Kedua lengan X2 tertutup penuh,0.0,0,0.0,0.0,0,0,0,0
+N22,Lengan utara tertutup penuh: moat kota timur laut terputus,42.4,0.8,2.8,0.006,0,0,0,0
+N23,Lengan selatan tertutup penuh: kedua jalur selatan terputus,50.0,0,0.0,0.0,0,0,0,0
+N24,Satu jalur selatan gagal,50.0,0,0.0,0.0,0,0,0,0
+N25,Masukan petak timur gagal,50.0,0,0.0,0.0,0,0,0,0
+N26,Masukan petak barat gagal,50.0,0,0.0,0.0,0,0,0,0
+N27,Kedua petak utara gagal,50.0,0.9,24.2,0.031,0,0,0,0
+N28,W28 tersumbat penuh,50.0,0,0.0,0.0,0,0,0,0
+N29,Semua kanal kasar oleh lumpur dan tanaman,43.0,0,0.0,0.0,0,0,0,0
+N30,Semua got jalan tersumbat,50.0,0,0.0,0.0,0,0,0,0
+N40,"Satu bukaan W17 macet, pintu cadangan 2 jam",113.8,0,0.0,0.0,0,166.8,0,0
+N41,"Satu bukaan W17 macet, tanpa cadangan",138.1,0.1,12.2,0.004,0,166.8,0,0
+N42,"W17 macet penuh, pintu cadangan 2 jam",342.3,0.1,18.2,0.002,0,673.1,0,0
+N43,"Satu bukaan W21 macet, pintu cadangan 2 jam",49.1,79.8,2.0,0.485,174.5,0,0,0
+N44,"Satu bukaan W21 macet, tanpa cadangan",20.4,79.8,22.5,0.987,174.5,0,0,0
+N45,"Satu bukaan W21 macet tanpa cadangan, kedua lengan X2 ditutup balok",-0.0,0,0.0,0.0,170.2,0,0,0
+N46,"Tanpa hujan: satu bukaan W21 macet, sungai Y 64, X2 terbuka",-0.2,80.0,42.0,2.236,174.5,0,0,0
+N47,"Tanpa hujan: satu bukaan W21 macet, sungai Y 64, X2 ditutup balok",-0.0,0,0.0,0.0,170.2,0,0,0
+N48,"Tanpa hujan, sungai Y 64, semua katup bekerja",50.0,0,0.0,0.0,0,0,0,0
+N49,"Tanpa hujan: satu bukaan W21 macet, pintu cadangan 2 jam, X2 terbuka",47.6,80.0,2.0,0.489,174.5,0,0,0
+N50,"W24 dan W27 dibiarkan terbuka, katupnya bekerja",50.0,0,0.0,0.0,0,0,0,0
+N52,"W27 terbuka, kedua katupnya macet",50.0,0.7,20.2,0.018,0,0,0,99.5
+N53,"W24 terbuka, kedua katupnya macet",50.0,0,0.3,0.0,0,0,99.5,0
+N54,"W24 dan W27 terbuka, sungai Y 62",40.0,0,0.0,0.0,0,0,0,0
+N60,Langkah waktu setengah,59.7,0,0.0,0.0,0,0,0,0
+N61,Sel 100 blok,49.9,0,0.0,0.0,0,0,0,0

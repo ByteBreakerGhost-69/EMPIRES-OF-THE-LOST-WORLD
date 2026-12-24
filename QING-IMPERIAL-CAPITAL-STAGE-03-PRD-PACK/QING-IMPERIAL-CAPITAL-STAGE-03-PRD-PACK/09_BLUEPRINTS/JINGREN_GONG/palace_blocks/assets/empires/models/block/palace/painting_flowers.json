@@ -1,0 +1,216 @@
+{
+ "parent": "minecraft:block/block",
+ "textures": {
+  "flowers_low": "empires:block/palace/flowers_low",
+  "cotton_white": "empires:block/palace/cotton_white",
+  "flowers_up": "empires:block/palace/flowers_up",
+  "rosewood": "empires:block/palace/rosewood",
+  "particle": "empires:block/palace/flowers_low"
+ },
+ "elements": [
+  {
+   "from": [
+    2,
+    0,
+    15
+   ],
+   "to": [
+    14,
+    16,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#flowers_low"
+    },
+    "south": {
+     "uv": [
+      2,
+      0,
+      14,
+      16
+     ],
+     "texture": "#cotton_white"
+    },
+    "west": {
+     "uv": [
+      15,
+      0,
+      16,
+      16
+     ],
+     "texture": "#cotton_white"
+    },
+    "east": {
+     "uv": [
+      0,
+      0,
+      1,
+      16
+     ],
+     "texture": "#cotton_white"
+    },
+    "up": {
+     "uv": [
+      2,
+      15,
+      14,
+      16
+     ],
+     "texture": "#cotton_white"
+    },
+    "down": {
+     "uv": [
+      2,
+      0,
+      14,
+      1
+     ],
+     "texture": "#cotton_white"
+    }
+   }
+  },
+  {
+   "from": [
+    2,
+    16,
+    15
+   ],
+   "to": [
+    14,
+    32,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#flowers_up"
+    },
+    "south": {
+     "uv": [
+      2,
+      0,
+      14,
+      16
+     ],
+     "texture": "#cotton_white"
+    },
+    "west": {
+     "uv": [
+      15,
+      0,
+      16,
+      16
+     ],
+     "texture": "#cotton_white"
+    },
+    "east": {
+     "uv": [
+      0,
+      0,
+      1,
+      16
+     ],
+     "texture": "#cotton_white"
+    },
+    "up": {
+     "uv": [
+      2,
+      15,
+      14,
+      16
+     ],
+     "texture": "#cotton_white"
+    },
+    "down": {
+     "uv": [
+      2,
+      0,
+      14,
+      1
+     ],
+     "texture": "#cotton_white"
+    }
+   }
+  },
+  {
+   "from": [
+    1,
+    -1,
+    14
+   ],
+   "to": [
+    15,
+    1,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      1,
+      0,
+      15,
+      2
+     ],
+     "texture": "#rosewood"
+    },
+    "south": {
+     "uv": [
+      1,
+      0,
+      15,
+      2
+     ],
+     "texture": "#rosewood"
+    },
+    "west": {
+     "uv": [
+      14,
+      0,
+      16,
+      2
+     ],
+     "texture": "#rosewood"
+    },
+    "east": {
+     "uv": [
+      0,
+      0,
+      2,
+      2
+     ],
+     "texture": "#rosewood"
+    },
+    "up": {
+     "uv": [
+      1,
+      14,
+      15,
+      16
+     ],
+     "texture": "#rosewood"
+    },
+    "down": {
+     "uv": [
+      1,
+      0,
+      15,
+      2
+     ],
+     "texture": "#rosewood"
+    }
+   }
+  }
+ ]
+}

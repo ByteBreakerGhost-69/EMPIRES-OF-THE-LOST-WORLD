@@ -1,0 +1,53 @@
+﻿registry_id,name_en,name_zh,u_fraction_from_west,v_fraction_from_north,u_if_1200,v_if_1550,modern_size_m_ew_x_ns,status
+qing:forbidden_city/gate/wumen,Meridian Gate,午门,0.501,1.013,601,1570,191x109,MODERN_REFERENCE_ONLY
+qing:forbidden_city/gate/shenwumen,Gate of Divine Prowess,神武门,0.499,0.013,598,20,115x26,MODERN_REFERENCE_ONLY
+qing:forbidden_city/gate/donghuamen,East Glorious Gate,东华门,0.984,0.864,1181,1339,25x114,MODERN_REFERENCE_ONLY
+qing:forbidden_city/gate/xihuamen,West Glorious Gate,西华门,0.019,0.86,22,1334,28x50,MODERN_REFERENCE_ONLY
+qing:forbidden_city/gate/taihemen,Gate of Supreme Harmony,太和门,0.497,0.817,596,1266,72x53,MODERN_REFERENCE_ONLY
+qing:forbidden_city/gate/qianqingmen,Gate of Heavenly Purity,乾清门,0.496,0.369,595,572,37x32,MODERN_REFERENCE_ONLY
+qing:forbidden_city/court/taihedian,Hall of Supreme Harmony,太和殿,0.498,0.593,598,919,67x40,MODERN_REFERENCE_ONLY
+qing:forbidden_city/court/zhonghedian,Hall of Central Harmony,中和殿,0.498,0.526,598,816,26x26,MODERN_REFERENCE_ONLY
+qing:forbidden_city/court/baohedian,Hall of Preserving Harmony,保和殿,0.499,0.465,599,721,53x28,MODERN_REFERENCE_ONLY
+qing:forbidden_city/court/tirenge,Tiren Pavilion,体仁阁,0.639,0.708,767,1097,43x63,MODERN_REFERENCE_ONLY
+qing:forbidden_city/court/hongyige,Hongyi Pavilion,弘义阁,0.354,0.707,425,1095,38x63,MODERN_REFERENCE_ONLY
+qing:forbidden_city/court/wenhuadian,Hall of Literary Glory,文华殿,0.746,0.789,895,1222,36x50,MODERN_REFERENCE_ONLY
+qing:forbidden_city/court/wuyingdian,Hall of Martial Valor,武英殿,0.206,0.784,247,1216,37x52,MODERN_REFERENCE_ONLY
+qing:forbidden_city/library/wenyuange,Wenyuan Pavilion,文渊阁,0.746,0.733,896,1136,40x17,MODERN_REFERENCE_ONLY
+qing:forbidden_city/inner/qianqinggong,Palace of Heavenly Purity,乾清宫,0.496,0.264,596,409,52x28,MODERN_REFERENCE_ONLY
+qing:forbidden_city/inner/jiaotaidian,Hall of Union,交泰殿,0.496,0.225,595,349,22x22,MODERN_REFERENCE_ONLY
+qing:forbidden_city/inner/kunninggong,Palace of Earthly Tranquility,坤宁宫,0.497,0.192,597,297,50x24,MODERN_REFERENCE_ONLY
+qing:forbidden_city/inner/yangxindian,Hall of Mental Cultivation,养心殿,0.353,0.304,424,471,36x16,MODERN_REFERENCE_ONLY
+qing:forbidden_city/inner/cininggong,Palace of Compassion and Tranquility,慈宁宫,0.202,0.378,243,586,42x26,MODERN_REFERENCE_ONLY
+qing:forbidden_city/inner/shoukanggong,Palace of Longevity and Health,寿康宫,0.113,0.35,135,543,27x18,MODERN_REFERENCE_ONLY
+qing:forbidden_city/inner/nansan-suo,Southern Three Institutes,南三所,,,,,,NOT_FOUND
+qing:forbidden_city/garden/yuhuage,Belvedere of Raining Flowers,雨花阁,0.215,0.245,258,380,20x26,MODERN_REFERENCE_ONLY
+qing:forbidden_city/garden/imperial_garden,Imperial Garden,御花园,0.498,0.102,597,158,136x91,MODERN_REFERENCE_ONLY
+qing:forbidden_city/ningshou/ningshou-men,Ningshou Gate,宁寿门,0.889,0.363,1067,563,31x13,MODERN_REFERENCE_ONLY
+qing:forbidden_city/ningshou/huangjidian,Hall of Imperial Supremacy,皇极殿,0.888,0.297,1065,460,49x25,MODERN_REFERENCE_ONLY
+qing:forbidden_city/ningshou/ningshougong,Palace of Tranquil Longevity,宁寿宫,0.89,0.264,1067,410,48x19,MODERN_REFERENCE_ONLY
+qing:forbidden_city/ningshou/leshoutang,Hall of Joyful Longevity,乐寿堂,0.888,0.144,1066,223,39x28,MODERN_REFERENCE_ONLY
+qing:forbidden_city/ningshou/yihexuan,Belvedere of Well-nourished Harmony,颐和轩,0.888,0.107,1066,166,34x22,MODERN_REFERENCE_ONLY
+qing:forbidden_city/ningshou/yangxingdian,Hall of Nurturing Nature,养性殿,0.888,0.194,1066,300,38x23,MODERN_REFERENCE_ONLY
+qing:forbidden_city/ningshou/changyinge,Pavilion of Pleasant Sounds,畅音阁,0.946,0.217,1135,336,15x14,MODERN_REFERENCE_ONLY
+qing:forbidden_city/ningshou/yueshilou,Hall for Viewing Opera,阅是楼,0.943,0.191,1131,296,18x10,MODERN_REFERENCE_ONLY
+qing:forbidden_city/garden/qianlong_garden,Qianlong Garden,乾隆花园,,,,,,NOT_FOUND
+qing:forbidden_city/garden/juqinzhai,Juanqinzhai,倦勤斋,0.834,0.062,1000,96,31x8,MODERN_REFERENCE_ONLY
+qing:forbidden_city/garden/guhuaxuan,Guhuaxuan,古华轩,0.835,0.193,1002,299,14x8,MODERN_REFERENCE_ONLY
+qing:forbidden_city/garden/suichutang,Suichutang,遂初堂,0.834,0.157,1001,243,17x10,MODERN_REFERENCE_ONLY
+qing:forbidden_city/garden/fuwangge,Fuwangge,符望阁,0.842,0.092,1011,143,22x22,MODERN_REFERENCE_ONLY
+qing:forbidden_city/service/ice_storage,Ice Storage Facility,冰窖,,,,,,NOT_FOUND
+qing:forbidden_city/water/inner_golden_water,Inner Golden Water River,内金水河,0.498,0.894,598,1386,200x38,MODERN_REFERENCE_ONLY
+(not in registry),Jingren Gong,景仁宫,0.622,0.25,746,388,28x13,MODERN_REFERENCE_ONLY
+(not in registry),Zhongcui Gong,钟粹宫,0.622,0.144,746,223,28x15,MODERN_REFERENCE_ONLY
+(not in registry),Jingyang Gong,景阳宫,0.696,0.145,836,226,21x14,MODERN_REFERENCE_ONLY
+(not in registry),Yonghe Gong,永和宫,0.696,0.2,835,310,28x20,MODERN_REFERENCE_ONLY
+(not in registry),Yanxi Gong,延禧宫,0.695,0.257,834,398,16x11,MODERN_REFERENCE_ONLY
+(not in registry),Yongshou Gong,永寿宫,0.371,0.248,446,385,27x13,MODERN_REFERENCE_ONLY
+(not in registry),Yikun Gong,翊坤宫,0.372,0.195,447,302,27x13,MODERN_REFERENCE_ONLY
+(not in registry),Chuxiu Gong,储秀宫,0.371,0.141,446,219,27x13,MODERN_REFERENCE_ONLY
+(not in registry),Xianfu Gong,咸福宫,0.298,0.145,358,224,20x15,MODERN_REFERENCE_ONLY
+(not in registry),Changchun Gong,长春宫,0.298,0.197,357,306,27x13,MODERN_REFERENCE_ONLY
+(not in registry),Taiji Dian,太极殿,0.298,0.249,357,386,27x13,MODERN_REFERENCE_ONLY
+(not in registry),Qin'an Dian,钦安殿,0.497,0.081,597,125,24x13,MODERN_REFERENCE_ONLY
+(not in registry),Zhai Gong,斋宫,0.622,0.327,746,507,28x21,MODERN_REFERENCE_ONLY
+(not in registry),Fengxian Dian,奉先殿,0.74,0.332,888,514,52x30,MODERN_REFERENCE_ONLY

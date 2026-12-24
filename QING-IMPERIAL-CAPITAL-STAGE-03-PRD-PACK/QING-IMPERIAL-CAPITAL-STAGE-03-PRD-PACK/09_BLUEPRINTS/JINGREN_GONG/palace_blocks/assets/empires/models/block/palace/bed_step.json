@@ -1,0 +1,78 @@
+{
+ "parent": "minecraft:block/block",
+ "textures": {
+  "rosewood_carved": "empires:block/palace/rosewood_carved",
+  "rosewood": "empires:block/palace/rosewood",
+  "particle": "empires:block/palace/rosewood_carved"
+ },
+ "elements": [
+  {
+   "from": [
+    0,
+    0,
+    0
+   ],
+   "to": [
+    16,
+    4,
+    12
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      0,
+      12,
+      16,
+      16
+     ],
+     "texture": "#rosewood_carved"
+    },
+    "south": {
+     "uv": [
+      0,
+      12,
+      16,
+      16
+     ],
+     "texture": "#rosewood_carved"
+    },
+    "west": {
+     "uv": [
+      0,
+      12,
+      12,
+      16
+     ],
+     "texture": "#rosewood"
+    },
+    "east": {
+     "uv": [
+      4,
+      12,
+      16,
+      16
+     ],
+     "texture": "#rosewood"
+    },
+    "up": {
+     "uv": [
+      0,
+      0,
+      16,
+      12
+     ],
+     "texture": "#rosewood"
+    },
+    "down": {
+     "uv": [
+      0,
+      4,
+      16,
+      16
+     ],
+     "texture": "#rosewood"
+    }
+   }
+  }
+ ]
+}

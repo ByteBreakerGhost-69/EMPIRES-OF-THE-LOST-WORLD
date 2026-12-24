@@ -1,0 +1,17 @@
+﻿system,state,moat,design,wall,sliding,overturning,bearing,result
+C,normal,62.3,"ADR-008 sekarang, 11 dan 9",utara,1.67,4.47,2.21,TIDAK
+C,normal,62.3,"ADR-008 sekarang, 11 dan 9",selatan,1.65,4.4,2.41,TIDAK
+C,normal,62.3,"15 dan 13, isian kerikil, bantalan 3",utara,2.46,7.13,6.69,memenuhi
+C,normal,62.3,"15 dan 13, isian kerikil, bantalan 3",selatan,2.47,7.19,7.43,memenuhi
+C,banjir tertinggi,64.02,"ADR-008 sekarang, 11 dan 9",utara,1.6,3.78,2.02,TIDAK
+C,banjir tertinggi,64.02,"ADR-008 sekarang, 11 dan 9",selatan,1.56,3.6,2.18,TIDAK
+C,banjir tertinggi,64.02,"15 dan 13, isian kerikil, bantalan 3",utara,2.36,5.53,6.48,memenuhi
+C,banjir tertinggi,64.02,"15 dan 13, isian kerikil, bantalan 3",selatan,2.35,5.31,7.17,memenuhi
+D,normal,61.9,"ADR-008 sekarang, 11 dan 9",utara,1.68,4.54,2.29,TIDAK
+D,normal,61.9,"ADR-008 sekarang, 11 dan 9",selatan,1.66,4.48,2.52,TIDAK
+D,normal,61.9,"15 dan 13, isian kerikil, bantalan 3",utara,2.47,7.3,6.82,memenuhi
+D,normal,61.9,"15 dan 13, isian kerikil, bantalan 3",selatan,2.49,7.41,7.59,memenuhi
+D,banjir tertinggi,64.0,"ADR-008 sekarang, 11 dan 9",utara,1.6,3.78,2.02,TIDAK
+D,banjir tertinggi,64.0,"ADR-008 sekarang, 11 dan 9",selatan,1.56,3.6,2.18,TIDAK
+D,banjir tertinggi,64.0,"15 dan 13, isian kerikil, bantalan 3",utara,2.36,5.53,6.48,memenuhi
+D,banjir tertinggi,64.0,"15 dan 13, isian kerikil, bantalan 3",selatan,2.35,5.31,7.17,memenuhi

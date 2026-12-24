@@ -1,0 +1,23 @@
+﻿part,measured_metres,blocks_at_1_6,status,note
+Aula utama (寿皇殿),90.0 × 25.7,143 × 41,Terpenuhi,Tidak digeser
+Gerbang Shouhuang (寿皇门),26.5 × 14.8,43 × 23,Terpenuhi,Letak Alternatif 2
+Halaman dalam,"50,2 panjang",80,Dimampatkan,"24 blok, 30 persen dari skala istana"
+Tembok dalam,112.5 × 90.7,181 × 145,Dimampatkan,Lebar penuh 181; panjang 78
+Halaman luar barat dan timur,"13,6 lebar",22,Masuk rancangan,"27 blok, sedikit lebih lebar"
+Halaman luar utara,"18,2",29,Dimampatkan,15 blok sampai muka luar tembok
+Halaman luar selatan,"43,9",70,Tidak tertampung,Tidak ada ruang di selatan gerbang
+Dapur suci barat (神厨),5.5 × 22.2,9 × 35,Masuk rancangan,Ukuran dari peta modern; pencocokan nama belum pasti
+Gudang suci timur (神库),5.4 × 22.4,9 × 35,Masuk rancangan,Ukuran dari peta modern; pencocokan nama belum pasti
+Bangunan sudut barat daya,8.0 × 18.6,13 × 29,Masuk rancangan,Ukuran dari peta modern; nama dan fungsi asumsi
+Bangunan sudut tenggara,8.0 × 18.6,13 × 29,Masuk rancangan,Ukuran dari peta modern; nama dan fungsi asumsi
+Dua paviliun sumur (井亭),tidak ditemukan,9 × 9,Masuk rancangan,Ukuran asumsi desain
+Paviliun kurban (宰牲亭),tidak ditemukan,9 × 9,Masuk rancangan,Ukuran asumsi desain; di luar tembok timur
+Dua pintu samping tembok selatan,tidak ditemukan,5 lebar,Masuk rancangan,Lebar dan letak asumsi desain; terbuka ke jalur depan
+Gapura barat dan timur (牌坊),"16,9 × 2,9, menurut gapura selatan",27 × 5,OPTIONAL / UNRESOLVED,Lahan tidak dialokasikan; bisa dibuka kembali dengan bukti atau kebutuhan kuat
+Gapura selatan (牌坊),16.9 × 2.9,27 × 5,Tidak tertampung,Usul: relief pada dinding penahan utara
+Pintu utama selatan (砖城门),tidak ditemukan,–,Tidak tertampung,Menyatu dengan gerbang Shouhuang
+Aula samping timur (配殿),14.1 × 24.1,23 × 39,Tidak tertampung,"Kedalaman halaman 34, perlu 39"
+Aula samping barat (配殿),13.4 × 24.1,21 × 39,Tidak tertampung,Sama
+Paviliun prasasti timur (碑亭),10.5 × 11.1,17 × 17,Tidak tertampung,"Muat secara fisik, tetapi hanya 3–4 blok dari aula"
+Paviliun prasasti barat (碑亭),10.5 × 11.1,17 × 17,Tidak tertampung,Sama
+Aula sayap barat (朵殿),10.3 × 12.7,17 × 21,Tidak tertampung,"Muat secara fisik, menempel pada aula; pasangan timurnya tidak ada di data"

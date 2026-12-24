@@ -1,0 +1,34 @@
+{
+ "variants": {
+  "facing=north,part=head": {
+   "model": "empires:block/palace/imperial_bed_left_head"
+  },
+  "facing=east,part=head": {
+   "model": "empires:block/palace/imperial_bed_left_head",
+   "y": 90
+  },
+  "facing=south,part=head": {
+   "model": "empires:block/palace/imperial_bed_left_head",
+   "y": 180
+  },
+  "facing=west,part=head": {
+   "model": "empires:block/palace/imperial_bed_left_head",
+   "y": 270
+  },
+  "facing=north,part=foot": {
+   "model": "empires:block/palace/imperial_bed_left"
+  },
+  "facing=east,part=foot": {
+   "model": "empires:block/palace/imperial_bed_left",
+   "y": 90
+  },
+  "facing=south,part=foot": {
+   "model": "empires:block/palace/imperial_bed_left",
+   "y": 180
+  },
+  "facing=west,part=foot": {
+   "model": "empires:block/palace/imperial_bed_left",
+   "y": 270
+  }
+ }
+}

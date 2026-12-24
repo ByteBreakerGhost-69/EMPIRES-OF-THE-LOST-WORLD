@@ -1,0 +1,34 @@
+{
+ "variants": {
+  "facing=north,open=true": {
+   "model": "empires:block/palace/gate_leaf"
+  },
+  "facing=east,open=true": {
+   "model": "empires:block/palace/gate_leaf",
+   "y": 90
+  },
+  "facing=south,open=true": {
+   "model": "empires:block/palace/gate_leaf",
+   "y": 180
+  },
+  "facing=west,open=true": {
+   "model": "empires:block/palace/gate_leaf",
+   "y": 270
+  },
+  "facing=north,open=false": {
+   "model": "empires:block/palace/gate_leaf_away"
+  },
+  "facing=east,open=false": {
+   "model": "empires:block/palace/gate_leaf_away",
+   "y": 90
+  },
+  "facing=south,open=false": {
+   "model": "empires:block/palace/gate_leaf_away",
+   "y": 180
+  },
+  "facing=west,open=false": {
+   "model": "empires:block/palace/gate_leaf_away",
+   "y": 270
+  }
+ }
+}

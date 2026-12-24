@@ -1,0 +1,19 @@
+{
+ "variants": {
+  "facing=north": {
+   "model": "empires:block/palace/dougong"
+  },
+  "facing=east": {
+   "model": "empires:block/palace/dougong",
+   "y": 90
+  },
+  "facing=south": {
+   "model": "empires:block/palace/dougong",
+   "y": 180
+  },
+  "facing=west": {
+   "model": "empires:block/palace/dougong",
+   "y": 270
+  }
+ }
+}

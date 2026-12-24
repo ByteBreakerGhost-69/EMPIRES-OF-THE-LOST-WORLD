@@ -1,0 +1,13 @@
+{
+ "replace": false,
+ "values": [
+  "empires:yellow_glazed_tile",
+  "empires:yellow_glazed_tile_stairs",
+  "empires:yellow_glazed_tile_slab",
+  "empires:yellow_glazed_eave",
+  "empires:yellow_glazed_ridge",
+  "empires:yellow_glazed_ridge_end",
+  "empires:yellow_glazed_slope_ridge",
+  "empires:yellow_glazed_hip_ridge"
+ ]
+}

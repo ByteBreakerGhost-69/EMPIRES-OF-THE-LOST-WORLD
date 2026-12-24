@@ -1,0 +1,27 @@
+﻿id,scenario,wet_forbidden_city_pct,wet_imperial_city_pct,wet_inner_city_pct,wet_outer_city_pct,wet_expansion_pct,over_15cm_forbidden_city_pct,over_15cm_imperial_city_pct,over_15cm_inner_city_pct,over_15cm_outer_city_pct,over_15cm_expansion_pct,deepest_cm,moat_max,hours_jingshan_outlet_shut,jingshan_foot_channel_max_first_42h,east_garden_max,road_over_5cm_blocks,road_over_30cm_blocks,named_places_wet,worst_places_cm
+D01,Pengalihan bekerja,1.1,0.0,0.0,0.0,3.9,0.0,0.0,0.0,0.0,0.0,3,62.64,0.0,63.03,62.63,0,0,0,tidak ada
+D02,Kapasitas pengalihan 75%,1.1,0.0,0.0,0.0,3.9,0.0,0.0,0.0,0.0,0.0,3,62.64,0.0,63.03,62.63,0,0,0,tidak ada
+D03,Kapasitas pengalihan 50%,1.1,0.0,0.0,0.0,3.9,0.0,0.0,0.0,0.0,0.0,3,62.64,0.0,63.03,62.63,0,0,0,tidak ada
+D04,Pengalihan hulu gagal total,1.1,0.0,0.0,0.0,12.6,0.0,0.0,0.0,0.0,2.0,19,62.88,0.0,63.03,62.88,0,0,0,tidak ada
+D05,Jalur timur tersumbat,1.1,0.0,0.0,0.0,3.9,0.0,0.0,0.0,0.0,0.0,3,62.64,0.0,63.03,62.63,0,0,0,tidak ada
+D06,Tampungan luar sudah penuh,1.1,0.0,0.0,0.0,3.9,0.0,0.0,0.0,0.0,0.0,3,62.66,0.0,63.03,62.65,0,0,0,tidak ada
+D07,Pengalihan hulu dan jalur timur gagal bersamaan,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,81,64.61,87.7,63.03,64.61,32280,32280,29,garden 62.4; History Hall 62.4; Jingshan 62.4; Qiwang Lou 62.4; Zona Taimiao 62.4; military 62.3
+D08,Kapasitas palung kota 231,1.1,0.0,0.0,0.0,3.9,0.0,0.0,0.0,0.0,0.0,3,62.65,0.0,63.03,62.64,0,0,0,tidak ada
+D09,Sungai dan hilir di Y 64,1.1,0.0,0.0,0.0,5.3,0.0,0.0,0.0,0.0,0.0,3,62.69,0.0,63.03,62.68,0,0,0,tidak ada
+D10,"Kota sudah basah: padang terisi, limpasan naik 20%, got setengah tersumbat",4.9,0.0,0.0,0.0,7.4,0.0,0.0,0.0,0.0,0.0,4,62.91,0.0,63.03,62.9,0,0,0,tidak ada
+D11,Banjir surut dua kali lebih lambat,1.1,0.0,0.0,0.0,3.9,0.0,0.0,0.0,0.0,0.0,3,62.64,0.0,63.03,62.63,0,0,0,tidak ada
+D12,Tanah di luar peta 2 blok lebih tinggi daripada andaian,1.1,0.0,0.0,0.0,8.8,0.0,0.0,0.0,0.0,0.0,8,62.64,0.0,63.03,62.64,0,0,0,tidak ada
+D13,Tampungan luar masih berisi sampai Y 62 dari banjir sebelumnya,1.1,0.0,0.0,0.0,3.9,0.0,0.0,0.0,0.0,0.0,3,62.64,0.0,63.03,62.63,0,0,0,tidak ada
+D14,"Hujan kota 200 mm dalam 6 jam, puncak bersamaan",12.6,0.0,0.8,2.9,32.9,0.0,0.0,0.0,0.0,0.0,5,63.11,2.3,63.11,63.07,0,0,4,"market 3.3; east_residential 3.3; Temple of Heaven, perkiraan 3.3; admin 2.4"
+D15,Leher bendung tergerus menjadi dua kali lebih besar,1.1,0.0,0.0,0.0,3.9,0.0,0.0,0.0,0.0,0.0,3,62.64,0.0,63.03,62.63,0,0,0,tidak ada
+D16,Tanggul utara jebol sampai Y 63,1.1,0.0,0.0,0.0,3.9,0.0,0.0,0.0,0.0,0.0,3,62.64,0.0,63.03,62.63,0,0,0,tidak ada
+D17,"Sungai hilir selebar 31, sama dengan palung di peta",1.1,0.0,0.0,0.0,3.9,0.0,0.0,0.0,0.0,0.0,3,62.66,0.0,63.03,62.65,0,0,0,tidak ada
+D18,Sungai hilir selebar 150,1.1,0.0,0.0,0.0,3.9,0.0,0.0,0.0,0.0,0.0,3,62.63,0.0,63.03,62.62,0,0,0,tidak ada
+D19,"Retensi hulu gagal, dataran timur bekerja",1.1,0.0,0.0,0.0,3.9,0.0,0.0,0.0,0.0,0.0,3,62.64,0.0,63.03,62.63,0,0,0,tidak ada
+D20,"Kapasitas 50%, kota basah, palung 231",4.9,0.0,0.0,0.0,7.4,0.0,0.0,0.0,0.0,0.0,4,62.99,0.0,63.03,62.99,0,0,0,tidak ada
+D21,Badai rancangan 250 dengan bendung,1.1,0.0,0.0,0.0,3.9,0.0,0.0,0.0,0.0,0.0,3,62.56,0.0,63.03,62.56,0,0,0,tidak ada
+D23,Tampungan luar penuh dan jalur timur tersumbat,1.1,0.0,0.0,0.0,6.6,0.0,0.0,0.0,0.0,0.0,5,62.66,0.0,63.03,62.65,0,0,0,tidak ada
+D24,"Tampungan luar penuh, kota basah, palung 231",4.9,0.0,0.0,0.0,7.6,0.0,0.0,0.0,0.0,0.0,4,63.04,4.7,63.04,63.03,0,0,0,tidak ada
+D25,Tanah luar 2 blok lebih tinggi dan pengalihan hulu gagal,100.0,100.0,100.0,100.0,62.2,0.0,0.0,0.0,0.0,33.3,31,64.07,52.8,63.03,64.07,14979,0,29,"garden 10.6; History Hall 10.1; Menara Lonceng 10.1; Menara Genderang 9.6; Di'anmen 8.9; Gudang suci (神库), timur 8.6"
+E01,Tanpa bendung dan tanpa pengalihan: 2.200 masuk peta,1.6,0.0,0.0,0.0,12.6,0.0,0.0,0.0,0.0,2.0,19,62.89,0.0,63.03,62.89,0,0,0,tidak ada
+E02,"Sama, dan dataran timur tersumbat",100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,81,64.62,87.7,63.03,64.62,32280,32280,29,garden 62.8; History Hall 62.8; Qiwang Lou 62.8; Imperial Vault 62.7; Menara Lonceng 62.7; Menara Genderang 62.7

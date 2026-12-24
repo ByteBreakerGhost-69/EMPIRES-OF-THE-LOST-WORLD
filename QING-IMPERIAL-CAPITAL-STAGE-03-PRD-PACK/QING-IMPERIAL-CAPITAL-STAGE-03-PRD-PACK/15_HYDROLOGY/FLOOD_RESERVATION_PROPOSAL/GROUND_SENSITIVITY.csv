@@ -1,0 +1,11 @@
+﻿diversion,ground_above_assumption,verdict,moat_max,hours_moat_above_63,river_max,hours_river_above_64,outer_level_max,deepest_city_cm,balance_error
+bekerja,0.0,TERPENUHI,62.64,0.0,63.22,0.0,63.24,3,8e-15
+bekerja,0.5,TERPENUHI,62.64,0.0,63.22,0.0,63.55,3,3e-14
+bekerja,1.0,TERPENUHI,62.64,0.0,63.22,0.0,63.75,3,1e-14
+bekerja,1.5,TERPENUHI,62.64,0.0,63.32,0.0,64.09,3,2e-14
+bekerja,2.0,MELUAP,62.64,0.0,64.2,27.5,64.59,8,8e-14
+hulu gagal,0.0,MELUAP,62.88,0.0,65.22,62.5,63.39,19,1e-14
+hulu gagal,0.5,MELUAP,62.88,0.0,65.22,62.5,63.73,19,4e-14
+hulu gagal,1.0,MELUAP,62.89,0.0,65.23,62.5,64.23,20,3e-14
+hulu gagal,1.5,"GAGAL, moat di atas 63",63.53,43.2,65.35,63.0,64.7,21,3e-14
+hulu gagal,2.0,"GAGAL, moat di atas 63",64.07,52.8,65.57,63.5,65.12,31,1e-14

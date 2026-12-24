@@ -1,0 +1,12 @@
+STAGE 03 PROPOSAL STATIC VALIDATION — PASS
+JSON files parsed: 4
+Zones: 8
+Non-overlapping zone partition area: 47,040,000 blocks²
+Perimeter margin area: 2,960,000 blocks²
+Forbidden City calculated rotated local AABB: {'x_min': 1966, 'x_max_exclusive': 3234, 'z_min': 2474, 'z_max_exclusive': 4076}
+Building registry seed entries: 44
+East/west gate local v coordinates: intentionally unresolved pending map overlay.
+Migration conflict matrix: well-formed CSV.
+All bounds are min-inclusive/max-exclusive.
+This validates proposal data only; it does not validate historic map georeferencing, repository migration, Minecraft generation, hydrology or real-game geometry.
+Status remains PROPOSED_NOT_CANONICAL.

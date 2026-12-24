@@ -1,0 +1,19 @@
+{
+ "variants": {
+  "facing=north": {
+   "model": "empires:block/palace/plum_vase"
+  },
+  "facing=east": {
+   "model": "empires:block/palace/plum_vase",
+   "y": 90
+  },
+  "facing=south": {
+   "model": "empires:block/palace/plum_vase",
+   "y": 180
+  },
+  "facing=west": {
+   "model": "empires:block/palace/plum_vase",
+   "y": 270
+  }
+ }
+}

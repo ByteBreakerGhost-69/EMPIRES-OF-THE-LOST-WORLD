@@ -1,0 +1,5 @@
+﻿route,start_local,end_local,start_world,end_world,length,width,bed_y,depth_below_ground,sill_y,water_slope_mm_per_100,capacity_m3s,hours_to_empty_above_62_1,digging_blocks,overlaps,upkeep_strip_touches,nearest_blocks,nearest_object
+W24 garis lurus (ditolak),"(2400, 7760)","(4672, 7760)","(23900, 2760)","(26172, 2760)",2272,21,58,6,62.02,28.6,129.6,27.5,286272,kolam B1,tidak ada,0.0,kolam B1
+"W24 usulan, selatan B1","(2380, 8100)","(4707, 8310)","(23880, 3100)","(26207, 3310)",2537,21,58,6,62.02,25.6,122.7,27.5,319662,tidak ada,tidak ada,29.5,kolam B1
+"W27 usulan, petak timur","(4440, 1000)","(4752, 1000)","(25940, -4000)","(26252, -4000)",312,21,58,6,62.02,109.0,239.7,38.2,39312,tidak ada,tidak ada,285.0,kanal I01
+"W28 usulan, petak barat ke petak timur","(3060, 1000)","(3320, 1000)","(24560, -4000)","(24820, -4000)",260,21,58,6,60,130.8,262.6,bersama petak timur,32760,"koridor Andingmen, perkiraan",tidak ada,0.0,"koridor Andingmen, perkiraan"

@@ -5,6 +5,10 @@
   "structures": [
     {
       "id": "qing:capital/outer_wall",
+      "lifecycle_status": "ARCHIVED_LEGACY",
+      "buildable": false,
+      "geometry_revision": 1,
+      "archived_by": "ADR-017",
       "name": "Qing Capital Outer Wall",
       "category": "defense",
       "center_x": 24000,
@@ -41,6 +45,10 @@
     },
     {
       "id": "qing:palace/forbidden_city_compound",
+      "lifecycle_status": "ARCHIVED_LEGACY",
+      "buildable": false,
+      "geometry_revision": 1,
+      "archived_by": "ADR-016",
       "name": "Forbidden City Compound",
       "category": "palace_compound",
       "center_x": 24000,
@@ -77,6 +85,10 @@
     },
     {
       "id": "qing:palace/meridian_gate",
+      "lifecycle_status": "ARCHIVED_LEGACY",
+      "buildable": false,
+      "geometry_revision": 1,
+      "archived_by": "ADR-016",
       "name": "Meridian Gate",
       "category": "gate",
       "center_x": 24000,
@@ -113,6 +125,10 @@
     },
     {
       "id": "qing:palace/hall_supreme_harmony",
+      "lifecycle_status": "ARCHIVED_LEGACY",
+      "buildable": false,
+      "geometry_revision": 1,
+      "archived_by": "ADR-016",
       "name": "Hall of Supreme Harmony",
       "category": "ceremonial_hall",
       "center_x": 24000,
@@ -149,6 +165,10 @@
     },
     {
       "id": "qing:palace/hall_central_harmony",
+      "lifecycle_status": "ARCHIVED_LEGACY",
+      "buildable": false,
+      "geometry_revision": 1,
+      "archived_by": "ADR-016",
       "name": "Hall of Central Harmony",
       "category": "ceremonial_hall",
       "center_x": 24000,
@@ -185,6 +205,10 @@
     },
     {
       "id": "qing:palace/hall_preserving_harmony",
+      "lifecycle_status": "ARCHIVED_LEGACY",
+      "buildable": false,
+      "geometry_revision": 1,
+      "archived_by": "ADR-016",
       "name": "Hall of Preserving Harmony",
       "category": "ceremonial_hall",
       "center_x": 24000,
@@ -221,6 +245,10 @@
     },
     {
       "id": "qing:palace/palace_heavenly_purity",
+      "lifecycle_status": "ARCHIVED_LEGACY",
+      "buildable": false,
+      "geometry_revision": 1,
+      "archived_by": "ADR-016",
       "name": "Palace of Heavenly Purity",
       "category": "residential_palace",
       "center_x": 24000,
@@ -1137,6 +1165,10 @@
     },
     {
       "id": "qing:palace/imperial_bell_tower",
+      "lifecycle_status": "ARCHIVED_LEGACY",
+      "buildable": false,
+      "geometry_revision": 1,
+      "archived_by": "ADR-016",
       "name": "Imperial Bell and Signal Tower",
       "category": "palace_landmark",
       "center_x": 24000,

@@ -1,0 +1,19 @@
+{
+ "variants": {
+  "facing=north": {
+   "model": "empires:block/palace/dragon_throne"
+  },
+  "facing=east": {
+   "model": "empires:block/palace/dragon_throne",
+   "y": 90
+  },
+  "facing=south": {
+   "model": "empires:block/palace/dragon_throne",
+   "y": 180
+  },
+  "facing=west": {
+   "model": "empires:block/palace/dragon_throne",
+   "y": 270
+  }
+ }
+}

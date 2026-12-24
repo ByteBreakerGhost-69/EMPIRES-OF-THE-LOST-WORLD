@@ -1,0 +1,9 @@
+﻿case,item,width_x,depth_z,centre_x,centre_z,x_min,x_max_exclusive,z_min,z_max_exclusive,world_x,world_z
+utama,Menara Lonceng,53,57,2321,1559,2295,2348,1531,1588,23821,-3441
+utama,Menara Genderang,85,57,2327,1697,2285,2370,1669,1726,23827,-3303
+utama,"Jalan lingkar, koridor",-,33,2298,1792,1285,3312,1776,1809,23798,-3208
+utama,Di'anmen,61,21,2334,1880,2304,2365,1870,1891,23834,-3120
+utama,Shouhuang Dian,143,41,2336,1947,2265,2408,1927,1968,23836,-3053
+utama,Gerbang Shouhuang,43,23,2338,2003,2317,2360,1992,2015,23838,-2997
+utama,Jingshan,247,95,2341,2062,2218,2465,2015,2110,23841,-2938
+utama,Qiwang Lou,33,17,2343,2113,2327,2360,2105,2122,23843,-2887

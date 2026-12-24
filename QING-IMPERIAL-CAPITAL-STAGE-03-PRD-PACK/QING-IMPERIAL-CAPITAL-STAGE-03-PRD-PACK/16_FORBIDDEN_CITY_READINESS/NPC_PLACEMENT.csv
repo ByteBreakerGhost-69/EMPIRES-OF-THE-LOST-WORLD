@@ -1,0 +1,113 @@
+﻿id,name,role,group,zones,historical_status
+CHR-01814D51,E'ertai,Menteri Personalia,"Pejabat pusat, datang untuk audiensi",FC-03 FC-04,OUT_OF_PERIOD_SUSPECTED
+CHR-0CFA7660,Wulana,Gubernur Jenderal,"Pejabat daerah, hanya upacara",FC-03,NEEDS_VERIFICATION
+CHR-11C5A66A-V2,Ehui (Gubernur Jenderal),Gubernur Jenderal,"Pejabat daerah, hanya upacara",FC-03,NEEDS_VERIFICATION
+CHR-150944A0,He Yucheng,Gubernur provinsi Anhui; juga slot Jiangxi,"Pejabat daerah, hanya upacara",FC-03,NEEDS_VERIFICATION
+CHR-261E2720,Feng Guangxiong,Gubernur provinsi Hunan,"Pejabat daerah, hanya upacara",FC-03,NEEDS_VERIFICATION
+CHR-26CCA78A,Shulin,Gubernur provinsi Shanxi,"Pejabat daerah, hanya upacara",FC-03,NEEDS_VERIFICATION
+CHR-279F0E18,Pu Lin,Gubernur provinsi Fujian; juga lembar Hunan,"Pejabat daerah, hanya upacara",FC-03,NEEDS_VERIFICATION
+CHR-35CF77DF,Bayansan,Menteri Keuangan (Manchu),"Pejabat pusat, datang untuk audiensi",FC-03 FC-04,NEEDS_VERIFICATION
+CHR-385CB5F0,Funing,Gubernur provinsi Hubei,"Pejabat daerah, hanya upacara",FC-03,NEEDS_VERIFICATION
+CHR-40FF4D12,Kaning'a,Mantan Menteri Hukum (Manchu),"Pejabat pusat, datang untuk audiensi",FC-03 FC-04,NEEDS_VERIFICATION
+CHR-422762F5,Yao Fen,Gubernur provinsi Jiangxi,"Pejabat daerah, hanya upacara",FC-03,NEEDS_VERIFICATION
+CHR-46CC0430,Zhu Gui,Gubernur provinsi Anhui,"Pejabat daerah, hanya upacara",FC-03,NEEDS_VERIFICATION
+CHR-4A1E16A2,Tan Shangzhong,Gubernur provinsi Yunnan,"Pejabat daerah, hanya upacara",FC-03,NEEDS_VERIFICATION
+CHR-4AAAECDF,Haining,Gubernur provinsi Shanxi; juga lembar Zhejiang,"Pejabat daerah, hanya upacara",FC-03,NEEDS_VERIFICATION
+CHR-4CDDC0A5,Elechun,Gubernur provinsi Guizhou,"Pejabat daerah, hanya upacara",FC-03,NEEDS_VERIFICATION
+CHR-4DDC13D7,Sun Yongqing,Gubernur provinsi Guangxi,"Pejabat daerah, hanya upacara",FC-03,NEEDS_VERIFICATION
+CHR-53BC4096,Mingliang (Censorate),Censorate / Menteri Hukum,"Pejabat pusat, datang untuk audiensi",FC-03 FC-04,NEEDS_VERIFICATION
+CHR-5A323708,Chen Yongfu,Gubernur provinsi Guangxi,"Pejabat daerah, hanya upacara",FC-03,NEEDS_VERIFICATION
+CHR-5B7E4CDE-V2,Fukang'an (Gubernur Jenderal),Gubernur Jenderal,"Pejabat daerah, hanya upacara",FC-03,NEEDS_VERIFICATION
+CHR-67C17EFF,Muhelin,Gubernur provinsi Henan,"Pejabat daerah, hanya upacara",FC-03,NEEDS_VERIFICATION
+CHR-6E231F9F,Jin Shisong,Kepala Censorate (Han),"Pejabat pusat, datang untuk audiensi",FC-03 FC-04,NEEDS_VERIFICATION
+CHR-783647B8,Shuchang,Kepala Censorate (Manchu),"Pejabat pusat, datang untuk audiensi",FC-03 FC-04,NEEDS_VERIFICATION
+CHR-7EF7C89B,Lebao,Gubernur Jenderal,"Pejabat daerah, hanya upacara",FC-03,NEEDS_VERIFICATION
+CHR-8CC0EF81,Xu Sizeng,Gubernur provinsi Fujian,"Pejabat daerah, hanya upacara",FC-03,NEEDS_VERIFICATION
+CHR-98F45FC6,Mingliang (Kementerian Hukum),Menteri Hukum,"Pejabat pusat, datang untuk audiensi",FC-03 FC-04,NEEDS_VERIFICATION
+CHR-9B5C6663,Huiling,Gubernur provinsi Hubei; juga lembar Shandong,"Pejabat daerah, hanya upacara",FC-03,NEEDS_VERIFICATION
+CHR-9F73EB9B,Fugang,Gubernur Jenderal,"Pejabat daerah, hanya upacara",FC-03,NEEDS_VERIFICATION
+CHR-A8E83BEA,Kang Jitian,Gubernur provinsi Anhui,"Pejabat daerah, hanya upacara",FC-03,NEEDS_VERIFICATION
+CHR-B106CB0F,Dong Gao (Kementerian Keuangan),Menteri Keuangan (Han),"Pejabat pusat, datang untuk audiensi",FC-03 FC-04,NEEDS_VERIFICATION
+CHR-BD16C907,Baoning,Gubernur Jenderal,"Pejabat daerah, hanya upacara",FC-03,NEEDS_VERIFICATION
+CHR-BF5036C7,Guo Shixun,Gubernur provinsi Guangdong,"Pejabat daerah, hanya upacara",FC-03,NEEDS_VERIFICATION
+CHR-D01EE04E,Liu E,Menteri Perang,"Pejabat pusat, datang untuk audiensi",FC-03 FC-04,NEEDS_VERIFICATION
+CHR-D762BF32,Liang Kentang,Gubernur Jenderal; juga lembar Henan,"Pejabat daerah, hanya upacara",FC-03,NEEDS_VERIFICATION
+CHR-D7DFAB16,Changlin,Gubernur provinsi Shandong,"Pejabat daerah, hanya upacara",FC-03,NEEDS_VERIFICATION
+CHR-D82303D7,Sun Shiyi,Gubernur Jenderal,"Pejabat daerah, hanya upacara",FC-03,NEEDS_VERIFICATION
+CHR-DB82E96B,Bi Yuan,Gubernur Jenderal,"Pejabat daerah, hanya upacara",FC-03,NEEDS_VERIFICATION
+CHR-E90BDECE,Ji Huang (Kementerian Pekerjaan Umum),Menteri Pekerjaan Umum,"Pejabat pusat, datang untuk audiensi",FC-03 FC-04,NEEDS_VERIFICATION
+CHR-F11A44CC,Qin Cheng'en,Gubernur provinsi Shaanxi,"Pejabat daerah, hanya upacara",FC-03,NEEDS_VERIFICATION
+CHR-F4DD3C86,Fusong,Gubernur provinsi Jiangsu; juga slot Zhejiang,"Pejabat daerah, hanya upacara",FC-03,NEEDS_VERIFICATION
+CHR-FD37A392,Langgan,Gubernur provinsi Zhejiang,"Pejabat daerah, hanya upacara",FC-03,NEEDS_VERIFICATION
+GEN-GOV-01,Menteri Ritus,Menteri Ritus (tokoh generik),"Pejabat pusat, datang untuk audiensi",FC-03 FC-04,GENERIC_FICTIONAL
+GEN-GOV-02,Staf Kementerian Ritus,Petugas upacara,"Pejabat pusat, datang untuk audiensi",FC-03 FC-04,GENERIC_FICTIONAL
+GEN-GOV-03,Juru Tulis Provinsi,Juru tulis kantor provinsi,"Pejabat daerah, hanya upacara",FC-03,GENERIC_FICTIONAL
+GEN-GOV-04,Pembawa Dokumen Provinsi,Pembawa dokumen kantor,"Pejabat pusat, datang untuk audiensi",FC-03 FC-04,GENERIC_FICTIONAL
+GEN-GOV-05,Petugas Loket,Petugas loket pemerintahan; memenuhi peran administrator roster induk,"Pejabat pusat, datang untuk audiensi",FC-03 FC-04,GENERIC_FICTIONAL
+CHR-6DC42B47,Agui,Dewan Agung dan Sekretaris Agung; juga slot militer kosong,Pejabat yang bekerja di istana,FC-05 FC-07 FC-03,NEEDS_VERIFICATION
+CHR-8D7E2271,Qinggui,Dewan Agung,Pejabat yang bekerja di istana,FC-05 FC-07 FC-03,NEEDS_VERIFICATION
+CHR-BD72319C,Ji Huang (Sekretaris Agung),Sekretaris Agung,Pejabat yang bekerja di istana,FC-05 FC-07 FC-03,NEEDS_VERIFICATION
+CHR-D918F53F,Heshen,Dewan Agung dan Sekretaris Agung,Pejabat yang bekerja di istana,FC-05 FC-07 FC-03,NEEDS_VERIFICATION
+CHR-E11654D7,Wang Jie,Dewan Agung dan Sekretaris Agung,Pejabat yang bekerja di istana,FC-05 FC-07 FC-03,NEEDS_VERIFICATION
+CHR-E3EE828B,Dong Gao (Dewan Agung),Dewan Agung,Pejabat yang bekerja di istana,FC-05 FC-07 FC-03,NEEDS_VERIFICATION
+CHR-F514BADF,Fuchang'an,Dewan Agung,Pejabat yang bekerja di istana,FC-05 FC-07 FC-03,NEEDS_VERIFICATION
+CHR-19ED1319,Yongyan,Putra kaisar,Penghuni,FC-11 FC-08,NEEDS_VERIFICATION
+CHR-2368D830,Selir Mulia Yu,Selir kaisar,Penghuni,FC-08 FC-07,NEEDS_VERIFICATION
+CHR-47D84D76,Kaisar Qianlong,Kaisar,Penghuni,FC-07 FC-05 FC-04,NEEDS_VERIFICATION
+CHR-6DA46409,Yonglin,Putra kaisar,Penghuni,FC-11 FC-08,NEEDS_VERIFICATION
+CHR-7738BB95,Selir Mulia Xun,Selir kaisar,Penghuni,FC-08 FC-07,NEEDS_VERIFICATION
+CHR-971EA13B,Putri Gulun Hejing,Putri kaisar,Penghuni,FC-08 FC-07,NEEDS_VERIFICATION
+CHR-9D822563,Putri Gulun Hexiao,Putri kaisar,Penghuni,FC-08 FC-07,NEEDS_VERIFICATION
+CHR-B2D3E956,Selir Mulia Ying,Selir kaisar,Penghuni,FC-08 FC-07,NEEDS_VERIFICATION
+CHR-C7EA0060,Selir Mulia Wan,Selir kaisar,Penghuni,FC-08 FC-07,NEEDS_VERIFICATION
+CHR-11C5A66A,Ehui,Komandan militer senior dan Gubernur Jenderal,Di luar Forbidden City,,NEEDS_VERIFICATION
+CHR-5B7E4CDE,Fukang'an,Komandan militer senior dan Gubernur Jenderal,Di luar Forbidden City,,NEEDS_VERIFICATION
+CHR-AF91CA02,Hailancha,Komandan militer senior,Di luar Forbidden City,,NEEDS_VERIFICATION
+GEN-MIL-01,Komandan Delapan Panji,Komandan panji,Di luar Forbidden City,,GENERIC_FICTIONAL
+GEN-MIL-02,Wakil Komandan Panji,Wakil komandan panji,Di luar Forbidden City,,GENERIC_FICTIONAL
+GEN-MIL-03,Pengawal Kaisar,Pengawal pribadi kaisar; memenuhi bodyguard roster induk,Penjaga istana,FC-01 FC-02 FC-05,GENERIC_FICTIONAL
+GEN-MIL-04,Komandan Lapangan,Komandan lapangan; memenuhi commander roster induk,Di luar Forbidden City,,GENERIC_FICTIONAL
+GEN-MIL-05,Kapten,Kapten; memenuhi captain roster induk,Di luar Forbidden City,,GENERIC_FICTIONAL
+GEN-MIL-06,Pembawa Perintah,Pembawa perintah lapangan,Di luar Forbidden City,,GENERIC_FICTIONAL
+GEN-MIL-07,Pengatur Formasi,Pengatur formasi dan pelatih,Di luar Forbidden City,,GENERIC_FICTIONAL
+GEN-MIL-08,Prajurit Garda Depan,Garda depan,Di luar Forbidden City,,GENERIC_FICTIONAL
+GEN-MIL-09,Pemanah,Pemanah; memenuhi archer roster induk,Di luar Forbidden City,,GENERIC_FICTIONAL
+GEN-MIL-10,Garda Elite Istana,Garda elite istana,Penjaga istana,FC-01 FC-02 FC-05,GENERIC_FICTIONAL
+GEN-MIL-11,Prajurit Panji,Pembawa panji,Di luar Forbidden City,,GENERIC_FICTIONAL
+GEN-MIL-12,Prajurit Senapan Sundut,Penembak senapan sundut,Di luar Forbidden City,,GENERIC_FICTIONAL
+GEN-MIL-13,Prajurit Meriam Panji,Awak meriam panji,Di luar Forbidden City,,GENERIC_FICTIONAL
+GEN-MIL-14,Penunggang Kavaleri,Penunggang kavaleri; memenuhi cavalry rider roster induk,Di luar Forbidden City,,GENERIC_FICTIONAL
+GEN-MIL-15,Prajurit Penjaga Tembok,Penjaga tembok kota,Penjaga istana,FC-01 FC-02 FC-05,GENERIC_FICTIONAL
+GEN-MIL-16,Prajurit Penjaga Gerbang,Penjaga gerbang; memenuhi gate guard roster induk,Penjaga istana,FC-01 FC-02 FC-05,GENERIC_FICTIONAL
+GEN-MIL-17,Prajurit Patroli,Patroli malam; memenuhi patrol guard roster induk,Penjaga istana,FC-01 FC-02 FC-05,GENERIC_FICTIONAL
+GEN-MIL-18,Prajurit Infanteri,Infanteri,Di luar Forbidden City,,GENERIC_FICTIONAL
+GEN-MIL-19,Prajurit Angkatan Air,Prajurit angkatan air,Di luar Forbidden City,,GENERIC_FICTIONAL
+GEN-MIL-20,Prajurit Pos Jaga,Prajurit pos jaga daerah,Di luar Forbidden City,,GENERIC_FICTIONAL
+GEN-MIL-21,Prajurit Meriam Provinsi,Awak meriam provinsi,Di luar Forbidden City,,GENERIC_FICTIONAL
+GEN-MIL-22,Prajurit Berkuda Provinsi,Prajurit berkuda provinsi,Di luar Forbidden City,,GENERIC_FICTIONAL
+GEN-MIL-23,Penjaga Gudang Bawah Tanah,Penjaga gudang bawah tanah kekaisaran,Di luar Forbidden City,,GENERIC_FICTIONAL
+GEN-OTH-01,Warga Pria,Warga kota,Di luar Forbidden City,,GENERIC_FICTIONAL
+GEN-OTH-02,Warga Wanita,Warga kota,Di luar Forbidden City,,GENERIC_FICTIONAL
+GEN-OTH-03,Petani,Petani,Di luar Forbidden City,,GENERIC_FICTIONAL
+GEN-OTH-04,Juru Masak,Juru masak,Layanan istana,FC-11 FC-12,GENERIC_FICTIONAL
+GEN-OTH-05,Pedagang,Pedagang kain,Di luar Forbidden City,,GENERIC_FICTIONAL
+GEN-OTH-06,Perajin,Tukang kayu,Di luar Forbidden City,,GENERIC_FICTIONAL
+GEN-OTH-07,Tabib,Tabib,Layanan istana,FC-11 FC-12,GENERIC_FICTIONAL
+GEN-OTH-08,Cendekiawan,Cendekiawan,Layanan istana,FC-11 FC-12,GENERIC_FICTIONAL
+GEN-OTH-09,Kurir Pos,Kurir pos,Di luar Forbidden City,,GENERIC_FICTIONAL
+GEN-OTH-10,Kurator Museum,Kurator Aula Sejarah,Di luar Forbidden City,,GENERIC_FICTIONAL
+GEN-OTH-11,Pengurus Kandang,Pengurus kandang kuda,Layanan istana,FC-11 FC-12,GENERIC_FICTIONAL
+GEN-OTH-12,Pekerja Servis,Pekerja kebersihan dan air,Layanan istana,FC-11 FC-12,GENERIC_FICTIONAL
+GEN-OTH-13,Penjaga Fasilitas,Penjaga lampu dan fasilitas,Layanan istana,FC-11 FC-12,GENERIC_FICTIONAL
+GEN-PAL-01,Kepala Kasim,Kepala kasim,Pegawai istana,semua zona,GENERIC_FICTIONAL
+GEN-PAL-02,Kasim Senior,Kasim senior,Pegawai istana,semua zona,GENERIC_FICTIONAL
+GEN-PAL-03,Menteri Rumah Tangga Istana,Kepala administrasi istana,Pegawai istana,semua zona,GENERIC_FICTIONAL
+GEN-PAL-04,Pelayan Istana,Kasim pelayan pembawa nampan,Pegawai istana,semua zona,GENERIC_FICTIONAL
+GEN-PAL-05,Dayang Istana,Dayang pelayan,Pegawai istana,semua zona,GENERIC_FICTIONAL
+GEN-PAL-06,Petugas Departemen Perbendaharaan,Staf gudang dan perbendaharaan,Pegawai istana,semua zona,GENERIC_FICTIONAL
+GEN-PAL-07,Petugas Departemen Pengawal dan Perburuan,Staf personalia dan perburuan,Pegawai istana,semua zona,GENERIC_FICTIONAL
+GEN-PAL-08,Petugas Departemen Upacara,Staf upacara,Pegawai istana,semua zona,GENERIC_FICTIONAL
+GEN-PAL-09,Petugas Departemen Akuntansi,Juru hitung tanah dan pendapatan,Pegawai istana,semua zona,GENERIC_FICTIONAL
+GEN-PAL-10,Petugas Departemen Konstruksi,Pengawas bangunan istana,Pegawai istana,semua zona,GENERIC_FICTIONAL
+GEN-PAL-11,Petugas Departemen Peradilan,Penegak disiplin istana,Pegawai istana,semua zona,GENERIC_FICTIONAL
+GEN-PAL-12,Petugas Departemen Peternakan,Pengurus ternak istana,Pegawai istana,semua zona,GENERIC_FICTIONAL

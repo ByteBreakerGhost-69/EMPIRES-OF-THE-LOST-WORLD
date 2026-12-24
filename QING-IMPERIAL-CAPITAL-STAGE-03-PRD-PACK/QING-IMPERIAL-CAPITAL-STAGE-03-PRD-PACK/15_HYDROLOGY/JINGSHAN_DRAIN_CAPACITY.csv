@@ -1,0 +1,5 @@
+﻿drain,width,water_depth,length,slope_1_in,flow_m3s,capacity_m3s
+"Saluran bukit, salah satu sisi",3,0.5,265,530,0.28,1.13
+"Saluran bukit, penuh sampai bibir",3,1,265,530,0.28,3.09
+"Saluran halaman Shouhuang, tiap sisi",2,0.5,263,526,0.28,0.7
+"Saluran halaman, penuh sampai bibir",2,1,263,526,0.28,1.83

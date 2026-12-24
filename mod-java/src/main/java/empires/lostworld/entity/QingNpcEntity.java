@@ -23,6 +23,11 @@ import net.minecraft.world.entity.ai.goal.RandomLookAroundGoal;
 import net.minecraft.world.entity.ai.goal.WaterAvoidingRandomStrollGoal;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.level.Level;
+import net.minecraft.world.entity.ai.navigation.GroundPathNavigation;
+import net.minecraft.world.entity.ai.navigation.PathNavigation;
+import net.minecraft.world.level.pathfinder.PathType;
+import empires.lostworld.palace.PalaceUse;
+import net.minecraft.core.BlockPos;
 import net.minecraft.world.phys.Vec3;
 import software.bernie.geckolib.animatable.GeoEntity;
 import software.bernie.geckolib.animatable.instance.AnimatableInstanceCache;
@@ -50,10 +55,14 @@ public class QingNpcEntity extends PathfinderMob implements GeoEntity {
 
     private final AnimatableInstanceCache cache = GeckoLibUtil.createInstanceCache(this);
     private int busyTicks;
+    private BlockPos openedDoor;
+    private int closeAt;
 
     public QingNpcEntity(EntityType<? extends QingNpcEntity> type, Level level) {
         super(type, level);
         setPersistenceRequired();
+        setPathfindingMalus(PathType.TRAPDOOR, -1);                             // furniture is in the way ...
+        setPathfindingMalus(PathType.DANGER_TRAPDOOR, -1);                      // ... and not a place to stand on
     }
 
     public static AttributeSupplier.Builder createAttributes() {
@@ -125,6 +134,19 @@ public class QingNpcEntity extends PathfinderMob implements GeoEntity {
     public void tick() {
         super.tick();
         if (busyTicks > 0) busyTicks--;
+        if (level() instanceof ServerLevel l && tickCount % 4 == 0) doors(l);
+    }
+
+    /** Opens a palace door on its way and closes it again behind itself, once nobody stands in it. */
+    private void doors(ServerLevel l) {
+        if (openedDoor != null && tickCount > closeAt) { if (PalaceUse.clear(l, openedDoor)) { PalaceUse.toggle(l, openedDoor, false); openedDoor = null; } else closeAt = tickCount + 20; }
+        if (getNavigation().isDone()) return;
+        for (BlockPos p : BlockPos.betweenClosed(blockPosition().offset(-1, 0, -1), blockPosition().offset(1, 1, 1))) if (PalaceUse.closedDoor(l.getBlockState(p))) { BlockPos door = p.immutable(); if (PalaceUse.toggle(l, door, true)) { openedDoor = door; closeAt = tickCount + 60; } return; }
+    }
+
+    @Override
+    protected PathNavigation createNavigation(Level level) {
+        GroundPathNavigation n = new GroundPathNavigation(this, level); n.setCanOpenDoors(true); n.setCanPassDoors(true); return n;
     }
 
     /** True on the server while an action plays; the NPC does not stroll meanwhile. */

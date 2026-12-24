@@ -1,0 +1,367 @@
+{
+ "minecraft": "1.21.1",
+ "data_version": 3955,
+ "source": "Minecraft 1.21.1 block classes and client textures (average colour only)",
+ "blocks": {
+  "minecraft:air": {
+   "light": 0,
+   "properties": {},
+   "colour": null
+  },
+  "minecraft:chain": {
+   "light": 0,
+   "properties": {
+    "axis": [
+     "x",
+     "y",
+     "z"
+    ],
+    "waterlogged": [
+     "true",
+     "false"
+    ]
+   },
+   "colour": [
+    51,
+    58,
+    74
+   ]
+  },
+  "minecraft:cherry_leaves": {
+   "light": 0,
+   "properties": {
+    "distance": [
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7"
+    ],
+    "persistent": [
+     "true",
+     "false"
+    ],
+    "waterlogged": [
+     "true",
+     "false"
+    ]
+   },
+   "colour": [
+    229,
+    173,
+    194
+   ]
+  },
+  "minecraft:cherry_log": {
+   "light": 0,
+   "properties": {
+    "axis": [
+     "x",
+     "y",
+     "z"
+    ]
+   },
+   "colour": [
+    55,
+    33,
+    44
+   ]
+  },
+  "minecraft:dark_oak_stairs": {
+   "light": 0,
+   "properties": {
+    "facing": [
+     "north",
+     "south",
+     "west",
+     "east"
+    ],
+    "half": [
+     "top",
+     "bottom"
+    ],
+    "shape": [
+     "straight",
+     "inner_left",
+     "inner_right",
+     "outer_left",
+     "outer_right"
+    ],
+    "waterlogged": [
+     "true",
+     "false"
+    ]
+   },
+   "colour": [
+    67,
+    43,
+    20
+   ]
+  },
+  "minecraft:dirt": {
+   "light": 0,
+   "properties": {},
+   "colour": [
+    134,
+    96,
+    67
+   ]
+  },
+  "minecraft:gold_block": {
+   "light": 0,
+   "properties": {},
+   "colour": [
+    246,
+    208,
+    62
+   ]
+  },
+  "minecraft:grass_block": {
+   "light": 0,
+   "properties": {
+    "snowy": [
+     "true",
+     "false"
+    ]
+   },
+   "colour": [
+    110,
+    160,
+    75
+   ]
+  },
+  "minecraft:gravel": {
+   "light": 0,
+   "properties": {},
+   "colour": [
+    132,
+    127,
+    127
+   ]
+  },
+  "minecraft:lantern": {
+   "light": 15,
+   "properties": {
+    "hanging": [
+     "true",
+     "false"
+    ],
+    "waterlogged": [
+     "true",
+     "false"
+    ]
+   },
+   "colour": [
+    250,
+    190,
+    90
+   ]
+  },
+  "minecraft:loom": {
+   "light": 0,
+   "properties": {
+    "facing": [
+     "north",
+     "south",
+     "west",
+     "east"
+    ]
+   },
+   "colour": [
+    146,
+    101,
+    72
+   ]
+  },
+  "minecraft:pink_petals": {
+   "light": 0,
+   "properties": {
+    "facing": [
+     "north",
+     "south",
+     "west",
+     "east"
+    ],
+    "flower_amount": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   },
+   "colour": [
+    247,
+    181,
+    219
+   ]
+  },
+  "minecraft:polished_andesite": {
+   "light": 0,
+   "properties": {},
+   "colour": [
+    132,
+    135,
+    134
+   ]
+  },
+  "minecraft:red_terracotta": {
+   "light": 0,
+   "properties": {},
+   "colour": [
+    143,
+    61,
+    47
+   ]
+  },
+  "minecraft:smooth_quartz": {
+   "light": 0,
+   "properties": {},
+   "colour": [
+    237,
+    230,
+    224
+   ]
+  },
+  "minecraft:smooth_quartz_slab": {
+   "light": 0,
+   "properties": {
+    "type": [
+     "top",
+     "bottom",
+     "double"
+    ],
+    "waterlogged": [
+     "true",
+     "false"
+    ]
+   },
+   "colour": [
+    237,
+    230,
+    224
+   ]
+  },
+  "minecraft:smooth_quartz_stairs": {
+   "light": 0,
+   "properties": {
+    "facing": [
+     "north",
+     "south",
+     "west",
+     "east"
+    ],
+    "half": [
+     "top",
+     "bottom"
+    ],
+    "shape": [
+     "straight",
+     "inner_left",
+     "inner_right",
+     "outer_left",
+     "outer_right"
+    ],
+    "waterlogged": [
+     "true",
+     "false"
+    ]
+   },
+   "colour": [
+    237,
+    230,
+    224
+   ]
+  },
+  "minecraft:smooth_stone": {
+   "light": 0,
+   "properties": {},
+   "colour": [
+    159,
+    159,
+    159
+   ]
+  },
+  "minecraft:spruce_planks": {
+   "light": 0,
+   "properties": {},
+   "colour": [
+    115,
+    85,
+    49
+   ]
+  },
+  "minecraft:stone_brick_slab": {
+   "light": 0,
+   "properties": {
+    "type": [
+     "top",
+     "bottom",
+     "double"
+    ],
+    "waterlogged": [
+     "true",
+     "false"
+    ]
+   },
+   "colour": [
+    122,
+    122,
+    122
+   ]
+  },
+  "minecraft:stone_bricks": {
+   "light": 0,
+   "properties": {},
+   "colour": [
+    122,
+    122,
+    122
+   ]
+  },
+  "minecraft:stripped_spruce_log": {
+   "light": 0,
+   "properties": {
+    "axis": [
+     "x",
+     "y",
+     "z"
+    ]
+   },
+   "colour": [
+    116,
+    90,
+    52
+   ]
+  },
+  "minecraft:water": {
+   "light": 0,
+   "properties": {
+    "level": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8",
+     "9",
+     "10",
+     "11",
+     "12",
+     "13",
+     "14",
+     "15"
+    ]
+   },
+   "colour": [
+    48,
+    90,
+    200
+   ]
+  }
+ }
+}

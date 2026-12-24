@@ -1,0 +1,19 @@
+{
+ "variants": {
+  "facing=north": {
+   "model": "empires:block/palace/silk_couch"
+  },
+  "facing=east": {
+   "model": "empires:block/palace/silk_couch",
+   "y": 90
+  },
+  "facing=south": {
+   "model": "empires:block/palace/silk_couch",
+   "y": 180
+  },
+  "facing=west": {
+   "model": "empires:block/palace/silk_couch",
+   "y": 270
+  }
+ }
+}

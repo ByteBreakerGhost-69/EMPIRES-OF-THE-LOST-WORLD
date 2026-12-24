@@ -1,0 +1,12 @@
+﻿group,check,value,limit,ok
+lereng,beda tinggi terbesar antarblok,1,1,ya
+drainase,blok tanpa jalan turun,0,0,ya
+drainase,panjang saluran terpanjang,278,-,-
+akses,tanjakan terbesar per 2 blok,1,1,ya
+akses,galian samping terbesar di tangga,1,2,ya
+akses,ruas tangga tertinggi,9,9,ya
+akses,anak tangga balok penuh di kaki tangga utara,3,3,ya
+tanah,"faktor keamanan, sudut geser 30, tekanan air 0",1.15,1.3 (asumsi),TIDAK
+tanah,"faktor keamanan, sudut geser 30, tekanan air 0.2",0.87,1.3 (asumsi),TIDAK
+tanah,"faktor keamanan, sudut geser 35, tekanan air 0",1.4,1.3 (asumsi),ya
+tanah,"faktor keamanan, sudut geser 35, tekanan air 0.2",1.05,1.3 (asumsi),TIDAK

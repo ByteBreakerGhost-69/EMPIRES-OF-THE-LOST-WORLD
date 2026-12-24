@@ -1,0 +1,285 @@
+{
+ "parent": "minecraft:block/block",
+ "textures": {
+  "rosewood_carved": "empires:block/palace/rosewood_carved",
+  "silk_yellow": "empires:block/palace/silk_yellow",
+  "gold_carved": "empires:block/palace/gold_carved",
+  "fringe": "empires:block/palace/fringe",
+  "curtain": "empires:block/palace/curtain",
+  "particle": "empires:block/palace/rosewood_carved"
+ },
+ "elements": [
+  {
+   "from": [
+    0,
+    0,
+    0
+   ],
+   "to": [
+    16,
+    3,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      0,
+      13,
+      16,
+      16
+     ],
+     "texture": "#rosewood_carved"
+    },
+    "south": {
+     "uv": [
+      0,
+      13,
+      16,
+      16
+     ],
+     "texture": "#rosewood_carved"
+    },
+    "west": {
+     "uv": [
+      0,
+      13,
+      16,
+      16
+     ],
+     "texture": "#rosewood_carved"
+    },
+    "east": {
+     "uv": [
+      0,
+      13,
+      16,
+      16
+     ],
+     "texture": "#rosewood_carved"
+    },
+    "up": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#rosewood_carved"
+    },
+    "down": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#silk_yellow"
+    }
+   }
+  },
+  {
+   "from": [
+    0,
+    3,
+    0
+   ],
+   "to": [
+    16,
+    5,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      0,
+      11,
+      16,
+      13
+     ],
+     "texture": "#gold_carved"
+    },
+    "south": {
+     "uv": [
+      0,
+      11,
+      16,
+      13
+     ],
+     "texture": "#gold_carved"
+    },
+    "west": {
+     "uv": [
+      0,
+      11,
+      16,
+      13
+     ],
+     "texture": "#gold_carved"
+    },
+    "east": {
+     "uv": [
+      0,
+      11,
+      16,
+      13
+     ],
+     "texture": "#gold_carved"
+    },
+    "up": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#gold_carved"
+    },
+    "down": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#gold_carved"
+    }
+   }
+  },
+  {
+   "from": [
+    0,
+    -5,
+    15
+   ],
+   "to": [
+    16,
+    0,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      0,
+      0,
+      16,
+      5
+     ],
+     "texture": "#fringe"
+    },
+    "south": {
+     "uv": [
+      0,
+      0,
+      16,
+      5
+     ],
+     "texture": "#fringe"
+    },
+    "west": {
+     "uv": [
+      15,
+      0,
+      16,
+      5
+     ],
+     "texture": "#fringe"
+    },
+    "east": {
+     "uv": [
+      0,
+      0,
+      1,
+      5
+     ],
+     "texture": "#fringe"
+    },
+    "up": {
+     "uv": [
+      0,
+      15,
+      16,
+      16
+     ],
+     "texture": "#fringe"
+    },
+    "down": {
+     "uv": [
+      0,
+      0,
+      16,
+      1
+     ],
+     "texture": "#fringe"
+    }
+   }
+  },
+  {
+   "from": [
+    0,
+    -16,
+    13
+   ],
+   "to": [
+    16,
+    0,
+    14
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#curtain"
+    },
+    "south": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#curtain"
+    },
+    "west": {
+     "uv": [
+      13,
+      0,
+      14,
+      16
+     ],
+     "texture": "#curtain"
+    },
+    "east": {
+     "uv": [
+      2,
+      0,
+      3,
+      16
+     ],
+     "texture": "#curtain"
+    },
+    "up": {
+     "uv": [
+      0,
+      13,
+      16,
+      14
+     ],
+     "texture": "#curtain"
+    },
+    "down": {
+     "uv": [
+      0,
+      2,
+      16,
+      3
+     ],
+     "texture": "#curtain"
+    }
+   }
+  }
+ ]
+}

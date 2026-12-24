@@ -1,5 +1,7 @@
 # Blueprint 03 — Meridian Gate
 
+> **ARCHIVED_LEGACY (ADR-016, 2026-12-23).** Kept unchanged as a design reference; do not build at this location. Content below is the original text.
+
 **ID:** `qing:palace/meridian_gate` · **Centre:** (24,000,350) · **Envelope:** 161 X × 91 Z · **Area:** 14,651 blocks² · **Max height:** 47 · **Levels:** 3 · **Wall thickness:** 5 nominal.
 
 ## Plan and portals

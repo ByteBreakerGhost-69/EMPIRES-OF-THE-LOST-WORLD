@@ -1,0 +1,22 @@
+#!/usr/bin/env python3
+"""Tables for the enlarged reserve (PROPOSED). Usage: reserve_tables.py --cache FOLDER --out FOLDER"""
+import csv, json, sys
+from pathlib import Path
+import reserve as v, reserve_scenarios as sc, clash
+import review as rv
+g, w = v.g, v.w; OLD = Path(__file__).resolve().parents[1]/'SYSTEM_C_FLOOD_RELIEF'/'RELIEF_SCENARIOS.csv'
+rd = lambda p: list(csv.DictReader(Path(p).read_text(encoding='utf-8-sig').splitlines())); peak = lambda d: max(d['top']['MW'], d['top']['ME'])
+def capacity():
+    LV = {k: float(x) for k, x in zip(g.NODES, g.Net('C').steady())}; G = [('Danau kekaisaran', ('L1', 'L2', 'L3')), ('Moat istana', ('MW', 'ME')), ('Air Emas, Yuhe, taman, kanal buangan', ('IG', 'J2', 'J3', 'JY', 'J4', 'G1')), ('Moat kota', ('J5', 'J6', 'J10')), ('Drainase selatan dan kolam pengendap', ('J7', 'J8', 'B1')), ('Irigasi', ('J9', 'JN')), ('Padang tahan banjir selatan', ('T1',)), ('Padang tahan banjir utara', ('T2',))]; r = [[n, round(sum(g.AREA[g.IX[k]] for k in ks)/1e3), round(sum(g.AREA[g.IX[k]]*max(0, 63-(60. if k[0] == 'T' else LV[k])) for k in ks)/1e3)] for n, ks in G]; return r+[['Jumlah', sum(x[1] for x in r), sum(x[2] for x in r)]]
+def write(F, O):
+    D = {i: json.load(open(Path(F)/f'{i}.json', encoding='utf-8')) for i, *_ in sc.S}; old = {x['id']: x for x in rd(OLD)}; rows = []
+    for i, l, k, ref in sc.S:
+        d = D[i]; t, q = d['top'], d['qmax']; m = peak(d); b = float(old[ref]['palace_moat']) if ref else ''; rows.append([i, l, json.dumps(k, ensure_ascii=False), b, m, round(63-b, 2) if ref else '', round(63-m, 2), 'ya' if max(m, t['L1']) <= 63.005 else 'TIDAK', t['S3'], t['L1'], t['G1'], t['J4'], t['J6'], t['J5'], t['J10'], t['J7'], t['B1'], t['T1'], t['T2'], t['J9'], t['JN'], t['R1'], max(d['over63']['MW'], d['over63']['ME']), q['W22'], q['W25'], q['W23'], q['W26'], q['I04'], q['I05'], round(q['O1']+q['O2']+q['O3'], 1), round(d['runoff']/1e6, 2), round(d['pool_rain']/1e6, 2), round(d['river']/1e6, 2), round(d['stored']/1e6, 2), round(d['ground']/1e6, 3), round(d['peak']*100, 1), *[z[0] for z in d['zones'].values()], f"{abs(d['error']):.0e}", f"{d['worst']:.0e}"])
+    a, b = v.digging(v.BEFORE), v.digging(v.AFTER); T2 = D['M02']['top']; yes = lambda x: ', '.join(x) if isinstance(x, list) and x else 'tidak ada' if x in ([], False) else x
+    T = [('RESERVE_SCENARIOS.csv', ['id', 'scenario', 'inputs', 'moat_before', 'moat_after', 'reserve_before', 'reserve_after', 'limit_63_kept', 'shichahai', 'imperial_lakes', 'east_garden', 'main_canal', 'city_moat_east', 'city_moat_west', 'city_moat_north', 'south_collector', 'south_basin', 'south_meadow', 'north_meadow', 'irrigation_south', 'irrigation_north', 'reservoir', 'moat_hours_above_63', 'W22_m3s', 'W25_m3s', 'W23_m3s', 'W26_m3s', 'I04_m3s', 'I05_m3s', 'river_sills_m3s', 'runoff_Mm3', 'rain_on_water_Mm3', 'net_to_river_Mm3', 'change_in_storage_Mm3', 'left_on_ground_Mm3', 'deepest_on_ground_cm', 'wet_forbidden_city', 'wet_imperial_city', 'wet_inner_city', 'wet_outer_city', 'wet_expansion', 'balance_error_share', 'worst_step_error_m3s'], rows), ('DIGGING.csv', ['work', 'before_blocks', 'after_blocks', 'difference'], [[k, a[k], b[k], b[k]-a[k]] for k in a]+[['Jumlah', sum(a.values()), sum(b.values()), sum(b.values())-sum(a.values())]]),
+     ('CLASH_CHECK.csv', ['work', 'buildings_and_blueprints', 'canonical_roads', 'city_walls_crossed', 'channels_without_joint', 'archived_wall_line', 'northern_gate_corridors', 'nearest_building_blocks', 'nearest_building', 'nearest_road_blocks', 'nearest_road'], [[x[0], *[yes(z) for z in x[1:7]], *x[7:]] for x in clash.check()]), ('FLOOD_ROOM.csv', ['group', 'area_1000m2', 'room_to_Y63_1000m3'], capacity()), ('BRIDGES_AND_WALLS.csv', ['item', 'part', 'state', 'values'], [['jembatan', x[0], 'ruang bebas normal / badai rancangan', f'{x[8]} / {x[9]}'] for x in rv.bridges(max(T2['J4'], T2['J6']))]+[['dinding Jingshan', f'{x[0]}, {x[1]}', f'{x[2]}, {x[3]} derajat', f'geser {x[4]}, guling {x[5]}, daya dukung {x[6]}: {x[7]}'] for x in rv.walls(peak(D['M02']))])]
+    for f, hd, rw in T:
+        with open(Path(O)/f, 'w', encoding='utf-8-sig', newline='') as o: c = csv.writer(o); c.writerow(hd); c.writerows(rw)
+    return D
+if __name__ == '__main__':
+    sys.stdout.reconfigure(encoding='utf-8'); D = write(*(sys.argv[sys.argv.index(a)+1] for a in ('--cache', '--out'))); print(len(D), 'runs, worst balance', max(abs(d['error']) for d in D.values()), 'worst step', max(d['worst'] for d in D.values())); [print(*x) for x in capacity()]

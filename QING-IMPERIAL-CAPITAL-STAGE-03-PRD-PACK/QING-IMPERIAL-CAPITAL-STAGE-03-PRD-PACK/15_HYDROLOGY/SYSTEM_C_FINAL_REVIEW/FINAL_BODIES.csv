@@ -1,0 +1,27 @@
+﻿node,name,normal_level,bed,area_m2,inlets,outlets,state
+R1,Reservoir Barat Laut,64.0,57,138000,,W02 I01 I02 O4,mengalir
+J1,Pintu air barat laut,63.0,58,4030,W02,W03 W18 W19,mengalir
+S1,Jishuitan,63.0,58,68110,W03,W04,mengalir
+S2,Houhai,63.0,58,111170,W04,W05,mengalir
+S3,Qianhai,63.0,58,80000,W05,W06 W15,mengalir
+L1,Beihai,62.5,57,183060,W06,W07 W09,mengalir
+L2,Zhonghai,62.5,57,221320,W07,W08,mengalir
+L3,Nanhai,62.5,57,94050,W08,W13,mengalir
+MW,"Moat istana, sisi barat",62.3,57,239972,W09,W10 X1 W11,mengalir
+IG,Air Emas Dalam,62.21,58,26896,W10,W10b,mengalir
+ME,"Moat istana, sisi timur",62.21,57,239361,W10b X1,W12,mengalir
+J2,"Air Emas Luar, hulu",62.11,57,7424,W11 W13,W14,mengalir
+J3,"Air Emas Luar, hilir",62.11,57,33168,W12 W14,W16,mengalir
+JY,"Yuhe, hulu",62.2,57,65091,W15,W15b G01,mengalir
+J4,Yuhe hilir dan kanal buangan utama,62.11,56,35616,W15b W16 G02,W17 X2 O1,mengalir
+G1,Lingkar Taman Timur,62.2,57,28305,G01,G02,mengalir
+J5,Moat kota barat dan selatan,62.11,57,166488,W18,W20 W25,mengalir
+J6,Moat kota timur,62.11,57,93559,W20 X2 W19b,W21 W22 O2,mengalir
+J7,"Drainase selatan, barat",62.09,57,41230,W25,D03 W23,mengalir
+J8,"Drainase selatan, timur",62.09,57,73360,D03 W22,D04,mengalir
+B1,Kolam pengendap selatan,62.09,56,773033,D04,D05 O3,mengalir
+J9,Irigasi selatan,62.11,57,107937,I02,I03 I04,mengalir
+JN,Irigasi utara,62.1,57,47043,I01 O4,I1b I05,mengalir
+T1,Padang tahan banjir selatan,60.0,60,782000,I04 W23,W24,kering saat normal
+J10,Moat kota utara,62.11,57,88536,W19,W19b W26,mengalir
+T2,Padang tahan banjir utara,60.0,60,1390800,W26 I05,W27,kering saat normal

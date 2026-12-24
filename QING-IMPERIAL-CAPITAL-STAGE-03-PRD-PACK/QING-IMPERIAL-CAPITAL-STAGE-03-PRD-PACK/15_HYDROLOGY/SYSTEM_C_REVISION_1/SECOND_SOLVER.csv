@@ -1,0 +1,6 @@
+﻿id,scenario,moat_max,east_meadow,south_meadow,from_river_Mm3,hours_moat_above_63,balance_error
+N01,"200 mm, sungai Y 64 (badai rancangan)",62.7,62.33,62.62,0.0,0.0,8e-12
+N06,"200 mm dalam 6 jam, sungai Y 64",63.21,62.27,62.63,0.0,3.1,2e-12
+N40,"Satu bukaan W17 macet, pintu cadangan 2 jam",62.78,62.62,62.76,1.11,0.0,8e-12
+N42,"W17 macet penuh, pintu cadangan 2 jam",63.54,63.15,63.15,3.43,26.6,1e-12
+N44,"Satu bukaan W21 macet, tanpa cadangan",64.0,64.01,64.02,8.14,38.4,3e-12

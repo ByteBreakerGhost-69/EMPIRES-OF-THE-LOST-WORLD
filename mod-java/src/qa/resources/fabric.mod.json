@@ -6,7 +6,7 @@
   "environment": "*",
   "entrypoints": {
     "client": ["empires.lostworld.qa.QaClient"],
-    "fabric-gametest": ["empires.lostworld.qa.NpcGameTests"]
+    "fabric-gametest": ["empires.lostworld.qa.NpcGameTests", "empires.lostworld.qa.ConstructionGameTests", "empires.lostworld.qa.PalaceGameTests"]
   },
   "depends": { "empires": "*" }
 }

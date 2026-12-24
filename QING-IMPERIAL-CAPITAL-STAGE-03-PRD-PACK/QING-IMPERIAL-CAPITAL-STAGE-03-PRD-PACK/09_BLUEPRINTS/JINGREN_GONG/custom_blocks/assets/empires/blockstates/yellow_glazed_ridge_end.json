@@ -1,0 +1,19 @@
+{
+ "variants": {
+  "facing=north": {
+   "model": "empires:block/yellow_glazed_ridge_end"
+  },
+  "facing=south": {
+   "model": "empires:block/yellow_glazed_ridge_end",
+   "y": 180
+  },
+  "facing=west": {
+   "model": "empires:block/yellow_glazed_ridge_end",
+   "y": 270
+  },
+  "facing=east": {
+   "model": "empires:block/yellow_glazed_ridge_end",
+   "y": 90
+  }
+ }
+}

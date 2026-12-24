@@ -1,0 +1,22 @@
+{
+ "id_id": {
+  "block.empires.yellow_glazed_tile": "Genteng Kaca Kuning: Genteng penuh",
+  "block.empires.yellow_glazed_tile_stairs": "Genteng Kaca Kuning: Tangga genteng",
+  "block.empires.yellow_glazed_tile_slab": "Genteng Kaca Kuning: Pelat genteng",
+  "block.empires.yellow_glazed_eave": "Genteng Kaca Kuning: Tepi atap",
+  "block.empires.yellow_glazed_ridge": "Genteng Kaca Kuning: Bubungan utama",
+  "block.empires.yellow_glazed_ridge_end": "Genteng Kaca Kuning: Ujung bubungan",
+  "block.empires.yellow_glazed_slope_ridge": "Genteng Kaca Kuning: Bubungan lereng",
+  "block.empires.yellow_glazed_hip_ridge": "Genteng Kaca Kuning: Bubungan sudut"
+ },
+ "en_us": {
+  "block.empires.yellow_glazed_tile": "Yellow Glazed Roof Tile",
+  "block.empires.yellow_glazed_tile_stairs": "Yellow Glazed Roof Tile Stairs",
+  "block.empires.yellow_glazed_tile_slab": "Yellow Glazed Roof Tile Slab",
+  "block.empires.yellow_glazed_eave": "Yellow Glazed Eave Tile",
+  "block.empires.yellow_glazed_ridge": "Yellow Glazed Ridge",
+  "block.empires.yellow_glazed_ridge_end": "Yellow Glazed Ridge Ornament",
+  "block.empires.yellow_glazed_slope_ridge": "Yellow Glazed Slope Ridge",
+  "block.empires.yellow_glazed_hip_ridge": "Yellow Glazed Hip Ridge"
+ }
+}

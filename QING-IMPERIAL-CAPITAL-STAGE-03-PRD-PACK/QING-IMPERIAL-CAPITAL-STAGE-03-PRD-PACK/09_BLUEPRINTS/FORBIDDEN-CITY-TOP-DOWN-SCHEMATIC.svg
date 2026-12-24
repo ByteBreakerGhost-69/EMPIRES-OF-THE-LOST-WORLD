@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1050" height="1320" viewBox="0 0 1050 1320">
+<rect width="1050" height="1320" fill="#f7f3eb"/>
+<text x="525" y="42" text-anchor="middle" font-family="sans-serif" font-size="27" font-weight="bold" fill="#302a23">FORBIDDEN CITY — MONUMENTAL TOP-DOWN CONCEPT</text>
+<text x="525" y="70" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#64594e">1,200 × 1,550 Minecraft blocks · palace-only axis rotation proposal 2.5°</text>
+<text x="525" y="100" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#36576b">NORTH</text>
+<g transform="rotate(-2.5 525 655)">
+  <!-- outer moat reserved envelope -->
+  <rect x="165" y="185" width="720" height="930" rx="6" fill="#93b9c6" stroke="#426c7d" stroke-width="4"/>
+  <rect x="205" y="225" width="640" height="850" fill="#e4d9c4" stroke="#7f2f27" stroke-width="8"/>
+  <text x="525" y="210" font-family="sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#254a5c">TONGZIHE MOAT — DESIGN WIDTH 70–85 BLOCKS (PROPOSED)</text>
+  <!-- corner towers -->
+  <g fill="#6e4436" stroke="#39271f" stroke-width="3">
+    <rect x="189" y="209" width="32" height="32"/><rect x="829" y="209" width="32" height="32"/>
+    <rect x="189" y="1059" width="32" height="32"/><rect x="829" y="1059" width="32" height="32"/>
+  </g>
+  <g fill="#fff4df" stroke="#7f2f27" stroke-width="3" font-family="sans-serif" font-size="13" font-weight="bold" text-anchor="middle">
+    <rect x="490" y="213" width="70" height="23"/><text x="525" y="230" fill="#5d2e25" stroke="none">SHENWUMEN</text>
+    <rect x="490" y="1064" width="70" height="23"/><text x="525" y="1081" fill="#5d2e25" stroke="none">WUMEN</text>
+    <rect x="193" y="715" width="27" height="42"/><text x="206" y="740" transform="rotate(-90 206 740)" fill="#5d2e25" stroke="none">XIHUA</text>
+    <rect x="830" y="715" width="27" height="42"/><text x="843" y="740" transform="rotate(90 843 740)" fill="#5d2e25" stroke="none">DONGHUA</text>
+  </g>
+  <!-- palace perimeter internal open area -->
+  <rect x="225" y="245" width="600" height="810" fill="#efe4d2" stroke="#84372d" stroke-width="2"/>
+  <!-- northern imperial garden -->
+  <rect x="245" y="265" width="560" height="112" rx="5" fill="#9db69b" stroke="#55765c" stroke-width="2"/>
+  <text x="525" y="293" text-anchor="middle" font-family="sans-serif" font-size="19" font-weight="bold" fill="#244532">IMPERIAL GARDEN</text>
+  <path d="M290 332 Q365 300 420 335 T555 330 T690 333 T760 325" fill="none" stroke="#6d9979" stroke-width="6"/>
+  <g fill="#d0bb8a" stroke="#7c6846" stroke-width="1.5"><rect x="315" y="310" width="52" height="24"/><rect x="683" y="306" width="55" height="25"/><rect x="490" y="341" width="64" height="22"/></g>
+  <!-- Ningshou precinct eastern / northeast -->
+  <rect x="665" y="385" width="140" height="235" rx="4" fill="#d2b68d" stroke="#795938" stroke-width="3" stroke-dasharray="8 4"/>
+  <text x="735" y="405" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="bold" fill="#563b20">NINGSHOU</text>
+  <text x="735" y="422" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#563b20">PRECINCT</text>
+  <rect x="680" y="436" width="105" height="80" fill="#a0b79b" stroke="#537058" stroke-width="2"/>
+  <text x="732" y="461" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="bold" fill="#29452e">QIANLONG</text>
+  <text x="732" y="477" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#29452e">GARDEN</text>
+  <text x="732" y="494" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#29452e">4 courts / 27</text>
+  <rect x="680" y="525" width="105" height="78" fill="#b78e5f" stroke="#795938" stroke-width="2"/>
+  <text x="732" y="555" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="bold" fill="#fff">HUANGJI</text>
+  <text x="732" y="571" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#fff">DIAN / HALL</text>
+  <!-- six western palaces (schematic not exact footprints) -->
+  <g fill="#c8b7a0" stroke="#806b56" stroke-width="2">
+    <rect x="250" y="390" width="76" height="55"/><rect x="337" y="390" width="76" height="55"/><rect x="424" y="390" width="76" height="55"/>
+    <rect x="250" y="455" width="76" height="55"/><rect x="337" y="455" width="76" height="55"/><rect x="424" y="455" width="76" height="55"/>
+  </g>
+  <text x="375" y="380" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="bold" fill="#5c4935">SIX WESTERN PALACES (SCHEMATIC)</text>
+  <!-- six eastern palaces; avoid Ningshou precinct -->
+  <g fill="#c8b7a0" stroke="#806b56" stroke-width="2">
+    <rect x="520" y="630" width="61" height="52"/><rect x="589" y="630" width="61" height="52"/>
+    <rect x="520" y="690" width="61" height="52"/><rect x="589" y="690" width="61" height="52"/>
+    <rect x="520" y="750" width="61" height="52"/><rect x="589" y="750" width="61" height="52"/>
+  </g>
+  <text x="585" y="618" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="bold" fill="#5c4935">SIX EASTERN PALACES</text>
+  <!-- inner central court -->
+  <rect x="435" y="515" width="180" height="92" fill="#d9c8ae" stroke="#9a7850" stroke-width="2"/>
+  <text x="525" y="536" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="bold" fill="#5b4026">INNER COURT</text>
+  <g fill="#a55343" stroke="#6e3029" stroke-width="2">
+    <rect x="455" y="548" width="140" height="20"/><rect x="474" y="574" width="102" height="19"/>
+  </g>
+  <g font-family="sans-serif" font-size="9" fill="#fff" text-anchor="middle">
+    <text x="525" y="562">QIANQING GONG</text><text x="525" y="587">JIAOTAI / KUNNING</text>
+  </g>
+  <!-- inner golden water river -->
+  <path d="M265 1005 Q340 975 415 1005 T525 1006 T645 1007 T790 995" fill="none" stroke="#6ea8bd" stroke-width="9"/>
+  <text x="525" y="988" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="bold" fill="#2d657e">INNER GOLDEN WATER RIVER</text>
+  <!-- Outer Court -->
+  <rect x="245" y="825" width="560" height="210" fill="#e8d5b8" stroke="#a57c4a" stroke-width="2"/>
+  <text x="525" y="850" text-anchor="middle" font-family="sans-serif" font-size="19" font-weight="bold" fill="#62421f">OUTER COURT</text>
+  <g fill="#b98a4c" stroke="#78552d" stroke-width="2">
+    <rect x="420" y="865" width="210" height="40"/><rect x="440" y="912" width="170" height="38"/><rect x="415" y="958" width="220" height="38"/>
+  </g>
+  <g font-family="sans-serif" font-size="12" font-weight="bold" fill="#fff" text-anchor="middle">
+    <text x="525" y="890">BAOHE DIAN</text>
+    <text x="525" y="936">ZHONGHE DIAN</text>
+    <text x="525" y="982">TAIHE DIAN</text>
+  </g>
+  <!-- Five bridges schematic -->
+  <g fill="#f7f3eb" stroke="#6f6a61" stroke-width="2">
+    <rect x="440" y="997" width="14" height="18"/><rect x="463" y="997" width="14" height="18"/><rect x="486" y="997" width="78" height="18"/><rect x="573" y="997" width="14" height="18"/><rect x="596" y="997" width="14" height="18"/>
+  </g>
+  <text x="525" y="1030" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#684e32">SOUTHERN APPROACH TO WUMEN</text>
+  <!-- internal gate and perimeter gate labels -->
+  <rect x="490" y="1041" width="70" height="18" fill="#f4e5ce" stroke="#80352c" stroke-width="2"/>
+  <text x="525" y="1054" text-anchor="middle" font-family="sans-serif" font-size="9" font-weight="bold" fill="#5f2e27">TAIHEMEN</text>
+</g>
+<g font-family="sans-serif" fill="#302a23">
+  <text x="525" y="1172" text-anchor="middle" font-size="14" font-weight="bold">Legend</text>
+  <text x="525" y="1198" text-anchor="middle" font-size="12">Outer Court south · Inner Court north · East/West palace compounds on sides</text>
+  <text x="525" y="1220" text-anchor="middle" font-size="12">Ningshou and Qianlong Garden shown schematically; exact survey placement pending map overlay.</text>
+  <text x="525" y="1242" text-anchor="middle" font-size="12">Moat and underground envelope are reserved design concepts, not construction geometry.</text>
+  <text x="525" y="1278" text-anchor="middle" font-size="13" font-weight="bold" fill="#8b3229">NOT TO SCALE BY HISTORIC METRES — NOT AN APPROVED BUILD PLAN</text>
+</g>
+</svg>

@@ -1,0 +1,41 @@
+﻿design,wall,state,phi,sliding,overturning,bearing,result
+"ADR-008 sekarang, 11 dan 9",utara,"Normal, moat 62,30",30,1.67,4.47,2.21,TIDAK
+"ADR-008 sekarang, 11 dan 9",selatan,"Normal, moat 62,30",30,1.65,4.4,2.41,TIDAK
+"ADR-008 sekarang, 11 dan 9",utara,"Normal, moat 62,30",28,1.43,3.97,1.29,TIDAK
+"ADR-008 sekarang, 11 dan 9",selatan,"Normal, moat 62,30",28,1.41,3.92,1.41,TIDAK
+"ADR-008 sekarang, 11 dan 9",utara,"Banjir rancangan, drainase bekerja",30,1.66,4.34,2.05,TIDAK
+"ADR-008 sekarang, 11 dan 9",selatan,"Banjir rancangan, drainase bekerja",30,1.63,4.24,2.22,TIDAK
+"ADR-008 sekarang, 11 dan 9",utara,"Banjir rancangan, drainase bekerja",28,1.42,3.87,1.18,TIDAK
+"ADR-008 sekarang, 11 dan 9",selatan,"Banjir rancangan, drainase bekerja",28,1.4,3.8,1.27,TIDAK
+"ADR-008 sekarang, 11 dan 9",utara,"Banjir rancangan, setengah tersumbat",30,1.44,3.2,1.69,TIDAK
+"ADR-008 sekarang, 11 dan 9",selatan,"Banjir rancangan, setengah tersumbat",30,1.44,3.24,1.87,TIDAK
+"ADR-008 sekarang, 11 dan 9",utara,"Banjir rancangan, setengah tersumbat",28,1.26,2.97,0.96,TIDAK
+"ADR-008 sekarang, 11 dan 9",selatan,"Banjir rancangan, setengah tersumbat",28,1.25,3.01,1.06,TIDAK
+"ADR-008 sekarang, 11 dan 9",utara,"Banjir rancangan, jenuh penuh",30,1.08,2.2,0.85,TIDAK
+"ADR-008 sekarang, 11 dan 9",selatan,"Banjir rancangan, jenuh penuh",30,1.1,2.27,1.01,TIDAK
+"ADR-008 sekarang, 11 dan 9",utara,"Banjir rancangan, jenuh penuh",28,0.98,2.12,0.48,TIDAK
+"ADR-008 sekarang, 11 dan 9",selatan,"Banjir rancangan, jenuh penuh",28,1.0,2.18,0.57,TIDAK
+"ADR-008 sekarang, 11 dan 9",utara,"Moat surut cepat, jenuh penuh",30,1.1,2.25,1.02,TIDAK
+"ADR-008 sekarang, 11 dan 9",selatan,"Moat surut cepat, jenuh penuh",30,1.12,2.34,1.23,TIDAK
+"ADR-008 sekarang, 11 dan 9",utara,"Moat surut cepat, jenuh penuh",28,1.0,2.17,0.59,TIDAK
+"ADR-008 sekarang, 11 dan 9",selatan,"Moat surut cepat, jenuh penuh",28,1.02,2.24,0.72,TIDAK
+"15 dan 13, isian kerikil, bantalan 3",utara,"Normal, moat 62,30",30,2.46,7.13,6.69,memenuhi
+"15 dan 13, isian kerikil, bantalan 3",selatan,"Normal, moat 62,30",30,2.47,7.19,7.43,memenuhi
+"15 dan 13, isian kerikil, bantalan 3",utara,"Normal, moat 62,30",28,2.46,7.13,5.12,memenuhi
+"15 dan 13, isian kerikil, bantalan 3",selatan,"Normal, moat 62,30",28,2.47,7.19,5.7,memenuhi
+"15 dan 13, isian kerikil, bantalan 3",utara,"Banjir rancangan, drainase bekerja",30,2.44,6.8,6.44,memenuhi
+"15 dan 13, isian kerikil, bantalan 3",selatan,"Banjir rancangan, drainase bekerja",30,2.45,6.79,7.13,memenuhi
+"15 dan 13, isian kerikil, bantalan 3",utara,"Banjir rancangan, drainase bekerja",28,2.44,6.8,4.92,memenuhi
+"15 dan 13, isian kerikil, bantalan 3",selatan,"Banjir rancangan, drainase bekerja",28,2.45,6.79,5.46,memenuhi
+"15 dan 13, isian kerikil, bantalan 3",utara,"Banjir rancangan, setengah tersumbat",30,2.11,4.43,6.31,memenuhi
+"15 dan 13, isian kerikil, bantalan 3",selatan,"Banjir rancangan, setengah tersumbat",30,2.16,4.64,7.01,memenuhi
+"15 dan 13, isian kerikil, bantalan 3",utara,"Banjir rancangan, setengah tersumbat",28,2.11,4.43,4.82,memenuhi
+"15 dan 13, isian kerikil, bantalan 3",selatan,"Banjir rancangan, setengah tersumbat",28,2.16,4.64,5.36,memenuhi
+"15 dan 13, isian kerikil, bantalan 3",utara,"Banjir rancangan, jenuh penuh",30,1.53,2.89,4.48,memenuhi
+"15 dan 13, isian kerikil, bantalan 3",selatan,"Banjir rancangan, jenuh penuh",30,1.62,3.09,5.64,memenuhi
+"15 dan 13, isian kerikil, bantalan 3",utara,"Banjir rancangan, jenuh penuh",28,1.53,2.89,3.43,memenuhi
+"15 dan 13, isian kerikil, bantalan 3",selatan,"Banjir rancangan, jenuh penuh",28,1.62,3.09,4.33,memenuhi
+"15 dan 13, isian kerikil, bantalan 3",utara,"Moat surut cepat, jenuh penuh",30,1.56,2.98,4.76,memenuhi
+"15 dan 13, isian kerikil, bantalan 3",selatan,"Moat surut cepat, jenuh penuh",30,1.65,3.21,5.98,memenuhi
+"15 dan 13, isian kerikil, bantalan 3",utara,"Moat surut cepat, jenuh penuh",28,1.56,2.98,3.65,memenuhi
+"15 dan 13, isian kerikil, bantalan 3",selatan,"Moat surut cepat, jenuh penuh",28,1.65,3.21,4.6,memenuhi

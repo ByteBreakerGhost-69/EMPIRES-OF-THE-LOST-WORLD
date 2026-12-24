@@ -1,0 +1,16 @@
+﻿id,scenario,hours,first_hour,reaches,river_highest,over_east_bank_Mm3,west_as_far_as_x,west_z,west_area_m2,west_deepest_cm,named_places_reached
+P11,"200 mm dalam 24 jam, kapasitas palung 231",5.3,16.5,Q01,64.05,0.1425,4650,0-1000,95000,3,tidak ada
+P12,"200 mm dalam 6 jam, kapasitas palung 231",4.2,8.7,Q01,64.05,0.0975,4700,450-1000,15000,3,tidak ada
+P13,"Badai kedua, kapasitas palung 231",5.8,16.5,Q01,64.06,0.1747,4600,0-1000,127500,3,tidak ada
+P55,"24 jam, hilir peta Y 63",4.0,17.0,Q01,64.02,0.0333,-,-,0,0,tidak ada
+P56,"6 jam, hilir peta Y 63",3.0,8.8,Q01,64.02,0.0207,-,-,0,0,tidak ada
+P57,"24 jam, kapasitas 231, hilir peta Y 63",14.3,14.0,Q01 Q02 Q03,64.13,1.5713,4300,0-1550,450000,6,tidak ada
+P14,"6 jam, puncak bersamaan, kapasitas 231",4.8,2.5,Q01 Q02,64.09,0.2563,4300,0-1400,375000,5,tidak ada
+P59,"6 jam, puncak bersamaan, kapasitas 231, badai kedua",5.7,2.5,Q01 Q02,64.09,0.302,4350,0-1400,372500,5,tidak ada
+P91,"Pengosongan, kapasitas palung 231",5.3,16.5,Q01,64.05,0.1425,4650,0-1000,95000,3,tidak ada
+P94,"Pengosongan sesudah badai kedua, kapasitas 231",5.8,16.5,Q01,64.06,0.1743,4600,0-1000,122500,3,tidak ada
+H02,"Banjir alami 2.200, hanya 250 masuk peta, kapasitas 231",66.0,9.3,Q01,64.06,2.2463,4350,0-1000,265000,4,tidak ada
+H03,Pengalihan di luar peta gagal: 2.200 masuk peta,32.8,9.3,Q01 Q02 Q03 Q04 Q05,65.22,130.5137,3250,0-3000,1390000,20,tidak ada
+H04,"Pengalihan gagal, dan lahan di timur peta tidak bisa menampung air",32.8,9.3,Q01 Q02 Q03 Q04 Q05 Q06 Q07 Q08 Q09 Q10 Q11 Q12 Q13 Q14 Q15 Q16,71.56,0.0,0,0-10000,40662500,154,"admin, military, west_residential, market, east_residential, garden, Imperial Vault, History Hall, Menara Lonceng, Menara Genderang, Di'anmen, Shouhuang Dian, Gerbang Shouhuang, Jingshan, Qiwang Lou, Dapur suci (神厨), barat, Gudang suci (神库), timur, Paviliun sumur barat (井亭), Paviliun sumur timur (井亭), Bangunan sudut barat daya, Bangunan sudut tenggara, Paviliun kurban (宰牲亭), Tembok luar Shouhuang, Duanmen, Tian'anmen, Daqingmen, Zhengyangmen, Yongdingmen, Zona Shejitan, Zona Taimiao, Temple of Heaven, perkiraan, Altar Pertanian, perkiraan titik"
+P16,"Kapasitas 231, lahan di timur peta tidak bisa menampung air",5.7,16.5,Q01 Q02,64.14,0.0,4400,0-1450,380000,6,tidak ada
+P17,"Kapasitas 231, hilir Y 63, lahan di timur tidak bisa menampung air",14.8,14.0,Q01 Q02 Q03 Q04 Q05 Q06 Q07,64.43,0.0,3850,0-3500,1022500,13,tidak ada

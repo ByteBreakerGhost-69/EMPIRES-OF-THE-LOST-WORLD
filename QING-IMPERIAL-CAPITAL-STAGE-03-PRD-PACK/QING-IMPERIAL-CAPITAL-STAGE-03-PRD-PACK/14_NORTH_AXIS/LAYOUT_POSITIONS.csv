@@ -1,0 +1,5 @@
+﻿option,name,gate_x,gate_z,gate_z_min,gate_z_max_exclusive,hill_x,hill_z,hill_z_min,hill_z_max_exclusive,qiwang_x,qiwang_z,qiwang_z_min,qiwang_z_max_exclusive
+0,Usulan sekarang,2338,1995,1984,2007,2341,2062,2015,2110,2343,2121,2113,2130
+1,Satu ceruk di selatan,2338,2003,1992,2015,2341,2074,2027,2122,2343,2117,2109,2126
+2,"Dua ceruk, bukit tetap",2338,2003,1992,2015,2341,2062,2015,2110,2343,2113,2105,2122
+3,"Dua ceruk, halaman 32",2339,2011,2000,2023,2341,2070,2023,2118,2343,2117,2109,2126

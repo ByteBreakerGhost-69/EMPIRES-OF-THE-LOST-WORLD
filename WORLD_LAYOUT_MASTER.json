@@ -176,6 +176,10 @@
   },
   "fixed_sites": {
     "qing_outer_wall": {
+      "lifecycle_status": "ARCHIVED_LEGACY",
+      "buildable": false,
+      "geometry_revision": 1,
+      "archived_by": "ADR-017",
       "center_x": 24000,
       "center_z": 0,
       "width_x": 4001,
@@ -183,6 +187,10 @@
       "datum_y": 64
     },
     "forbidden_city": {
+      "lifecycle_status": "ARCHIVED_LEGACY",
+      "buildable": false,
+      "geometry_revision": 1,
+      "archived_by": "ADR-016",
       "center_x": 24000,
       "center_z": 0,
       "width_x": 1201,

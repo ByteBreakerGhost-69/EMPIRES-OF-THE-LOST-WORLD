@@ -1,0 +1,19 @@
+{
+ "variants": {
+  "facing=north": {
+   "model": "empires:block/palace/embroidery_frame"
+  },
+  "facing=east": {
+   "model": "empires:block/palace/embroidery_frame",
+   "y": 90
+  },
+  "facing=south": {
+   "model": "empires:block/palace/embroidery_frame",
+   "y": 180
+  },
+  "facing=west": {
+   "model": "empires:block/palace/embroidery_frame",
+   "y": 270
+  }
+ }
+}

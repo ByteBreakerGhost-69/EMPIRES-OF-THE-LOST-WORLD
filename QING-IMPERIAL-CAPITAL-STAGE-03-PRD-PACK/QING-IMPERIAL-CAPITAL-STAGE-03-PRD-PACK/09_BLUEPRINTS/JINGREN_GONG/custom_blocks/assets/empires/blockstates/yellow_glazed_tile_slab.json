@@ -1,0 +1,25 @@
+{
+ "variants": {
+  "axis=x,type=bottom": {
+   "model": "empires:block/yellow_glazed_tile_slab"
+  },
+  "axis=x,type=top": {
+   "model": "empires:block/yellow_glazed_tile_slab_top"
+  },
+  "axis=x,type=double": {
+   "model": "empires:block/yellow_glazed_tile"
+  },
+  "axis=z,type=bottom": {
+   "model": "empires:block/yellow_glazed_tile_slab",
+   "y": 90
+  },
+  "axis=z,type=top": {
+   "model": "empires:block/yellow_glazed_tile_slab_top",
+   "y": 90
+  },
+  "axis=z,type=double": {
+   "model": "empires:block/yellow_glazed_tile",
+   "y": 90
+  }
+ }
+}

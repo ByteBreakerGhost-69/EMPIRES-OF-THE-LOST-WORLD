@@ -1,0 +1,316 @@
+{
+  "note": "Exact copy of canonical records for preservation. Not a new source of truth.",
+  "source_commit": "4c226970c79e0426f5ab5c879113994636007301",
+  "registry": [
+    {
+      "id": "qing:capital/outer_wall",
+      "name": "Qing Capital Outer Wall",
+      "category": "defense",
+      "center_x": 24000,
+      "center_z": 0,
+      "width_x": 4001,
+      "length_z": 3201,
+      "height": 37,
+      "peak_height": 49,
+      "wall_thickness": 11,
+      "levels": 1,
+      "datum": "surveyed_capital_surface_y",
+      "edition": [
+        "java",
+        "bedrock"
+      ],
+      "notes": "Perimeter wall around 4,001 x 3,201 capital precinct; four main gates and corner towers.",
+      "footprint_area_blocks2": 12807201,
+      "bounding_box_world": {
+        "x_min": 22000,
+        "x_max_exclusive": 26001,
+        "z_min": -1600,
+        "z_max_exclusive": 1601
+      },
+      "dimensions_unit": "Minecraft blocks",
+      "footprint_semantics": "Enclosed precinct envelope area, not literal area occupied by wall blocks.",
+      "vertical_measure_semantics": "Maximum height above the stated local site datum.",
+      "site_datum_y": 64,
+      "vertical_bounds_y": {
+        "min_inclusive": 64,
+        "max_exclusive": 113
+      },
+      "coordinate_bounds_convention": "min inclusive / max exclusive",
+      "lowland_compliance": "All placements must pass lowland site survey; reusable archetype does not authorize high-relief siting."
+    },
+    {
+      "id": "qing:palace/forbidden_city_compound",
+      "name": "Forbidden City Compound",
+      "category": "palace_compound",
+      "center_x": 24000,
+      "center_z": 0,
+      "width_x": 1201,
+      "length_z": 901,
+      "height": 73,
+      "peak_height": 73,
+      "wall_thickness": 9,
+      "levels": 1,
+      "datum": "surveyed_palace_plaza_y",
+      "edition": [
+        "java",
+        "bedrock"
+      ],
+      "notes": "Nested palace wall and courts. Major halls scheduled separately.",
+      "footprint_area_blocks2": 1082101,
+      "bounding_box_world": {
+        "x_min": 23400,
+        "x_max_exclusive": 24601,
+        "z_min": -450,
+        "z_max_exclusive": 451
+      },
+      "dimensions_unit": "Minecraft blocks",
+      "footprint_semantics": "Planning envelope area; includes open yards/courts and is not gross floor area.",
+      "vertical_measure_semantics": "Maximum height above the stated local site datum.",
+      "site_datum_y": 64,
+      "vertical_bounds_y": {
+        "min_inclusive": 64,
+        "max_exclusive": 137
+      },
+      "coordinate_bounds_convention": "min inclusive / max exclusive",
+      "lowland_compliance": "All placements must pass lowland site survey; reusable archetype does not authorize high-relief siting."
+    },
+    {
+      "id": "qing:palace/meridian_gate",
+      "name": "Meridian Gate",
+      "category": "gate",
+      "center_x": 24000,
+      "center_z": 350,
+      "width_x": 161,
+      "length_z": 91,
+      "height": 47,
+      "peak_height": 47,
+      "wall_thickness": 5,
+      "levels": 3,
+      "datum": "palace_plaza_y",
+      "edition": [
+        "java",
+        "bedrock"
+      ],
+      "notes": "Five portals, three accessible levels and gate-tower wings.",
+      "footprint_area_blocks2": 14651,
+      "bounding_box_world": {
+        "x_min": 23920,
+        "x_max_exclusive": 24081,
+        "z_min": 305,
+        "z_max_exclusive": 396
+      },
+      "dimensions_unit": "Minecraft blocks",
+      "footprint_semantics": "External building bounding-box area; subtract voids/courtyards to derive actual floor area.",
+      "vertical_measure_semantics": "Maximum height above the stated local site datum.",
+      "site_datum_y": 64,
+      "vertical_bounds_y": {
+        "min_inclusive": 64,
+        "max_exclusive": 111
+      },
+      "coordinate_bounds_convention": "min inclusive / max exclusive",
+      "lowland_compliance": "All placements must pass lowland site survey; reusable archetype does not authorize high-relief siting."
+    },
+    {
+      "id": "qing:palace/hall_supreme_harmony",
+      "name": "Hall of Supreme Harmony",
+      "category": "ceremonial_hall",
+      "center_x": 24000,
+      "center_z": 190,
+      "width_x": 151,
+      "length_z": 111,
+      "height": 69,
+      "peak_height": 69,
+      "wall_thickness": 5,
+      "levels": 2,
+      "datum": "terrace_base_y",
+      "edition": [
+        "java",
+        "bedrock"
+      ],
+      "notes": "13-block raised terrace; 21-block target clear hall span.",
+      "footprint_area_blocks2": 16761,
+      "bounding_box_world": {
+        "x_min": 23925,
+        "x_max_exclusive": 24076,
+        "z_min": 135,
+        "z_max_exclusive": 246
+      },
+      "dimensions_unit": "Minecraft blocks",
+      "footprint_semantics": "External building bounding-box area; subtract voids/courtyards to derive actual floor area.",
+      "vertical_measure_semantics": "Maximum height above the stated local site datum.",
+      "site_datum_y": 64,
+      "vertical_bounds_y": {
+        "min_inclusive": 64,
+        "max_exclusive": 133
+      },
+      "coordinate_bounds_convention": "min inclusive / max exclusive",
+      "lowland_compliance": "All placements must pass lowland site survey; reusable archetype does not authorize high-relief siting."
+    },
+    {
+      "id": "qing:palace/hall_central_harmony",
+      "name": "Hall of Central Harmony",
+      "category": "ceremonial_hall",
+      "center_x": 24000,
+      "center_z": 45,
+      "width_x": 81,
+      "length_z": 61,
+      "height": 39,
+      "peak_height": 39,
+      "wall_thickness": 4,
+      "levels": 1,
+      "datum": "plaza_y",
+      "edition": [
+        "java",
+        "bedrock"
+      ],
+      "notes": "Compact transition pavilion with central room and four alcoves.",
+      "footprint_area_blocks2": 4941,
+      "bounding_box_world": {
+        "x_min": 23960,
+        "x_max_exclusive": 24041,
+        "z_min": 15,
+        "z_max_exclusive": 76
+      },
+      "dimensions_unit": "Minecraft blocks",
+      "footprint_semantics": "External building bounding-box area; subtract voids/courtyards to derive actual floor area.",
+      "vertical_measure_semantics": "Maximum height above the stated local site datum.",
+      "site_datum_y": 64,
+      "vertical_bounds_y": {
+        "min_inclusive": 64,
+        "max_exclusive": 103
+      },
+      "coordinate_bounds_convention": "min inclusive / max exclusive",
+      "lowland_compliance": "All placements must pass lowland site survey; reusable archetype does not authorize high-relief siting."
+    },
+    {
+      "id": "qing:palace/hall_preserving_harmony",
+      "name": "Hall of Preserving Harmony",
+      "category": "ceremonial_hall",
+      "center_x": 24000,
+      "center_z": -110,
+      "width_x": 121,
+      "length_z": 81,
+      "height": 53,
+      "peak_height": 53,
+      "wall_thickness": 5,
+      "levels": 2,
+      "datum": "plaza_y",
+      "edition": [
+        "java",
+        "bedrock"
+      ],
+      "notes": "Audience/banquet chamber, preparation room and rear gallery.",
+      "footprint_area_blocks2": 9801,
+      "bounding_box_world": {
+        "x_min": 23940,
+        "x_max_exclusive": 24061,
+        "z_min": -150,
+        "z_max_exclusive": -69
+      },
+      "dimensions_unit": "Minecraft blocks",
+      "footprint_semantics": "External building bounding-box area; subtract voids/courtyards to derive actual floor area.",
+      "vertical_measure_semantics": "Maximum height above the stated local site datum.",
+      "site_datum_y": 64,
+      "vertical_bounds_y": {
+        "min_inclusive": 64,
+        "max_exclusive": 117
+      },
+      "coordinate_bounds_convention": "min inclusive / max exclusive",
+      "lowland_compliance": "All placements must pass lowland site survey; reusable archetype does not authorize high-relief siting."
+    },
+    {
+      "id": "qing:palace/palace_heavenly_purity",
+      "name": "Palace of Heavenly Purity",
+      "category": "residential_palace",
+      "center_x": 24000,
+      "center_z": -290,
+      "width_x": 141,
+      "length_z": 91,
+      "height": 51,
+      "peak_height": 51,
+      "wall_thickness": 5,
+      "levels": 2,
+      "datum": "garden_court_y",
+      "edition": [
+        "java",
+        "bedrock"
+      ],
+      "notes": "Public reception, private chamber, storage and service circulation.",
+      "footprint_area_blocks2": 12831,
+      "bounding_box_world": {
+        "x_min": 23930,
+        "x_max_exclusive": 24071,
+        "z_min": -335,
+        "z_max_exclusive": -244
+      },
+      "dimensions_unit": "Minecraft blocks",
+      "footprint_semantics": "External building bounding-box area; subtract voids/courtyards to derive actual floor area.",
+      "vertical_measure_semantics": "Maximum height above the stated local site datum.",
+      "site_datum_y": 64,
+      "vertical_bounds_y": {
+        "min_inclusive": 64,
+        "max_exclusive": 115
+      },
+      "coordinate_bounds_convention": "min inclusive / max exclusive",
+      "lowland_compliance": "All placements must pass lowland site survey; reusable archetype does not authorize high-relief siting."
+    },
+    {
+      "id": "qing:palace/imperial_bell_tower",
+      "name": "Imperial Bell and Signal Tower",
+      "category": "palace_landmark",
+      "center_x": 24000,
+      "center_z": -395,
+      "width_x": 33,
+      "length_z": 33,
+      "height": 73,
+      "peak_height": 73,
+      "wall_thickness": 3,
+      "levels": 5,
+      "datum": "palace_plaza_y",
+      "edition": [
+        "java",
+        "bedrock"
+      ],
+      "notes": "Five-level vertical landmark, located north of Palace of Heavenly Purity; top level is enclosed lookout/bell chamber.",
+      "footprint_area_blocks2": 1089,
+      "bounding_box_world": {
+        "x_min": 23984,
+        "x_max_exclusive": 24017,
+        "z_min": -411,
+        "z_max_exclusive": -378
+      },
+      "dimensions_unit": "Minecraft blocks",
+      "footprint_semantics": "External building bounding-box area; subtract core shaft and stair voids to derive actual floor area.",
+      "vertical_measure_semantics": "Height from surveyed palace plaza datum to highest roof/bell structure.",
+      "site_datum_y": 64,
+      "vertical_bounds_y": {
+        "min_inclusive": 64,
+        "max_exclusive": 137
+      },
+      "coordinate_bounds_convention": "min inclusive / max exclusive",
+      "lowland_compliance": "All placements must pass lowland site survey; reusable archetype does not authorize high-relief siting."
+    }
+  ],
+  "world_layout_fixed_sites": {
+    "qing_outer_wall": {
+      "center_x": 24000,
+      "center_z": 0,
+      "width_x": 4001,
+      "length_z": 3201,
+      "datum_y": 64
+    },
+    "forbidden_city": {
+      "center_x": 24000,
+      "center_z": 0,
+      "width_x": 1201,
+      "length_z": 901,
+      "datum_y": 64
+    }
+  },
+  "capital_core": {
+    "center_x": 24000,
+    "center_z": 0,
+    "width_x": 4001,
+    "length_z": 3201
+  }
+}

@@ -1,0 +1,45 @@
+﻿id,name_en,name_zh,pinyin,class,group,period_check,placement
+qing:forbidden_city/gate/wumen,Meridian Gate,午门,Wumen,HISTORICAL_CORE,PERIMETER_GATE,VERIFY_1790_DETAILS,SOUTH_PERIMETER
+qing:forbidden_city/gate/shenwumen,Gate of Divine Prowess,神武门,Shenwumen,HISTORICAL_CORE,PERIMETER_GATE,VERIFY_1790_DETAILS,NORTH_PERIMETER
+qing:forbidden_city/gate/donghuamen,East Glorious Gate,东华门,Donghuamen,HISTORICAL_CORE,PERIMETER_GATE,VERIFY_1790_DETAILS,EAST_PERIMETER
+qing:forbidden_city/gate/xihuamen,West Glorious Gate,西华门,Xihuamen,HISTORICAL_CORE,PERIMETER_GATE,VERIFY_1790_DETAILS,WEST_PERIMETER
+qing:forbidden_city/gate/taihemen,Gate of Supreme Harmony,太和门,Taihemen,HISTORICAL_CORE,INTERNAL_GATE,VERIFY_1790_DETAILS,OUTER_COURT_AXIS
+qing:forbidden_city/gate/qianqingmen,Gate of Heavenly Purity,乾清门,Qianqingmen,HISTORICAL_CORE,INTERNAL_GATE,VERIFY_1790_DETAILS,OUTER_INNER_COURT_TRANSITION
+qing:forbidden_city/court/taihedian,Hall of Supreme Harmony,太和殿,Taihe Dian,HISTORICAL_CORE,OUTER_COURT,VERIFY_1790_USE_AND_FORM,CENTRAL_AXIS
+qing:forbidden_city/court/zhonghedian,Hall of Central Harmony,中和殿,Zhonghe Dian,HISTORICAL_CORE,OUTER_COURT,VERIFY_1790_USE_AND_FORM,CENTRAL_AXIS
+qing:forbidden_city/court/baohedian,Hall of Preserving Harmony,保和殿,Baohe Dian,HISTORICAL_CORE,OUTER_COURT,VERIFY_1790_USE_AND_FORM,CENTRAL_AXIS
+qing:forbidden_city/court/tirenge,Tiren Pavilion,体仁阁,Tiren Ge,HISTORICAL_CORE,OUTER_COURT_SUPPORT,VERIFY_PLACEMENT,SIDE_OF_OUTER_COURT
+qing:forbidden_city/court/hongyige,Hongyi Pavilion,弘义阁,Hongyi Ge,HISTORICAL_CORE,OUTER_COURT_SUPPORT,VERIFY_PLACEMENT,SIDE_OF_OUTER_COURT
+qing:forbidden_city/court/wenhuadian,Hall of Literary Glory,文华殿,Wenhua Dian,HISTORICAL_CORE,INSTITUTIONAL_HALL,VERIFY_1790_FUNCTION,EASTERN_INSTITUTIONAL_AREA
+qing:forbidden_city/court/wuyingdian,Hall of Martial Valor,武英殿,Wuying Dian,HISTORICAL_CORE,INSTITUTIONAL_HALL,VERIFY_1790_FUNCTION,WESTERN_INSTITUTIONAL_AREA
+qing:forbidden_city/library/wenyuange,Wenyuan Pavilion,文渊阁,Wenyuan Ge,HISTORICAL_CORE,IMPERIAL_LIBRARY,VERIFY_SIKU_QUANSHU_CONTEXT,EASTERN_COURT_AREA
+qing:forbidden_city/inner/qianqinggong,Palace of Heavenly Purity,乾清宫,Qianqing Gong,HISTORICAL_CORE,INNER_COURT,VERIFY_1790_USE,CENTRAL_AXIS
+qing:forbidden_city/inner/jiaotaidian,Hall of Union,交泰殿,Jiaotai Dian,HISTORICAL_CORE,INNER_COURT,VERIFY_1790_USE,CENTRAL_AXIS
+qing:forbidden_city/inner/kunninggong,Palace of Earthly Tranquility,坤宁宫,Kunning Gong,HISTORICAL_CORE,INNER_COURT,VERIFY_1790_USE,CENTRAL_AXIS
+qing:forbidden_city/inner/yangxindian,Hall of Mental Cultivation,养心殿,Yangxin Dian,HISTORICAL_CORE,IMPERIAL_RESIDENCE_AND_WORK,VERIFY_1790_USE,WESTERN_INNER_COURT
+qing:forbidden_city/inner/cininggong,Palace of Compassion and Tranquility,慈宁宫,Cining Gong,HISTORICAL_CORE,DOWAGER_AND_COURT_RESIDENCE,VERIFY_1790_OCCUPANCY,WESTERN_INNER_COURT_AREA
+qing:forbidden_city/inner/shoukanggong,Palace of Longevity and Health,寿康宫,Shoukang Gong,HISTORICAL_CORE,DOWAGER_AND_COURT_RESIDENCE,VERIFY_1790_OCCUPANCY,WESTERN_INNER_COURT_AREA
+qing:forbidden_city/inner/nansan-suo,Southern Three Institutes,南三所,Nansan Suo,HISTORICAL_CORE,PRINCE_RESIDENCE,VERIFY_1790_CONFIGURATION,EASTERN_INNER_COURT_AREA
+qing:forbidden_city/garden/yuhuage,Belvedere of Raining Flowers,雨花阁,Yuhua Ge,HISTORICAL_RELIGIOUS,BUDDHIST_SHRINE,VERIFY_1790_RITUAL_CONTEXT,INNER_COURT_SPECIAL_PRECINCT
+qing:forbidden_city/garden/imperial_garden,Imperial Garden,御花园,Yuhuayuan,HISTORICAL_CORE,IMPERIAL_GARDEN,VERIFY_1790_LAYOUT,NORTHERN_CENTRAL
+qing:forbidden_city/ningshou/ningshou-men,Ningshou Gate,宁寿门,Ningshou Men,HISTORICAL_CORE,NINGSHOU_PRECINCT,VERIFY_SOURCE_NAME,EASTERN_PRECINCT
+qing:forbidden_city/ningshou/huangjidian,Hall of Imperial Supremacy,皇极殿,Huangji Dian,HISTORICAL_CORE,NINGSHOU_PRECINCT,VERIFY_1790_USE,EASTERN_PRECINCT
+qing:forbidden_city/ningshou/ningshougong,Palace of Tranquil Longevity,宁寿宫,Ningshou Gong,HISTORICAL_CORE,NINGSHOU_PRECINCT,VERIFY_1790_USE,EASTERN_PRECINCT
+qing:forbidden_city/ningshou/leshoutang,Hall of Joyful Longevity,乐寿堂,Leshou Tang,HISTORICAL_CORE,NINGSHOU_PRECINCT,VERIFY_1790_USE,EASTERN_PRECINCT
+qing:forbidden_city/ningshou/yihexuan,Belvedere of Well-nourished Harmony,颐和轩,Yihe Xuan,HISTORICAL_CORE,NINGSHOU_PRECINCT,VERIFY_NAME_AND_PLACEMENT,EASTERN_PRECINCT
+qing:forbidden_city/ningshou/yangxingdian,Hall of Nurturing Nature,养性殿,Yangxing Dian,HISTORICAL_CORE,NINGSHOU_PRECINCT,VERIFY_1790_USE,EASTERN_PRECINCT
+qing:forbidden_city/ningshou/changyinge,Pavilion of Pleasant Sounds,畅音阁,Changyin Ge,HISTORICAL_CORE,NINGSHOU_THEATRE,VERIFY_THEATRE_CONFIGURATION,EASTERN_PRECINCT
+qing:forbidden_city/ningshou/yueshilou,Hall for Viewing Opera,阅是楼,Yueshi Lou,HISTORICAL_CORE,NINGSHOU_THEATRE,VERIFY_NAME_AND_PLACEMENT,EASTERN_PRECINCT
+qing:forbidden_city/garden/qianlong_garden,Qianlong Garden,乾隆花园,Qianlong Huayuan,HISTORICAL_CORE,NINGSHOU_GARDEN,FOUR_COURTS_27_BUILDINGS; VERIFY_FULL_INVENTORY,NORTHWEST_CORNER_OF_NINGSHOU_PRECINCT
+qing:forbidden_city/garden/juqinzhai,Juanqinzhai,倦勤斋,Juanqinzhai,HISTORICAL_CORE,QIANLONG_GARDEN,VERIFY_NAME_AND_INTERIOR_REFERENCE,QIANLONG_GARDEN
+qing:forbidden_city/garden/guhuaxuan,Guhuaxuan,古华轩,Guhuaxuan,HISTORICAL_CORE,QIANLONG_GARDEN,VERIFY_NAME_AND_PLACEMENT,QIANLONG_GARDEN
+qing:forbidden_city/garden/suichutang,Suichutang,遂初堂,Suichutang,HISTORICAL_CORE,QIANLONG_GARDEN,VERIFY_NAME_AND_PLACEMENT,QIANLONG_GARDEN
+qing:forbidden_city/garden/fuwangge,Fuwangge,符望阁,Fuwangge,HISTORICAL_CORE,QIANLONG_GARDEN,VERIFY_NAME_AND_PLACEMENT,QIANLONG_GARDEN
+qing:forbidden_city/service/imperial_kitchen,Imperial Kitchen facility,,,GAMEPLAY_FACILITY,SERVICE,SITE_AND_HISTORIC_SERVICE_RESEARCH,UNPLACED
+qing:forbidden_city/service/storehouses,Imperial Storehouses,,,GAMEPLAY_FACILITY,SERVICE,DISTINGUISH_NAMED_HISTORIC_STORES_FROM_GENERIC_STORAGE,UNPLACED
+qing:forbidden_city/service/ice_storage,Ice Storage Facility,冰窖,Bingjiao,HISTORICAL_CORE_OR_GAMEPLAY_REVIEW,SERVICE,VERIFY_SPECIFIC_HISTORIC_SITE,UNPLACED
+qing:forbidden_city/service/workshops,Palace Workshops,,,GAMEPLAY_FACILITY,SERVICE,MAP_AND_ROLE_RESEARCH,UNPLACED
+qing:forbidden_city/service/medical,Palace Medical Facility,,,GAMEPLAY_FACILITY,SERVICE,GAMEPLAY_ONLY_UNLESS_HISTORIC_SITE_VERIFIED,UNPLACED
+qing:forbidden_city/service/guards,Palace Guard Barracks / Posts,,,GAMEPLAY_FACILITY,SECURITY,USE_HISTORIC_GUARD_SITE_WHERE_VERIFIED,UNPLACED
+qing:forbidden_city/water/tongzihe,Tongzihe Palace Moat,筒子河,Tongzihe,HISTORICAL_CORE,WATER,MAP_OVERLAY_AND_LEVEL_SURVEY,PALACE_PERIMETER
+qing:forbidden_city/water/inner_golden_water,Inner Golden Water River,内金水河,Nei Jinshui He,HISTORICAL_CORE,WATER,MAP_OVERLAY_AND_CHANNEL_SURVEY,OUTER_COURT_APPROACH

@@ -1,0 +1,19 @@
+{
+ "variants": {
+  "facing=north": {
+   "model": "empires:block/palace/dragon_ceiling"
+  },
+  "facing=east": {
+   "model": "empires:block/palace/dragon_ceiling",
+   "y": 90
+  },
+  "facing=south": {
+   "model": "empires:block/palace/dragon_ceiling",
+   "y": 180
+  },
+  "facing=west": {
+   "model": "empires:block/palace/dragon_ceiling",
+   "y": 270
+  }
+ }
+}

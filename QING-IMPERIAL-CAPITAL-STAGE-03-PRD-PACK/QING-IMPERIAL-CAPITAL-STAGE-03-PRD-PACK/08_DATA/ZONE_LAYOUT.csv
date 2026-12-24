@@ -1,0 +1,9 @@
+zone_id,name,classification,x_min,x_max_exclusive,z_min,z_max_exclusive,area_blocks2,density_target,notes
+qing:zone/northern_expansion,Northern Expansion,EXPANDED_CANON,100,4900,100,1750,7920000,D1+D4,Planned parks temples ceremonial facilities and buffer
+qing:zone/inner_city,Inner City,HISTORICAL_CORE_WITH_EXPANSION_INTERFACES,600,4400,1750,4700,11210000,D2,Historic northern city core; contains nested Imperial City and Forbidden City
+qing:zone/western_expansion,Western Expansion,EXPANDED_CANON,100,600,1750,4700,1475000,D2+D4,Planned residential craft parks and services
+qing:zone/eastern_expansion,Eastern Expansion,EXPANDED_CANON,4400,4900,1750,4700,1475000,D2+D3,Planned commerce logistics and residential services
+qing:zone/outer_city,Outer City,HISTORICAL_CORE_WITH_EXPANSION_INTERFACES,400,4600,4700,6300,6720000,D2+D3,Historic southern extension; map overlay required
+qing:zone/outer_west_connector,Outer-West Connector,EXPANDED_CANON,100,400,4700,6300,480000,D2+D4,Planned transition parcel
+qing:zone/outer_east_connector,Outer-East Connector,EXPANDED_CANON,4600,4900,4700,6300,480000,D2+D3,Planned transition parcel
+qing:zone/southern_expansion,Southern Expansion,EXPANDED_CANON,100,4900,6300,9900,17280000,D2+D3+D4,Grand market crafts logistics and neighbourhoods

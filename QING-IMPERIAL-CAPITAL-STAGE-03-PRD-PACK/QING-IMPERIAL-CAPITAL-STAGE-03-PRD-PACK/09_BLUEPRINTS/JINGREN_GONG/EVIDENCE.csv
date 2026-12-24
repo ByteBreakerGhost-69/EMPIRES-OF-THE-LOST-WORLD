@@ -1,0 +1,41 @@
+﻿id,claim,class,basis,verified,used_in
+E01,Kompleks dua halaman; tata letak awal Ming dipertahankan,SUMBER_SEKUNDER,"zh.wikipedia.org/wiki/景仁宫, dibaca 2026-12-24",belum,denah
+E02,Gerbang Jingrenmen menghadap selatan; di dalamnya ada tembok layar batu,SUMBER_SEKUNDER,"zh.wikipedia.org/wiki/景仁宫, dibaca 2026-12-24",belum,"gate, screen"
+E03,"Aula utama lima petak, atap xieshan genteng kuning, lima hewan atap",SUMBER_SEKUNDER,"zh.wikipedia.org/wiki/景仁宫, dibaca 2026-12-24",belum,main
+E04,Aula utama: braket dougong dan cat naga-burung hong,SUMBER_SEKUNDER,"zh.wikipedia.org/wiki/景仁宫, dibaca 2026-12-24",belum,main; disederhanakan
+E05,"Aula utama: langit-langit bermotif, lantai bata persegi, papan nama Qianlong 赞德宫闱",SUMBER_SEKUNDER,"zh.wikipedia.org/wiki/景仁宫, dibaca 2026-12-24",belum,main; motif naga tidak dibuat
+E06,Teras lebar di depan aula utama,SUMBER_SEKUNDER,"zh.wikipedia.org/wiki/景仁宫, dibaca 2026-12-24",belum,terrace
+E07,"Sayap depan tiga petak, atap yingshan kuning, cat xuanzi, kamar samping di utara dan selatan",SUMBER_SEKUNDER,"zh.wikipedia.org/wiki/景仁宫, dibaca 2026-12-24",belum,"front, north, south"
+E08,"Aula belakang lima petak, atap yingshan kuning, braket, kamar samping di kedua sisi",SUMBER_SEKUNDER,"zh.wikipedia.org/wiki/景仁宫, dibaca 2026-12-24",belum,"rear, ear"
+E09,"Sayap belakang tiga petak, atap yingshan kuning",SUMBER_SEKUNDER,"zh.wikipedia.org/wiki/景仁宫, dibaca 2026-12-24",belum,back
+E10,Paviliun sumur di sudut barat daya halaman belakang,SUMBER_SEKUNDER,"zh.wikipedia.org/wiki/景仁宫, dibaca 2026-12-24",belum,well
+E11,Catatan 1776 menempatkan Selir Ying di Jingren Gong,SUMBER_SEKUNDER,"zh.wikipedia.org/wiki/景仁宫, dibaca 2026-12-24",belum,penghuni
+E12,"Letak dan ukuran atap semua bangunan, teras, dan tembok; dibuat simetris, selisih paling jauh 2,5 blok",DATA_PETA,"11_MAP_GEOREFERENCE/PALACE_BUILDING_OUTLINES.json (OpenStreetMap, ODbL), keadaan masa kini","ya, terhadap data peta",semua
+E13,"Bukaan di tembok utara adalah gerbang Chengqian Gong, bukan gerbang Jingren Gong",DATA_PETA,"11_MAP_GEOREFERENCE/PALACE_BUILDING_OUTLINES.json (OpenStreetMap, ODbL), keadaan masa kini","ya, terhadap data peta",lorong utara
+E14,Tembok samping mulai di sekitar Z 8; di utaranya lorong selebar lima blok,DATA_PETA,"11_MAP_GEOREFERENCE/PALACE_BUILDING_OUTLINES.json (OpenStreetMap, ODbL), keadaan masa kini","ya, terhadap data peta","wall, court"
+E15,Prototipe pertama Jingren Gong,KEPUTUSAN_PEMILIK,"Persetujuan pemilik, 2026-12-24",ya,semua
+E16,Area 79 × 95 di petak 128 × 128,KEPUTUSAN_PEMILIK,"Persetujuan pemilik, 2026-12-24",ya,semua
+E17,Badan bangunan sejajar grid,KEPUTUSAN_PEMILIK,"Persetujuan pemilik, 2026-12-24",ya,semua
+E18,"Halaman Y 64, lantai minimal Y 65",KEPUTUSAN_PEMILIK,"Persetujuan pemilik, 2026-12-24",ya,semua
+E19,Keluarga genteng kuning kustom,KEPUTUSAN_PEMILIK,"Persetujuan pemilik, 2026-12-24",ya,semua
+E20,Badan bangunan lebih kecil 1–2 blok dari garis peta,ASUMSI_DESAIN,Garis peta dibaca sebagai tepi atap,tidak berlaku,lihat dokumen
+E21,"Semua tinggi: kolom 4–7 blok, puncak aula utama Y 85",ASUMSI_DESAIN,Proporsi rancangan; tidak ada ukuran sejarah,tidak berlaku,lihat dokumen
+E22,"Lima petak sama lebar, 8 blok",ASUMSI_DESAIN,Modul proyek; petak tengah aslinya biasanya lebih lebar,tidak berlaku,lihat dokumen
+E23,"Kelengkungan atap 0,5 lalu 1 lalu 2",ASUMSI_DESAIN,Pendekatan bentuk dengan pelat dan tangga,tidak berlaku,lihat dokumen
+E24,Bentuk gerbang: satu lorong 5 × 5 dan atap yingshan,ASUMSI_DESAIN,Garis peta hanya memberi ukuran; digeser ke dalam agar muat di Z 94,tidak berlaku,lihat dokumen
+E25,Atap sumur persegi dengan lubang di tengah,ASUMSI_DESAIN,Bentuk umum; sumber hanya menyebut paviliun sumur,tidak berlaku,lihat dokumen
+E26,"Tembok keliling tebal 3, puncak Y 72",ASUMSI_DESAIN,Tebal dari garis peta; tinggi rancangan,tidak berlaku,lihat dokumen
+E27,Fungsi 17 ruang dan seluruh perabot,ASUMSI_DESAIN,Kebutuhan permainan; tidak ada daftar ruang bersejarah,tidak berlaku,lihat dokumen
+E28,"Pohon, tempayan air, dan lampu halaman",ASUMSI_DESAIN,Kebutuhan suasana dan cahaya,tidak berlaku,lihat dokumen
+E29,Papan nama ditulis kanan ke kiri dengan aksara tradisional,ASUMSI_DESAIN,Kebiasaan papan nama lama; isi dari E05,tidak berlaku,lihat dokumen
+E30,Saluran setengah blok dan empat lubang keluar,ASUMSI_DESAIN,Rancangan; air hujan tidak mengalir di Minecraft,tidak berlaku,lihat dokumen
+E31,Penempatan 8 karakter NPC,ASUMSI_DESAIN,Rancangan,tidak berlaku,lihat dokumen
+E32,Penghuni pada 1790,BELUM_DIKETAHUI,Belum ada sumber primer atau gambar ukur,belum,perlu riset museum
+E33,Tinggi asli setiap bangunan,BELUM_DIKETAHUI,Belum ada sumber primer atau gambar ukur,belum,perlu riset museum
+E34,Rupa gerbang dan paviliun sumur pada 1790,BELUM_DIKETAHUI,Belum ada sumber primer atau gambar ukur,belum,perlu riset museum
+E35,Pembagian ruang dan perabot asli,BELUM_DIKETAHUI,Belum ada sumber primer atau gambar ukur,belum,perlu riset museum
+E36,Letak pemanas lantai dan cerobong,BELUM_DIKETAHUI,Belum ada sumber primer atau gambar ukur,belum,perlu riset museum
+E37,"Bentuk ke-115 blok istana, termasuk singgasana, ranjang, jam, dan jubah",ASUMSI_DESAIN,Gaya umum Qing yang disederhanakan ke 16 piksel; tidak meniru artefak tertentu,tidak berlaku,semua ruang
+E38,Papan nama 景仁門 dan 景仁宮 hanya beraksara Han,ASUMSI_DESAIN,"Papan asli istana Qing umumnya dua aksara, Manchu dan Han; bentuk pada 1790 belum diperiksa",tidak berlaku,"gate, main"
+E39,Kertas dinding krem dan panel kayu di dinding dalam,ASUMSI_DESAIN,Kebutuhan terang dan suasana; belum ada sumber untuk Jingren Gong,tidak berlaku,semua aula
+E40,"Ranjang besar berkelambu, cermin tinggi berbingkai emas, dan jubah naga yang bisa dipakai",ASUMSI_DESAIN,Permintaan pemilik dan kebutuhan permainan; cermin kaca sebesar ini di Jingren Gong belum terbukti,tidak berlaku,"RH-2, KB-T"

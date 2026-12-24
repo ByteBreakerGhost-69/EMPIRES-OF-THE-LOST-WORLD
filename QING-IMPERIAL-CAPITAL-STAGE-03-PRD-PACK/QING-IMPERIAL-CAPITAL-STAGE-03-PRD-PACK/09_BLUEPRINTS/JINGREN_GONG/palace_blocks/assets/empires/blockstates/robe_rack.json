@@ -1,0 +1,34 @@
+{
+ "variants": {
+  "facing=north,open=true": {
+   "model": "empires:block/palace/robe_rack_empty"
+  },
+  "facing=east,open=true": {
+   "model": "empires:block/palace/robe_rack_empty",
+   "y": 90
+  },
+  "facing=south,open=true": {
+   "model": "empires:block/palace/robe_rack_empty",
+   "y": 180
+  },
+  "facing=west,open=true": {
+   "model": "empires:block/palace/robe_rack_empty",
+   "y": 270
+  },
+  "facing=north,open=false": {
+   "model": "empires:block/palace/robe_rack"
+  },
+  "facing=east,open=false": {
+   "model": "empires:block/palace/robe_rack",
+   "y": 90
+  },
+  "facing=south,open=false": {
+   "model": "empires:block/palace/robe_rack",
+   "y": 180
+  },
+  "facing=west,open=false": {
+   "model": "empires:block/palace/robe_rack",
+   "y": 270
+  }
+ }
+}
