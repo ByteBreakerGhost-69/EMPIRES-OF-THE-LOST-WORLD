@@ -1,8 +1,8 @@
 #!/bin/bash
-# tools/run_qa.sh PHASE [IDS] : prepares a quiet client profile and runs the scripted in-game check. Phases: slice, all, actions, persist1, persist2, perf, construct, crash1, crash2 (after crash1)
+# tools/run_qa.sh PHASE [IDS] : prepares a quiet client profile and runs the scripted in-game check. Phases: slice, all, actions, persist1, persist2, perf, construct, palace, crash1, crash2 (after crash1)
 cd "$(dirname "$0")/.."; R=build/run/qa; mkdir -p $R QA/logs QA/screenshots
 [ "$1" = persist2 ] || rm -rf "$R/saves/empires_qa"
-case "$1" in construct|crash1) rm -rf "$R/saves/empires_construct_test";; esac      # its own test world, made anew
+case "$1" in construct|palace|crash1) rm -rf "$R/saves/empires_construct_test";; esac      # its own test world, made anew
 cat > $R/options.txt <<OPT
 version:3955
 onboardAccessibility:false

@@ -13,7 +13,7 @@ def face_colour(mat, face='north'):
         for k, im in pt.textures().items(): px = [p for p in im.get_flattened_data() if p[3] > 128]; _t[k] = tuple(round(sum(p[i] for p in px)/len(px)) for i in range(3))
     return _t[pb.faces(mat)[face][0]]
 def box_colours(s):
-    q = palace(s); return [face_colour(b[6]) for b in q['boxes']] if q and not q['full'] else None
+    q = palace(s); return [face_colour(b[6]) for b in pb.look(s.partition('[')[0][8:], split(s)[1])[1]] if q and not q['full'] else None
 def colour(s):
     n = s.partition('[')[0]
     if palace(s):

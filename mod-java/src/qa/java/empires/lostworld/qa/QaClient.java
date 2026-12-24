@@ -239,6 +239,7 @@ public class QaClient implements ClientModInitializer {
             case "host" -> new QaMultiplayer(this).host();
             case "guest" -> new QaMultiplayer(this).guest();
             case "construct" -> new QaConstruction(this).build();
+            case "palace" -> new QaPalace(this).play();
             case "crash1" -> new QaConstruction(this).crash();
             case "crash2" -> new QaConstruction(this).recover();
             default -> throw new IllegalStateException("Unknown phase " + phase);

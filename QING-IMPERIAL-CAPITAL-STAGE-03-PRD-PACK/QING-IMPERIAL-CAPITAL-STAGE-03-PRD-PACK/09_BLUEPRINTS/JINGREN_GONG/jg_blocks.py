@@ -11,7 +11,7 @@ EXTRA = {'decorated_pot': dict(cracked='false', **W), 'brewing_stand': dict(has_
 def S(name, **kw):
     """Canonical state string with every property written out."""
     n = name if ':' in name else 'minecraft:'+name; p = {}
-    if n[8:] in pb.DEF and n.startswith('empires:'): p = dict(facing='north'); p.update(kw); return n+f"[facing={p['facing']}]"
+    if n[8:] in pb.DEF and n.startswith('empires:'): p = dict(facing='north', **{k: d for k, (d, _) in pb.states(n[8:]).items()}); assert set(kw) <= set(p), (n, kw); p.update({k: str(v) for k, v in kw.items()}); return n+'['+','.join(f'{k}={p[k]}' for k in sorted(p))+']'
     for rx, d in FAMILY:
         if re.search(rx, n): p = dict(d); break
     p.update(EXTRA.get(n.split(':')[1], {})); bad = set(kw)-set(p); assert not bad, (n, bad); p.update({k: str(v) for k, v in kw.items()})
@@ -19,7 +19,7 @@ def S(name, **kw):
 def split(s): n, _, r = s.partition('['); return n, dict(q.split('=') for q in r[:-1].split(',')) if r else {}
 def setp(s, **kw): n, p = split(s); p.update(kw); return n+'['+','.join(f'{k}={p[k]}' for k in sorted(p))+']'
 T = lambda k='', **kw: S('empires:yellow_glazed_'+k, **kw)
-Q = lambda k, facing='north': f'empires:{k}[facing={facing}]'                     # a palace block; its front looks to facing
+Q = lambda k, facing='north', **kw: S('empires:'+k, facing=facing, **kw)                     # a palace block; its front looks to facing
 palace = lambda s: pb.DEF.get(s.partition('[')[0][8:]) if s.startswith('empires:') else None
 def turn(b, f):
     for _ in range(dict(north=0, east=1, south=2, west=3)[f]): b = (16-b[5], b[1], b[0], 16-b[2], b[4], b[3])+tuple(b[6:])
@@ -33,7 +33,7 @@ def stair_boxes(f, half, shape):
 def ridge_box(facing, a, b, y0, y1): return dict(north=(a, y0, 0, b, y1, 16), south=(a, y0, 0, b, y1, 16), west=(0, y0, a, 16, y1, b), east=(0, y0, a, 16, y1, b))[facing]
 def boxes(s):
     n, p = split(s); k = n.split(':')[1]
-    if palace(s): return FULL if pb.DEF[k]['full'] else [turn(b, p['facing'])[:6] for b in pb.DEF[k]['boxes']]
+    if palace(s): return FULL if pb.DEF[k]['full'] else [turn(b, p['facing'])[:6] for b in pb.look(k, p)[1]]
     if k == 'pink_petals': return [(0, 0, 0, 16, 2, 16)]
     if k.endswith('_slab'): return FULL if p['type'] == 'double' else [(0, 0, 0, 16, 8, 16) if p['type'] == 'bottom' else (0, 8, 0, 16, 16, 16)]
     if k.endswith('_stairs'): return stair_boxes(p['facing'], p['half'], p['shape'])
@@ -63,7 +63,7 @@ def boxes(s):
     return FULL
 def solid(s): q = palace(s); return q['full'] if q else solid_vanilla(s)
 def solid_vanilla(s): n = s.partition('[')[0]; return boxes(s) == FULL and not any(q in n for q in ('water', '_leaves', 'glass', ':air'))     # opaque full cube
-def passable(s): return bool(palace(s) and palace(s)['soft']) or 'pink_petals' in s or s.endswith('carpet') or 'air' == s.split(':')[1] or '_wall_sign' in s
+def passable(s): return bool(palace(s) and (palace(s)['soft'] or not palace(s)['full'] and not boxes(s))) or 'pink_petals' in s or s.endswith('carpet') or 'air' == s.split(':')[1] or '_wall_sign' in s
 def fix_stairs(V):
     """Corner shape of every stair block, the same rule as StairBlock.getStairsShape in the game, so nothing changes when neighbours update."""
     st = {k: split(v[0])[1] for k, v in V.items() if '_stairs[' in v[0]}; n = 0

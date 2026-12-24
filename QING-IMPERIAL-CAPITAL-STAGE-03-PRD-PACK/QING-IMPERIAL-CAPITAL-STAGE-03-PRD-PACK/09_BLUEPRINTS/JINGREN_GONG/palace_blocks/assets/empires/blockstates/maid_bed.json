@@ -1,0 +1,34 @@
+{
+ "variants": {
+  "facing=north,part=head": {
+   "model": "empires:block/palace/maid_bed_head"
+  },
+  "facing=east,part=head": {
+   "model": "empires:block/palace/maid_bed_head",
+   "y": 90
+  },
+  "facing=south,part=head": {
+   "model": "empires:block/palace/maid_bed_head",
+   "y": 180
+  },
+  "facing=west,part=head": {
+   "model": "empires:block/palace/maid_bed_head",
+   "y": 270
+  },
+  "facing=north,part=foot": {
+   "model": "empires:block/palace/maid_bed"
+  },
+  "facing=east,part=foot": {
+   "model": "empires:block/palace/maid_bed",
+   "y": 90
+  },
+  "facing=south,part=foot": {
+   "model": "empires:block/palace/maid_bed",
+   "y": 180
+  },
+  "facing=west,part=foot": {
+   "model": "empires:block/palace/maid_bed",
+   "y": 270
+  }
+ }
+}

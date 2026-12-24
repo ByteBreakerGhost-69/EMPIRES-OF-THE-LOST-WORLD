@@ -30,7 +30,7 @@ public final class Survey {
         BlockPos.MutableBlockPos p = new BlockPos.MutableBlockPos();
         for (Blueprint.Unit u : b.units) for (int i = 0; i < u.cells().length; i++) {
             BlockState now = snap.at(s.at(b, u.cells()[i], p)), want = u.states()[i].rotate(s.rotation());
-            if (now == want && !now.hasBlockEntity()) same++;
+            if (now == want && snap.entityAt(p) == null) same++;
             else if (free(now)) free++;
             else if (natural(now)) { if (p.getY() > s.courtY()) cut++; else ground++; }
             else conflict(p.toShortString() + " " + BuiltInRegistries.BLOCK.getKey(now.getBlock()));

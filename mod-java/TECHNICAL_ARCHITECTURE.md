@@ -54,6 +54,21 @@ Profesi, perdagangan, dan jadwal bisa ditambahkan sebagai data per `character_id
 | `GhostPreview` | Preview yang hanya dikirim ke satu pemain |
 | `ConstructionCommand` | Perintah `/empires construct` |
 
-`registry/PalaceBlocks` mendaftarkan perabot dan ornamen dari `data/empires/palace_blocks.json`: satu kelas untuk semuanya, dengan satu sifat `facing`. Perabot ditandai sebagai rintangan bagi pencari jalan NPC, sehingga NPC tidak menembus atau menaikinya.
-
 Urutan di disk selalu backup, berkas proyek, blok, lalu catatan. Setelah crash, isi dunia yang menentukan apa yang sudah selesai. Blok dipasang tanpa pembaruan tetangga, sehingga setiap keadaan tetap seperti di blueprint. Sumber blueprint dan aset genteng adalah folder `09_BLUEPRINTS/JINGREN_GONG`; `build.gradle` menyalinnya ke dalam jar.
+
+## Blok istana (`palace/` dan `render/`)
+
+| Kelas | Tugas |
+|---|---|
+| `PalaceBlocks` | Mendaftarkan blok dari `data/empires/palace_blocks.json`: bentuk, cahaya, bunyi, dan kegunaan (`use`) |
+| `PalaceBlock` | Satu kelas untuk hampir semua blok; keadaannya `lit`, `open`, atau `servings`, tergantung kegunaan. `Bed` mewarisi `BedBlock` Minecraft |
+| `PalaceUse` | Akibat klik kanan di server, serta pintu, sekat, dan kelambu yang bergerak sebagai satu kelompok |
+| `PalaceEntities` | Isi lemari, tungku, meja, cermin; jubah naga |
+| `SeatEntity` | Tempat duduk sementara, tidak pernah disimpan |
+| `MirrorRenderer` | Pantulan: ruangan dan makhluk digambar sekali lagi, dibalik di bidang kaca, ke gambar tersendiri; dibaca oleh shader `core/mirror` |
+| `PalaceClient` | Barang di atas meja, layar buku, dan jubah panjang |
+
+- **Kegunaan baru** cukup ditambahkan di `USE` pada `palace_blocks.py`, lalu satu `case` di `PalaceUse`.
+- **Pencari jalan NPC:** perabot adalah rintangan; pintu tertutup didaftarkan sebagai pintu kayu, dan `QingNpcEntity` membuka lalu menutupnya.
+- **Alat konstruksi** memakai `PalaceBlocks.sameApartFromUse`: lampu padam atau pintu tertutup masih dianggap blok yang sama.
+- **Uji:** `PalaceGameTests` di server; tahap `palace` di klien, dengan pemain survival yang menekan klik kanan.

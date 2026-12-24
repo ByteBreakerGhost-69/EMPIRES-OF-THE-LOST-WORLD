@@ -1,17 +1,62 @@
 {
  "variants": {
-  "facing=north": {
+  "facing=north,servings=0": {
+   "model": "empires:block/palace/steamer_stack_empty"
+  },
+  "facing=east,servings=0": {
+   "model": "empires:block/palace/steamer_stack_empty",
+   "y": 90
+  },
+  "facing=south,servings=0": {
+   "model": "empires:block/palace/steamer_stack_empty",
+   "y": 180
+  },
+  "facing=west,servings=0": {
+   "model": "empires:block/palace/steamer_stack_empty",
+   "y": 270
+  },
+  "facing=north,servings=1": {
    "model": "empires:block/palace/steamer_stack"
   },
-  "facing=east": {
+  "facing=east,servings=1": {
    "model": "empires:block/palace/steamer_stack",
    "y": 90
   },
-  "facing=south": {
+  "facing=south,servings=1": {
    "model": "empires:block/palace/steamer_stack",
    "y": 180
   },
-  "facing=west": {
+  "facing=west,servings=1": {
+   "model": "empires:block/palace/steamer_stack",
+   "y": 270
+  },
+  "facing=north,servings=2": {
+   "model": "empires:block/palace/steamer_stack"
+  },
+  "facing=east,servings=2": {
+   "model": "empires:block/palace/steamer_stack",
+   "y": 90
+  },
+  "facing=south,servings=2": {
+   "model": "empires:block/palace/steamer_stack",
+   "y": 180
+  },
+  "facing=west,servings=2": {
+   "model": "empires:block/palace/steamer_stack",
+   "y": 270
+  },
+  "facing=north,servings=3": {
+   "model": "empires:block/palace/steamer_stack"
+  },
+  "facing=east,servings=3": {
+   "model": "empires:block/palace/steamer_stack",
+   "y": 90
+  },
+  "facing=south,servings=3": {
+   "model": "empires:block/palace/steamer_stack",
+   "y": 180
+  },
+  "facing=west,servings=3": {
    "model": "empires:block/palace/steamer_stack",
    "y": 270
   }

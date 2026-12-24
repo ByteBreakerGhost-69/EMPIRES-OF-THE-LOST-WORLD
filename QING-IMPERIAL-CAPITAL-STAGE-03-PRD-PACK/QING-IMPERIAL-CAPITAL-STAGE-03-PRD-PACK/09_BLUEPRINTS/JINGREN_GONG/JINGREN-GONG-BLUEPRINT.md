@@ -1,18 +1,20 @@
 # Blueprint Jingren Gong (景仁宫)
 
-Tanggal: 24 Desember 2026. **Revisi geometri 2.** Revisi 1 disetujui pemilik sebagai spesifikasi prototipe; revisi 2 dibuat atas permintaan pemilik untuk merinci bangunan dan interiornya, dan **menunggu tinjauan**. Belum ada yang dibangun di dunia utama. Hasil uji di dalam gim: [laporan alat konstruksi](JINGREN-GONG-CONSTRUCTION-TOOL-REPORT.md).
+Tanggal: 25 Desember 2026. **Revisi 3.** Revisi 1 disetujui pemilik sebagai spesifikasi prototipe. Revisi 2 (rincian interior) dan revisi 3 (semua perabot bisa dipakai) dibuat atas permintaan pemilik dan **menunggu tinjauan**. Belum ada yang dibangun di dunia utama. Hasil uji di dalam gim: [laporan alat konstruksi](JINGREN-GONG-CONSTRUCTION-TOOL-REPORT.md).
 
 ![Kompleks dari tenggara](drawings/VIEW-01-COMPOUND.png)
 
-## 0. Yang berubah di revisi 2
+## 0. Yang berubah di revisi 3
 
-- **107 blok baru bergaya Minecraft**: jendela kisi, balok lukis naga, braket, papan nama, singgasana, ranjang, lemari, tungku, dan lain-lain. Lihat bagian 4.
-- **Ke-17 ruang diisi ulang** sesuai fungsinya, dan dinding dalamnya dilapisi kertas dinding dengan panel kayu.
-- **Papan nama** 景仁門 di gerbang, 景仁宮 di aula utama, dan 贊德宮闈 di atas singgasana.
-- **Halaman:** lentera batu, tempayan emas, pedupaan perunggu, pot bunga, dan dua pohon bersemi.
+- **Semua perabot bisa dipakai** dengan klik kanan: 95 dari 115 jenis blok istana. Yang 20 lagi adalah bagian bangunan, seperti dinding, balok, dan lantai. Daftarnya di bagian 4.
+- **Ranjang besar 4 × 2 blok** berkelambu di kamar tidur. Bisa diduduki, ditiduri malam hari, dan menjadi titik lahir, seperti kasur Minecraft. Dipan pelayan dan penjaga juga kasur sungguhan.
+- **Cermin besar** yang memantulkan ruangan, pemain, dan NPC, di kamar tidur dan ruang busana.
+- **Pintu dan gerbang bisa ditutup.** NPC membukanya sendiri, lalu menutupnya lagi.
 - **Tidak berubah:** ukuran, letak, elevasi, bentuk atap, 13 bangunan, 17 ruang, serta titik dan jalur NPC.
 
-![Ruang takhta](../../../../mod-java/QA/acceptance/construct/30_throne.jpg)
+Revisi 2 sebelumnya menambah blok istana bergaya Minecraft, mengisi ulang ke-17 ruang, dan memasang papan nama 景仁門, 景仁宮, dan 贊德宮闈.
+
+![Cermin besar](../../../../mod-java/QA/acceptance/palace/91_mirror_with_a_guest.jpg)
 
 ## 1. Ringkasan
 
@@ -22,7 +24,7 @@ Tanggal: 24 Desember 2026. **Revisi geometri 2.** Revisi 1 disetujui pemilik seb
 | Rentang tinggi | Y 59 sampai Y 85; halaman Y 64 |
 | Bangunan | 13 bangunan beratap, teras, paviliun sumur, tembok layar, tembok keliling |
 | Ruang | 17, semuanya berperabot dan bisa dicapai dari gerbang |
-| Bahan | **40.006 blok, 137 jenis**; 14.085 di antaranya blok kustom |
+| Bahan | **40.197 blok, 145 jenis**; 14.276 di antaranya blok kustom |
 | Arah | Sejajar grid; tidak ada bangunan yang diputar |
 | Pemeriksaan | Dimuat dengan kelas Minecraft 1.21.1 asli tanpa satu pun blok ditolak. Diuji di dunia terpisah; lihat laporan alat konstruksi |
 
@@ -80,7 +82,28 @@ Setiap lembar H memuat empat tampak, dua potongan, denah lantai, dan denah atap.
 ## 4. Blok kustom
 
 ### Blok istana
-Ke-107 blok memakai tekstur 16 × 16 piksel yang digambar sendiri dan model kotak seperti blok Minecraft biasa. Semuanya punya satu sifat, yaitu arah hadap.
+Ke-115 blok memakai tekstur 16 × 16 piksel yang digambar sendiri dan model kotak seperti blok Minecraft biasa.
+
+| Barang | Yang terjadi saat diklik kanan |
+|---|---|
+| Ranjang besar, dipan berkasur | Siang: duduk. Malam: tidur sampai pagi |
+| Kelambu, sekat lukis, pintu, gerbang, jendela | Dibuka atau ditutup, sekaligus satu pasang |
+| Singgasana, kursi, bangku, dipan, bak mandi, karpet | Duduk. Di singgasana, NPC di aula memberi hormat |
+| Cermin | Memantulkan ruangan. Dengan topi atau baju di tangan: langsung dipakai |
+| Peti, lemari, rak, guci, keranjang | Menyimpan 9 atau 27 tumpuk barang |
+| Lampu, lentera, lilin, anglo, pedupaan | Dinyalakan atau dipadamkan |
+| Tungku | Memasak |
+| Meja dapur | Meja kerja biasa |
+| Meja lain | Menaruh satu barang di atasnya |
+| Hidangan, buah, kukusan, teh | Dimakan atau diminum; hidangan terisi lagi setelah 2 menit |
+| Gulungan, rak buku | Dibaca |
+| Gantungan jubah | Memakai jubah naga panjang |
+| Guqin, gong, jam | Berbunyi; nada guqin tergantung tempat yang diklik |
+| Alat tulis, pemintal, bidangan sulam, lumpang | Kertas menjadi kaligrafi, wol menjadi benang, benang menjadi karpet, tulang menjadi tepung |
+| Tempayan, sumur, baskom | Mengisi ember atau botol |
+| Papan catur go, lukisan, papan nama, tanaman, ramuan, sapu | Berganti keadaan, atau memberi keterangan |
+
+- Barang yang sedang dipakai tidak dianggap rusak oleh alat konstruksi.
 
 - [Daftar dan bentuknya](palace_blocks.py), [teksturnya](palace_textures.py), dan aset jadinya di `palace_blocks/`.
 - Huruf pada papan nama berasal dari GNU Unifont 15.1.05, lisensi SIL OFL 1.1.
@@ -144,9 +167,9 @@ Jumlah ini dihitung dari model voxel, bukan perkiraan. Daftar lengkap per tahap:
 | 1 | Pondasi dan drainase | 13.830 | Kedalaman; saluran sampai ke luar |
 | 2 | Pelataran, teras, dan tangga | 6.636 | Elevasi lantai; bisa dilewati tanpa melompat |
 | 3 | Kolom, balok, dan rangka atap | 3.268 | Kolom lurus; tidak ada yang melayang |
-| 4 | Dinding, sekat, pintu, dan jendela | 7.872 | Ukuran pintu |
+| 4 | Dinding, sekat, pintu, dan jendela | 8.047 | Ukuran pintu |
 | 5 | Genteng kuning dan ornamen atap | 7.324 | Tidak ada lubang; sudut tangga benar |
-| 6 | Interior dan furnitur | 584 | Semua ruang bisa dicapai |
+| 6 | Interior dan furnitur | 600 | Semua ruang bisa dicapai |
 | 7 | Pencahayaan dan taman | 492 | Tidak ada lantai gelap |
 | 8 | NPC, uji FPS, simpan dan buka lagi | 0 | Tinjauan pemilik |
 
@@ -159,7 +182,7 @@ Pemasangan dibagi menjadi 36 petak 16 × 16. Batas, jumlah blok, dan sidik jari 
 | [`jingren_gong.voxels.json`](jingren_gong.voxels.json) | Sumber resmi: setiap blok, bagian, dan tahapnya |
 | `nbt/*.nbt` | 36 struktur Minecraft standar, satu per petak; semua tahap sekaligus |
 
-Sel kosong mulai Y 65 berarti udara. Sel kosong di bawah Y 65 tidak disentuh. Berkas NBT memerlukan blok kustom di mod versi 0.5.0.
+Sel kosong mulai Y 65 berarti udara. Sel kosong di bawah Y 65 tidak disentuh. Berkas NBT memerlukan blok kustom di mod versi 0.6.0.
 
 ## 9. Yang terverifikasi dan yang diasumsikan
 
@@ -171,7 +194,7 @@ Sel kosong mulai Y 65 berarti udara. Sel kosong di bawah Y 65 tidak disentuh. Be
 | **Asumsi desain** | Semua tinggi, kelengkungan atap, bentuk gerbang, fungsi ruang, seluruh perabot dan ornamen kustom, kertas dinding, warna, pohon, lampu, dan drainase |
 | **Belum diketahui** | Penghuni 1790, tinggi asli, rupa gerbang dan sumur pada 1790, perabot asli |
 
-Belum ada sumber primer atau gambar ukur. Karena itu blueprint ini **bukan rekonstruksi 1790 yang terbukti**. Ke-39 klaim dan dasarnya: [`EVIDENCE.csv`](EVIDENCE.csv).
+Belum ada sumber primer atau gambar ukur. Karena itu blueprint ini **bukan rekonstruksi 1790 yang terbukti**. Ke-40 klaim dan dasarnya: [`EVIDENCE.csv`](EVIDENCE.csv).
 
 Disederhanakan karena batas blok: braket hanya satu lapis, motif naga disederhanakan menjadi 16 piksel, dan lima petak dibuat sama lebar.
 
@@ -179,11 +202,11 @@ Disederhanakan karena batas blok: braket hanya satu lapis, motif naga disederhan
 
 | Pemeriksaan | Hasil |
 |---|---|
-| Kelas Minecraft 1.21.1: blok ditolak | 0 dari 327 keadaan |
+| Kelas Minecraft 1.21.1: blok ditolak | 0 dari 345 keadaan |
 | Kelas Minecraft 1.21.1: berkas struktur sama dengan blueprint | 36 berkas, 182.668 sel, sama persis |
 | Sudut tangga yang akan berubah sendiri | 0 dari 2.030 |
 | Blok yang akan lepas atau melayang | 0 |
-| Lantai tempat monster bisa muncul | 0 dari 5.027 |
+| Lantai tempat monster bisa muncul | 0 dari 5.020 |
 | Ruang yang bisa dicapai tanpa melompat | 17 dari 17 |
 | Atap berlubang | 0 |
 
@@ -197,7 +220,7 @@ Dua uji kontrol memastikan pemeriksanya memang bisa menemukan kesalahan. Hasil m
 | 2 | Alat pemasang dengan cadangan dan rollback | Sudah ada di mod 0.4.0 | Selesai |
 | 3 | Genteng kustom | Sudah ada di mod 0.4.0 | Selesai |
 | 4 | **Drive C: tersisa sekitar 0,7 GB** | Build dan uji gim bisa gagal | Perlu tindakan pemilik |
-| 5 | Pintu digambar terbuka dan tidak bisa ditutup | NPC sekarang belum bisa membuka pintu | Sesudah prototipe |
+| 5 | Pantulan cermin menjangkau 30 blok ke depan dan 16 blok ke samping | Yang lebih jauh tampak sebagai langit | Batas rancangan |
 | 6 | NPC belum punya jadwal; titik dan jalur baru berupa data | NPC masih berjalan acak, tetapi tidak lagi naik ke perabot | Sesudah prototipe |
 | 7 | Air hujan tidak mengalir di Minecraft | Drainase hanya bentuk | Batas gim |
 | 8 | Belum ada sumber primer | Beberapa bentuk bisa berubah | Riset terpisah, tidak menghalangi |

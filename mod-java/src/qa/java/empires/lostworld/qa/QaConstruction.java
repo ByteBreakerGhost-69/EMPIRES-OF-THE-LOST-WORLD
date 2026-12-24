@@ -9,7 +9,7 @@ import empires.lostworld.construction.Site;
 import empires.lostworld.construction.Snapshot;
 import empires.lostworld.construction.Survey;
 import empires.lostworld.registry.GlazedRoofBlocks;
-import empires.lostworld.registry.PalaceBlocks;
+import empires.lostworld.palace.PalaceBlocks;
 import java.io.IOException;
 import java.lang.management.ManagementFactory;
 import java.lang.reflect.Field;
@@ -60,7 +60,7 @@ final class QaConstruction {
     QaConstruction(QaClient qa) { this.qa = qa; }
 
     // ------------------------------------------------------------ helpers
-    private void create() {
+    void create() {
         qa.step(0, () -> mc.createWorldOpenFlows().createFreshLevel(WORLD, new LevelSettings(WORLD, GameType.CREATIVE, false, Difficulty.PEACEFUL, true, new GameRules(), WorldDataConfiguration.DEFAULT), new WorldOptions(1, false, false), r -> {
             FlatLevelGeneratorSettings f = new FlatLevelGeneratorSettings(java.util.Optional.empty(), r.registryOrThrow(Registries.BIOME).getHolderOrThrow(Biomes.PLAINS), List.of());
             f.getLayersInfo().addAll(List.of(new FlatLayerInfo(1, Blocks.BEDROCK), new FlatLayerInfo(118, Blocks.STONE), new FlatLayerInfo(9, Blocks.DIRT), new FlatLayerInfo(1, Blocks.GRASS_BLOCK))); f.updateLayers();
@@ -70,21 +70,21 @@ final class QaConstruction {
         qa.step(60, () -> { mc.options.fov().set(70); mc.options.enableVsync().set(false); mc.options.framerateLimit().set(260); look(39, 40, 150, 39, 10, 60); });
     }
 
-    private ConstructionManager manager() { return ConstructionManager.get(); }
-    private Project project() { return manager().projects.values().stream().findFirst().orElseThrow(); }
-    private void server(Runnable r) { Objects.requireNonNull(mc.getSingleplayerServer()).executeBlocking(r); }
+    ConstructionManager manager() { return ConstructionManager.get(); }
+    Project project() { return manager().projects.values().stream().findFirst().orElseThrow(); }
+    void server(Runnable r) { Objects.requireNonNull(mc.getSingleplayerServer()).executeBlocking(r); }
     /** The command line of the player, exactly as an operator would type it. */
-    private void type(String c) { server(() -> { ServerPlayer p = mc.getSingleplayerServer().getPlayerList().getPlayers().getFirst(); mc.getSingleplayerServer().getCommands().performPrefixedCommand(p.createCommandSourceStack().withPermission(4), c); }); }
+    void type(String c) { server(() -> { ServerPlayer p = mc.getSingleplayerServer().getPlayerList().getPlayers().getFirst(); mc.getSingleplayerServer().getCommands().performPrefixedCommand(p.createCommandSourceStack().withPermission(4), c); }); }
     private String code() { try { Field f = ConstructionManager.class.getDeclaredField("surveys"); f.setAccessible(true); return ((Map<?, ?>) f.get(manager())).keySet().iterator().next().toString(); } catch (ReflectiveOperationException e) { throw new IllegalStateException(e); } }
     private String digest() { Snapshot s = new Snapshot(SITE.box(blueprint())); s.readFrom(qa.level(), Long.MAX_VALUE); return s.digest(); }
-    private Blueprint blueprint() { try { return manager().blueprint("jingren_gong"); } catch (ConstructionManager.Refusal e) { throw new IllegalStateException(e.text.getString()); } }
-    private void need(boolean b, String what) { if (!b) throw new IllegalStateException(what); }
+    Blueprint blueprint() { try { return manager().blueprint("jingren_gong"); } catch (ConstructionManager.Refusal e) { throw new IllegalStateException(e.text.getString()); } }
+    void need(boolean b, String what) { if (!b) throw new IllegalStateException(what); }
 
     /** Camera in blueprint coordinates; y counts from the court. */
     private void look(double x, double y, double z, double tx, double ty, double tz) { qa.camera(new Vec3(100 + x, 65 + y, 100 + z), new Vec3(100 + tx, 65 + ty, 100 + tz)); }
-    private void picture(String name, double x, double y, double z, double tx, double ty, double tz) { qa.step(50, () -> look(x, y, z, tx, ty, tz)); qa.until(1200, () -> mc.levelRenderer.hasRenderedAllSections()); qa.step(10, () -> {}); qa.step(0, () -> qa.shot(name)); }
+    void picture(String name, double x, double y, double z, double tx, double ty, double tz) { qa.step(50, () -> look(x, y, z, tx, ty, tz)); qa.until(1200, () -> mc.levelRenderer.hasRenderedAllSections()); qa.step(10, () -> {}); qa.step(0, () -> qa.shot(name)); }
 
-    private void measure(String name, int seconds) {
+    void measure(String name, int seconds) {
         qa.until(1200, () -> mc.levelRenderer.hasRenderedAllSections());
         qa.step(20, () -> {}); qa.step(seconds * 20, () -> { qa.frames.clear(); qa.timing = true; });
         qa.step(0, () -> { qa.timing = false; qa.report.add(name, figures()); });
@@ -110,7 +110,7 @@ final class QaConstruction {
         for (BlockState s : all) {
             if (s.isAir() || s.is(Blocks.WATER)) continue; BakedModel m = mc.getBlockRenderer().getBlockModel(s); if (m == missing) { bad.add("no model: " + s); continue; }
             List<BakedQuad> q = new ArrayList<>(m.getQuads(s, null, RandomSource.create(1))); for (Direction d : Direction.values()) q.addAll(m.getQuads(s, d, RandomSource.create(1)));
-            if (q.isEmpty() && s.getRenderShape() == net.minecraft.world.level.block.RenderShape.MODEL) bad.add("empty model: " + s);
+            if (q.isEmpty() && !PalaceBlocks.is(s, "door") && s.getRenderShape() == net.minecraft.world.level.block.RenderShape.MODEL) bad.add("empty model: " + s);
             for (BakedQuad k : q) { if (k.getSprite().contents().name().equals(MissingTextureAtlasSprite.getLocation())) bad.add("no texture: " + s); if (k.getSprite().contents().name().getNamespace().equals("empires")) sprites.add(k.getSprite().contents().name().getPath()); }
             if (m.getParticleIcon().contents().name().equals(MissingTextureAtlasSprite.getLocation())) bad.add("no particle texture: " + s);
         }
@@ -120,12 +120,12 @@ final class QaConstruction {
         JsonObject o = new JsonObject(); o.addProperty("states_checked", all.size()); o.addProperty("roof_tile_states", tiles); o.addProperty("palace_blocks", PalaceBlocks.ALL.size()); JsonArray p = new JsonArray(); bad.forEach(p::add); o.add("problems", p); JsonArray sp = new JsonArray(); sprites.forEach(sp::add); o.add("own_textures_used", sp); qa.report.add("models", o); need(bad.isEmpty(), "models: " + bad);
     }
 
-    private void survey() {
+    void survey() {
         qa.step(0, () -> { before = digest(); type("empires construct testworld " + WORLD); type("empires construct preview jingren_gong 100 64 100"); });
         qa.until(1200, () -> !manager().busy());
     }
 
-    private void begin() { qa.step(0, () -> { String c = code(); began = System.nanoTime(); type("empires construct start " + c); need(manager().busy(), "did not start"); }); }
+    void begin() { qa.step(0, () -> { String c = code(); began = System.nanoTime(); type("empires construct start " + c); need(manager().busy(), "did not start"); }); }
 
     // ------------------------------------------------------------ phases
     void build() {

@@ -1,6 +1,6 @@
 # Laporan Alat Konstruksi Jingren Gong
 
-Tanggal: 24 Desember 2026. Mod 0.5.0 untuk Minecraft 1.21.1, blueprint revisi 2. Status: **siap ditinjau pemilik**.
+Tanggal: 25 Desember 2026. Mod 0.6.0 untuk Minecraft 1.21.1, blueprint revisi 3. Status: **siap ditinjau pemilik**.
 
 Bangunan ini hanya pernah didirikan di dunia uji yang dibuat dan dihapus oleh pengujian. **Dunia utama tidak disentuh.** Koordinat calon (24009, −2359) tidak ada di kode mod.
 
@@ -10,11 +10,12 @@ Bangunan ini hanya pernah didirikan di dunia uji yang dibuat dan dihapus oleh pe
 
 | Pertanyaan | Jawaban |
 |---|---|
-| Apakah alat pemasangnya bekerja? | Ya. 40.006 blok berdiri sama persis dengan blueprint, dalam sekitar 3,9 detik |
-| Apakah blok kustom tampil benar? | Ya. Kedelapan genteng dan 107 blok istana punya model dan tekstur; tidak ada tekstur ungu |
+| Apakah alat pemasangnya bekerja? | Ya. 40.197 blok berdiri sama persis dengan blueprint, dalam sekitar 4,6 detik |
+| Apakah blok kustom tampil benar? | Ya. Kedelapan genteng dan 115 blok istana punya model dan tekstur; tidak ada tekstur ungu |
+| Apakah semua perabot bisa dipakai? | Ya. 94 dari 95 jenis diklik pemain di dalam bangunan, dan semuanya menjawab. Yang satu lagi, huruf teratas papan nama aula, terlalu tinggi untuk dijangkau dari lantai |
 | Apakah aman bila gim mati mendadak? | Ya. Proses dimatikan pada 62%, lalu dilanjutkan sampai selesai |
 | Apakah rollback mengembalikan lahan? | Ya, sama persis, termasuk isi peti |
-| Apakah PC ini kuat? | Ya. 287 FPS atau lebih dengan 25 NPC, tanpa shader |
+| Apakah PC ini kuat? | Ya. 191 FPS atau lebih dengan 25 NPC, tanpa shader |
 | Apakah prototipe siap? | **Siap secara teknis.** Menunggu penilaian tampilan dan izin konstruksi dari pemilik |
 
 ## 2. Fitur alat pemasang
@@ -60,40 +61,50 @@ Titik yang diketik adalah sudut barat laut lahan. Lahannya harus datar dengan ru
 - Putaran dan cermin diuji pada 192 keadaan, termasuk bentuk benturannya.
 - Genteng memerlukan beliung, menjatuhkan dirinya sendiri, dan tidak bisa menjadi tempat muncul monster.
 
-### Blok istana
+### Blok istana dan perabot yang bisa dipakai
 
-![Aula utama dengan NPC](../../../../mod-java/QA/acceptance/construct/52_characters_hall.jpg)
+| Cermin memantulkan ruangan, pemain, dan NPC | Ranjang besar |
+|---|---|
+| ![Cermin](../../../../mod-java/QA/acceptance/palace/91_mirror_with_a_guest.jpg) | ![Ranjang](../../../../mod-java/QA/acceptance/palace/94_great_bed.jpg) |
+| **Duduk di ranjang** | **Tidur** |
+| ![Duduk](../../../../mod-java/QA/acceptance/palace/95_sitting_on_the_bed_front.jpg) | ![Tidur](../../../../mod-java/QA/acceptance/palace/96_sleeping.jpg) |
+| **Di singgasana, memakai jubah naga** | **Gerbang tertutup** |
+| ![Singgasana](../../../../mod-java/QA/acceptance/palace/98_on_the_throne.jpg) | ![Gerbang](../../../../mod-java/QA/acceptance/palace/110_gate_closed.jpg) |
 
-Atas permintaan pemilik, mod 0.5.0 menambah 107 blok yang tidak ada di Minecraft tetapi mengikuti gayanya. [Katalognya di sini](drawings/K-02-PALACE-BLOCKS.png), dan semuanya ada di tab Istana Qing. Perabotnya hiasan: peti dan lemari belum bisa menyimpan barang, dan kursi belum bisa diduduki.
+- **115 blok istana**, 95 di antaranya bisa dipakai. [Katalog](drawings/K-02-PALACE-BLOCKS.png) dan [daftar kegunaannya](JINGREN-GONG-BLUEPRINT.md#4-blok-kustom).
+- **Ranjang** memakai aturan tidur Minecraft: malam terlewati dan titik lahir tersimpan. Pada siang hari, pemain duduk.
+- **Cermin** menggambar ulang ruangan dari sisi cermin, sampai 30 blok ke depan dan 16 blok ke samping. Paling banyak dua cermin terdekat yang bekerja bersamaan.
+- **Pintu dan gerbang** bergerak sekaligus satu pasang. NPC membukanya sendiri, lalu menutupnya lagi.
+- **Bangunan tetap aman:** lampu padam, pintu tertutup, atau piring kosong tidak dianggap kerusakan. Barang di dalam lemari menghentikan rollback sampai pemain setuju.
 
 ## 4. Kesesuaian dengan blueprint
 
-| Hal | Blueprint revisi 2 | Dibaca alat |
+| Hal | Blueprint revisi 3 | Dibaca alat |
 |---|---|---|
-| Blok | 40.006 | 40.006 |
-| Jenis bahan | 137 | 137, jumlahnya cocok satu per satu |
+| Blok | 40.197 | 40.197 |
+| Jenis bahan | 145 | 145, jumlahnya cocok satu per satu |
 | Berkas struktur | 36 | 36 |
 | Ruang | 17 | 17 |
 | Bangunan beratap | 13 | 13 |
 | Titik kegiatan, jalur, karakter NPC | 17, 10, 8 | 17, 10, 8 |
 
-Alat melaporkan 39.992 blok "diubah": beberapa blok tanah lahan uji sudah sesuai blueprint, sehingga tidak perlu dipasang.
+Alat melaporkan 40.183 blok "diubah": beberapa blok tanah lahan uji sudah sesuai blueprint, sehingga tidak perlu dipasang.
 
 ## 5. Hasil kompilasi
 
 | Hal | Hasil |
 |---|---|
 | Build | Berhasil |
-| Berkas | `empires-lost-world-0.5.0+1.21.1.jar`, 3,3 MB |
-| SHA-256 | `712458b004d2187c7aa97c5e0c94fea1b0d18e85064331cb8091a8f57cbfad7b` |
+| Berkas | `empires-lost-world-0.6.0+1.21.1.jar`, 3,2 MB |
+| SHA-256 | `9693291ffa0c02cd02a4ae59ee0e1948a93ae6a39d815606dcf2c10271fe0d3c` |
 | Diuji dengan | Fabric Loader 0.20.1, Fabric API 0.116.19, GeckoLib 4.9.3, Java 21 |
 
 Jar ini belum dimasukkan ke folder `release/`, yang masih berisi 0.3.0. Membangun ulang dapat mengubah SHA-256.
 
 ## 6. Hasil pengujian
 
-### Uji otomatis di server Minecraft: 25 dari 25 lulus
-Sembilan uji NPC lama dan 16 uji konstruksi:
+### Uji otomatis di server Minecraft: 34 dari 34 lulus
+Sembilan uji NPC lama, 17 uji konstruksi, dan 8 uji perabot:
 
 | Uji | Yang dibuktikan |
 |---|---|
@@ -108,29 +119,41 @@ Sembilan uji NPC lama dan 16 uji konstruksi:
 | Backup rusak | Proyek tidak dibuka, berkasnya dibiarkan |
 | Proyek yang sudah di-rollback | Tetap tercatat begitu; lahannya bisa dipakai lagi |
 | Genteng | Putaran, cermin, bentuk, dan alat tambang |
-| Blok istana | Putaran, cermin, bentuk benturan, dan jatuhan ke-107 blok |
-| Jalur NPC | Kesepuluh jalur benar-benar dijalani sampai tujuan |
+| Blok istana | Putaran, cermin, bentuk benturan, dan jatuhan ke-115 blok |
+| Jalur NPC | Kesepuluh jalur dijalani sampai tujuan, dengan ke-14 pintu dan gerbang tertutup di awal |
 | NPC dan perabot | Delapan NPC berkeliaran satu menit tanpa sekali pun berdiri di atas perabot |
+| Perabot | Ke-95 jenis menjawab klik; ke-20 bagian bangunan tidak |
+| Lemari | 11 jenis menyimpan barang, tetap berisi setelah disimpan, dan tidak menelan isinya saat dibongkar |
+| Kursi dan ranjang | Satu orang per tempat; tidur, bangun, dan titik lahir bekerja di keempat jenis ranjang |
+| Lampu, alat, makanan, tungku | Menyala dan padam; bahan berkurang dan hasilnya benar; hidangan terisi lagi |
+| Pintu | Tertutup rapat, dibuka NPC, lalu ditutup lagi |
+| Pemakaian sehari-hari | Lebih dari 900 lampu, jendela, dan pintu diubah; alat tetap mengenali bangunannya |
 
 ### Uji jar di klien Minecraft biasa
 Dijalankan tanpa kelas pengembangan, di folder gim baru:
 
 | Uji | Hasil |
 |---|---|
-| Model dan tekstur | 665 keadaan blok diperiksa, 0 masalah |
+| Model dan tekstur | 897 keadaan blok diperiksa, 0 masalah |
 | Preview | Terlihat di klien; dunia server tidak berubah; hilang lagi saat disembunyikan |
 | Pemasangan | Sama persis dengan blueprint |
 | Dunia ditutup dan dibuka lagi | Tetap sama persis |
 | Rollback | Lahan sama persis seperti sebelum dibangun |
+| Pemain survival memakai perabot | 94 jenis diklik di dalam bangunan, semuanya menjawab |
+| Tidur di ranjang besar | Malam terlewati, titik lahir di samping ranjang |
+| Cahaya di layar | Sama dengan server di ke-145.360 sel, siang dan malam |
 | **Proses dimatikan pada 62%** | Lihat di bawah |
 
-**Crash sungguhan.** Catatan menyebut 365 langkah selesai, tetapi 40 di antaranya hilang karena Minecraft belum menyimpannya. Alat menemukan ke-40 langkah itu, memasangnya ulang, dan menyelesaikan bangunan sama persis dengan blueprint. Rollback sesudahnya juga tepat.
+**Crash sungguhan.** Catatan menyebut 363 langkah selesai, tetapi 38 di antaranya hilang karena Minecraft belum menyimpannya. Alat menemukan ke-38 langkah itu, memasangnya ulang, dan menyelesaikan bangunan sama persis dengan blueprint. Rollback sesudahnya juga tepat.
 
 | Sesudah crash | Sesudah dilanjutkan |
 |---|---|
 | ![Sesudah crash](../../../../mod-java/QA/acceptance/crash2/80_after_crash.jpg) | ![Selesai](../../../../mod-java/QA/acceptance/crash2/81_completed_after_crash.jpg) |
 
 **Kesalahan yang ditemukan dan diperbaiki selama pengujian:**
+- Lampu tampak tidak menerangi ruangan bila pemasangan dimulai saat preview masih terlihat; preview kini hilang sendiri.
+- NPC menganggap pintu tertutup sebagai tembok; sekarang mengenalinya sebagai pintu.
+- Lukisan yang diganti pemain terbaca sebagai kerusakan; sekarang tidak.
 - Proyek yang sudah di-rollback terbaca "100% selesai" setelah gim dibuka lagi.
 - NPC yang jauh dari pemain dilaporkan macet; sekarang ditolak dengan penjelasan.
 - Gim tersendat 0,6 detik pada pemeriksaan akhir; sekarang dipecah menjadi langkah kecil.
@@ -141,19 +164,20 @@ Laptop ini: RAM 7,7 GB, grafis Intel terintegrasi. Jendela 1280 × 720, jarak pa
 
 | Pandangan | Tanpa NPC | 8 NPC | 25 NPC |
 |---|---|---|---|
-| Seluruh kompleks dari udara | 398 | 373 | 345 |
-| Halaman depan | 354 | 238 | 287 |
-| Aula utama | 370 | 322 | 296 |
+| Seluruh kompleks dari udara | 267 | 246 | 249 |
+| Halaman depan | 214 | 206 | 191 |
+| Aula utama | 231 | 207 | 198 |
 
 | Pekerjaan | Waktu | Jeda terpanjang |
 |---|---|---|
-| Memasang 40.006 blok | 3,9 detik | 0,1 detik |
-| Rollback | 0,9 detik | 0,1 detik |
-| Melanjutkan setelah crash | 2,6 detik | 0,5 detik |
+| Memasang 40.197 blok | 4,6 detik | 0,2 detik |
+| Rollback | 0,8 detik | 0,2 detik |
+| Melanjutkan setelah crash | 2,9 detik | 0,6 detik |
 
-- FPS tetap rata-rata 221 selama pemasangan, dengan satu bingkai terlama 0,2 detik.
-- Perabot baru tidak menambah pemakaian memori yang terukur: heap 418 MB sebelum dan 437 MB sesudah, dari batas 2 GB.
-- Angka FPS diambil lima detik per pandangan dan berubah antarputaran, tergantung program lain yang berjalan. Jangan dibandingkan langsung dengan revisi 1.
+- FPS rata-rata 129 selama pemasangan, dengan satu bingkai terlama 0,6 detik.
+- **Cermin:** 190 FPS di depan cermin, 273 FPS pada pandangan yang sama tanpa cermin.
+- Memori heap 415 MB sebelum dan 433 MB sesudah bangunan berdiri, dari batas 2 GB.
+- Angka FPS diambil lima detik per pandangan dan berubah antarputaran, tergantung program lain yang berjalan. Jangan dibandingkan langsung dengan revisi sebelumnya.
 - Seluruh Forbidden City jauh lebih besar; angka ini tidak bisa dipakai untuk memperkirakannya.
 
 ## 8. Yang terlihat di dalam gim
@@ -172,9 +196,9 @@ Keempat catatan tampilan dari revisi 1 sudah ditangani: papan nama kini besar da
 
 | # | Kekurangan | Dampak |
 |---|---|---|
-| 1 | **Perabot hanya hiasan.** Peti dan lemari belum menyimpan barang, kursi dan ranjang belum bisa dipakai | Perlu fungsi tersendiri |
+| 1 | Cermin dan tempat duduk belum diuji dengan dua pemain sekaligus di jaringan | Aturan satu tempat satu orang baru diuji di server |
 | 2 | NPC masih berjalan acak tanpa jadwal | NPC bisa meninggalkan ruangnya |
-| 3 | Pintu selalu terbuka | Menunggu NPC bisa membuka pintu |
+| 3 | NPC belum duduk atau tidur sendiri di perabot | Menunggu jadwal NPC |
 | 4 | Preview hilang bila pemain menjauh lalu kembali | Ulangi perintah preview |
 | 5 | Backup mencakup lahan bangunan, bukan seluruh dunia | Salin folder dunia sebelum konstruksi sungguhan |
 | 6 | Belum diuji di lahan bergelombang, dekat air, atau bersama pemain lain | Lahan uji selalu datar |

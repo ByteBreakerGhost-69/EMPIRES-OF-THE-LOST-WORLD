@@ -23,7 +23,7 @@ Buat dunia baru dengan cheat aktif, lalu di chat:
 
 ## Blok istana
 
-Tab kreatif **Istana Qing** berisi 8 genteng kuning dan 107 blok istana: perabot, lampu, ornamen, dan bagian bangunan. Bentuk dan teksturnya dibuat di folder blueprint (`palace_blocks.py`, `palace_textures.py`); jangan menyunting hasilnya dengan tangan.
+Tab kreatif **Istana Qing** berisi 8 genteng kuning, 115 blok istana, dan jubah naga. Semua perabot bisa dipakai dengan klik kanan: ranjang untuk duduk dan tidur, cermin yang memantulkan, peti, lampu, tungku, pintu, dan lainnya. Tabel lengkapnya ada di bagian 4 `JINGREN-GONG-BLUEPRINT.md`. Bentuk dan teksturnya dibuat di folder blueprint (`palace_blocks.py`, `palace_textures.py`); jangan menyunting hasilnya dengan tangan.
 
 ## Memasang blueprint di dunia uji
 
@@ -52,7 +52,7 @@ Server juga memerlukan ketiga berkas itu.
 .\gradlew.bat runGametest
 ```
 
-Uji klien otomatis (Git Bash): `tools/run_qa.sh slice|all|actions|persist1|persist2|perf|construct|crash1|crash2`. Jendela Minecraft terbuka, berjalan sendiri, lalu tertutup.
+Uji klien otomatis (Git Bash): `tools/run_qa.sh slice|all|actions|persist1|persist2|perf|construct|palace|crash1|crash2`. Jendela Minecraft terbuka, berjalan sendiri, lalu tertutup.
 
 Uji jar rilis di Minecraft produksi: lihat `QA/RELEASE_BUILD_REPORT.md`.
 

@@ -78,8 +78,33 @@ def textures():
     T['wainscot'] = mk(lambda x, y: 'dwood' if x in (0, 15) or y in (0, 15) else 'dgold' if min(x, y, 15-x, 15-y) == 2 else M('wood', 'white', .10) if disc(x, y, 7.5, 7.5, 2.5) else 'wood', 4)
     # stand-ins for two vanilla textures, used only in drawings; the game shows its own
     T['mc:red_terracotta'] = mk(lambda x, y: (143, 61, 47), 3); T['mc:stone_bricks'] = mk(lambda x, y: (96, 96, 96) if y % 8 == 7 or (x+y//8*8) % 16 == 0 else (124, 124, 124), 4)
+    T['lantern_off'] = mk(lambda x, y: 'dgold' if border(x, y) else 'dred' if (x in (3, 12) and 3 <= y <= 12) or (y in (3, 12) and 3 <= x <= 12) else (176, 164, 136), 3); T['stone_lamp_off'] = mk(lambda x, y: 'dmarble' if x in (0, 1, 7, 8, 14, 15) or y in (0, 1, 14, 15) else (96, 92, 88), 3)
+    T['candle_off'] = mk(lambda x, y: 'coal' if y < 2 else 'red' if y < 14 else 'gold', 2); T['coals_off'] = mk(lambda x, y: 'coal' if (x*7+y*5) % 6 else (70, 62, 62), 5); T['stove_off'] = mk(lambda x, y: 'coal' if 4 <= x <= 11 and y > 6 and not (y == 7 and x in (4, 11)) else 'dclay' if y % 5 == 0 or (x+y//5*4) % 8 == 0 else 'clay', 5)
+    game = ((5, 5, 1), (9, 7, 0), (7, 9, 1), (11, 11, 0), (5, 9, 1), (7, 5, 0), (9, 9, 1), (5, 7, 0), (11, 5, 1), (7, 11, 0), (9, 5, 1), (11, 9, 0), (3, 7, 1), (9, 11, 0))
+    for s, k in ((0, 0), (1, 4), (2, 9)): T[f'go_board_{s}'] = mk(lambda x, y, k=k: next(('ink' if c else 'white' for a, b, c in game[:k] if (a, b) == (x, y)), 'dstraw' if x % 2 or y % 2 else 'straw'), 2)
     # carpet pieces; the edge runs along the north side, the corner is north-west
     fld = lambda x, y: 'gold' if disc(x % 8, y % 8, 3.5, 3.5, 1.5) and (x+y) % 2 else 'red'
     T['rug_center'] = mk(lambda x, y: 'lgold' if DR[y][x] == 'y' else 'gold' if DR[y][x] == 'g' else 'red', 4); T['rug_field'] = mk(fld, 4); T['rug_edge'] = mk(lambda x, y: ('gold' if x % 2 else 'dgold') if y == 0 else 'dblue' if y < 5 and not (y == 3 and x % 4 == 1) else 'gold' if y == 5 or y == 3 else fld(x, y), 4)
     T['rug_corner'] = mk(lambda x, y: ('gold' if (x+y) % 2 else 'dgold') if min(x, y) == 0 else 'dblue' if min(x, y) < 5 and not (min(x, y) == 3 and max(x, y) % 4 == 1) else 'gold' if min(x, y) in (5, 3) else fld(x, y), 4)
     return T
+def robe_item():
+    """Inventory picture of the dragon robe."""
+    rows = ('................', '...oo......oo...', '..oyyo.bb.oyyo..', '.oyyyybbbbyyyyo.', 'oyyyyyybbyyyyyyo', 'oyyoyyyggyyyoyyo', 'oyo.oyygGgyo.oyo', 'obo.oygGggyo.obo', '....oyyggyyo....', '....oyyyyyyo....', '....oyyyyyyo....', '....owbwbwbo....', '....obwbwbwo....', '....oooooooo....', '................', '................')
+    key = dict(o='dgold', y='silk', b='blue', g='gold', G='lgold', w='white'); return mk(lambda x, y: key.get(rows[y][x]), 3)
+def robe_armour():
+    """Worn robe, 64 x 32 in the armour layout: body, arms and the long skirt on the legs, of yellow silk with a dragon on chest and back, a blue belt and a wave hem."""
+    im = Image.new('RGBA', (64, 32)); put = lambda x, y, c: im.putpixel((x, y), tuple(max(0, min(255, v+nz(x, y, 3))) for v in (C[c] if isinstance(c, str) else c))+(255,))
+    for x in range(16, 40):
+        for y in range(16, 32):
+            if y < 20 and not 20 <= x < 36: continue
+            front = 20 <= x < 28 or 32 <= x < 40; k = (x-20) % 12 if x < 28 else x-32
+            put(x, y, 'blue' if y == 20 else ('gold' if x in (23, 24) else 'blue') if y == 30 else ('lgold' if DR[2+(y-21)*2 % 12][2+k*3 // 2] == 'y' else 'gold' if DR[2+(y-21)*2 % 12][2+k*3 // 2] == 'g' else 'silk') if front and 21 <= y < 28 else 'silk')
+    for x in range(40, 56):
+        for y in range(16, 32):
+            if y < 20 and not 44 <= x < 52: continue
+            put(x, y, 'blue' if y > 30 else 'gold' if y == 30 else ('white' if (x+y) % 3 == 0 else 'blue') if y == 29 else 'silk')
+    for x in range(0, 16):                                      # the skirt; its last pixel row stays open, so that the shoes can be seen
+        for y in range(16, 31):
+            if y < 20 and not 4 <= x < 8: continue
+            put(x, y, ('white' if (x+y) % 3 == 0 else 'blue') if y > 28 else ('blue' if x % 4 == 1 else 'gold') if y == 28 else 'lgold' if (x % 8, y) in ((5, 23), (6, 24), (5, 25), (4, 24)) else 'silk')
+    return im

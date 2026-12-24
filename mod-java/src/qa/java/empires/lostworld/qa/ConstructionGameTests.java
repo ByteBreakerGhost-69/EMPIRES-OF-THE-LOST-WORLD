@@ -9,7 +9,9 @@ import empires.lostworld.construction.Site;
 import empires.lostworld.construction.Snapshot;
 import empires.lostworld.construction.Survey;
 import empires.lostworld.registry.GlazedRoofBlocks;
-import empires.lostworld.registry.PalaceBlocks;
+import empires.lostworld.palace.PalaceBlock;
+import empires.lostworld.palace.PalaceBlocks;
+import empires.lostworld.palace.PalaceUse;
 import java.io.IOException;
 import java.lang.reflect.Constructor;
 import java.lang.reflect.Field;
@@ -50,7 +52,7 @@ import net.minecraft.world.phys.shapes.VoxelShape;
 public class ConstructionGameTests implements FabricGameTest {
     private static final String NAME = "jingren_gong";
     /** Revision 2 of the blueprint, counted by its own tests. */
-    private static final int BLOCKS = 40006, KINDS = 137;
+    private static final int BLOCKS = 40197, KINDS = 145;
     private static final Predicate<Blueprint.Unit> ALL = u -> true;
     private static final JsonObject FIGURES = new JsonObject();
     private static final List<String> SAID = new ArrayList<>();
@@ -149,13 +151,14 @@ public class ConstructionGameTests implements FabricGameTest {
 
     @GameTest(template = EMPTY_STRUCTURE, batch = "construct15")
     public void palaceBlocksTurnAndDrop(GameTestHelper t) {
-        level0 = t.getLevel(); BlockPos at = t.absolutePos(new BlockPos(3, 3, 3)); t.assertTrue(PalaceBlocks.ALL.size() == 107, "blocks " + PalaceBlocks.ALL.size());
-        for (PalaceBlocks.PalaceBlock b : PalaceBlocks.ALL.values()) {
+        level0 = t.getLevel(); BlockPos at = t.absolutePos(new BlockPos(3, 3, 3)); t.assertTrue(PalaceBlocks.ALL.size() == 115, "blocks " + PalaceBlocks.ALL.size());
+        for (Block b : PalaceBlocks.ALL.values()) {
+            boolean full = PalaceBlocks.info(b).full();
             for (BlockState s : b.getStateDefinition().getPossibleStates()) {
                 BlockState q = s.rotate(Rotation.CLOCKWISE_90); t.assertTrue(q != s && q.rotate(Rotation.COUNTERCLOCKWISE_90) == s && s.mirror(Mirror.LEFT_RIGHT).mirror(Mirror.LEFT_RIGHT) == s, "turns do not add up on " + s);
-                t.assertFalse(Shapes.joinIsNotEmpty(turned(s), q.getShape(level0, at), BooleanOp.NOT_SAME), "the shape does not turn with " + s); t.assertTrue(b.full || !s.isValidSpawn(level0, at, net.minecraft.world.entity.EntityType.ZOMBIE), "monsters can stand on " + s);
+                t.assertFalse(Shapes.joinIsNotEmpty(turned(s), q.getShape(level0, at), BooleanOp.NOT_SAME), "the shape does not turn with " + s); t.assertTrue(full || !s.isValidSpawn(level0, at, net.minecraft.world.entity.EntityType.ZOMBIE), "monsters can stand on " + s);
             }
-            List<ItemStack> d = Block.getDrops(b.defaultBlockState(), level0, at, null); t.assertTrue(d.size() == 1 && d.getFirst().is(b.asItem()), "wrong drop from " + b);
+            List<ItemStack> d = Block.getDrops(PalaceBlocks.info(b).is("bed") ? b.defaultBlockState().setValue(net.minecraft.world.level.block.BedBlock.PART, net.minecraft.world.level.block.state.properties.BedPart.HEAD) : b.defaultBlockState(), level0, at, null); t.assertTrue(d.size() == 1 && d.getFirst().is(b.asItem()), "wrong drop from " + b);
         }
         t.succeed();
     }
@@ -275,6 +278,24 @@ public class ConstructionGameTests implements FabricGameTest {
         rollback(t, q, s, false).thenExecute(() -> t.assertTrue(digest(s).equals(before), "the site is not as it was")).thenSucceed();
     }
 
+    /** People live in the building: lamps go out, doors close, plates empty. It is still the building of the blueprint, and only things of value stop a rollback. */
+    @GameTest(template = EMPTY_STRUCTURE, batch = "construct16", timeoutTicks = 8000)
+    public void daylyUseIsNotDamage(GameTestHelper t) {
+        Site s = land(t, 12, Rotation.CLOCKWISE_90); allow(); String before = digest(s); int[] n = {0}, pictures = {0}; net.minecraft.world.Container[] chest = {null};
+        GameTestSequence q = start(t, t.startSequence(), s, false, "all", ALL).thenExecute(() -> {
+            complete(t, s); Project p = project(s); BlockPos.MutableBlockPos at = new BlockPos.MutableBlockPos();
+            for (Blueprint.Unit u : p.blueprint.units) for (int c : u.cells()) {
+                BlockPos w = p.site.at(p.blueprint, c, at).immutable(); BlockState b = level0.getBlockState(w); BlockState next = b; if (PalaceBlocks.info(b.getBlock()) == null) continue;
+                if (b.hasProperty(PalaceBlock.LIT)) next = b.cycle(PalaceBlock.LIT); else if (b.hasProperty(PalaceBlock.OPEN)) next = b.cycle(PalaceBlock.OPEN); else if (b.hasProperty(PalaceBlock.SERVINGS)) next = b.setValue(PalaceBlock.SERVINGS, 0);
+                else if (PalaceBlocks.is(b, "picture")) { next = PalaceBlocks.ALL.get(b.is(PalaceBlocks.ALL.get("calligraphy_fu")) ? "painting_flowers" : "calligraphy_fu").defaultBlockState().setValue(PalaceBlock.FACING, b.getValue(PalaceBlock.FACING)); pictures[0]++; }
+                if (next != b) { level0.setBlock(w, next, 2 | 16); n[0]++; } if (chest[0] == null && PalaceBlocks.is(b, "chest")) chest[0] = (net.minecraft.world.Container) level0.getBlockEntity(w);
+            }
+            t.assertTrue(n[0] > 900 && pictures[0] > 0, "changed " + n[0] + ", pictures " + pictures[0]); t.assertTrue(p.worldDigest().equals(blueprint().sha256), "use counts as damage"); p.blocksPlaced = 0; ok(() -> manager().run(p, "all", ALL, ConstructionGameTests::hear));
+        }).thenWaitUntil(() -> idle(t)).thenExecute(() -> { t.assertTrue(project(s).state == Project.State.COMPLETE && project(s).blocksPlaced == 0, "the tool put lamps and doors back: " + project(s).blocksPlaced); chest[0].setItem(0, new ItemStack(Items.EMERALD)); });
+        q = rollback(t, q, s, false).thenExecute(() -> { t.assertTrue(project(s).state == Project.State.COMPLETE && !chest[0].isEmpty(), "a rollback threw away what lay in a cabinet"); chest[0].clearContent(); });
+        rollback(t, q, s, false).thenExecute(() -> t.assertTrue(project(s).state == Project.State.ROLLED_BACK && digest(s).equals(before), "the site is not as it was")).thenSucceed();
+    }
+
     // ------------------------------------------------------------ characters
     @GameTest(template = EMPTY_STRUCTURE, batch = "construct13", timeoutTicks = 24000)
     public void charactersWalkEveryRoute(GameTestHelper t) {
@@ -284,8 +305,10 @@ public class ConstructionGameTests implements FabricGameTest {
             complete(t, s); Project p = project(s); BlockPos.MutableBlockPos q = new BlockPos.MutableBlockPos();
             for (Blueprint.Anchor a : p.blueprint.anchors) { p.site.at(p.blueprint, a.x(), a.footY(), a.z(), q); t.assertTrue(level0.getBlockState(q.below()).isCollisionShapeFullBlock(level0, q.below()) && level0.getBlockState(q).getCollisionShape(level0, q).max(Direction.Axis.Y) < .1 && level0.getBlockState(q.above()).getCollisionShape(level0, q.above()).isEmpty(), "no room to stand at " + a.id()); }
             t.assertTrue(manager().placeCharacters(p) == 8 && manager().placeCharacters(p) == 0 && p.characters().size() == 8, "characters " + p.characters().size()); t.assertTrue(manager().removeCharacters(p) == 8, "not removed");
+            Set<BlockPos> shut = new HashSet<>(); for (Blueprint.Unit u : p.blueprint.units) for (int c : u.cells()) { BlockState w = level0.getBlockState(p.site.at(p.blueprint, c, q)); if (PalaceBlocks.is(w, "door") && w.getValue(PalaceBlock.OPEN)) { shut.add(q.immutable()); PalaceUse.toggle(level0, q.immutable(), false); } }
+            t.assertTrue(shut.size() == 14, "doors and gates " + shut.size());                               // every door is closed; the characters have to open them
             for (Blueprint.Route r : p.blueprint.routes) walks.add(manager().walk(p, r.id(), ConstructionGameTests::hear));
         })).thenWaitUntil(() -> t.assertTrue(walks.stream().allMatch(w -> w.arrived != null), "still walking")).thenExecute(() -> { JsonObject o = new JsonObject(); walks.forEach(w -> o.addProperty(w.route.id(), (w.arrived ? "arrived after " : "stuck after ") + w.ticks / 20 + " s")); FIGURES.add("routes", o); note("walked", project(s)); t.assertTrue(walks.stream().allMatch(w -> w.arrived), "stuck: " + o); ok(() -> manager().placeCharacters(project(s))); })
-                .thenExecuteFor(1200, () -> { for (var e : project(s).characters()) { BlockState under = level0.getBlockState(BlockPos.containing(e.getX(), e.getY() - .1, e.getZ())); t.assertFalse(e.onGround() && under.getBlock() instanceof PalaceBlocks.PalaceBlock b && !b.full && !b.soft, e.getName().getString() + " stands on " + under); } }).thenSucceed();
+                .thenExecuteFor(1200, () -> { for (var e : project(s).characters()) { BlockState under = level0.getBlockState(BlockPos.containing(e.getX(), e.getY() - .1, e.getZ())); PalaceBlocks.Info i = PalaceBlocks.info(under.getBlock()); t.assertFalse(e.onGround() && i != null && !i.full() && !i.soft() && !i.is("door"), e.getName().getString() + " stands on " + under); } }).thenSucceed();
     }
 }

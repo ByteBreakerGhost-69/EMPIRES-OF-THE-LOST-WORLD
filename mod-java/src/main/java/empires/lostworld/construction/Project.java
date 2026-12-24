@@ -5,6 +5,7 @@ import com.google.gson.GsonBuilder;
 import com.google.gson.JsonObject;
 import com.google.gson.JsonParser;
 import empires.lostworld.EmpiresMod;
+import empires.lostworld.palace.PalaceBlocks;
 import java.io.IOException;
 import java.nio.ByteBuffer;
 import java.nio.channels.FileChannel;
@@ -110,13 +111,13 @@ public final class Project {
     /** Places one unit and reads it back. Returns what went wrong, or null. Nothing is touched if a cell holds something that is neither the old nor the new block. */
     String build(Blueprint.Unit u) throws IOException {
         BlockPos.MutableBlockPos p = new BlockPos.MutableBlockPos(); int n = u.cells().length, changed = 0;
-        for (int i = 0; i < n; i++) { BlockState now = level.getBlockState(site.at(blueprint, u.cells()[i], p)); if (now != want(u.states()[i]) && !original(now, p)) return failed(u, "changed since the backup at " + p.toShortString() + ": " + now); }
+        for (int i = 0; i < n; i++) { BlockState now = level.getBlockState(site.at(blueprint, u.cells()[i], p)); if (!PalaceBlocks.sameApartFromUse(now, want(u.states()[i])) && !original(now, p)) return failed(u, "changed since the backup at " + p.toShortString() + ": " + now); }
         for (int i = 0; i < n; i++) {
             BlockState want = want(u.states()[i]); site.at(blueprint, u.cells()[i], p); CompoundTag nbt = blueprint.blockEntities.get(u.cells()[i]);
-            if (level.getBlockState(p) != want) { Clearable.tryClear(level.getBlockEntity(p)); level.setBlock(p, want, FLAGS); changed++; }
+            if (!PalaceBlocks.sameApartFromUse(level.getBlockState(p), want)) { Clearable.tryClear(level.getBlockEntity(p)); level.setBlock(p, want, FLAGS); changed++; }
             if (nbt != null) { BlockEntity e = level.getBlockEntity(p); if (e == null) return failed(u, "no block entity at " + p.toShortString()); e.loadWithComponents(nbt.copy(), level.registryAccess()); e.setChanged(); level.sendBlockUpdated(p, want, want, Block.UPDATE_CLIENTS); }
         }
-        for (int i = 0; i < n; i++) { BlockState now = level.getBlockState(site.at(blueprint, u.cells()[i], p)); if (now != want(u.states()[i])) return failed(u, "reads back as " + now + " at " + p.toShortString()); }
+        for (int i = 0; i < n; i++) { BlockState now = level.getBlockState(site.at(blueprint, u.cells()[i], p)); if (!PalaceBlocks.sameApartFromUse(now, want(u.states()[i]))) return failed(u, "reads back as " + now + " at " + p.toShortString()); }
         blocksPlaced += changed; cellsChecked += n; if (done.add(u.id())) journal("COMMITTED", u.id()); return null;
     }
 
@@ -127,7 +128,7 @@ public final class Project {
     int compare(Blueprint.Unit u, List<String> foreign) {
         BlockPos.MutableBlockPos p = new BlockPos.MutableBlockPos(); boolean all = true; int bad = 0; cellsChecked += u.cells().length;
         for (int i = 0; i < u.cells().length; i++) {
-            BlockState now = level.getBlockState(site.at(blueprint, u.cells()[i], p)); if (now == want(u.states()[i])) continue;
+            BlockState now = level.getBlockState(site.at(blueprint, u.cells()[i], p)); if (PalaceBlocks.sameApartFromUse(now, want(u.states()[i]))) continue;      // a lamp that is out or a door that is closed is still in its place
             all = false; if (!original(now, p)) { bad++; if (foreign.size() < 20) foreign.add(p.toShortString() + " " + now); }
         }
         return bad > 0 ? -1 : all ? 1 : 0;
@@ -140,7 +141,7 @@ public final class Project {
     final class Checksum {
         private final MessageDigest d = Blueprint.sha(); private final Map<BlockState, String> names = new HashMap<>(); private final BlockPos.MutableBlockPos p = new BlockPos.MutableBlockPos(); private int next; String result;
         boolean step(long deadline) {
-            for (; next < blueprint.order.length; next++) { if ((next & 255) == 0 && System.nanoTime() > deadline) return false; int c = blueprint.order[next]; d.update(Blueprint.line(c, level.getBlockState(site.at(blueprint, c, p)).rotate(site.back()), names)); }
+            for (; next < blueprint.order.length; next++) { if ((next & 255) == 0 && System.nanoTime() > deadline) return false; int c = blueprint.order[next]; BlockState now = level.getBlockState(site.at(blueprint, c, p)).rotate(site.back()), drawn = blueprint.states[next]; d.update(Blueprint.line(c, PalaceBlocks.sameApartFromUse(now, drawn) ? drawn : now, names)); }
             if (result == null) result = HexFormat.of().formatHex(d.digest()); return true;
         }
     }
@@ -154,8 +155,8 @@ public final class Project {
         List<String> out = new ArrayList<>(); BlockPos.MutableBlockPos p = new BlockPos.MutableBlockPos();
         for (int i = 0; i < u.cells().length; i++) {
             BlockState now = level.getBlockState(site.at(blueprint, u.cells()[i], p)), want = want(u.states()[i]);
-            if (now != want && !original(now, p) && !Survey.drift(now, want)) out.add(p.toShortString() + " " + now);
-            else if (now == want && now != backup.at(p) && level.getBlockEntity(p) instanceof Container c && !c.isEmpty()) out.add(p.toShortString() + " has items inside");
+            if (!PalaceBlocks.sameApartFromUse(now, want) && !original(now, p) && !Survey.drift(now, want)) out.add(p.toShortString() + " " + now);
+            else if (now.is(want.getBlock()) && now != backup.at(p) && level.getBlockEntity(p) instanceof Container c && !c.isEmpty()) out.add(p.toShortString() + " has items inside");
         }
         return out;
     }

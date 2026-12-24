@@ -73,6 +73,8 @@ public final class Blueprint {
     public final int blocks, cells, structureFiles;
     /** Every controlled cell in the order of the checksum. */
     final int[] order;
+    /** The state of each of them. */
+    final BlockState[] states;
 
     public static int pack(int x, int y, int z) { return y << 20 | z << 10 | x; }
     public static int x(int p) { return p & 1023; }
@@ -158,7 +160,7 @@ public final class Blueprint {
         for (int k : new TreeSet<>(all.keySet())) { int[] t = tags.get(k); String part = t == null ? "air" : order.get(t[1]).getAsString(); groups.computeIfAbsent((t == null ? 0 : t[0]) + "/" + batchOf.get(k) + "/" + part, q -> new ArrayList<>()).add(k); }
         List<Unit> list = new ArrayList<>();
         groups.forEach((id, ks) -> { String[] q = id.split("/"); list.add(new Unit(id, q[1], Integer.parseInt(q[0]), q[2], ks.stream().mapToInt(i -> i).toArray(), ks.stream().map(all::get).toArray(BlockState[]::new))); });
-        units = List.copyOf(list); this.order = all.keySet().stream().sorted(Blueprint::compare).mapToInt(i -> i).toArray();
+        units = List.copyOf(list); this.order = all.keySet().stream().sorted(Blueprint::compare).mapToInt(i -> i).toArray(); states = Arrays.stream(this.order).mapToObj(all::get).toArray(BlockState[]::new);
     }
 
     /** The same checksum the blueprint tests use: every cell in x, y, z order with its full block state. */

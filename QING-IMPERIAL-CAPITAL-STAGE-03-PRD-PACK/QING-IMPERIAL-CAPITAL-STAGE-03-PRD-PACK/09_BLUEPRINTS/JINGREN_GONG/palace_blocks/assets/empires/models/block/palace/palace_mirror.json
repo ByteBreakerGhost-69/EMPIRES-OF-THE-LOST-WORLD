@@ -1,0 +1,352 @@
+{
+ "parent": "minecraft:block/block",
+ "textures": {
+  "rosewood_carved": "empires:block/palace/rosewood_carved",
+  "gold_carved": "empires:block/palace/gold_carved",
+  "mirror": "empires:block/palace/mirror",
+  "gold": "empires:block/palace/gold",
+  "particle": "empires:block/palace/rosewood_carved"
+ },
+ "elements": [
+  {
+   "from": [
+    -6,
+    0,
+    5
+   ],
+   "to": [
+    22,
+    3,
+    13
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      0,
+      13,
+      16,
+      16
+     ],
+     "texture": "#rosewood_carved"
+    },
+    "south": {
+     "uv": [
+      0,
+      13,
+      16,
+      16
+     ],
+     "texture": "#rosewood_carved"
+    },
+    "west": {
+     "uv": [
+      5,
+      13,
+      13,
+      16
+     ],
+     "texture": "#rosewood_carved"
+    },
+    "east": {
+     "uv": [
+      3,
+      13,
+      11,
+      16
+     ],
+     "texture": "#rosewood_carved"
+    },
+    "up": {
+     "uv": [
+      0,
+      5,
+      16,
+      13
+     ],
+     "texture": "#rosewood_carved"
+    },
+    "down": {
+     "uv": [
+      0,
+      3,
+      16,
+      11
+     ],
+     "texture": "#rosewood_carved"
+    }
+   }
+  },
+  {
+   "from": [
+    -6,
+    3,
+    7
+   ],
+   "to": [
+    -3,
+    32,
+    11
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      3,
+      0,
+      6,
+      16
+     ],
+     "texture": "#gold_carved"
+    },
+    "south": {
+     "uv": [
+      10,
+      0,
+      13,
+      16
+     ],
+     "texture": "#gold_carved"
+    },
+    "west": {
+     "uv": [
+      7,
+      0,
+      11,
+      16
+     ],
+     "texture": "#gold_carved"
+    },
+    "east": {
+     "uv": [
+      5,
+      0,
+      9,
+      16
+     ],
+     "texture": "#gold_carved"
+    },
+    "up": {
+     "uv": [
+      10,
+      7,
+      13,
+      11
+     ],
+     "texture": "#gold_carved"
+    },
+    "down": {
+     "uv": [
+      10,
+      5,
+      13,
+      9
+     ],
+     "texture": "#gold_carved"
+    }
+   }
+  },
+  {
+   "from": [
+    19,
+    3,
+    7
+   ],
+   "to": [
+    22,
+    32,
+    11
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      10,
+      0,
+      13,
+      16
+     ],
+     "texture": "#gold_carved"
+    },
+    "south": {
+     "uv": [
+      3,
+      0,
+      6,
+      16
+     ],
+     "texture": "#gold_carved"
+    },
+    "west": {
+     "uv": [
+      7,
+      0,
+      11,
+      16
+     ],
+     "texture": "#gold_carved"
+    },
+    "east": {
+     "uv": [
+      5,
+      0,
+      9,
+      16
+     ],
+     "texture": "#gold_carved"
+    },
+    "up": {
+     "uv": [
+      3,
+      7,
+      6,
+      11
+     ],
+     "texture": "#gold_carved"
+    },
+    "down": {
+     "uv": [
+      3,
+      5,
+      6,
+      9
+     ],
+     "texture": "#gold_carved"
+    }
+   }
+  },
+  {
+   "from": [
+    -3,
+    3,
+    7
+   ],
+   "to": [
+    19,
+    5,
+    11
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      0,
+      11,
+      16,
+      13
+     ],
+     "texture": "#gold_carved"
+    },
+    "south": {
+     "uv": [
+      0,
+      11,
+      16,
+      13
+     ],
+     "texture": "#gold_carved"
+    },
+    "west": {
+     "uv": [
+      7,
+      11,
+      11,
+      13
+     ],
+     "texture": "#gold_carved"
+    },
+    "east": {
+     "uv": [
+      5,
+      11,
+      9,
+      13
+     ],
+     "texture": "#gold_carved"
+    },
+    "up": {
+     "uv": [
+      0,
+      7,
+      16,
+      11
+     ],
+     "texture": "#gold_carved"
+    },
+    "down": {
+     "uv": [
+      0,
+      5,
+      16,
+      9
+     ],
+     "texture": "#gold_carved"
+    }
+   }
+  },
+  {
+   "from": [
+    -3,
+    5,
+    9
+   ],
+   "to": [
+    19,
+    32,
+    10
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#mirror"
+    },
+    "south": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#gold"
+    },
+    "west": {
+     "uv": [
+      9,
+      0,
+      10,
+      16
+     ],
+     "texture": "#gold"
+    },
+    "east": {
+     "uv": [
+      6,
+      0,
+      7,
+      16
+     ],
+     "texture": "#gold"
+    },
+    "up": {
+     "uv": [
+      0,
+      9,
+      16,
+      10
+     ],
+     "texture": "#gold"
+    },
+    "down": {
+     "uv": [
+      0,
+      6,
+      16,
+      7
+     ],
+     "texture": "#gold"
+    }
+   }
+  }
+ ]
+}

@@ -1,17 +1,32 @@
 {
  "variants": {
-  "facing=north": {
+  "facing=north,lit=true": {
    "model": "empires:block/palace/bronze_tripod"
   },
-  "facing=east": {
+  "facing=east,lit=true": {
    "model": "empires:block/palace/bronze_tripod",
    "y": 90
   },
-  "facing=south": {
+  "facing=south,lit=true": {
    "model": "empires:block/palace/bronze_tripod",
    "y": 180
   },
-  "facing=west": {
+  "facing=west,lit=true": {
+   "model": "empires:block/palace/bronze_tripod",
+   "y": 270
+  },
+  "facing=north,lit=false": {
+   "model": "empires:block/palace/bronze_tripod"
+  },
+  "facing=east,lit=false": {
+   "model": "empires:block/palace/bronze_tripod",
+   "y": 90
+  },
+  "facing=south,lit=false": {
+   "model": "empires:block/palace/bronze_tripod",
+   "y": 180
+  },
+  "facing=west,lit=false": {
    "model": "empires:block/palace/bronze_tripod",
    "y": 270
   }

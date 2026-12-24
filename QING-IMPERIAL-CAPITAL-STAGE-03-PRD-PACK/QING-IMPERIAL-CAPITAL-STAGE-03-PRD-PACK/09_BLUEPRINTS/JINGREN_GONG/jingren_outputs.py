@@ -3,7 +3,7 @@ import collections, csv, gzip, hashlib, io, json, struct, sys
 from pathlib import Path
 from jg_blocks import *
 import jingren_model as m, jg_checks as k
-ID, REV = 'qing:forbidden_city/inner/jingrengong', 2; HALL_LOCAL, HALL_WORLD = (2509, 2641), (24009, -2359)          # centre block of the main hall in BUILDING_STATUS.csv; not canonical
+ID, REV = 'qing:forbidden_city/inner/jingrengong', 3; HALL_LOCAL, HALL_WORLD = (2509, 2641), (24009, -2359)          # centre block of the main hall in BUILDING_STATUS.csv; not canonical
 TX, TZ = m.TILE; LX, LZ = HALL_LOCAL[0]-39, HALL_LOCAL[1]-48; WX, WZ = HALL_WORLD[0]-39, HALL_WORLD[1]-48
 AIR = 'minecraft:air'; RESERVE = 3                                          # z 0..2 belongs to the south wall of the neighbouring Chengqian Gong and is left untouched
 def expected():
@@ -102,7 +102,7 @@ def batches():
 def rooms():
     C = k.cells(); L = k.lightmap(C); P = k.surfaces(C); D = k.distances(P, (39, 94, 65)); rows = []
     for i, n, x0, z0, x1, z1, use in m.ROOMS:
-        q = [(x, z, y) for x, z, y in P if x0 <= x < x1 and z0 <= z < z1 and (x, z, y) in D and y < 68]; fl = 66 if i[:2] in ('MH', 'RH') else 65; up = [next((y for y in range(fl+1, 88) if (s := C.get((x, y, z))) and not any(t in s for t in ('lantern', 'chain', 'candle', 'carpet', 'door_leaf', 'gate_leaf', 'painting', 'calligraphy', 'hanging_herbs'))), 88)-fl-1 for x, z, _ in q]
+        q = [(x, z, y) for x, z, y in P if x0 <= x < x1 and z0 <= z < z1 and (x, z, y) in D and y < 68]; fl = 66 if i[:2] in ('MH', 'RH') else 65; up = [next((y for y in range(fl+1, 88) if (s := C.get((x, y, z))) and not (palace(s) and passable(s)) and not any(t in s for t in ('lantern', 'chain', 'candle', 'carpet', 'door_leaf', 'gate_leaf', 'painting', 'calligraphy', 'hanging_herbs'))), 88)-fl-1 for x, z, _ in q]
         rows.append([i, n, use, x1-x0, z1-z0, (x1-x0)*(z1-z0), len(q), fl, min(u for u in up), min(L.get((x, y+1, z), 0) for x, z, y in q), 'asumsi desain'])
     return rows
 def tables(P):

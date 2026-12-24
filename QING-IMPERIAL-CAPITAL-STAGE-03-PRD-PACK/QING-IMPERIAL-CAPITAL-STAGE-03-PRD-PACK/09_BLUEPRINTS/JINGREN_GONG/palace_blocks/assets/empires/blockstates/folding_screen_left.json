@@ -1,18 +1,33 @@
 {
  "variants": {
-  "facing=north": {
+  "facing=north,open=true": {
    "model": "empires:block/palace/folding_screen_left"
   },
-  "facing=east": {
+  "facing=east,open=true": {
    "model": "empires:block/palace/folding_screen_left",
    "y": 90
   },
-  "facing=south": {
+  "facing=south,open=true": {
    "model": "empires:block/palace/folding_screen_left",
    "y": 180
   },
-  "facing=west": {
+  "facing=west,open=true": {
    "model": "empires:block/palace/folding_screen_left",
+   "y": 270
+  },
+  "facing=north,open=false": {
+   "model": "empires:block/palace/folding_screen_left_folded"
+  },
+  "facing=east,open=false": {
+   "model": "empires:block/palace/folding_screen_left_folded",
+   "y": 90
+  },
+  "facing=south,open=false": {
+   "model": "empires:block/palace/folding_screen_left_folded",
+   "y": 180
+  },
+  "facing=west,open=false": {
+   "model": "empires:block/palace/folding_screen_left_folded",
    "y": 270
   }
  }

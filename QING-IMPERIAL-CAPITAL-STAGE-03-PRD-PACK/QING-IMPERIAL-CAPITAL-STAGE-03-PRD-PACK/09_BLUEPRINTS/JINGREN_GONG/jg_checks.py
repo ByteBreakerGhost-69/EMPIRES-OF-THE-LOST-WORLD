@@ -6,7 +6,7 @@ import jingren_model as m
 FACTS = json.loads(Path(__file__).with_name('BLOCK_FACTS.json').read_text(encoding='utf-8'))['blocks']; AIR = 'minecraft:air'
 def cells(): return {p: v[0] for p, v in m.build().items() if v[0] != AIR}
 def light(s):
-    if palace(s): return palace(s)['light']
+    if palace(s): return 0 if 'lit=false' in s else palace(s)['light']
     n, p = split(s); k = FACTS.get(n, {}).get('light', 0); return 3*int(p['candles']) if n.endswith('candle') and p['lit'] == 'true' else k
 def clear(s): return not s or bool(palace(s) and palace(s)['clear']) or 'pink_petals' in s or 'glass' in s or '_trapdoor' in s or 'carpet' in s or any(k in s for k in ('lantern', 'chain', 'candle', 'potted', '_bed[', '_sign', 'decorated_pot', 'brewing', 'lectern', 'cauldron', ':chest', 'water['))
 def lightmap(C):
@@ -38,7 +38,7 @@ def hanging(C):
         if any(k in n for k in ('carpet', 'potted', 'candle')) and not dn: bad.append(((x, y, z), s, dn))
         if palace(s) and not palace(s)['full']:
             k = n[8:]; f = DIRS[OPP[p['facing']]]; back = C.get((x+f[0], y, z+f[1])); lean = k.startswith(('board_', 'painting_', 'calligraphy', 'hanging_herbs', 'gate_leaf', 'palace_door_leaf', 'broom_rack')); hang = k.startswith(('palace_lantern', 'tablet_', 'gate_board_', 'dougong', 'eave_rafters'))
-            if hang and not up or lean and not back or k == 'palace_lantern' and not face(up, 'under') or not hang and not lean and k not in ('palace_window', 'palace_door_skirt', 'dragon_ceiling', 'well_winch') and not (dn and face(dn, 'top')): bad.append(((x, y, z), s, up if hang else back if lean else dn))
+            if hang and not up or lean and not back or k == 'palace_lantern' and not face(up, 'under') or not hang and not lean and k not in ('palace_window', 'palace_door_skirt', 'dragon_ceiling', 'well_winch', 'palace_door', 'palace_door_lower', 'gate_door', 'palace_mirror_crown') and not k.startswith('bed_canopy') and not (dn and face(dn, 'top')): bad.append(((x, y, z), s, up if hang else back if lean else dn))
         if palace(s): continue
         if '_wall_sign' in n: f = DIRS[OPP[p['facing']]]; b = C.get((x+f[0], y, z+f[1])); bad += [] if b and solid(b) else [((x, y, z), s, b)]
         if n.endswith('_bed'): f = DIRS[p['facing']]; k = 1 if p['part'] == 'foot' else -1; o = C.get((x+k*f[0], y, z+k*f[1]), ''); bad += [] if o.startswith(n) and split(o)[1]['part'] != p['part'] and split(o)[1]['facing'] == p['facing'] else [((x, y, z), s, o)]
@@ -87,7 +87,7 @@ def path(P, a, b):
     return r[::-1]
 def spawn_floors(C):
     """Cells whose top can carry a monster: a full, sturdy top face with two empty cells above. The custom roof tiles are specified as never spawnable. Checked against BlockState.isValidSpawn in minecraft_check."""
-    e = lambda p: p not in C or '_wall_sign' in C[p] or bool(palace(C[p]) and palace(C[p])['soft'] and 'carpet' not in C[p]) or 'pink_petals' in C[p]; N = ('minecraft:water', '_leaves', 'yellow_glazed', 'glass', 'composter')     # a carpet keeps monsters away
+    e = lambda p: p not in C or '_wall_sign' in C[p] or bool(palace(C[p]) and passable(C[p]) and 'carpet' not in C[p]) or 'pink_petals' in C[p]; N = ('minecraft:water', '_leaves', 'yellow_glazed', 'glass', 'composter')     # a carpet keeps monsters away
     return sorted((x, y, z) for (x, y, z), s in C.items() if z >= 3 and e((x, y+1, z)) and e((x, y+2, z)) and not any(n in s for n in N) and light(s) < 14 and not (palace(s) and not palace(s)['full']) and (boxes(s) == FULL or 'type=top' in s or 'half=top' in s and '_stairs' in s))
 def dark(C, L):
     """Floors where monsters could appear at night: spawnable and without block light."""

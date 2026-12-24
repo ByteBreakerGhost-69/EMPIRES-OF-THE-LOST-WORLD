@@ -74,11 +74,14 @@ public final class ConstructionCommand {
     }
 
     private static ArgumentBuilder<CommandSourceStack, ?> selections(RequiredArgumentBuilder<CommandSourceStack, String> code, boolean replace) {
-        code.executes(does((c, m) -> { m.start(c.getSource().getLevel(), StringArgumentType.getString(c, "code"), replace, "all", Project.everything(), out(c)); return 1; }));
+        code.executes(does((c, m) -> { m.start(c.getSource().getLevel(), StringArgumentType.getString(c, "code"), replace, "all", Project.everything(), out(c)); hide(c); return 1; }));
         for (String kind : List.of("phase", "batch", "part")) code.then(Commands.literal(kind).then((kind.equals("phase") ? Commands.argument(kind, IntegerArgumentType.integer(0, 7)) : Commands.argument(kind, StringArgumentType.word()))
-                .executes(does((c, m) -> { select(c, kind, (w, s) -> m.start(c.getSource().getLevel(), StringArgumentType.getString(c, "code"), replace, w, s, out(c))); return 1; }))));
+                .executes(does((c, m) -> { select(c, kind, (w, s) -> m.start(c.getSource().getLevel(), StringArgumentType.getString(c, "code"), replace, w, s, out(c))); hide(c); return 1; }))));
         return code;
     }
+
+    /** The preview goes when the real blocks come, so that the client sees every change and computes its light and models from the real world. */
+    private static void hide(CommandContext<CommandSourceStack> c) { ServerPlayer p = c.getSource().getPlayer(); if (shown != null && p != null) GhostPreview.send(p, shown.blueprint, shown.site, false); shown = null; }
 
     private static void select(CommandContext<CommandSourceStack> c, String kind, Selected then) throws Exception {
         if (kind.equals("phase")) { int n = IntegerArgumentType.getInteger(c, kind); then.go("phase " + n, u -> u.phase() == n); return; }

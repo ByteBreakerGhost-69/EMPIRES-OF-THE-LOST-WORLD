@@ -2,6 +2,7 @@
  "note": "Read by the mod when it registers the family; shapes face north",
  "blocks": {
   "palace_window": {
+   "use": "window",
    "light": 0,
    "sound": "wood",
    "full": false,
@@ -19,6 +20,7 @@
    ]
   },
   "palace_door_skirt": {
+   "use": "",
    "light": 0,
    "sound": "wood",
    "full": false,
@@ -36,6 +38,7 @@
    ]
   },
   "palace_door_leaf": {
+   "use": "door",
    "light": 0,
    "sound": "wood",
    "full": false,
@@ -53,6 +56,7 @@
    ]
   },
   "palace_door_leaf_skirt": {
+   "use": "door",
    "light": 0,
    "sound": "wood",
    "full": false,
@@ -69,7 +73,62 @@
     ]
    ]
   },
+  "palace_door": {
+   "use": "door",
+   "light": 0,
+   "sound": "wood",
+   "full": false,
+   "soft": false,
+   "cutout": false,
+   "shape": [
+    [
+     0,
+     0,
+     6,
+     16,
+     16,
+     10
+    ]
+   ]
+  },
+  "palace_door_lower": {
+   "use": "door",
+   "light": 0,
+   "sound": "wood",
+   "full": false,
+   "soft": false,
+   "cutout": false,
+   "shape": [
+    [
+     0,
+     0,
+     6,
+     16,
+     16,
+     10
+    ]
+   ]
+  },
+  "gate_door": {
+   "use": "door",
+   "light": 0,
+   "sound": "wood",
+   "full": false,
+   "soft": false,
+   "cutout": false,
+   "shape": [
+    [
+     0,
+     0,
+     6,
+     16,
+     16,
+     10
+    ]
+   ]
+  },
   "gate_leaf": {
+   "use": "door",
    "light": 0,
    "sound": "wood",
    "full": false,
@@ -87,6 +146,7 @@
    ]
   },
   "lacquer_panel": {
+   "use": "",
    "light": 0,
    "sound": "wood",
    "full": true,
@@ -104,6 +164,7 @@
    ]
   },
   "palace_column": {
+   "use": "",
    "light": 0,
    "sound": "wood",
    "full": true,
@@ -121,6 +182,7 @@
    ]
   },
   "palace_column_top": {
+   "use": "",
    "light": 0,
    "sound": "wood",
    "full": true,
@@ -138,6 +200,7 @@
    ]
   },
   "column_base": {
+   "use": "",
    "light": 0,
    "sound": "stone",
    "full": false,
@@ -155,6 +218,7 @@
    ]
   },
   "beam_dragon": {
+   "use": "",
    "light": 0,
    "sound": "wood",
    "full": true,
@@ -172,6 +236,7 @@
    ]
   },
   "beam_dragon_end": {
+   "use": "",
    "light": 0,
    "sound": "wood",
    "full": true,
@@ -189,6 +254,7 @@
    ]
   },
   "beam_phoenix": {
+   "use": "",
    "light": 0,
    "sound": "wood",
    "full": true,
@@ -206,6 +272,7 @@
    ]
   },
   "beam_whirl": {
+   "use": "",
    "light": 0,
    "sound": "wood",
    "full": true,
@@ -223,6 +290,7 @@
    ]
   },
   "beam_whirl_end": {
+   "use": "",
    "light": 0,
    "sound": "wood",
    "full": true,
@@ -240,6 +308,7 @@
    ]
   },
   "dougong": {
+   "use": "",
    "light": 0,
    "sound": "wood",
    "full": false,
@@ -257,6 +326,7 @@
    ]
   },
   "eave_rafters": {
+   "use": "",
    "light": 0,
    "sound": "wood",
    "full": false,
@@ -274,6 +344,7 @@
    ]
   },
   "dragon_ceiling": {
+   "use": "",
    "light": 0,
    "sound": "wood",
    "full": false,
@@ -291,6 +362,7 @@
    ]
   },
   "hall_wall": {
+   "use": "",
    "light": 0,
    "sound": "stone",
    "full": true,
@@ -308,6 +380,7 @@
    ]
   },
   "hall_wall_border": {
+   "use": "",
    "light": 0,
    "sound": "stone",
    "full": true,
@@ -325,6 +398,7 @@
    ]
   },
   "hall_wall_base": {
+   "use": "",
    "light": 0,
    "sound": "stone",
    "full": true,
@@ -342,6 +416,7 @@
    ]
   },
   "palace_floor": {
+   "use": "",
    "light": 0,
    "sound": "stone",
    "full": true,
@@ -359,6 +434,7 @@
    ]
   },
   "marble_relief": {
+   "use": "",
    "light": 0,
    "sound": "stone",
    "full": true,
@@ -376,6 +452,7 @@
    ]
   },
   "marble_cloud": {
+   "use": "",
    "light": 0,
    "sound": "stone",
    "full": true,
@@ -393,6 +470,7 @@
    ]
   },
   "board_jing": {
+   "use": "say",
    "light": 0,
    "sound": "wood",
    "full": false,
@@ -410,6 +488,7 @@
    ]
   },
   "board_ren": {
+   "use": "say",
    "light": 0,
    "sound": "wood",
    "full": false,
@@ -427,6 +506,7 @@
    ]
   },
   "board_gong": {
+   "use": "say",
    "light": 0,
    "sound": "wood",
    "full": false,
@@ -444,6 +524,7 @@
    ]
   },
   "gate_board_men": {
+   "use": "say",
    "light": 0,
    "sound": "wood",
    "full": false,
@@ -461,6 +542,7 @@
    ]
   },
   "gate_board_ren": {
+   "use": "say",
    "light": 0,
    "sound": "wood",
    "full": false,
@@ -478,6 +560,7 @@
    ]
   },
   "gate_board_jing": {
+   "use": "say",
    "light": 0,
    "sound": "wood",
    "full": false,
@@ -495,6 +578,7 @@
    ]
   },
   "tablet_wei": {
+   "use": "say",
    "light": 0,
    "sound": "wood",
    "full": false,
@@ -512,6 +596,7 @@
    ]
   },
   "tablet_gong": {
+   "use": "say",
    "light": 0,
    "sound": "wood",
    "full": false,
@@ -529,6 +614,7 @@
    ]
   },
   "tablet_de": {
+   "use": "say",
    "light": 0,
    "sound": "wood",
    "full": false,
@@ -546,6 +632,7 @@
    ]
   },
   "tablet_zan": {
+   "use": "say",
    "light": 0,
    "sound": "wood",
    "full": false,
@@ -563,6 +650,7 @@
    ]
   },
   "palace_lantern": {
+   "use": "light",
    "light": 15,
    "sound": "wood",
    "full": false,
@@ -580,6 +668,7 @@
    ]
   },
   "palace_floor_lamp": {
+   "use": "light",
    "light": 14,
    "sound": "wood",
    "full": false,
@@ -597,6 +686,7 @@
    ]
   },
   "stone_lantern": {
+   "use": "light",
    "light": 15,
    "sound": "stone",
    "full": false,
@@ -614,6 +704,7 @@
    ]
   },
   "crane_candlestick": {
+   "use": "light",
    "light": 12,
    "sound": "metal",
    "full": false,
@@ -631,6 +722,7 @@
    ]
   },
   "charcoal_brazier": {
+   "use": "light",
    "light": 9,
    "sound": "metal",
    "full": false,
@@ -648,6 +740,7 @@
    ]
   },
   "dragon_throne": {
+   "use": "sit:8",
    "light": 0,
    "sound": "wood",
    "full": false,
@@ -665,6 +758,7 @@
    ]
   },
   "official_chair": {
+   "use": "sit:11",
    "light": 0,
    "sound": "wood",
    "full": false,
@@ -682,6 +776,7 @@
    ]
   },
   "drum_stool": {
+   "use": "sit:12",
    "light": 0,
    "sound": "stone",
    "full": false,
@@ -699,6 +794,7 @@
    ]
   },
   "rosewood_table": {
+   "use": "table",
    "light": 0,
    "sound": "wood",
    "full": false,
@@ -716,6 +812,7 @@
    ]
   },
   "rosewood_table_end": {
+   "use": "table",
    "light": 0,
    "sound": "wood",
    "full": false,
@@ -733,6 +830,7 @@
    ]
   },
   "rosewood_table_middle": {
+   "use": "table",
    "light": 0,
    "sound": "wood",
    "full": false,
@@ -750,6 +848,7 @@
    ]
   },
   "tea_set": {
+   "use": "drink",
    "light": 0,
    "sound": "glass",
    "full": false,
@@ -767,6 +866,7 @@
    ]
   },
   "writing_set": {
+   "use": "write",
    "light": 0,
    "sound": "wood",
    "full": false,
@@ -784,6 +884,7 @@
    ]
   },
   "food_dishes": {
+   "use": "eat",
    "light": 0,
    "sound": "glass",
    "full": false,
@@ -801,6 +902,7 @@
    ]
   },
   "fruit_plate": {
+   "use": "eat",
    "light": 0,
    "sound": "glass",
    "full": false,
@@ -818,6 +920,7 @@
    ]
   },
   "go_board": {
+   "use": "go",
    "light": 0,
    "sound": "wood",
    "full": false,
@@ -835,6 +938,7 @@
    ]
   },
   "kang_tea_table": {
+   "use": "drink",
    "light": 0,
    "sound": "wood",
    "full": false,
@@ -852,6 +956,7 @@
    ]
   },
   "kang_go_table": {
+   "use": "go",
    "light": 0,
    "sound": "wood",
    "full": false,
@@ -869,6 +974,7 @@
    ]
   },
   "guqin": {
+   "use": "music",
    "light": 0,
    "sound": "wood",
    "full": false,
@@ -886,6 +992,7 @@
    ]
   },
   "open_scroll": {
+   "use": "read:painting",
    "light": 0,
    "sound": "wood",
    "full": false,
@@ -903,6 +1010,7 @@
    ]
   },
   "bonsai": {
+   "use": "smell",
    "light": 0,
    "sound": "grass",
    "full": false,
@@ -920,6 +1028,7 @@
    ]
   },
   "table_clock": {
+   "use": "clock",
    "light": 0,
    "sound": "metal",
    "full": false,
@@ -937,6 +1046,7 @@
    ]
   },
   "mirror_stand": {
+   "use": "mirror",
    "light": 0,
    "sound": "glass",
    "full": false,
@@ -954,6 +1064,7 @@
    ]
   },
   "incense_burner": {
+   "use": "incense",
    "light": 0,
    "sound": "metal",
    "full": false,
@@ -971,6 +1082,7 @@
    ]
   },
   "cloisonne_vase": {
+   "use": "chest:9",
    "light": 0,
    "sound": "glass",
    "full": false,
@@ -988,6 +1100,7 @@
    ]
   },
   "plum_vase": {
+   "use": "smell",
    "light": 0,
    "sound": "glass",
    "full": false,
@@ -1005,6 +1118,7 @@
    ]
   },
   "bronze_tripod": {
+   "use": "incense",
    "light": 0,
    "sound": "metal",
    "full": false,
@@ -1022,6 +1136,7 @@
    ]
   },
   "gilt_vat": {
+   "use": "water",
    "light": 0,
    "sound": "metal",
    "full": false,
@@ -1039,6 +1154,7 @@
    ]
   },
   "scroll_jar": {
+   "use": "read:palace",
    "light": 0,
    "sound": "glass",
    "full": false,
@@ -1056,6 +1172,7 @@
    ]
   },
   "flower_tub": {
+   "use": "smell",
    "light": 0,
    "sound": "grass",
    "full": false,
@@ -1073,6 +1190,7 @@
    ]
   },
   "curio_shelf": {
+   "use": "chest:9",
    "light": 0,
    "sound": "wood",
    "full": false,
@@ -1090,6 +1208,7 @@
    ]
   },
   "curio_shelf_upper": {
+   "use": "chest:9",
    "light": 0,
    "sound": "wood",
    "full": false,
@@ -1107,6 +1226,7 @@
    ]
   },
   "book_cabinet": {
+   "use": "read:jingren",
    "light": 0,
    "sound": "wood",
    "full": false,
@@ -1124,6 +1244,7 @@
    ]
   },
   "wardrobe": {
+   "use": "chest:27",
    "light": 0,
    "sound": "wood",
    "full": false,
@@ -1141,6 +1262,7 @@
    ]
   },
   "wardrobe_upper": {
+   "use": "chest:27",
    "light": 0,
    "sound": "wood",
    "full": false,
@@ -1158,6 +1280,7 @@
    ]
   },
   "lacquer_chest": {
+   "use": "chest:27",
    "light": 0,
    "sound": "wood",
    "full": false,
@@ -1175,6 +1298,7 @@
    ]
   },
   "medicine_cabinet": {
+   "use": "chest:27",
    "light": 0,
    "sound": "wood",
    "full": false,
@@ -1192,6 +1316,7 @@
    ]
   },
   "silk_shelf": {
+   "use": "chest:9",
    "light": 0,
    "sound": "wool",
    "full": false,
@@ -1209,6 +1334,7 @@
    ]
   },
   "crockery_shelf": {
+   "use": "chest:9",
    "light": 0,
    "sound": "wood",
    "full": false,
@@ -1226,6 +1352,7 @@
    ]
   },
   "silk_couch": {
+   "use": "sit:16",
    "light": 0,
    "sound": "wool",
    "full": false,
@@ -1243,6 +1370,7 @@
    ]
   },
   "silk_couch_cushion": {
+   "use": "sit:16",
    "light": 0,
    "sound": "wool",
    "full": false,
@@ -1259,7 +1387,8 @@
     ]
    ]
   },
-  "canopy_bed": {
+  "imperial_bed_left": {
+   "use": "bed",
    "light": 0,
    "sound": "wool",
    "full": false,
@@ -1276,75 +1405,8 @@
     ]
    ]
   },
-  "canopy_bed_left": {
-   "light": 0,
-   "sound": "wool",
-   "full": false,
-   "soft": false,
-   "cutout": false,
-   "shape": [
-    [
-     0,
-     0,
-     0,
-     16,
-     16,
-     16
-    ]
-   ]
-  },
-  "canopy_bed_right": {
-   "light": 0,
-   "sound": "wool",
-   "full": false,
-   "soft": false,
-   "cutout": false,
-   "shape": [
-    [
-     0,
-     0,
-     0,
-     16,
-     16,
-     16
-    ]
-   ]
-  },
-  "canopy_bed_rear": {
-   "light": 0,
-   "sound": "wool",
-   "full": false,
-   "soft": false,
-   "cutout": false,
-   "shape": [
-    [
-     0,
-     0,
-     0,
-     16,
-     16,
-     16
-    ]
-   ]
-  },
-  "simple_bed_head": {
-   "light": 0,
-   "sound": "wool",
-   "full": false,
-   "soft": false,
-   "cutout": false,
-   "shape": [
-    [
-     0,
-     0,
-     0,
-     16,
-     14,
-     16
-    ]
-   ]
-  },
-  "simple_bed_foot": {
+  "imperial_bed_middle": {
+   "use": "bed",
    "light": 0,
    "sound": "wool",
    "full": false,
@@ -1358,10 +1420,173 @@
      16,
      10,
      16
+    ]
+   ]
+  },
+  "imperial_bed_right": {
+   "use": "bed",
+   "light": 0,
+   "sound": "wool",
+   "full": false,
+   "soft": false,
+   "cutout": false,
+   "shape": [
+    [
+     0,
+     0,
+     0,
+     16,
+     10,
+     16
+    ]
+   ]
+  },
+  "maid_bed": {
+   "use": "bed",
+   "light": 0,
+   "sound": "wool",
+   "full": false,
+   "soft": false,
+   "cutout": false,
+   "shape": [
+    [
+     0,
+     0,
+     0,
+     16,
+     10,
+     16
+    ]
+   ]
+  },
+  "bed_canopy_left": {
+   "use": "curtain",
+   "light": 0,
+   "sound": "wool",
+   "full": false,
+   "soft": false,
+   "cutout": false,
+   "shape": [
+    [
+     0,
+     0,
+     0,
+     16,
+     5,
+     16
+    ]
+   ]
+  },
+  "bed_canopy_middle": {
+   "use": "curtain",
+   "light": 0,
+   "sound": "wool",
+   "full": false,
+   "soft": false,
+   "cutout": false,
+   "shape": [
+    [
+     0,
+     0,
+     0,
+     16,
+     5,
+     16
+    ]
+   ]
+  },
+  "bed_canopy_right": {
+   "use": "curtain",
+   "light": 0,
+   "sound": "wool",
+   "full": false,
+   "soft": false,
+   "cutout": false,
+   "shape": [
+    [
+     0,
+     0,
+     0,
+     16,
+     5,
+     16
+    ]
+   ]
+  },
+  "bed_canopy_rear": {
+   "use": "",
+   "light": 0,
+   "sound": "wool",
+   "full": false,
+   "soft": false,
+   "cutout": false,
+   "shape": [
+    [
+     0,
+     0,
+     0,
+     16,
+     5,
+     16
+    ]
+   ]
+  },
+  "bed_step": {
+   "use": "sit:4",
+   "light": 0,
+   "sound": "wood",
+   "full": false,
+   "soft": false,
+   "cutout": false,
+   "shape": [
+    [
+     0,
+     0,
+     0,
+     16,
+     4,
+     12
+    ]
+   ]
+  },
+  "palace_mirror": {
+   "use": "mirror",
+   "light": 0,
+   "sound": "glass",
+   "full": false,
+   "soft": false,
+   "cutout": false,
+   "shape": [
+    [
+     0,
+     0,
+     5,
+     16,
+     16,
+     13
+    ]
+   ]
+  },
+  "palace_mirror_crown": {
+   "use": "mirror",
+   "light": 0,
+   "sound": "metal",
+   "full": false,
+   "soft": false,
+   "cutout": false,
+   "shape": [
+    [
+     0,
+     0,
+     7,
+     16,
+     12,
+     11
     ]
    ]
   },
   "folding_screen_left": {
+   "use": "screen",
    "light": 0,
    "sound": "wood",
    "full": false,
@@ -1375,10 +1600,21 @@
      16,
      16,
      13
+    ]
+   ],
+   "folded": [
+    [
+     1,
+     0,
+     0,
+     6,
+     16,
+     16
     ]
    ]
   },
   "folding_screen_middle": {
+   "use": "screen",
    "light": 0,
    "sound": "wood",
    "full": false,
@@ -1392,10 +1628,21 @@
      16,
      16,
      13
+    ]
+   ],
+   "folded": [
+    [
+     1,
+     0,
+     0,
+     6,
+     16,
+     16
     ]
    ]
   },
   "folding_screen_right": {
+   "use": "screen",
    "light": 0,
    "sound": "wood",
    "full": false,
@@ -1410,9 +1657,20 @@
      16,
      13
     ]
+   ],
+   "folded": [
+    [
+     1,
+     0,
+     0,
+     6,
+     16,
+     16
+    ]
    ]
   },
   "painting_landscape": {
+   "use": "picture",
    "light": 0,
    "sound": "wood",
    "full": false,
@@ -1430,6 +1688,7 @@
    ]
   },
   "painting_flowers": {
+   "use": "picture",
    "light": 0,
    "sound": "wood",
    "full": false,
@@ -1447,6 +1706,7 @@
    ]
   },
   "calligraphy_fu": {
+   "use": "picture",
    "light": 0,
    "sound": "wood",
    "full": false,
@@ -1464,6 +1724,7 @@
    ]
   },
   "dragon_carpet_center": {
+   "use": "sit:1",
    "light": 0,
    "sound": "wool",
    "full": false,
@@ -1481,6 +1742,7 @@
    ]
   },
   "dragon_carpet_field": {
+   "use": "sit:1",
    "light": 0,
    "sound": "wool",
    "full": false,
@@ -1498,6 +1760,7 @@
    ]
   },
   "dragon_carpet_edge": {
+   "use": "sit:1",
    "light": 0,
    "sound": "wool",
    "full": false,
@@ -1515,6 +1778,7 @@
    ]
   },
   "dragon_carpet_corner": {
+   "use": "sit:1",
    "light": 0,
    "sound": "wool",
    "full": false,
@@ -1532,6 +1796,7 @@
    ]
   },
   "robe_rack": {
+   "use": "robe",
    "light": 0,
    "sound": "wool",
    "full": false,
@@ -1549,6 +1814,7 @@
    ]
   },
   "embroidery_frame": {
+   "use": "embroider",
    "light": 0,
    "sound": "wood",
    "full": false,
@@ -1566,6 +1832,7 @@
    ]
   },
   "spinning_wheel": {
+   "use": "spin",
    "light": 0,
    "sound": "wood",
    "full": false,
@@ -1583,6 +1850,7 @@
    ]
   },
   "clay_stove": {
+   "use": "cook",
    "light": 9,
    "sound": "stone",
    "full": false,
@@ -1600,6 +1868,7 @@
    ]
   },
   "steamer_stack": {
+   "use": "eat",
    "light": 0,
    "sound": "wood",
    "full": false,
@@ -1617,6 +1886,7 @@
    ]
   },
   "kitchen_stove": {
+   "use": "cook",
    "light": 9,
    "sound": "stone",
    "full": false,
@@ -1634,6 +1904,7 @@
    ]
   },
   "water_jar": {
+   "use": "water",
    "light": 0,
    "sound": "stone",
    "full": false,
@@ -1651,6 +1922,7 @@
    ]
   },
   "chopping_table": {
+   "use": "workbench",
    "light": 0,
    "sound": "wood",
    "full": false,
@@ -1668,6 +1940,7 @@
    ]
   },
   "hanging_herbs": {
+   "use": "herbs",
    "light": 0,
    "sound": "grass",
    "full": false,
@@ -1685,6 +1958,7 @@
    ]
   },
   "mortar": {
+   "use": "grind",
    "light": 0,
    "sound": "stone",
    "full": false,
@@ -1702,6 +1976,7 @@
    ]
   },
   "bathtub": {
+   "use": "sit:4",
    "light": 0,
    "sound": "wood",
    "full": false,
@@ -1719,6 +1994,7 @@
    ]
   },
   "basin_stand": {
+   "use": "water",
    "light": 0,
    "sound": "wood",
    "full": false,
@@ -1736,6 +2012,7 @@
    ]
   },
   "wicker_basket": {
+   "use": "chest:9",
    "light": 0,
    "sound": "wood",
    "full": false,
@@ -1753,6 +2030,7 @@
    ]
   },
   "broom_rack": {
+   "use": "sweep",
    "light": 0,
    "sound": "wood",
    "full": false,
@@ -1770,6 +2048,7 @@
    ]
   },
   "storage_jar": {
+   "use": "chest:9",
    "light": 0,
    "sound": "stone",
    "full": false,
@@ -1787,6 +2066,7 @@
    ]
   },
   "watch_gong": {
+   "use": "gong",
    "light": 0,
    "sound": "metal",
    "full": false,
@@ -1804,6 +2084,7 @@
    ]
   },
   "well_winch": {
+   "use": "water",
    "light": 0,
    "sound": "wood",
    "full": false,

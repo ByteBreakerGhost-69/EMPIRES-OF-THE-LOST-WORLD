@@ -106,7 +106,7 @@ class Hall:
                     if blank: [h.p(a, y, b, h.inner_wall(y, f, c1, D['F' if s > 0 else 'B'])) for y in range(f+1, c1+1)]; continue
                     for y in range(f+1, c1+1):
                         i = y-f
-                        if door and abs(a-h.door) <= h.dw and i <= h.dh: continue
+                        if door and abs(a-h.door) <= h.dw and i <= h.dh: h.p(a, y, b, Q('palace_door_lower' if i == 1 else 'palace_door', D['F' if s > 0 else 'B'])); continue      # open: seen as leaves beside the opening
                         pane = i >= 2 if door else 3 <= i < h.colh
                         out = D['F' if s > 0 else 'B']; h.p(a, y, b, Q('palace_window', out) if pane else Q('palace_door_skirt', out) if door else R['base'] if i == 1 else R['panel'])
                 if blank: continue
@@ -270,7 +270,8 @@ def build_gate(h):
     for a in (0, L-1): [h.p(a, y, b, R['wall']) for b in range(-W+1, W) for y in range(h.wall, h.t[abs(b)])]
     h.steps(1, W); h.steps(-1, -W); ph(4)
     for a, face in ((3, 'east'), (7, 'west')):                               # open leaves folded against the passage wall
-        for b in (-1, 0): [h.p(a, y, b, Q('gate_leaf', face)) for y in range(f+1, f+6)]
+        for b in (-2, -1): [h.p(a, y, b, Q('gate_leaf', face)) for y in range(f+1, f+6)]
+    [h.p(a, y, 0, Q('gate_door', 'south')) for a in range(3, 8) for y in range(f+1, f+6)]
     OPENINGS.append([h.id, 'gerbang', 'selatan', 37, 93, f+1, 5, 5]); ph(5); h.roof()
 def room(id, name, box, use, anchors=''): ROOMS.append([id, name, *box, use])
 def F(items, phase=6):
@@ -298,6 +299,10 @@ def interiors():
         a, b = front; mid = (x0+x1)//2
         for x in range(x0, x1+1): A((x, y, a, 'silk_couch', N), (x, y, b, 'silk_couch_cushion' if (x-x0) % 2 == 0 else 'silk_couch', N))
         A((mid, y+1, a, tea, N))
+    def big_bed(x0, z0, y):
+        """The great bed: four sleeping places side by side, heads against the north wall, a canopy with curtains three blocks up, a step in front."""
+        for i, n in enumerate(('left', 'middle', 'middle', 'right')):
+            x = x0+i; F([(x, y, z0, Q('imperial_bed_'+n, N, part='head')), (x, y, z0+1, Q('imperial_bed_'+n, N, part='foot')), (x, y+2, z0, Q('bed_canopy_rear', N)), (x, y+2, z0+1, Q('bed_canopy_'+n, N)), (x, y, z0+2, Q('bed_step', N))])
     # --- main hall: throne room in the three middle bays, study west, tea and music room east
     part('main'); y = 67; room('MH-1', 'Ruang tengah, singgasana', (28, 41, 51, 56), 'Penerimaan tamu dan upacara keluarga'); room('MH-2', 'Kamar barat', (20, 41, 27, 56), 'Ruang baca dan menulis'); room('MH-3', 'Kamar timur', (52, 41, 59, 56), 'Ruang teh dan musik')
     A(*[(x, y, z, 'lacquer_panel', S_) for x in range(37, 42) for z in (44, 45, 46)], (39, 68, 45, 'dragon_throne', S_), (38, 68, 44, 'folding_screen_left', S_), (39, 68, 44, 'folding_screen_middle', S_), (40, 68, 44, 'folding_screen_right', S_), (37, 68, 44, 'plum_vase', S_), (41, 68, 44, 'plum_vase', S_), (37, 68, 46, 'crane_candlestick', S_), (41, 68, 46, 'crane_candlestick', S_), (36, y, 46, 'cloisonne_vase', S_), (42, y, 46, 'cloisonne_vase', S_), (36, y, 48, 'incense_burner', S_), (42, y, 48, 'incense_burner', S_))
@@ -313,7 +318,7 @@ def interiors():
     # --- rear hall: living quarters
     part('rear'); room('RH-1', 'Ruang duduk', (36, 12, 43, 21), 'Ruang keluarga harian'); room('RH-2', 'Kamar tidur selir', (20, 12, 35, 21), 'Tidur dan berias'); room('RH-3', 'Ruang pakaian dan kerja tangan', (44, 12, 59, 21), 'Pakaian, menjahit, bersantai')
     ph(6); table([(38, 12), (39, 12), (40, 12)], y, N, (('bonsai', S_), ('table_clock', S_), ('fruit_plate', S_))); A((39, 70, 12, 'calligraphy_fu', S_), (37, y, 12, 'official_chair', S_), (41, y, 12, 'official_chair', S_), (36, y, 12, 'plum_vase', S_), (42, y, 12, 'plum_vase', S_), (36, y, 19, 'palace_floor_lamp', E), (42, y, 19, 'palace_floor_lamp', W_)); carpet(37, 14, 42, 19, y)
-    A((20, y, 13, 'canopy_bed_left', S_), (21, y, 13, 'canopy_bed', S_), (22, y, 13, 'canopy_bed_right', S_), *[(x, y, 12, 'canopy_bed_rear', S_) for x in (20, 21, 22)], (23, y, 12, 'lacquer_chest', S_), (24, y, 12, 'palace_floor_lamp', S_), (27, y, 12, 'rosewood_table', S_), (27, 68, 12, 'mirror_stand', S_), (27, y, 13, 'drum_stool', N), (28, y, 12, 'lacquer_chest', S_), (29, 68, 12, 'painting_flowers', S_), (33, y, 12, 'cloisonne_vase', S_), (34, 68, 12, 'painting_landscape', S_), (34, y, 13, 'charcoal_brazier', W_), (34, y, 20, 'plum_vase', N), (25, y, 15, 'folding_screen_left', E), (25, y, 14, 'folding_screen_middle', E), (25, y, 13, 'folding_screen_right', E), (28, y, 20, 'flower_tub', N)); both(30, y, 12, 'wardrobe', S_); both(31, y, 12, 'wardrobe', S_); kang(20, 26, y, (19, 20), 'kang_tea_table'); carpet(28, 14, 33, 19, y)
+    A((24, y, 12, 'lacquer_chest', S_), (25, y, 12, 'palace_floor_lamp', S_), (27, y, 12, 'rosewood_table', S_), (27, 68, 12, 'mirror_stand', S_), (27, y, 13, 'drum_stool', N), (28, y, 12, 'lacquer_chest', S_), (29, 68, 12, 'painting_flowers', S_), (33, y, 12, 'palace_mirror', S_), (33, 69, 12, 'palace_mirror_crown', S_), (34, y, 15, 'charcoal_brazier', W_), (34, y, 20, 'plum_vase', N), (25, y, 15, 'folding_screen_left', E), (25, y, 14, 'folding_screen_middle', E), (25, y, 13, 'folding_screen_right', E), (28, y, 20, 'flower_tub', N)); big_bed(20, 12, y); both(30, y, 12, 'wardrobe', S_); both(31, y, 12, 'wardrobe', S_); kang(20, 26, y, (19, 20), 'kang_tea_table'); carpet(28, 14, 33, 19, y)
     A((45, y, 12, 'spinning_wheel', S_), (46, y, 13, 'embroidery_frame', S_), (46, y, 14, 'drum_stool', N), (55, 68, 12, 'painting_flowers', S_), (55, y, 12, 'lacquer_chest', S_), (56, y, 12, 'robe_rack', S_), (58, y, 12, 'robe_rack', S_), (44, y, 20, 'plum_vase', N), (50, y, 20, 'flower_tub', N), (58, y, 16, 'palace_floor_lamp', W_), (46, y, 20, 'wicker_basket', N)); F([(48, y, 12, S('loom', facing=S_)), (49, y, 12, S('loom', facing=S_))]); both(51, y, 12, 'silk_shelf', S_); both(52, y, 12, 'silk_shelf', S_); both(53, y, 12, 'wardrobe', S_); both(54, y, 12, 'wardrobe', S_); kang(52, 58, y, (19, 20), 'kang_go_table'); carpet(49, 14, 54, 18, y)
     lamps([(x, 72, z, 1) for x in (23, 31, 39, 47, 55) for z in (14, 18)]+[(x, 75, 17, -1) for x in (27, 35, 43, 51)])
     # --- the wings and small rooms; west and east have different contents
@@ -330,7 +335,7 @@ def interiors():
             two(5, 77, 'curio_shelf', i); two(5, 78, 'curio_shelf', i)
         lamps([(X(9), 70, z, 0) for z in (69, 77)]+[(X(x), 71, z, 0) for x in (7, 11) for z in (66, 73, 80)])
         part('back_'+s); room('SB-'+s, 'Kamar dayang' if west else 'Ruang tekstil', bx(5, 22, 14, 39), 'Tidur dan istirahat dayang' if west else 'Menjahit dan menyimpan kain'); ph(6)
-        if west: f(*[(5, y, z, 'simple_bed_head', i) for z in (23, 26, 34, 37)], *[(6, y, z, 'simple_bed_foot', i) for z in (23, 26, 34, 37)], *[(5, y, z, 'lacquer_chest', i) for z in (24, 27, 33, 36)], (5, y, 30, 'rosewood_table', i), (5, 67, 30, 'mirror_stand', i), (6, y, 30, 'drum_stool', o), (5, y, 29, 'basin_stand', i), (5, 68, 32, 'painting_flowers', i), (12, y, 23, 'wicker_basket', i), (12, y, 37, 'palace_floor_lamp', i), (10, y, 24, 'rosewood_table', i), (10, 67, 24, 'tea_set', i), (9, y, 24, 'drum_stool', i), (11, y, 24, 'drum_stool', o), (9, y, 36, 'embroidery_frame', i), (9, y, 35, 'drum_stool', S_))
+        if west: f(*[(5, y, z, 'lacquer_chest', i) for z in (24, 27, 33, 36)], (5, y, 30, 'rosewood_table', i), (5, 67, 30, 'mirror_stand', i), (6, y, 30, 'drum_stool', o), (5, y, 29, 'basin_stand', i), (5, 68, 32, 'painting_flowers', i), (12, y, 23, 'wicker_basket', i), (12, y, 37, 'palace_floor_lamp', i), (10, y, 24, 'rosewood_table', i), (10, 67, 24, 'tea_set', i), (9, y, 24, 'drum_stool', i), (11, y, 24, 'drum_stool', o), (9, y, 36, 'embroidery_frame', i), (9, y, 35, 'drum_stool', S_)); F([(X(x), y, z, Q('maid_bed', o, part=t)) for z in (23, 26, 34, 37) for x, t in ((5, 'head'), (6, 'foot'))])
         else:
             F([(X(5), y, z, S('loom', facing=i)) for z in (23, 24)]); f((5, y, 26, 'spinning_wheel', i), (9, y, 25, 'embroidery_frame', i), (8, y, 25, 'drum_stool', i), (9, y, 27, 'embroidery_frame', i), (8, y, 27, 'drum_stool', i), (12, y, 23, 'wicker_basket', i), (12, y, 24, 'wicker_basket', i), (12, y, 37, 'palace_floor_lamp', i), (5, y, 37, 'robe_rack', i), (5, 68, 28, 'painting_flowers', i), (8, y, 35, 'drum_stool', i)); long(9, (34, 35, 36), (('open_scroll', i), (None, 0), ('open_scroll', i)))
             for z in (30, 31, 32, 33): two(5, z, 'silk_shelf', i)
@@ -342,7 +347,7 @@ def interiors():
             [F([(X(5), q, z, Q('medicine_cabinet', i)) for q in (66, 67, 68)]) for z in (58, 59, 60)]; long(5, (54, 55), (('mortar', i), ('writing_set', i))); f(*[(5, 68, z, 'hanging_herbs', i) for z in (54, 55, 56)], (6, y, 61, 'charcoal_brazier', N), (8, y, 53, 'storage_jar', S_), (9, y, 53, 'storage_jar', S_), (5, y, 53, 'water_jar', i), (9, y, 61, 'scroll_jar', N), (6, y, 54, 'drum_stool', o))
         lamps([(X(7), 69, z, 0) for z in (55, 59)])
         part('south_'+s); room('KS-'+s, 'Ruang jaga kasim' if west else 'Gudang perlengkapan', bx(5, 85, 10, 90), 'Jaga gerbang siang dan malam' if west else 'Alat kebersihan dan persediaan'); ph(6)
-        if west: f((5, y, 85, 'simple_bed_head', S_), (5, y, 86, 'simple_bed_foot', S_), (5, y, 89, 'rosewood_table', i), (5, 67, 89, 'go_board', i), (6, y, 89, 'drum_stool', o), (8, y, 89, 'watch_gong', N), (7, y, 85, 'lacquer_chest', S_), (8, y, 85, 'palace_floor_lamp', S_))
+        if west: f((5, y, 89, 'rosewood_table', i), (5, 67, 89, 'go_board', i), (6, y, 89, 'drum_stool', o), (8, y, 89, 'watch_gong', N), (7, y, 85, 'lacquer_chest', S_), (8, y, 85, 'palace_floor_lamp', S_)); F([(X(5), y, z, Q('maid_bed', N, part=t)) for z, t in ((85, 'head'), (86, 'foot'))])
         else: f((5, y, 85, 'storage_jar', i), (5, y, 86, 'storage_jar', i), (5, y, 87, 'broom_rack', i), (5, y, 88, 'wicker_basket', i), (5, y, 89, 'wicker_basket', i), (7, y, 89, 'lacquer_chest', N))
         lamps([(X(7), 69, 87, 3)])
         part('ear_'+s); room('KB-'+s, 'Ruang mandi' if west else 'Gudang pakaian', bx(5, 11, 18, 16), 'Mandi dan mencuci' if west else 'Peti pakaian musiman'); ph(6)
@@ -350,7 +355,7 @@ def interiors():
         else:
             for x in (5, 6, 7, 8): two(x, 11, 'wardrobe', S_)
             for x in (14, 15): two(x, 11, 'silk_shelf', S_)
-            f((10, y, 11, 'robe_rack', S_), (12, y, 11, 'robe_rack', S_), (17, y, 11, 'lacquer_chest', S_), (16, y, 11, 'lacquer_chest', S_), (17, y, 15, 'wicker_basket', N), (5, y, 15, 'lacquer_chest', N), (6, y, 15, 'lacquer_chest', N))
+            f((9, y, 11, 'robe_rack', S_), (13, y, 11, 'robe_rack', S_), (11, y, 11, 'palace_mirror', S_), (11, 68, 11, 'palace_mirror_crown', S_), (17, y, 11, 'lacquer_chest', S_), (16, y, 11, 'lacquer_chest', S_), (17, y, 15, 'wicker_basket', N), (5, y, 15, 'lacquer_chest', N), (6, y, 15, 'lacquer_chest', N))
         lamps([(X(x), 69, 13, 0) for x in (9, 13)]+[(X(x), 69, 13, 3) for x in (6, 16)])
     pair(side)
     room('GB', 'Gerbang Jingrenmen', (37, 89, 42, 94), 'Satu-satunya jalan masuk'); part('gate'); lamps([(37, 70, 92, 0), (41, 70, 92, 0)])
