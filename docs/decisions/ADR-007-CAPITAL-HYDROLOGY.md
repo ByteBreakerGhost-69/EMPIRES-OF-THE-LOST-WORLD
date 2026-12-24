@@ -86,11 +86,20 @@ Ditetapkan pemilik pada 24 Desember 2026 untuk draf ini:
 | Uji ekstrem Sungai Y 64 | **Tetap wajib** |
 | Banjir terbesar yang terukur di Tongzhou, 27 Juli 1939 | 2.200 m³/detik, sebagai acuan ekstrem |
 
-- **Palung kanonis tidak menampung 2.200.** Yang masuk peta dibatasi 250; sisanya dianggap dialihkan di hulu, di luar batas model.
+- **Palung kanonis tidak menampung 2.200.** Yang masuk peta dibatasi 250; sisanya dianggap dialihkan di hulu, di luar peta (bagian 6).
 - Nilai 15 dan 250 adalah keputusan proyek, bukan fakta sejarah. Bentuk gelombangnya asumsi.
 - Lebar, dasar, muka air normal, dan koordinat sungai kanonis tidak berubah.
 
 ![Gelombang banjir](../../QING-IMPERIAL-CAPITAL-STAGE-03-PRD-PACK/QING-IMPERIAL-CAPITAL-STAGE-03-PRD-PACK/15_HYDROLOGY/EAST_RIVER_FLOOD/HYDROGRAPH.svg)
+
+### 6. Pengalihan banjir ekstrem: rekomendasi rancangan, belum disahkan
+Untuk banjir di atas 250 m³/detik, [studi pengalihan](../../QING-IMPERIAL-CAPITAL-STAGE-03-PRD-PACK/QING-IMPERIAL-CAPITAL-STAGE-03-PRD-PACK/15_HYDROLOGY/EXTREME_FLOOD_DIVERSION/EXTREME-FLOOD-DIVERSION-REPORT.md) membandingkan empat alternatif dalam satu neraca air. Yang direkomendasikan adalah **alternatif D, bertingkat**: bendung tanpa pintu di utara peta kota, retensi hulu 61,6 km², lalu dataran banjir timur dan telaga 48,2 km².
+
+- Semuanya di luar peta kota tetapi di dalam batas dunia Java. **Di dunia Bedrock wilayah itu tidak ada**, jadi pengalihan hanya syarat batas.
+- Letak, ukuran, dan ketinggian tanahnya asumsi rancangan, bukan hasil survei dan bukan fakta sejarah.
+- Penerima air sesudah tepi selatan dunia Java tidak ada dalam data proyek.
+
+![Peta pengalihan](../../QING-IMPERIAL-CAPITAL-STAGE-03-PRD-PACK/QING-IMPERIAL-CAPITAL-STAGE-03-PRD-PACK/15_HYDROLOGY/EXTREME_FLOOD_DIVERSION/DIVERSION-MAP.svg)
 
 ### Yang tidak diputuskan di sini
 Bentuk akhir danau, lebar akhir moat, bentuk moat di Wumen, letak sumur dan got jalan, gambar rinci katup ganda, arti aturan ruang bebas jembatan, kedalaman kompleks bawah tanah (ADR-004), dan dinding Jingshan (ADR-008). Keputusan ini bukan izin membangun.
@@ -132,6 +141,8 @@ Bentuk akhir danau, lebar akhir moat, bentuk moat di Wumen, letak sumur dan got 
 - Dengan debit tetap 250, hasilnya 62,66 (24 jam), 62,90 (badai kedua), dan **63,11** (6 jam). Angka itu tetap tercatat.
 - **Kapasitas nominal 306 tidak meluap.** Pada kapasitas 231, sungai meluap 4 sampai 6 jam di ujung utara, ke ladang di barat dan ke luar peta di timur. Tidak ada bangunan bernama yang terkena.
 - **Bila pengalihan 2.200 di luar peta gagal, 130,5 juta m³ harus pergi lewat tepi timur.** Bila lahan di timur tidak bisa menampungnya, seluruh kota terendam.
+- **Studi pengalihan, alternatif D, banjir 2.200:** moat 62,64 dan sungai 63,22 bila pengalihan bekerja, juga pada kapasitas 50% (62,64 dan 63,42). Delapan dari sepuluh skenario wajib terpenuhi.
+- **Dua tidak teratasi.** Bila pengalihan hulu gagal total, sungai naik ke 65,22 dan 156,8 juta m³ melewati tepi timur dalam 168 jam. Bila jalur timur ikut gagal, moat naik ke 64,61 dan seluruh kota terendam.
 - Rincian: [laporan debit dan luapan](../../QING-IMPERIAL-CAPITAL-STAGE-03-PRD-PACK/QING-IMPERIAL-CAPITAL-STAGE-03-PRD-PACK/15_HYDROLOGY/EAST_RIVER_FLOOD/EAST-RIVER-FLOOD-REPORT.md).
 - Rincian: [laporan cadangan banjir](../../QING-IMPERIAL-CAPITAL-STAGE-03-PRD-PACK/QING-IMPERIAL-CAPITAL-STAGE-03-PRD-PACK/15_HYDROLOGY/SYSTEM_C_RESERVE/FLOOD-RESERVE-REPORT.md), [rancangan Sistem C](../../QING-IMPERIAL-CAPITAL-STAGE-03-PRD-PACK/QING-IMPERIAL-CAPITAL-STAGE-03-PRD-PACK/15_HYDROLOGY/SYSTEM_C_FLOOD_RELIEF/SYSTEM-C-DESIGN-REPORT.md), dan [asumsinya](../../QING-IMPERIAL-CAPITAL-STAGE-03-PRD-PACK/QING-IMPERIAL-CAPITAL-STAGE-03-PRD-PACK/15_HYDROLOGY/SYSTEM_C_RESERVE/README.md).
 
@@ -147,7 +158,7 @@ Bentuk akhir danau, lebar akhir moat, bentuk moat di Wumen, letak sumur dan got 
 | 4 | 200 mm dalam 6 jam | **BLOCKER** | 63,18 pada uji Y 64, dan 63,11 bila puncak sungai 250 datang bersamaan. Hanya 62,64 bila puncaknya datang 6 jam sesudah puncak hujan; selang itu asumsi |
 | 5 | Badai kedua saat padang masih berisi | **BLOCKER** | 63,34 pada uji Y 64. Pada gelombang 250: 62,66 untuk hujan 24 jam, tetapi 63,13 untuk hujan 6 jam |
 | 6 | Katup sungai dan redundansinya | **BLOCKER** | 64,00 tanpa cadangan pada uji Y 64; 62,63 pada gelombang 250. Dua katup berurutan di setiap mulut belum digambar |
-| 7 | Kapasitas dan debit Sungai Timur | **BLOCKER** | Debit sudah ditetapkan. Masih terbuka: kapasitas palung yang tidak pasti (231 sampai 365), muka air di hilir peta, serta pengalihan di luar peta dan lahan di timur yang hanya diandaikan |
+| 7 | Kapasitas dan debit Sungai Timur | **BLOCKER** | Debit sudah ditetapkan. Masih terbuka: kapasitas palung yang tidak pasti (231 sampai 365), muka air di hilir peta, serta pengalihan ekstrem. Alternatif D sudah direkomendasikan, tetapi tanahnya belum disurvei, penerima di hilir tidak ada, dan kegagalan hulu total belum teratasi |
 
 **ADR-007 belum selesai.** Mitigasi 1 bergantung pada blocker 6. Syarat mitigasi 3, debit di bawah 99 m³/detik, terpenuhi pada debit normal 15; selama gelombang banjir, W27 menunggu sungai surut. Durasi hujan dan jarak antarbadai tetap keputusan pemilik.
 
@@ -157,7 +168,7 @@ Rincian: [laporan revisi 1](../../QING-IMPERIAL-CAPITAL-STAGE-03-PRD-PACK/QING-I
 - Pengaman banjir memerlukan galian sekitar 9,3 juta blok, ditambah 368.334 blok untuk W24, W27, dan W28 (audit semula menghitung 391.734), dan memakai 18% Perluasan Utara serta 6% Perluasan Selatan. Tidak ada bangunan atau jalan kanonis yang tertimpa.
 - Dua koridor di utara disisakan untuk jalan Deshengmen dan Andingmen, yang letaknya masih perkiraan. W28 memotong koridor Andingmen, jadi jembatannya harus dibangun bersama W28.
 - Air banjir di bawah Y 62,02, sampai 4,39 juta m³, tidak bisa keluar lewat gravitasi dan harus meresap. Sesudah badai rancangan dengan puncak 250, isinya 2,3 juta m³ dan seluruhnya di bawah ambang itu.
-- Banjir sungai di atas 250 m³/detik memerlukan pengalihan di luar peta. Proyek belum merancangnya.
+- Banjir sungai di atas 250 m³/detik memerlukan pengalihan di luar peta. Alternatif D memakai 110 km², atau 44% tanah Java di luar peta kota. Permukiman Java yang direncanakan dan jalan ke utara harus menyesuaikan.
 - Validator proyek hanya menerima muka air Y 62. Shichahai dan reservoir memerlukan perluasan aturan itu.
 - Lima jembatan tetap tidak punya ruang 5 blok di bawah lantainya; jembatan Andingmen menjadi yang keenam.
 - Kompleks bawah tanah tetap memerlukan pengangkatan air.

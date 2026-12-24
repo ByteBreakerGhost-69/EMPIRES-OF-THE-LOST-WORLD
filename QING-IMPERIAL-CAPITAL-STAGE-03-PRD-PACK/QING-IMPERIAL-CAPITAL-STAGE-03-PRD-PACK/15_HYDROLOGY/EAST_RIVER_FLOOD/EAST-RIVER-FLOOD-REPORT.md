@@ -2,6 +2,8 @@
 
 Tanggal: 24 Desember 2026. ADR-007 tetap **Proposed** dan **REQUIRES REVISION**. Rancangan yang diuji: [Sistem C revisi 1](../SYSTEM_C_REVISION_1/REVISION-REPORT.md).
 
+> **Sesudah laporan ini**, pengalihan di luar peta dipelajari tersendiri: [pengalihan banjir ekstrem](../EXTREME_FLOOD_DIVERSION/EXTREME-FLOOD-DIVERSION-REPORT.md). Angka di bawah tidak diubah.
+
 ## 1. Keputusan pemilik
 
 | Parameter | Nilai |

@@ -2,7 +2,7 @@
 
 Tanggal: 23 Desember 2026. Status ADR-007 tetap **Proposed**.
 
-> **Pembaruan 24 Desember 2026.** BLOCKER 1–3 berstatus `MITIGATED IN PROPOSED REVISION — PENDING OWNER REVIEW` di [revisi 1](../SYSTEM_C_REVISION_1/REVISION-REPORT.md). BLOCKER 4–7 tetap terbuka, jadi hasilnya tidak berubah. Pemilik kemudian menetapkan debit sungai: normal 15 dan puncak 250 m³/detik ([hasilnya](../EAST_RIVER_FLOOD/EAST-RIVER-FLOOD-REPORT.md)). Dua pernyataan di bawah sudah dikoreksi: harga penghapusan O1–O3, dan kapasitas W24 dan W27.
+> **Pembaruan 24 Desember 2026.** BLOCKER 1–3 berstatus `MITIGATED IN PROPOSED REVISION — PENDING OWNER REVIEW` di [revisi 1](../SYSTEM_C_REVISION_1/REVISION-REPORT.md). BLOCKER 4–7 tetap terbuka, jadi hasilnya tidak berubah. Pemilik kemudian menetapkan debit sungai: normal 15 dan puncak 250 m³/detik ([hasilnya](../EAST_RIVER_FLOOD/EAST-RIVER-FLOOD-REPORT.md)). Banjir ekstrem punya [rekomendasi pengalihan](../EXTREME_FLOOD_DIVERSION/EXTREME-FLOOD-DIVERSION-REPORT.md), tetapi BLOCKER 7 belum selesai. Dua pernyataan di bawah sudah dikoreksi: harga penghapusan O1–O3, dan kapasitas W24 dan W27.
 
 ## Hasil: REQUIRES REVISION
 
@@ -290,7 +290,7 @@ Baris 100 mm di daftar konflik adalah saran lama yang tidak ikut diperbarui. **Y
 - [ ] Durasi badai rancangan: 24 jam saja, atau juga 6 jam. Dan jarak antarbadai
 - [x] Debit Sungai Timur sendiri: normal 15, puncak 250 (24 Desember 2026)
 - [ ] Muka air di hilir peta, sekarang diandaikan tetap Y 62
-- [ ] Pengalihan banjir di atas 250 m³/detik di luar peta
+- [ ] Pengalihan banjir di atas 250 m³/detik di luar peta. [Alternatif D](../EXTREME_FLOOD_DIVERSION/EXTREME-FLOOD-DIVERSION-REPORT.md) direkomendasikan; lahan, penerima di hilir, dan batas Bedrock belum diputuskan
 - [ ] Dua katup berurutan di W17, W21, D05, I1b, I03, W24, dan W27
 - [ ] Dua saluran tertutup halaman Shouhuang masuk ADR-008
 - [ ] Pelimpah kedua untuk reservoir

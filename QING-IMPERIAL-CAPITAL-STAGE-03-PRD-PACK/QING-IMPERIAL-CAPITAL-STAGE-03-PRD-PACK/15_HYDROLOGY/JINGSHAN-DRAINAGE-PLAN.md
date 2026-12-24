@@ -9,6 +9,7 @@ Status: **PROPOSED**. Tata ruang Alternatif 2 tidak diubah. Dinding mengikuti [r
 - **Moat di atas Y 63 menutup keluaran.** Dengan cadangan banjir terbaru, badai rancangan hanya mencapai 62,69 dan hujan 300 mm 62,92, jadi keluaran tetap terbuka.
 - **Koreksi: keluaran juga terhalang tanpa ada komponen yang gagal.** Hujan 200 mm dalam 6 jam membawa moat ke 63,19 selama 3 jam, dan badai kedua ke 63,34 selama 27 jam. Versi sebelumnya menulis bahwa ini hanya terjadi bila pengaman gagal; itu salah.
 - Dengan gelombang Sungai Timur berpuncak 250 m³/detik: moat 62,55 pada badai rancangan, jadi keluaran terbuka; 63,11 selama 2,1 jam bila puncaknya bersamaan dengan hujan 6 jam ([laporan](EAST_RIVER_FLOOD/EAST-RIVER-FLOOD-REPORT.md), bagian 10).
+- Pada banjir ekstrem 2.200 m³/detik dengan [pengalihan alternatif D](EXTREME_FLOOD_DIVERSION/EXTREME-FLOOD-DIVERSION-REPORT.md): moat 62,64, keluaran terbuka. Bila pengalihan hulu dan jalur timur gagal bersamaan, moat 64,61 dan keluaran tertutup 87,7 jam.
 - Bila komponen gagal: 63,27 (kedua petak utara), 63,50 (pintu X2 di rancangan lama; di revisi 1 hanya bila sambungannya tersumbat penuh), dan 64,00 (katup sungai). Pintu satu arah **wajib**, bukan pelengkap.
 - **Air tertampung di saluran kaki.** Saat keluaran terhalang, muka air saluran naik sampai paling tinggi 63,77 pada kegagalan yang diuji, di bawah tepi Y 64. Rincian: [audit akhir](SYSTEM_C_FINAL_REVIEW/ADR-007-DECISION-READINESS-REPORT.md) bagian 6.
 - Angka lama, 63,43 dan keluaran tertutup 15–31 jam, berasal dari sebelum pengaman banjir ditambahkan.

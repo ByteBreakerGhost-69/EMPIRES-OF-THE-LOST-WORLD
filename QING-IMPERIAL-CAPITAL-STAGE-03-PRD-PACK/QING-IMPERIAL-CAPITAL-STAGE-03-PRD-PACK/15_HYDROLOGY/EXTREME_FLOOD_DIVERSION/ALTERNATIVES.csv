@@ -1,0 +1,5 @@
+﻿alternative,name,peak_diverted_m3s,diverted_Mm3,hours_diverting,levels,storage_to_Y64_Mm3,outer_level_max,kept_outside_after_168h_Mm3,left_by_canal_Mm3,left_by_lake_spill_Mm3,left_by_river_Mm3,land_km2,digging_if_ground_is_Y64_Mm3,required_cases_kept_of_10,cases_kept,cases_with_moat_above_63
+A,Dataran banjir timur dan telaga,1987,191.6,77,"mercu 63,2; tanah 61,5 sampai 60",165.4,63.72,87.4,0.0,114.0,72.3,48.2,165.4,4,01 02 08 10,05 07 09 12
+B,Kanal pengalih besar,1992,193.7,77,"mercu 63,2; dasar 57",0,63.49,0.0,195.6,0.0,70.2,9.0,63.0,4,01 02 08 10 11 12,07
+C,Retensi di hulu,1996,190.5,71,"mercu 63,2; tanah 60,5",215.6,63.79,178.0,0.0,0.0,106.3,61.6,215.6,6,01 02 03 05 08 10,07
+D,"Bertingkat: retensi hulu, lalu dataran timur",2006,194.4,77,"mercu 63,2 lalu 63,5; tanah 61,5 sampai 60",381.0,63.24,203.8,0.0,0.0,81.7,109.8,381.0,8,01 02 03 05 06 08 09 10 11,07

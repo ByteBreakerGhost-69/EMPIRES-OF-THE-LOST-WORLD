@@ -12,6 +12,8 @@ Status: **PROPOSED**. 23 Desember 2026, versi rekonsiliasi. Pemilik sudah memili
 | 3b | X2, klep O1–O3, serta W24, W27, dan W28 | `MITIGATED IN PROPOSED REVISION — PENDING OWNER REVIEW`. Lihat [revisi 1](SYSTEM_C_REVISION_1/REVISION-REPORT.md) |
 | 3c | **BLOCKER ADR-007 yang terbuka:** hujan 200 mm dalam 6 jam, badai kedua, katup sungai dan redundansinya, kapasitas Sungai Timur dan pengalihan banjirnya | Keputusan pemilik; lihat audit akhir, bagian 13 |
 | 3d | Debit Sungai Timur | **Ditetapkan pemilik, 24 Desember 2026:** normal 15 dan puncak 250 m³/detik; uji Sungai Y 64 tetap wajib. Lihat [laporan debit](EAST_RIVER_FLOOD/EAST-RIVER-FLOOD-REPORT.md) |
+| 3e | Banjir di atas 250 m³/detik dan batas luar peta | Alternatif D direkomendasikan, **belum disahkan**. Perlu keputusan tentang lahan 110 km² di dunia Java, penerima di hilir, dan batas Bedrock. Lihat [studi pengalihan](EXTREME_FLOOD_DIVERSION/EXTREME-FLOOD-DIVERSION-REPORT.md) |
+| 3f | Lahan pengalihan bertabrakan dengan rencana 24–36 permukiman Java yang belum punya koordinat | Tempatkan permukiman di luar lahan itu, atau di atas Y 65 |
 | 4 | Lima jembatan tidak bisa memenuhi ruang bebas 5 blok | Pengecualian untuk lantai rendah tanpa perahu |
 | 5 | Dinding Jingshan di ADR-008 gagal pada daya dukung | Sudah direvisi menjadi dinding bertangga; penurunan dan survei tanah masih **BLOCKER** |
 | 6 | Halaman Shouhuang belum punya drainase di ADR-008 | Tambahkan dua saluran tertutup |
@@ -45,7 +47,7 @@ Status: **PROPOSED**. 23 Desember 2026, versi rekonsiliasi. Pemilik sudah memili
 | Moat kota timur laut tersumbat penuh | Moat 63,13 | Jeruji, pemeriksaan sebelum musim hujan |
 | Debit sungai di atas 99 m³/detik sesudah badai | Petak utara tidak bisa dikosongkan lewat W27 | Debit normal 15 memenuhi syarat; W27 menunggu sungai surut |
 | Sungai melewati kapasitasnya, 231 sampai 365 m³/detik | Luapan mulai di ujung utara; pada Y 64,3 seluruh kota tergenang 29 cm | Puncak rancangan 250; sisanya dialihkan di luar peta |
-| Pengalihan banjir 2.200 di luar peta gagal | 130,5 juta m³ harus pergi ke timur; bila tidak bisa, seluruh kota terendam | Belum dirancang; perlu keputusan |
+| Pengalihan banjir 2.200 di luar peta gagal | 130,5 juta m³ dalam 42 jam, atau 156,8 dalam 168 jam, harus pergi ke timur; bila tidak bisa, seluruh kota terendam | Alternatif D sebagai rekomendasi; kegagalan total belum teratasi |
 | Puncak sungai bersamaan dengan hujan 6 jam | Moat 63,11 | Selang waktunya asumsi; tetap BLOCKER |
 | Got jalan tersumbat | Sebagian besar jalan basah | Jalur perawatan dan jeruji |
 | Lumpur, karena air bergerak sangat lambat | Kanal mendangkal | Jadwal pengerukan |
