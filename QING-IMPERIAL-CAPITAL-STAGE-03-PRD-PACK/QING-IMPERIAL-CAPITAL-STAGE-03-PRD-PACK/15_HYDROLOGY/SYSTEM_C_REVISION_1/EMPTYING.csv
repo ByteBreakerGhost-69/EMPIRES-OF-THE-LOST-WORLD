@@ -1,0 +1,7 @@
+﻿river_own_flow_m3s,W28_open,river_level_at_W24,river_level_at_W27,W24_first_m3s,W27_first_m3s,W28_most_m3s,south_hours_to_62_1,east_hours_to_62_1,west_hours_to_62_1,south_end,east_end,west_end,W24_Mm3,W27_Mm3,W28_Mm3,left_above_floor_Mm3,unbooked_m3
+0,ya,62.0,62.0,17.4,6.5,3.1,27.2,38.1,38.5,62.02,62.02,62.02,0.485,0.444,0.226,4.39,0
+30,ya,62.0,62.03,17.4,6.5,3.1,27.2,38.3,38.8,62.02,62.02,62.02,0.485,0.444,0.226,4.39,0
+75,ya,62.02,62.17,17.4,5.6,2.6,27.3,tidak tercapai,tidak tercapai,62.02,62.17,62.17,0.485,0.239,0.121,4.6,0
+100,ya,62.04,62.29,17.3,3.5,1.6,28.0,tidak tercapai,tidak tercapai,62.02,62.27,62.27,0.485,0.101,0.051,4.73,0
+150,ya,62.1,62.61,17.0,0.0,0,34.2,tidak tercapai,tidak tercapai,62.07,62.34,62.34,0.446,0.0,0.0,4.87,0
+0,tidak,62.0,62.0,17.4,6.5,0,27.2,18.6,tidak tercapai,62.02,62.02,62.34,0.485,0.219,0.0,4.62,0

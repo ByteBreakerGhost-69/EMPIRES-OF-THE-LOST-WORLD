@@ -4,7 +4,7 @@ Status: **PROPOSED**. 23 Desember 2026. Pemilik memilih "perbesar cadangan" seba
 
 **Hasil ini tidak membuktikan bahwa kota bebas banjir.** Hujan, limpasan, tanah, dan debit adalah asumsi, dan tidak ada yang diuji di Minecraft.
 
-> **Audit akhir menemukan cacat di rancangan ini**, antara lain pintu X2, klep O1–O3, dan saluran pengosongan. Baca bersama [laporan kesiapan ADR-007](../SYSTEM_C_FINAL_REVIEW/ADR-007-DECISION-READINESS-REPORT.md).
+> **Audit akhir menemukan cacat di rancangan ini**, antara lain pintu X2, klep O1–O3, dan saluran pengosongan. Pintu X2, O1–O3, W24, dan W27 di laporan ini **digantikan dalam draf** oleh [revisi 1](../SYSTEM_C_REVISION_1/REVISION-REPORT.md). Hasilnya disimpan sebagai riwayat. Lihat juga [laporan kesiapan ADR-007](../SYSTEM_C_FINAL_REVIEW/ADR-007-DECISION-READINESS-REPORT.md).
 
 ## Ringkasan
 

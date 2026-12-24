@@ -2,6 +2,8 @@
 
 Tanggal: 23 Desember 2026. Status ADR-007 tetap **Proposed**.
 
+> **Pembaruan 24 Desember 2026.** BLOCKER 1–3 berstatus `MITIGATED IN PROPOSED REVISION — PENDING OWNER REVIEW` di [revisi 1](../SYSTEM_C_REVISION_1/REVISION-REPORT.md). BLOCKER 4–7 tetap terbuka, jadi hasilnya tidak berubah. Dua pernyataan di bawah sudah dikoreksi: harga penghapusan O1–O3, dan kapasitas W24 dan W27.
+
 ## Hasil: REQUIRES REVISION
 
 **Sistem C belum layak disahkan.** Pada badai rancangan, dengan semua komponen bekerja, batas Y 63 terjaga (62,69). Tetapi satu pintu yang tidak terbuka, satu klep yang macet, badai kedua, atau hujan yang sama dalam 6 jam sudah melewatinya.
@@ -82,6 +84,8 @@ Ketiganya pernah disebut "pelimpah tetap tanpa pintu". **Sebutan itu menyesatkan
 - **Klep bocor 1%** menghasilkan 62,73, dan **5%** menghasilkan **63,47**. Pada 223 blok klep, kebocoran akibat sampah atau lumpur wajar terjadi.
 - Perawatannya berarti sekitar 23 klep selebar 10 blok yang harus diperiksa sebelum setiap musim hujan.
 
+> **Koreksi, 24 Desember 2026.** Tabel di bawah hanya memuat badai pertama. Pada badai kedua dengan semua pintu tertutup dan sungai Y 62, penghapusan menaikkan moat dari 62,77 ke **63,32**.
+
 **Saran: hapus ketiganya.** Manfaatnya hanya 0,07 sampai 0,17 blok, dan hanya saat pintu tertutup dan sungai rendah:
 
 | Pintu tertutup, sungai Y 62 | Dengan O1–O3 | Tanpa |
@@ -95,7 +99,9 @@ Ketiganya pernah disebut "pelimpah tetap tanpa pintu". **Sebutan itu menyesatkan
 
 Di model, W24 dan W27 hanya berupa panjang tanpa jalur. **Petak utara barat bahkan tidak punya keluaran sama sekali**, karena kedua petak dihitung sebagai satu badan air.
 
-| Rute usulan, koordinat lokal | Panjang | Dasar | Kapasitas awal | Sampai Y 62,1 | Benturan |
+> **Koreksi, 24 Desember 2026.** Kapasitas di tabel adalah kapasitas salurannya. Ambang di hulu membatasi debitnya menjadi **17,9 m³/detik** di W24 dan **6,5** di W27; waktunya memang sudah dihitung dengan ambang itu. W28 kemudian diubah menjadi lebar 9 dengan dasar Y 60.
+
+| Rute usulan, koordinat lokal | Panjang | Dasar | Kapasitas saluran | Sampai Y 62,1 | Benturan |
 |---|---|---|---|---|---|
 | W24: (2380, 8100) → (2380, 8310) → (4707, 8310) | 2.537 | Y 58 | 123 m³/detik | 27,5 jam | Tidak ada; 29,5 blok dari B1 |
 | W27: (4440, 1000) → (4752, 1000) | 312 | Y 58 | 240 | 38,2 jam | Tidak ada; 285 dari kanal irigasi |

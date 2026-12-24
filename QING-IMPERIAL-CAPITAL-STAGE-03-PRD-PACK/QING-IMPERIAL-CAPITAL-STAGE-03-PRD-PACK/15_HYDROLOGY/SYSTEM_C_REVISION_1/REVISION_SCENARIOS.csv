@@ -1,0 +1,50 @@
+﻿id,scenario,moat_before,moat_after,reserve_after,limit_63_kept,hours_above_63,lakes,south_meadow,east_meadow,west_meadow,wet_forbidden_city_pct,wet_imperial_city_pct,wet_inner_city_pct,wet_outer_city_pct,wet_expansion_pct,named_places_wet,from_river_Mm3,balance_error,earlier_run
+N01,"200 mm, sungai Y 64 (badai rancangan)",62.69,62.69,0.31,ya,0.0,62.69,62.64,62.34,62.34,0.0,0.0,0.0,0.0,12.2,0,0.0,2e-14,M02
+N02,"200 mm, semua pintu tertutup, sungai Y 62",62.62,62.69,0.31,ya,0.0,62.69,62.63,62.33,62.33,0.0,0.0,0.0,0.0,3.8,0,0.0,7e-15,M01
+N03,"100 mm, semua pintu tertutup, sungai Y 62",62.48,62.48,0.52,ya,0.0,62.5,61.52,61.27,61.27,0.0,0.0,0.0,0.0,1.4,0,0.0,2e-14,M05
+N04,"300 mm, sungai Y 64",62.92,62.92,0.08,ya,0.0,62.92,63.27,62.92,62.92,1.2,0.0,0.0,1.8,17.8,3,0.0,9e-15,M08
+N05,"300 mm, semua pintu tertutup, sungai Y 62",62.73,62.91,0.09,ya,0.0,62.91,63.24,62.91,62.91,1.2,0.0,0.0,1.8,5.5,3,0.0,1e-14,M07
+N06,"200 mm dalam 6 jam, sungai Y 64",63.19,63.18,-0.18,TIDAK,3.0,63.18,62.66,62.27,62.27,6.8,0.0,0.7,5.6,53.7,4,0.0,2e-14,M09
+N07,"Badai kedua 200 mm, padang masih berisi sampai Y 62",63.34,63.34,-0.34,TIDAK,26.7,63.34,63.37,63.34,63.34,0.0,0.0,0.0,0.0,12.2,0,0.0,1e-14,F30
+N08,"Badai kedua 100 mm, padang masih berisi sampai Y 62",62.77,62.77,0.23,ya,0.0,62.77,62.78,62.77,62.77,0.0,0.0,0.0,0.0,2.9,0,0.0,3e-14,F31
+N09,Limpasan 20% lebih besar,62.76,62.75,0.25,ya,0.0,62.75,62.86,62.53,62.53,0.0,0.0,0.0,0.9,14.4,3,0.0,4e-15,M10
+N10,"200 mm, pintu terbuka, sungai Y 62",62.3,62.3,0.7,ya,0.0,62.5,60.31,60.22,60.22,0.0,0.0,0.0,0.0,3.8,0,0.0,2e-09,M22
+N11,"50 mm, pintu terbuka, sungai Y 62",62.3,62.3,0.7,ya,0.0,62.5,60.08,60.06,60.06,0.0,0.0,0.0,0.0,0.0,0,0.0,9e-09,M23
+N12,"200 mm, pintu sungai terbuka, debit sungai 150 m3/detik",62.52,62.52,0.48,ya,0.0,62.52,60.43,61.47,61.47,0.0,0.0,0.0,0.0,3.8,0,0.0,1e-09,R02
+N13,"200 mm dalam 6 jam, pintu sungai terbuka, debit sungai 150",62.94,62.93,0.07,ya,0.0,62.93,60.71,61.42,61.42,6.4,0.0,0.7,5.6,43.3,4,0.0,7e-10,R05
+N14,Sungai tetap Y 64 empat hari sesudah hujan,62.69,62.69,0.31,ya,0.0,62.69,62.76,62.48,62.48,0.0,0.0,0.0,0.0,12.2,0,0.0,6e-14,F32
+N15,"Terburuk yang masuk akal: sungai naik ke Y 64 lalu surut, mulut dan got setengah tersumbat",62.68,62.68,0.32,ya,0.0,62.68,62.55,62.18,62.18,0.0,0.0,0.0,0.0,5.3,0,0.0,8e-11,M04
+N16,"Badai kedua 200 mm, pintu tertutup, sungai Y 62, tanpa O1-O3",,63.32,-0.32,TIDAK,26.7,63.32,63.35,63.32,63.32,0.0,0.0,0.0,0.0,3.8,0,0.0,3e-15,
+N17,"Pembanding: badai kedua yang sama, dengan O1-O3",,62.77,0.23,ya,0.0,62.77,63.31,62.9,62.9,0.0,0.0,0.0,0.0,3.8,0,0.0,8e-15,
+N18,"Badai kedua 200 mm, hanya W21 masih terbuka, sungai Y 62, tanpa O1-O3",,62.3,0.7,ya,0.0,62.5,63.22,62.44,62.44,0.0,0.0,0.0,0.0,3.8,0,0.0,3e-12,
+N19,"Badai kedua 200 mm, hanya satu dari lima bukaan W21 masih terbuka, tanpa O1-O3",,62.3,0.7,ya,0.0,62.5,63.22,62.45,62.45,0.0,0.0,0.0,0.0,3.8,0,0.0,4e-12,
+N33,"Pembanding: badai kedua, pintu tertutup, sungai Y 62, hanya O2 dipertahankan",,62.94,0.06,ya,0.0,62.94,63.33,63.02,63.02,0.0,0.0,0.0,0.0,3.8,0,0.0,3e-14,
+N34,"Pembanding: satu klep O2 macet, hanya O2 dipertahankan",,63.38,-0.38,TIDAK,17.8,63.38,63.38,63.38,63.38,0.0,0.0,0.0,0.0,12.2,0,4.543,1e-14,
+N35,"Badai kedua 100 mm, pintu tertutup, sungai Y 62, tanpa O1-O3",,62.76,0.24,ya,0.0,62.76,62.77,62.76,62.76,0.0,0.0,0.0,0.0,1.4,0,0.0,1e-14,
+N20,Sambungan X2 tersumbat tiga perempat,62.71,62.71,0.29,ya,0.0,62.71,62.64,62.34,62.34,0.0,0.0,0.0,0.0,12.2,0,0.0,3e-15,F03
+N21,Kedua lengan X2 tertutup penuh,63.5,63.5,-0.5,TIDAK,31.0,63.5,62.43,61.92,61.92,0.0,0.0,0.0,0.0,12.2,0,0.0,2e-14,F01
+N22,Lengan utara tertutup penuh: moat kota timur laut terputus,63.13,63.13,-0.13,TIDAK,28.5,63.13,63.17,60.85,60.85,0.0,0.0,0.0,0.0,12.2,0,0.0,3e-15,F05
+N23,Lengan selatan tertutup penuh: kedua jalur selatan terputus,62.77,62.77,0.23,ya,0.0,62.77,62.33,62.52,62.52,0.0,0.0,0.0,0.0,12.2,0,0.0,7e-15,M13
+N24,Satu jalur selatan gagal,62.72,62.71,0.29,ya,0.0,62.71,62.57,62.39,62.39,0.0,0.0,0.0,0.0,12.2,0,0.0,7e-15,M11
+N25,Masukan petak timur gagal,62.85,62.8,0.2,ya,0.0,62.8,62.81,62.16,62.16,0.0,0.0,0.0,0.0,12.2,0,0.0,7e-15,M27
+N26,Masukan petak barat gagal,62.85,62.8,0.2,ya,0.0,62.8,62.81,62.16,62.16,0.0,0.0,0.0,0.0,12.2,0,0.0,7e-15,M27
+N27,Kedua petak utara gagal,63.27,63.27,-0.27,TIDAK,29.5,63.27,63.28,60.23,60.23,0.0,0.0,0.0,0.0,28.5,0,0.0,4e-12,M14
+N28,W28 tersumbat penuh,,62.69,0.31,ya,0.0,62.69,62.64,62.34,62.34,0.0,0.0,0.0,0.0,12.2,0,0.0,2e-14,
+N29,Semua kanal kasar oleh lumpur dan tanaman,62.72,62.71,0.29,ya,0.0,62.71,62.67,62.32,62.32,0.0,0.0,0.0,0.0,12.2,0,0.0,3e-15,F07
+N30,Semua got jalan tersumbat,62.62,62.62,0.38,ya,0.0,62.62,62.49,62.2,62.2,74.7,41.2,81.3,83.9,68.8,31,0.0,7e-15,F08
+N40,"Satu bukaan W17 macet, pintu cadangan 2 jam",62.78,62.77,0.23,ya,0.0,62.76,62.79,62.63,62.63,0.0,0.0,0.0,0.0,12.2,0,1.112,3e-16,M19
+N41,"Satu bukaan W17 macet, tanpa cadangan",64.0,64.0,-1.0,TIDAK,38.3,64.0,64.0,64.0,64.0,0.0,0.0,0.0,0.0,16.0,0,8.203,8e-11,M20
+N42,"W17 macet penuh, pintu cadangan 2 jam",63.55,63.52,-0.52,TIDAK,26.5,63.5,63.18,63.15,63.15,0.0,0.0,0.0,0.0,12.2,0,3.412,2e-15,M21
+N43,"Satu bukaan W21 macet, pintu cadangan 2 jam",,62.77,0.23,ya,0.0,62.77,62.8,62.64,62.64,0.0,0.0,0.0,0.0,12.2,0,1.158,5e-15,
+N44,"Satu bukaan W21 macet, tanpa cadangan",64.0,64.0,-1.0,TIDAK,38.3,64.0,64.0,64.0,64.0,29.2,0.0,0.0,0.0,16.8,0,8.315,8e-11,F27
+N45,"Satu bukaan W21 macet tanpa cadangan, kedua lengan X2 ditutup balok",,64.0,-1.0,TIDAK,31.2,64.0,64.0,64.0,64.0,0.0,0.0,0.0,0.0,16.8,0,8.268,1e-10,
+N46,"Tanpa hujan: satu bukaan W21 macet, sungai Y 64, X2 terbuka",,64.0,-1.0,TIDAK,37.5,64.0,64.0,64.0,64.0,0.0,0.0,0.0,0.0,0.0,0,13.081,1e-10,
+N47,"Tanpa hujan: satu bukaan W21 macet, sungai Y 64, X2 ditutup balok",,64.0,-1.0,TIDAK,15.5,64.0,64.0,64.0,64.0,0.0,0.0,0.0,0.0,0.0,0,13.047,9e-13,
+N48,"Tanpa hujan, sungai Y 64, semua katup bekerja",,62.31,0.69,ya,0.0,62.5,60.02,60.15,60.15,0.0,0.0,0.0,0.0,0.0,0,0.0,1e-14,
+N49,"Tanpa hujan: satu bukaan W21 macet, pintu cadangan 2 jam, X2 terbuka",,62.76,0.24,ya,0.0,62.75,60.39,60.77,60.77,0.0,0.0,0.0,0.0,0.0,0,1.161,1e-13,
+N50,"W24 dan W27 dibiarkan terbuka, katupnya bekerja",,62.69,0.31,ya,0.0,62.69,62.64,62.34,62.34,0.0,0.0,0.0,0.0,12.2,0,0.0,2e-14,
+N52,"W27 terbuka, kedua katupnya macet",63.18,63.15,-0.15,TIDAK,27.8,63.15,63.16,64.0,64.0,0.0,0.0,0.0,0.0,13.2,0,4.746,5e-13,F26
+N53,"W24 terbuka, kedua katupnya macet",62.77,62.76,0.24,ya,0.0,62.76,64.0,62.5,62.5,0.0,0.0,0.0,0.0,52.4,0,3.024,2e-11,F25
+N54,"W24 dan W27 terbuka, sungai Y 62",,62.3,0.7,ya,0.0,62.5,60.31,60.22,60.22,0.0,0.0,0.0,0.0,3.8,0,0.0,2e-09,
+N60,Langkah waktu setengah,62.69,62.69,0.31,ya,0.0,62.69,62.64,62.34,62.34,0.0,0.0,0.0,0.0,12.2,0,0.0,3e-15,M25
+N61,Sel 100 blok,62.69,62.69,0.31,ya,0.0,62.69,62.64,62.33,62.33,1.1,0.0,0.0,0.0,5.3,0,0.0,1e-14,M26

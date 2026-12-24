@@ -18,6 +18,9 @@ Status: **PROPOSED**. Semua ukuran dalam blok.
 | Air Emas Dalam | 9 | 62,21 | 58 |
 | Irigasi dan taman | 9 | 62,11–62,20 | 57 |
 | Jalur limpasan darurat W22 dan W25 | 21 | Kering saat normal, ambang 62,2 | 57 |
+| Sambungan X2, dua lengan tanpa pintu (revisi 1) | 21 dan 21 | 62,11 | 57 |
+| Saluran pengosongan W24 dan W27 (revisi 1) | 21 | Ambang 62,02; di hilirnya setinggi sungai | 58 |
+| Penghubung petak utara W28 (revisi 1) | 9 | Kering saat normal | 60 |
 
 Dasar dan dinding dilapisi batu 1 blok. Setiap tepi punya jalur perawatan 5 blok. Dasar setiap ruas datar; airnya bergerak karena muka air turun di ambang.
 

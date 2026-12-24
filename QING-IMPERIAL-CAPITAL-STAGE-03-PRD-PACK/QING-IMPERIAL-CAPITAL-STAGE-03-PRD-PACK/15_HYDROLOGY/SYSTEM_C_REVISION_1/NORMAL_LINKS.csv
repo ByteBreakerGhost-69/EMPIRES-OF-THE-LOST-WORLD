@@ -1,0 +1,35 @@
+﻿link,from,to,before_l_s,after_l_s
+W02,Reservoir Barat Laut,Pintu air barat laut,1420.4,1420.4
+W03,Pintu air barat laut,Jishuitan,915.8,915.8
+W04,Jishuitan,Houhai,910.3,910.3
+W05,Houhai,Qianhai,901.3,901.3
+W06,Qianhai,Beihai,574.6,574.6
+W07,Beihai,Zhonghai,292.5,292.5
+W08,Zhonghai,Nanhai,274.6,274.6
+W09,Beihai,"Moat istana, sisi barat",267.3,267.3
+W10,"Moat istana, sisi barat",Air Emas Dalam,92.2,92.2
+W10b,Air Emas Dalam,"Moat istana, sisi timur",90.0,90.0
+X1,"Moat istana, sisi barat","Moat istana, sisi timur",63.5,63.5
+W11,"Moat istana, sisi barat","Air Emas Luar, hulu",92.2,92.2
+W12,"Moat istana, sisi timur","Air Emas Luar, hilir",134.1,134.1
+W13,Nanhai,"Air Emas Luar, hulu",267.0,267.0
+W14,"Air Emas Luar, hulu","Air Emas Luar, hilir",358.5,358.5
+W15,Qianhai,"Yuhe, hulu",320.2,320.2
+W15b,"Yuhe, hulu",Yuhe hilir dan kanal buangan utama,227.4,227.4
+W16,"Air Emas Luar, hilir",Yuhe hilir dan kanal buangan utama,490.0,490.0
+W17,Yuhe hilir dan kanal buangan utama,Sungai Timur,799.7,824.9
+G01,"Yuhe, hulu",Lingkar Taman Timur,87.5,87.5
+G02,Lingkar Taman Timur,Yuhe hilir dan kanal buangan utama,85.3,85.3
+W18,Pintu air barat laut,Moat kota barat dan selatan,226.1,226.1
+W19,Pintu air barat laut,Moat kota utara,278.1,278.1
+W20,Moat kota barat dan selatan,Moat kota timur,212.6,212.6
+W21,Moat kota timur,Sungai Timur,476.0,450.7
+D03,"Drainase selatan, barat","Drainase selatan, timur",96.7,96.7
+D04,"Drainase selatan, timur",Kolam pengendap selatan,190.7,190.7
+D05,Kolam pengendap selatan,Sungai Timur,128.1,128.1
+I01,Reservoir Barat Laut,Irigasi utara,208.4,208.4
+I1b,Irigasi utara,Sungai Timur,204.6,204.6
+I02,Reservoir Barat Laut,Irigasi selatan,360.1,360.1
+I03,Irigasi selatan,Sungai Timur,351.3,351.3
+X2,Yuhe hilir dan kanal buangan utama,Moat kota timur,-0.0,-25.2
+W19b,Moat kota utara,Moat kota timur,270.9,270.9

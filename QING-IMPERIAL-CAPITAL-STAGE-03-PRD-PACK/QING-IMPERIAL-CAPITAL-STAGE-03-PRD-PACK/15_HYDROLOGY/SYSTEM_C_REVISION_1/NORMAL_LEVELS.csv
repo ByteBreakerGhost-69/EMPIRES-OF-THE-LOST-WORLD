@@ -1,0 +1,28 @@
+﻿node,name,before,after
+R1,Reservoir Barat Laut,64.002,64.002
+J1,Pintu air barat laut,63.003,63.003
+S1,Jishuitan,63.003,63.003
+S2,Houhai,63.003,63.003
+S3,Qianhai,63.003,63.003
+L1,Beihai,62.502,62.502
+L2,Zhonghai,62.502,62.502
+L3,Nanhai,62.502,62.502
+MW,"Moat istana, sisi barat",62.303,62.303
+IG,Air Emas Dalam,62.206,62.206
+ME,"Moat istana, sisi timur",62.206,62.206
+J2,"Air Emas Luar, hulu",62.105,62.107
+J3,"Air Emas Luar, hilir",62.105,62.107
+JY,"Yuhe, hulu",62.204,62.204
+J4,Yuhe hilir dan kanal buangan utama,62.105,62.107
+G1,Lingkar Taman Timur,62.204,62.204
+J5,Moat kota barat dan selatan,62.108,62.107
+J6,Moat kota timur,62.108,62.107
+J7,"Drainase selatan, barat",62.093,62.093
+J8,"Drainase selatan, timur",62.093,62.093
+B1,Kolam pengendap selatan,62.093,62.093
+J9,Irigasi selatan,62.108,62.108
+JN,Irigasi utara,62.105,62.105
+T1,Padang tahan banjir selatan,60.0,60.0
+J10,Moat kota utara,62.108,62.107
+T2,"Padang utara, petak timur",60.0,60.0
+T3,"Padang utara, petak barat",60.0,60.0

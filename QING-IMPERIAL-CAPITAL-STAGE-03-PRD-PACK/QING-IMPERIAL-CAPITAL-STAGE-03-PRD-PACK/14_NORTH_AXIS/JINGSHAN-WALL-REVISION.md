@@ -77,7 +77,7 @@ Geser / guling / daya dukung. Sudut geser tanah 30°.
 | **200 mm dalam 6 jam, tanpa kegagalan** | 63,19 | **Terhalang 3 jam** |
 | Kedua petak utara gagal | 63,27 | **Terhalang** |
 | Badai kedua, padang masih berisi | 63,34 | **Terhalang** |
-| Pintu X2 tidak terbuka | 63,50 | **Terhalang** |
+| Pintu X2 tidak terbuka (rancangan lama), atau sambungannya tersumbat penuh (revisi 1) | 63,50 | **Terhalang** |
 | Katup sungai macet | 64,00 | **Terhalang**, moat rata tanah |
 
 Semuanya di dalam rentang yang diperiksa. Tanah jenuh dengan moat 63,27 dan 64,00 diuji kemudian dan juga memenuhi patokan ([tabel](../15_HYDROLOGY/SYSTEM_C_FINAL_REVIEW/JINGSHAN_WALL_STATES.csv)). **Itu tidak menghapus kegagalan pengaman banjirnya.** Pintu satu arah tetap wajib.
