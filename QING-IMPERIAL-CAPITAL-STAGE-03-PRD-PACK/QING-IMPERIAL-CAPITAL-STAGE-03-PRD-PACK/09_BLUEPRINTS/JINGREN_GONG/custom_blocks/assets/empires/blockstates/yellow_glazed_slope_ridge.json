@@ -1,0 +1,49 @@
+{
+ "variants": {
+  "facing=north,profile=stairs": {
+   "model": "empires:block/yellow_glazed_slope_ridge_stairs"
+  },
+  "facing=north,profile=lower": {
+   "model": "empires:block/yellow_glazed_slope_ridge_lower"
+  },
+  "facing=north,profile=upper": {
+   "model": "empires:block/yellow_glazed_slope_ridge_upper"
+  },
+  "facing=south,profile=stairs": {
+   "model": "empires:block/yellow_glazed_slope_ridge_stairs",
+   "y": 180
+  },
+  "facing=south,profile=lower": {
+   "model": "empires:block/yellow_glazed_slope_ridge_lower",
+   "y": 180
+  },
+  "facing=south,profile=upper": {
+   "model": "empires:block/yellow_glazed_slope_ridge_upper",
+   "y": 180
+  },
+  "facing=west,profile=stairs": {
+   "model": "empires:block/yellow_glazed_slope_ridge_stairs",
+   "y": 270
+  },
+  "facing=west,profile=lower": {
+   "model": "empires:block/yellow_glazed_slope_ridge_lower",
+   "y": 270
+  },
+  "facing=west,profile=upper": {
+   "model": "empires:block/yellow_glazed_slope_ridge_upper",
+   "y": 270
+  },
+  "facing=east,profile=stairs": {
+   "model": "empires:block/yellow_glazed_slope_ridge_stairs",
+   "y": 90
+  },
+  "facing=east,profile=lower": {
+   "model": "empires:block/yellow_glazed_slope_ridge_lower",
+   "y": 90
+  },
+  "facing=east,profile=upper": {
+   "model": "empires:block/yellow_glazed_slope_ridge_upper",
+   "y": 90
+  }
+ }
+}

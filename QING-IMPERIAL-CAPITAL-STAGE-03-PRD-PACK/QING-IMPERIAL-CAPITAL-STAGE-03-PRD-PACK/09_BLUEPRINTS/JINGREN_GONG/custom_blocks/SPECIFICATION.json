@@ -1,0 +1,177 @@
+{
+ "status": "DRAFT, not in the mod",
+ "namespace": "empires",
+ "minecraft": "1.21.1",
+ "common": {
+  "hardness": 1.8,
+  "blast_resistance": 6.0,
+  "sound": "minecraft:deepslate_tiles",
+  "tool": "pickaxe",
+  "map_colour": "gold",
+  "light": 0,
+  "monsters_can_spawn": false,
+  "occludes": "only the full tile"
+ },
+ "blocks": {
+  "empires:yellow_glazed_tile": {
+   "name_id": "Genteng penuh",
+   "name_en": "Yellow Glazed Roof Tile",
+   "use": "Blok penuh pada baris landai, di bawah bubungan, dan pada puncak tembok",
+   "java_class": "GlazedTileBlock",
+   "properties": {
+    "axis": [
+     "x",
+     "z"
+    ]
+   },
+   "states": 2
+  },
+  "empires:yellow_glazed_tile_stairs": {
+   "name_id": "Tangga genteng",
+   "name_en": "Yellow Glazed Roof Tile Stairs",
+   "use": "Baris curam; sudutnya mengikuti aturan tangga biasa",
+   "java_class": "StairBlock",
+   "properties": {
+    "facing": [
+     "north",
+     "south",
+     "west",
+     "east"
+    ],
+    "half": [
+     "top",
+     "bottom"
+    ],
+    "shape": [
+     "straight",
+     "inner_left",
+     "inner_right",
+     "outer_left",
+     "outer_right"
+    ],
+    "waterlogged": [
+     "true",
+     "false"
+    ]
+   },
+   "states": 80
+  },
+  "empires:yellow_glazed_tile_slab": {
+   "name_id": "Pelat genteng",
+   "name_en": "Yellow Glazed Roof Tile Slab",
+   "use": "Baris landai di dekat tepi atap, sehingga lereng melengkung",
+   "java_class": "GlazedTileSlabBlock",
+   "properties": {
+    "axis": [
+     "x",
+     "z"
+    ],
+    "type": [
+     "top",
+     "bottom",
+     "double"
+    ],
+    "waterlogged": [
+     "true",
+     "false"
+    ]
+   },
+   "states": 12
+  },
+  "empires:yellow_glazed_eave": {
+   "name_id": "Tepi atap",
+   "name_en": "Yellow Glazed Eave Tile",
+   "use": "Baris paling luar dengan ujung genteng bundar dan lidah tetesan air; outer = sudut antara facing dan sisi searah jarum jam",
+   "java_class": "GlazedEaveBlock",
+   "properties": {
+    "facing": [
+     "north",
+     "south",
+     "west",
+     "east"
+    ],
+    "shape": [
+     "straight",
+     "outer"
+    ]
+   },
+   "states": 8
+  },
+  "empires:yellow_glazed_ridge": {
+   "name_id": "Bubungan utama",
+   "name_en": "Yellow Glazed Ridge",
+   "use": "Garis puncak atap, pangkal segitiga atap, dan puncak tembok",
+   "java_class": "GlazedRidgeBlock",
+   "properties": {
+    "axis": [
+     "x",
+     "z"
+    ]
+   },
+   "states": 2
+  },
+  "empires:yellow_glazed_ridge_end": {
+   "name_id": "Ujung bubungan",
+   "name_en": "Yellow Glazed Ridge Ornament",
+   "use": "Ornamen ujung bubungan (zhengwen); facing mengarah ke luar",
+   "java_class": "GlazedRidgeEndBlock",
+   "properties": {
+    "facing": [
+     "north",
+     "south",
+     "west",
+     "east"
+    ]
+   },
+   "states": 4
+  },
+  "empires:yellow_glazed_slope_ridge": {
+   "name_id": "Bubungan lereng",
+   "name_en": "Yellow Glazed Slope Ridge",
+   "use": "Bubungan yang turun di sepanjang tepi samping atap; facing mengarah naik",
+   "java_class": "GlazedSlopeRidgeBlock",
+   "properties": {
+    "facing": [
+     "north",
+     "south",
+     "west",
+     "east"
+    ],
+    "profile": [
+     "stairs",
+     "lower",
+     "upper"
+    ]
+   },
+   "states": 12
+  },
+  "empires:yellow_glazed_hip_ridge": {
+   "name_id": "Bubungan sudut",
+   "name_en": "Yellow Glazed Hip Ridge",
+   "use": "Bubungan diagonal di sudut atap; figure 1\u20135 = patung kecil, 1 di ujung luar",
+   "java_class": "GlazedHipRidgeBlock",
+   "properties": {
+    "corner": [
+     "ne",
+     "nw",
+     "se",
+     "sw"
+    ],
+    "figure": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5"
+    ],
+    "profile": [
+     "stairs",
+     "lower",
+     "upper"
+    ]
+   },
+   "states": 72
+  }
+ }
+}

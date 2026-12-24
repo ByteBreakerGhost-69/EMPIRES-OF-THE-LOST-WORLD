@@ -1,0 +1,11 @@
+{
+ "variants": {
+  "axis=x": {
+   "model": "empires:block/yellow_glazed_ridge"
+  },
+  "axis=z": {
+   "model": "empires:block/yellow_glazed_ridge",
+   "y": 90
+  }
+ }
+}

@@ -1,0 +1,928 @@
+{
+ "minecraft": "1.21.1",
+ "data_version": 3955,
+ "source": "Minecraft 1.21.1 block classes and client textures (average colour only)",
+ "blocks": {
+  "minecraft:air": {
+   "light": 0,
+   "properties": {},
+   "colour": null
+  },
+  "minecraft:bamboo_mosaic": {
+   "light": 0,
+   "properties": {},
+   "colour": [
+    190,
+    170,
+    78
+   ]
+  },
+  "minecraft:bamboo_mosaic_slab": {
+   "light": 0,
+   "properties": {
+    "type": [
+     "top",
+     "bottom",
+     "double"
+    ],
+    "waterlogged": [
+     "true",
+     "false"
+    ]
+   },
+   "colour": [
+    190,
+    170,
+    78
+   ]
+  },
+  "minecraft:barrel": {
+   "light": 0,
+   "properties": {
+    "facing": [
+     "north",
+     "east",
+     "south",
+     "west",
+     "up",
+     "down"
+    ],
+    "open": [
+     "true",
+     "false"
+    ]
+   },
+   "colour": [
+    108,
+    81,
+    50
+   ]
+  },
+  "minecraft:bookshelf": {
+   "light": 0,
+   "properties": {},
+   "colour": [
+    117,
+    95,
+    60
+   ]
+  },
+  "minecraft:brewing_stand": {
+   "light": 1,
+   "properties": {
+    "has_bottle_0": [
+     "true",
+     "false"
+    ],
+    "has_bottle_1": [
+     "true",
+     "false"
+    ],
+    "has_bottle_2": [
+     "true",
+     "false"
+    ]
+   },
+   "colour": [
+    122,
+    101,
+    81
+   ]
+  },
+  "minecraft:calcite": {
+   "light": 0,
+   "properties": {},
+   "colour": [
+    223,
+    224,
+    221
+   ]
+  },
+  "minecraft:candle": {
+   "light": 0,
+   "properties": {
+    "candles": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ],
+    "lit": [
+     "true",
+     "false"
+    ],
+    "waterlogged": [
+     "true",
+     "false"
+    ]
+   },
+   "colour": [
+    232,
+    201,
+    153
+   ]
+  },
+  "minecraft:chain": {
+   "light": 0,
+   "properties": {
+    "axis": [
+     "x",
+     "y",
+     "z"
+    ],
+    "waterlogged": [
+     "true",
+     "false"
+    ]
+   },
+   "colour": [
+    51,
+    58,
+    74
+   ]
+  },
+  "minecraft:chest": {
+   "light": 0,
+   "properties": {
+    "facing": [
+     "north",
+     "south",
+     "west",
+     "east"
+    ],
+    "type": [
+     "single",
+     "left",
+     "right"
+    ],
+    "waterlogged": [
+     "true",
+     "false"
+    ]
+   },
+   "colour": [
+    150,
+    105,
+    45
+   ]
+  },
+  "minecraft:chiseled_quartz_block": {
+   "light": 0,
+   "properties": {},
+   "colour": [
+    232,
+    227,
+    218
+   ]
+  },
+  "minecraft:chiseled_stone_bricks": {
+   "light": 0,
+   "properties": {},
+   "colour": [
+    120,
+    119,
+    120
+   ]
+  },
+  "minecraft:composter": {
+   "light": 0,
+   "properties": {
+    "level": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8"
+    ]
+   },
+   "colour": [
+    112,
+    70,
+    32
+   ]
+  },
+  "minecraft:crafting_table": {
+   "light": 0,
+   "properties": {},
+   "colour": [
+    129,
+    106,
+    70
+   ]
+  },
+  "minecraft:cyan_terracotta": {
+   "light": 0,
+   "properties": {},
+   "colour": [
+    87,
+    91,
+    91
+   ]
+  },
+  "minecraft:dark_oak_planks": {
+   "light": 0,
+   "properties": {},
+   "colour": [
+    67,
+    43,
+    20
+   ]
+  },
+  "minecraft:dark_oak_slab": {
+   "light": 0,
+   "properties": {
+    "type": [
+     "top",
+     "bottom",
+     "double"
+    ],
+    "waterlogged": [
+     "true",
+     "false"
+    ]
+   },
+   "colour": [
+    67,
+    43,
+    20
+   ]
+  },
+  "minecraft:dark_oak_stairs": {
+   "light": 0,
+   "properties": {
+    "facing": [
+     "north",
+     "south",
+     "west",
+     "east"
+    ],
+    "half": [
+     "top",
+     "bottom"
+    ],
+    "shape": [
+     "straight",
+     "inner_left",
+     "inner_right",
+     "outer_left",
+     "outer_right"
+    ],
+    "waterlogged": [
+     "true",
+     "false"
+    ]
+   },
+   "colour": [
+    67,
+    43,
+    20
+   ]
+  },
+  "minecraft:dark_oak_wall_sign": {
+   "light": 0,
+   "properties": {
+    "facing": [
+     "north",
+     "south",
+     "west",
+     "east"
+    ],
+    "waterlogged": [
+     "true",
+     "false"
+    ]
+   },
+   "colour": [
+    60,
+    40,
+    20
+   ]
+  },
+  "minecraft:dark_prismarine": {
+   "light": 0,
+   "properties": {},
+   "colour": [
+    52,
+    92,
+    76
+   ]
+  },
+  "minecraft:dark_prismarine_slab": {
+   "light": 0,
+   "properties": {
+    "type": [
+     "top",
+     "bottom",
+     "double"
+    ],
+    "waterlogged": [
+     "true",
+     "false"
+    ]
+   },
+   "colour": [
+    52,
+    92,
+    76
+   ]
+  },
+  "minecraft:dark_prismarine_stairs": {
+   "light": 0,
+   "properties": {
+    "facing": [
+     "north",
+     "south",
+     "west",
+     "east"
+    ],
+    "half": [
+     "top",
+     "bottom"
+    ],
+    "shape": [
+     "straight",
+     "inner_left",
+     "inner_right",
+     "outer_left",
+     "outer_right"
+    ],
+    "waterlogged": [
+     "true",
+     "false"
+    ]
+   },
+   "colour": [
+    52,
+    92,
+    76
+   ]
+  },
+  "minecraft:decorated_pot": {
+   "light": 0,
+   "properties": {
+    "cracked": [
+     "true",
+     "false"
+    ],
+    "facing": [
+     "north",
+     "south",
+     "west",
+     "east"
+    ],
+    "waterlogged": [
+     "true",
+     "false"
+    ]
+   },
+   "colour": [
+    150,
+    80,
+    60
+   ]
+  },
+  "minecraft:dirt": {
+   "light": 0,
+   "properties": {},
+   "colour": [
+    134,
+    96,
+    67
+   ]
+  },
+  "minecraft:furnace": {
+   "light": 0,
+   "properties": {
+    "facing": [
+     "north",
+     "south",
+     "west",
+     "east"
+    ],
+    "lit": [
+     "true",
+     "false"
+    ]
+   },
+   "colour": [
+    121,
+    120,
+    120
+   ]
+  },
+  "minecraft:gold_block": {
+   "light": 0,
+   "properties": {},
+   "colour": [
+    246,
+    208,
+    62
+   ]
+  },
+  "minecraft:grass_block": {
+   "light": 0,
+   "properties": {
+    "snowy": [
+     "true",
+     "false"
+    ]
+   },
+   "colour": [
+    110,
+    160,
+    75
+   ]
+  },
+  "minecraft:gravel": {
+   "light": 0,
+   "properties": {},
+   "colour": [
+    132,
+    127,
+    127
+   ]
+  },
+  "minecraft:lantern": {
+   "light": 15,
+   "properties": {
+    "hanging": [
+     "true",
+     "false"
+    ],
+    "waterlogged": [
+     "true",
+     "false"
+    ]
+   },
+   "colour": [
+    250,
+    190,
+    90
+   ]
+  },
+  "minecraft:lapis_block": {
+   "light": 0,
+   "properties": {},
+   "colour": [
+    31,
+    67,
+    140
+   ]
+  },
+  "minecraft:lectern": {
+   "light": 0,
+   "properties": {
+    "facing": [
+     "north",
+     "south",
+     "west",
+     "east"
+    ],
+    "has_book": [
+     "true",
+     "false"
+    ],
+    "powered": [
+     "true",
+     "false"
+    ]
+   },
+   "colour": [
+    174,
+    138,
+    83
+   ]
+  },
+  "minecraft:loom": {
+   "light": 0,
+   "properties": {
+    "facing": [
+     "north",
+     "south",
+     "west",
+     "east"
+    ]
+   },
+   "colour": [
+    146,
+    101,
+    72
+   ]
+  },
+  "minecraft:mangrove_planks": {
+   "light": 0,
+   "properties": {},
+   "colour": [
+    118,
+    54,
+    49
+   ]
+  },
+  "minecraft:mangrove_trapdoor": {
+   "light": 0,
+   "properties": {
+    "facing": [
+     "north",
+     "south",
+     "west",
+     "east"
+    ],
+    "half": [
+     "top",
+     "bottom"
+    ],
+    "open": [
+     "true",
+     "false"
+    ],
+    "powered": [
+     "true",
+     "false"
+    ],
+    "waterlogged": [
+     "true",
+     "false"
+    ]
+   },
+   "colour": [
+    111,
+    47,
+    42
+   ]
+  },
+  "minecraft:oak_leaves": {
+   "light": 0,
+   "properties": {
+    "distance": [
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7"
+    ],
+    "persistent": [
+     "true",
+     "false"
+    ],
+    "waterlogged": [
+     "true",
+     "false"
+    ]
+   },
+   "colour": [
+    72,
+    120,
+    48
+   ]
+  },
+  "minecraft:oak_log": {
+   "light": 0,
+   "properties": {
+    "axis": [
+     "x",
+     "y",
+     "z"
+    ]
+   },
+   "colour": [
+    109,
+    85,
+    51
+   ]
+  },
+  "minecraft:polished_andesite": {
+   "light": 0,
+   "properties": {},
+   "colour": [
+    132,
+    135,
+    134
+   ]
+  },
+  "minecraft:polished_tuff": {
+   "light": 0,
+   "properties": {},
+   "colour": [
+    98,
+    104,
+    100
+   ]
+  },
+  "minecraft:potted_azalea_bush": {
+   "light": 0,
+   "properties": {},
+   "colour": [
+    100,
+    135,
+    55
+   ]
+  },
+  "minecraft:red_bed": {
+   "light": 0,
+   "properties": {
+    "facing": [
+     "north",
+     "south",
+     "west",
+     "east"
+    ],
+    "occupied": [
+     "true",
+     "false"
+    ],
+    "part": [
+     "head",
+     "foot"
+    ]
+   },
+   "colour": [
+    160,
+    30,
+    30
+   ]
+  },
+  "minecraft:red_carpet": {
+   "light": 0,
+   "properties": {},
+   "colour": [
+    161,
+    39,
+    35
+   ]
+  },
+  "minecraft:red_terracotta": {
+   "light": 0,
+   "properties": {},
+   "colour": [
+    143,
+    61,
+    47
+   ]
+  },
+  "minecraft:smoker": {
+   "light": 0,
+   "properties": {
+    "facing": [
+     "north",
+     "south",
+     "west",
+     "east"
+    ],
+    "lit": [
+     "true",
+     "false"
+    ]
+   },
+   "colour": [
+    103,
+    92,
+    76
+   ]
+  },
+  "minecraft:smooth_quartz": {
+   "light": 0,
+   "properties": {},
+   "colour": [
+    237,
+    230,
+    224
+   ]
+  },
+  "minecraft:smooth_quartz_slab": {
+   "light": 0,
+   "properties": {
+    "type": [
+     "top",
+     "bottom",
+     "double"
+    ],
+    "waterlogged": [
+     "true",
+     "false"
+    ]
+   },
+   "colour": [
+    237,
+    230,
+    224
+   ]
+  },
+  "minecraft:smooth_quartz_stairs": {
+   "light": 0,
+   "properties": {
+    "facing": [
+     "north",
+     "south",
+     "west",
+     "east"
+    ],
+    "half": [
+     "top",
+     "bottom"
+    ],
+    "shape": [
+     "straight",
+     "inner_left",
+     "inner_right",
+     "outer_left",
+     "outer_right"
+    ],
+    "waterlogged": [
+     "true",
+     "false"
+    ]
+   },
+   "colour": [
+    237,
+    230,
+    224
+   ]
+  },
+  "minecraft:smooth_stone": {
+   "light": 0,
+   "properties": {},
+   "colour": [
+    159,
+    159,
+    159
+   ]
+  },
+  "minecraft:spruce_planks": {
+   "light": 0,
+   "properties": {},
+   "colour": [
+    115,
+    85,
+    49
+   ]
+  },
+  "minecraft:stone_brick_slab": {
+   "light": 0,
+   "properties": {
+    "type": [
+     "top",
+     "bottom",
+     "double"
+    ],
+    "waterlogged": [
+     "true",
+     "false"
+    ]
+   },
+   "colour": [
+    122,
+    122,
+    122
+   ]
+  },
+  "minecraft:stone_bricks": {
+   "light": 0,
+   "properties": {},
+   "colour": [
+    122,
+    122,
+    122
+   ]
+  },
+  "minecraft:stripped_mangrove_log": {
+   "light": 0,
+   "properties": {
+    "axis": [
+     "x",
+     "y",
+     "z"
+    ]
+   },
+   "colour": [
+    120,
+    54,
+    48
+   ]
+  },
+  "minecraft:stripped_spruce_log": {
+   "light": 0,
+   "properties": {
+    "axis": [
+     "x",
+     "y",
+     "z"
+    ]
+   },
+   "colour": [
+    116,
+    90,
+    52
+   ]
+  },
+  "minecraft:warped_slab": {
+   "light": 0,
+   "properties": {
+    "type": [
+     "top",
+     "bottom",
+     "double"
+    ],
+    "waterlogged": [
+     "true",
+     "false"
+    ]
+   },
+   "colour": [
+    43,
+    105,
+    99
+   ]
+  },
+  "minecraft:water": {
+   "light": 0,
+   "properties": {
+    "level": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8",
+     "9",
+     "10",
+     "11",
+     "12",
+     "13",
+     "14",
+     "15"
+    ]
+   },
+   "colour": [
+    48,
+    90,
+    200
+   ]
+  },
+  "minecraft:water_cauldron": {
+   "light": 0,
+   "properties": {
+    "level": [
+     "1",
+     "2",
+     "3"
+    ]
+   },
+   "colour": [
+    74,
+    73,
+    75
+   ]
+  },
+  "minecraft:white_bed": {
+   "light": 0,
+   "properties": {
+    "facing": [
+     "north",
+     "south",
+     "west",
+     "east"
+    ],
+    "occupied": [
+     "true",
+     "false"
+    ],
+    "part": [
+     "head",
+     "foot"
+    ]
+   },
+   "colour": [
+    225,
+    225,
+    220
+   ]
+  },
+  "minecraft:white_stained_glass": {
+   "light": 0,
+   "properties": {},
+   "colour": [
+    238,
+    236,
+    226
+   ]
+  },
+  "minecraft:yellow_carpet": {
+   "light": 0,
+   "properties": {},
+   "colour": [
+    249,
+    198,
+    40
+   ]
+  }
+ }
+}

@@ -1,0 +1,28 @@
+{
+  "minecraft": "1.21.1",
+  "palette_states": 152,
+  "palette_states_rejected": 0,
+  "blueprint_sha256": "a887fae1d1ce5c6a2ca483303eb02076f5e9b67f67899d1f22c4ca3d4ae5a210",
+  "structure_files_loaded": 36,
+  "cells": 182668,
+  "matches_voxel_blueprint": true,
+  "stairs_checked": 2112,
+  "stairs_with_wrong_corner": 0,
+  "blocks_that_would_break_off": 0,
+  "blocks_not_checkable": 0,
+  "control_missing_support_is_detected": true,
+  "control_wrong_corner_is_detected": true,
+  "floors_where_monsters_can_stand": 5281,
+  "floors_sha256": "5e2f5af964a59efa0712afca6f97fc52435693cbc8175d725709d76692e32996",
+  "custom_block_states": {
+    "empires:yellow_glazed_tile": 2,
+    "empires:yellow_glazed_tile_stairs": 80,
+    "empires:yellow_glazed_tile_slab": 12,
+    "empires:yellow_glazed_eave": 8,
+    "empires:yellow_glazed_ridge": 2,
+    "empires:yellow_glazed_ridge_end": 4,
+    "empires:yellow_glazed_slope_ridge": 12,
+    "empires:yellow_glazed_hip_ridge": 72
+  },
+  "notes": []
+}
