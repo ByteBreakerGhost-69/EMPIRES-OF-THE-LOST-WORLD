@@ -3,7 +3,8 @@ import collections, csv, gzip, hashlib, io, json, struct, sys
 from pathlib import Path
 from jg_blocks import *
 import jingren_model as m, jg_checks as k
-ID, REV = 'qing:forbidden_city/inner/jingrengong', 3; HALL_LOCAL, HALL_WORLD = (2509, 2641), (24009, -2359)          # centre block of the main hall in BUILDING_STATUS.csv; not canonical
+ID, REV = 'qing:forbidden_city/inner/jingrengong', 3; PLACE = next(q for q in json.loads((Path(__file__).resolve().parents[2]/'08_DATA/FORBIDDEN_CITY_PLACEMENT_MANIFEST.json').read_text(encoding='utf-8'))['placements'] if q['structure_id'] == ID)
+HALL_LOCAL, HALL_WORLD = tuple(PLACE['anchor']['capital_local']), (PLACE['anchor']['x'], PLACE['anchor']['z'])          # centre block of the main hall, fixed by ADR-018
 TX, TZ = m.TILE; LX, LZ = HALL_LOCAL[0]-39, HALL_LOCAL[1]-48; WX, WZ = HALL_WORLD[0]-39, HALL_WORLD[1]-48
 AIR = 'minecraft:air'; RESERVE = 3                                          # z 0..2 belongs to the south wall of the neighbouring Chengqian Gong and is left untouched
 def expected():
@@ -26,7 +27,7 @@ def voxels():
                 if r and r[1]: runs.append([z, r[0], r[2], *r[1]])
                 r = [x, key, 1]
         if runs: layers[str(y)] = runs
-    return dict(schema='empires.voxel_blueprint/1', structure_id=ID, geometry_revision=REV, quantization='ADR-012', status='FOR_OWNER_REVIEW', minecraft=dict(edition='java', version='1.21.1', data_version=3955), frame=dict(origin='north-west-bottom', x='east', y='up, world height', z='south', bounds='min-inclusive, max-exclusive', rotation='GRID'), bounds=dict(x=[0, 79], y=[m.YMIN, m.YMAX], z=[0, 95]), test_tile=dict(size=[128, 128], offset=[TX, TZ]),
+    return dict(schema='empires.voxel_blueprint/1', structure_id=ID, geometry_revision=REV, quantization='ADR-012', status='OWNER_APPROVED_REFERENCE', minecraft=dict(edition='java', version='1.21.1', data_version=3955), frame=dict(origin='north-west-bottom', x='east', y='up, world height', z='south', bounds='min-inclusive, max-exclusive', rotation='GRID'), bounds=dict(x=[0, 79], y=[m.YMIN, m.YMAX], z=[0, 95]), test_tile=dict(size=[128, 128], offset=[TX, TZ]),
         rules=dict(unlisted_cells_from_y65='minecraft:air', unlisted_cells_below_y65='leave untouched', reserved_cells='z 0..2 (neighbouring wall): leave untouched at every height'), block_entities=[dict(pos=list(p), text=t, colour='yellow', glowing=True) for p, t in sorted(m.SIGNS.items())], phases={str(a): b for a, b in m.PHASES.items()}, parts={i: m.PARTS[i] for i in parts}, part_order=parts, run_format='[z, x, length, palette, part, phase]', palette=pal, block_count=sum(v[0] != AIR for v in V.values()), sha256_expected=digest(expected()), layers=layers)
 # --- vanilla structure files (NBT)
 def nbt(v):
@@ -108,7 +109,7 @@ def rooms():
 def tables(P):
     def w(f, h, r):
         with open(P/f, 'w', encoding='utf-8-sig', newline='') as o: q = csv.writer(o); q.writerow(h); q.writerows(r)
-    w('MATERIALS.csv', ['block', 'kind', 'blocks', 'item', 'items', 'stacks', *[f'phase_{i}' for i in m.PHASES]], materials()); w('COORDINATES.csv', ['type', 'id', 'name', 'x0', 'x1', 'y0', 'y1', 'z0', 'z1', 'size_x', 'size_z', 'size_y', 'tile_x', 'tile_z', 'capital_x', 'capital_z', 'candidate_world_x', 'candidate_world_z'], coordinates())
+    w('MATERIALS.csv', ['block', 'kind', 'blocks', 'item', 'items', 'stacks', *[f'phase_{i}' for i in m.PHASES]], materials()); w('COORDINATES.csv', ['type', 'id', 'name', 'x0', 'x1', 'y0', 'y1', 'z0', 'z1', 'size_x', 'size_z', 'size_y', 'tile_x', 'tile_z', 'capital_x', 'capital_z', 'world_x', 'world_z'], coordinates())
     w('ROOMS.csv', ['id', 'name', 'use', 'size_x', 'size_z', 'area', 'walkable', 'floor_y', 'min_clear_height', 'min_light', 'basis'], rooms()); b, files = batches(); w('BATCHES.csv', ['batch_id', 'chunk_x', 'chunk_z', 'x0', 'y0', 'z0', 'x1', 'y1', 'z1', 'cells', 'blocks', *[f'phase_{i}' for i in m.PHASES], 'custom_blocks', 'file', 'sha256_uncompressed', 'state'], b)
     w('NPC_ANCHORS.csv', ['id', 'character', 'place', 'x', 'foot_y', 'z', 'facing', 'activity', 'time', 'tile_x', 'tile_z'], [[*a, a[3]+TX, a[5]+TZ] for a in ANCHORS]); w('NPC_ROUTES.csv', ['id', 'name', 'from', 'to', 'steps', 'waypoints_x_z_floor'], [[*r[:5], ' '.join(f'{x}/{z}/{y}' for x, z, y in r[5])] for r in routes()])
     (P/'nbt').mkdir(exist_ok=True); [(P/'nbt'/n).write_bytes(d) for n, d in files.items()]; d = voxels(); lay = d.pop('layers'); t = json.dumps(d, ensure_ascii=False, indent=1)[:-2]+',\n "layers": {\n'+',\n'.join(f'  "{y}": '+json.dumps(r, separators=(',', ':')) for y, r in lay.items())+'\n }\n}\n'; (P/'jingren_gong.voxels.json').write_text(t, encoding='utf-8', newline='\n')

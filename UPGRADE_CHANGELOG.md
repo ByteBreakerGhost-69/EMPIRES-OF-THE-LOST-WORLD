@@ -24,5 +24,9 @@ Rebuilt the specification as a construction-first world engineering pack. The pr
 - ADR-016 and ADR-017: the old Forbidden City compound with its six structures and the old outer wall are marked `ARCHIVED_LEGACY` and not buildable. No coordinate, dimension or blueprint text was changed or removed.
 - The validator now checks that archived records keep their original values.
 
+## Jingren Gong, 2026-12-25
+- ADR-018: the owner fixed the place of Jingren Gong at (24009, -2359), the centre block of its main hall, with an area of 79 × 95 blocks. The numbers live in `08_DATA/FORBIDDEN_CITY_PLACEMENT_MANIFEST.json` of the Stage 03 pack. The master JSON files are unchanged.
+- Mod 0.8.0 builds in the production world only with a permit for one building. No permission has been given and nothing has been built there.
+
 ## Status honesty
 This ZIP is a design/engineering specification, not a built Minecraft world. JSON and geometry checks do not demonstrate successful game import, mod compilation, Script API compatibility, FPS, persistence or visual playtesting. Those must be tested separately.

@@ -1,0 +1,26 @@
+{
+  "permit_present": false,
+  "rollback": {
+    "project": "jingren_gong-97c5b142",
+    "state": "ROLLED_BACK",
+    "note": "the original blocks are back",
+    "units_done": 0,
+    "units": 585,
+    "blocks_changed": 40183,
+    "cells_checked": 182668,
+    "work_ms": 2348,
+    "steps": 23,
+    "longest_step_ms": 995.64,
+    "world_saves": 1,
+    "world_save_ms": 951,
+    "units_redone": 0,
+    "wall_clock_s": 1.5,
+    "seconds": 2.7,
+    "site_exactly_as_in_the_backup_of_the_tool": true
+  },
+  "game_rules_unchanged": true,
+  "characters_placed": 0,
+  "phase": "rollback",
+  "minecraft": "1.21.1",
+  "renderer": "Intel(R) Graphics"
+}

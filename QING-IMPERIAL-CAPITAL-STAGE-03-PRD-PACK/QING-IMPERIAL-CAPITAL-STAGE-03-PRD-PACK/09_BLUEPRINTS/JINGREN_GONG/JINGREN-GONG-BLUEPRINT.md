@@ -1,6 +1,6 @@
 # Blueprint Jingren Gong (景仁宫)
 
-Tanggal: 25 Desember 2026. **Revisi 3.** Revisi 1 disetujui pemilik sebagai spesifikasi prototipe. Revisi 2 (rincian interior) dan revisi 3 (semua perabot bisa dipakai) dibuat atas permintaan pemilik. **Tampilan revisi 3 disetujui pemilik pada 25 Desember 2026**; izin membangun di dunia utama belum diberikan. Belum ada yang dibangun di dunia utama. Hasil uji di dalam gim: [laporan alat konstruksi](JINGREN-GONG-CONSTRUCTION-TOOL-REPORT.md).
+Tanggal: 25 Desember 2026. **Revisi 3.** Revisi 1 disetujui pemilik sebagai spesifikasi prototipe. Revisi 2 (rincian interior) dan revisi 3 (semua perabot bisa dipakai) dibuat atas permintaan pemilik. **Tampilan revisi 3 disetujui pemilik pada 25 Desember 2026**, dan revisi ini ditetapkan sebagai acuan konstruksi; izin membangun di dunia utama belum diberikan. Belum ada yang dibangun di dunia utama. Hasil uji di dalam gim: [laporan alat konstruksi](JINGREN-GONG-CONSTRUCTION-TOOL-REPORT.md).
 
 ![Kompleks dari tenggara](drawings/VIEW-01-COMPOUND.png)
 
@@ -142,8 +142,10 @@ Jumlah ini dihitung dari model voxel, bukan perkiraan. Daftar lengkap per tahap:
 |---|---|---|---|
 | Lokal blueprint | (0, 0) | (39, 48) | Dipakai semua berkas |
 | Petak uji 128 × 128 | (24, 16) | (63, 64) | Untuk prototipe |
-| Ibu kota, lokal | (2470, 2593) | (2509, 2641) | **Calon, belum kanonis** |
-| Dunia | (23970, −2407) | (24009, −2359) | **Calon, belum kanonis** |
+| Ibu kota, lokal | (2470, 2593) | (2509, 2641) | **Ditetapkan**, ADR-018 |
+| Dunia | (23970, −2407) | (24009, −2359) | **Ditetapkan**, ADR-018 |
+
+Sumber angkanya: [`FORBIDDEN_CITY_PLACEMENT_MANIFEST.json`](../../08_DATA/FORBIDDEN_CITY_PLACEMENT_MANIFEST.json). Titik pusat adalah blok pusat aula utama; tengah area berada satu blok di utaranya. Keputusannya: [ADR-018](../../../../docs/decisions/ADR-018-JINGREN-GONG-PLACEMENT.md).
 
 [`COORDINATES.csv`](COORDINATES.csv) memuat setiap bagian, badan, ruang, pintu, jendela, tangga, dan kolom di keempat kerangka.
 
@@ -151,7 +153,7 @@ Jumlah ini dihitung dari model voxel, bukan perkiraan. Daftar lengkap per tahap:
 - Z 0–2 adalah tembok tetangga dan tidak disentuh.
 - Z 3–7 adalah lorong. Kompleksnya sendiri memakai Z 8–94.
 - Jingren Gong hanya punya satu pintu masuk, di selatan.
-- Di lokasi aslinya, badan kompleks tidak menimpa bangunan tetangga mana pun. Gerbang Chengqian masuk 12 blok ke lorong, dan ini diselesaikan saat Chengqian Gong digambar.
+- Di lokasi aslinya, badan kompleks tidak menimpa bangunan tetangga mana pun. Gerbang Chengqian masuk 12 blok ke lorong. Pemilik menetapkan bahwa ini diselesaikan pada rancangan gerbang itu, bukan dengan menggeser Jingren Gong.
 
 ## 7. NPC
 

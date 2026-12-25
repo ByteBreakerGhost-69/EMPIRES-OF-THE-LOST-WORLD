@@ -4,7 +4,7 @@
         --more FILE.json      also survey a large area: {"area": [x0, z0, x1, z1], "layers": {block: height}, "lines": FILE, "views": [{"name", "camera"}]}
   python tools/survey_site.py flat | normal [--seed 1]          a new, empty world, to check the instrument
 
---x and --z are the north-west corner of the 79 x 95 work area; the candidate (24009, -2359) is the centre of its main hall. It is not canonical and is not stored in the mod.
+--x and --z are the north-west corner of the 79 x 95 work area; (24009, -2359) is the centre of its main hall, fixed by ADR-018. The place is not stored in the mod.
 Close Minecraft first: a world that is open is refused. Results: QA/acceptance/site/ (report.json and pictures), and copy.json with the fingerprint of the original before and after.
 The game must be prepared once with gradlew build prodMods remapQaJar and run_prod.py --learn."""
 import json, os, shutil, subprocess, sys

@@ -1,0 +1,27 @@
+{
+ "schema_version": 1,
+ "note": "The owner's decision about building in the production world. Only the owner changes this from REQUESTED to GRANTED, in their own words. The approval of a coordinate, a blueprint or a rehearsal is not a permission to build.",
+ "status": "REQUESTED",
+ "granted": false,
+ "granted_by": null,
+ "granted_on": null,
+ "owner_words": null,
+ "scope": {
+  "world": "EMPIRES OF THE LOST WORLD",
+  "structure_id": "qing:forbidden_city/inner/jingrengong",
+  "x": 24009,
+  "z": -2359,
+  "width_x": 79,
+  "length_z": 95,
+  "geometry_revision": 3,
+  "blueprint_sha256": "e1aedcebd3e3dc703eda1a91cc21b7abb3bd41929205c1c2a3dd63fb9928d7e6",
+  "mod_version": "0.8.0",
+  "mod_jar_sha256": "b99f6009149004f02d4a35e090c4f107204830c05e654688b1f76e81b954b09d",
+  "not_included": [
+   "other palaces",
+   "terrain changes",
+   "characters",
+   "Chengqian Gate"
+  ]
+ }
+}

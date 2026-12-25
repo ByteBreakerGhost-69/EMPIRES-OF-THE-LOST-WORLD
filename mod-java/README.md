@@ -34,7 +34,9 @@ Alat konstruksi terkunci sampai dunia itu dinamai sebagai dunia uji. **Jangan me
 - `/empires construct start <kode>` membuat backup, lalu memasang.
 - `/empires construct rollback <proyek>` mengembalikan lahan semula.
 
-Gladi bersih lengkap pada salinan dunia: `python tools/rehearse.py <dunia> <folder hasil>`. Dunia bernama EMPIRES OF THE LOST WORLD selalu ditolak alat konstruksi, jadi salinannya diganti nama lebih dulu.
+Gladi bersih lengkap pada salinan dunia: `python tools/rehearse.py <dunia> <folder hasil>`. Dunia bernama EMPIRES OF THE LOST WORLD ditolak alat konstruksi, jadi salinannya diganti nama lebih dulu.
+
+Dunia produksi: `python tools/production_build.py check` memeriksa kesiapan tanpa mengubah apa pun. `build` hanya berjalan bila izin pemilik tercatat di `17_MAIN_WORLD/CONSTRUCTION-PERMISSION.json`. `rollback` tidak memerlukan izin. `rehearse` menjalankan semuanya di salinan.
 
 Survei lahan tanpa membangun, pada salinan dunia: `python tools/survey_site.py "<folder dunia>"`. Dunia aslinya hanya dibaca.
 

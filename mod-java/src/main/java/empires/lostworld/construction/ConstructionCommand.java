@@ -18,7 +18,7 @@ import net.minecraft.network.chat.Component;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.world.level.block.Rotation;
 
-/** /empires construct ..., for operators. Nothing is built without a survey, its code and a world that was named as a test world. */
+/** /empires construct ..., for operators. Nothing is built without a survey, its code, and either a world that was named as a test world or the permit of the owner for the production world. */
 public final class ConstructionCommand {
     private interface Action { int run(CommandContext<CommandSourceStack> c, ConstructionManager m) throws Exception; }
     private static Survey shown;
@@ -40,7 +40,7 @@ public final class ConstructionCommand {
                         .then(Commands.literal("part").then(Commands.argument("part", StringArgumentType.word()).executes(on((c, m, p) -> { select(c, "part", (w, s) -> m.run(p, w, s, out(c))); return 1; }))))))
                 .then(Commands.literal("pause").then(project((c, m, p) -> { m.pause(p); tell(c, "paused", p.id, p.percent()); return 1; })))
                 .then(Commands.literal("resume").then(project((c, m, p) -> { if (p.state == Project.State.ROLLING_BACK) m.rollback(p, m.rollbackCode(p), true, out(c)); else m.run(p, "all", Project.everything(), out(c)); return 1; })))
-                .then(Commands.literal("status").executes(does((c, m) -> { tell(c, m.isTestWorld() ? "is_test_world" : "not_test_world"); if (m.busy()) tell(c, "busy", m.jobName()); for (Project p : m.projects.values()) tell(c, "status", p.id, p.state.name(), p.percent(), p.done.size(), p.blueprint.units.size(), p.note); return m.projects.size(); })))
+                .then(Commands.literal("status").executes(does((c, m) -> { tell(c, m.standing()); if (m.busy()) tell(c, "busy", m.jobName()); for (Project p : m.projects.values()) tell(c, "status", p.id, p.state.name(), p.percent(), p.done.size(), p.blueprint.units.size(), p.note); return m.projects.size(); })))
                 .then(Commands.literal("verify").then(project((c, m, p) -> { m.verify(p, out(c)); return 1; })))
                 .then(Commands.literal("rollback").then(project((c, m, p) -> { tell(c, "rollback_ask", p.id, p.backup.entityCount(), m.rollbackCode(p)); return 0; })
                         .then(Commands.argument("code", StringArgumentType.word()).executes(on((c, m, p) -> { m.rollback(p, StringArgumentType.getString(c, "code"), false, out(c)); return 1; }))

@@ -1,4 +1,4 @@
-﻿type,id,name,x0,x1,y0,y1,z0,z1,size_x,size_z,size_y,tile_x,tile_z,capital_x,capital_z,candidate_world_x,candidate_world_z
+﻿type,id,name,x0,x1,y0,y1,z0,z1,size_x,size_z,size_y,tile_x,tile_z,capital_x,capital_z,world_x,world_z
 bagian,gate,Gerbang Jingrenmen (景仁门),34,45,63,76,88,95,11,7,13,58,104,2504,2681,24004,-2319
 bagian,main,Aula utama Jingren Gong (景仁宫),17,62,61,86,37,59,45,22,25,41,53,2487,2630,23987,-2370
 bagian,rear,Aula belakang,19,60,61,81,9,25,41,16,20,43,25,2489,2602,23989,-2398

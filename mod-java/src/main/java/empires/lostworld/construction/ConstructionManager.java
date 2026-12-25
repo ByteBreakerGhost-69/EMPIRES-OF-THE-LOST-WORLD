@@ -66,7 +66,7 @@ public final class ConstructionManager {
     public static ConstructionManager get() { if (current == null) throw new IllegalStateException("No server is running"); return current; }
 
     // ------------------------------------------------------------ permission for this world
-    /** Names of worlds in which nothing may be built, whatever anybody types. A copy for tests needs another name. */
+    /** Names of worlds in which nothing is built without a permit of the owner, whatever anybody types. A copy for tests needs another name. */
     private static final Set<String> PRODUCTION = productionWorlds();
 
     private static Set<String> productionWorlds() {
@@ -87,7 +87,18 @@ public final class ConstructionManager {
         Files.createDirectories(root); Project.write(root.resolve("TEST_WORLD"), "Construction is allowed in this world only because it was named as a test world: " + name);
     }
 
-    private void needTestWorld() throws Refusal { if (production()) throw new Refusal("production_world", server.getWorldData().getLevelName()); if (!isTestWorld()) throw new Refusal("not_test_world"); }
+    /** Refuses at once where nothing at all may be built. */
+    private void needWorld() throws Refusal { if (production()) { if (ProductionPermit.read(root) == null) throw new Refusal("production_world", server.getWorldData().getLevelName()); } else if (!isTestWorld()) throw new Refusal("not_test_world"); }
+
+    /** A test world allows everything; the production world only the one building, at the one place, that its permit names. Rollback never asks: the way back is always open. */
+    private void needPermission(Blueprint b, Site site, ServerLevel level) throws Refusal {
+        needWorld(); if (!production()) return; List<String> bad;
+        try { bad = ProductionPermit.problems(ProductionPermit.read(root), server.getWorldData().getLevelName(), ProductionPermit.folder(server.getWorldPath(LevelResource.ROOT)), b, site, level.dimension().location().toString()); } catch (IOException e) { throw new Refusal("permit_wrong", String.valueOf(e.getMessage())); }
+        if (!bad.isEmpty()) throw new Refusal("permit_wrong", String.join(", ", bad));
+    }
+
+    /** What a player is told about this world: locked, a test world, or under a permit. */
+    public String standing() { return production() ? ProductionPermit.read(root) == null ? "is_production_locked" : "is_production_permitted" : isTestWorld() ? "is_test_world" : "not_test_world"; }
 
     // ------------------------------------------------------------ life of the server
     private void open() {
@@ -141,8 +152,8 @@ public final class ConstructionManager {
 
     /** Starts a surveyed project. The site is read again; if anything changed since the survey the code no longer fits and nothing happens. */
     public void start(ServerLevel level, String code, boolean replace, String what, Predicate<Blueprint.Unit> which, Consumer<Component> l) throws Refusal {
-        needTestWorld(); Survey old = surveys.get(code); if (old == null) throw new Refusal("unknown_code", code);
-        Blueprint b = old.blueprint; Site site = old.site; String id = Project.id(b, site, level); Project same = projects.get(id);
+        needWorld(); Survey old = surveys.get(code); if (old == null) throw new Refusal("unknown_code", code);
+        Blueprint b = old.blueprint; Site site = old.site; needPermission(b, site, level); if (production() && replace) throw new Refusal("production_replacing"); String id = Project.id(b, site, level); Project same = projects.get(id);
         if (same != null && same.state != Project.State.ROLLED_BACK) throw new Refusal("already_exists", id, same.state.name());
         for (Project p : projects.values()) if (p.state != Project.State.ROLLED_BACK && p.level == level && p.site.box(p.blueprint).intersects(site.box(b))) throw new Refusal("overlaps", p.id);
         if (site.courtY() != Blueprint.COURT) throw new Refusal("court_height", site.courtY(), Blueprint.COURT);
@@ -153,14 +164,14 @@ public final class ConstructionManager {
             if (!s.readFrom(level, d)) return false;
             Survey now = new Survey(b, site, s, level); surveys.remove(code);
             if (!now.code.equals(code) || !now.even()) { say("site_changed"); return true; }
-            Project p = Project.create(root, now, level); projects.put(id, p); say("backup_ready", p.id, s.size());
+            Project p = Project.create(root, now, level); projects.put(id, p); if (production()) p.journal("PERMIT", ProductionPermit.line(ProductionPermit.read(root))); say("backup_ready", p.id, s.size());
             job = null; run(p, what, which, l); return false;
         });
     }
 
     /** Builds every unfinished unit that the selection names, lower phases first. A unit already standing is recognised and not placed again. */
     public void run(Project p, String what, Predicate<Blueprint.Unit> which, Consumer<Component> l) throws Refusal, IOException {
-        needTestWorld();
+        needPermission(p.blueprint, p.site, p.level);
         if (p.state == Project.State.ROLLING_BACK || p.state == Project.State.ROLLED_BACK) throw new Refusal("wrong_state", p.id, p.state.name());
         List<Blueprint.Unit> todo = p.blueprint.units.stream().filter(which).toList(); if (todo.isEmpty()) throw new Refusal("nothing_selected", what);
         if (job != null) throw new Refusal("busy", jobName);
@@ -224,7 +235,7 @@ public final class ConstructionManager {
 
     /** One of each character, at its first place of the day. Characters already there are not doubled. */
     public int placeCharacters(Project p) throws Refusal {
-        needTestWorld(); if (p.state != Project.State.COMPLETE) throw new Refusal("wrong_state", p.id, p.state.name());
+        needPermission(p.blueprint, p.site, p.level); if (p.state != Project.State.COMPLETE) throw new Refusal("wrong_state", p.id, p.state.name());
         Set<String> have = new HashSet<>(); p.characters().forEach(e -> { if (e instanceof QingNpcEntity n) have.add(n.getCharacterId()); }); int n = 0;
         for (Blueprint.Anchor a : p.blueprint.anchors) if (have.add(a.character())) { spawn(p, a); n++; }
         return n;
@@ -239,7 +250,7 @@ public final class ConstructionManager {
 
     /** Sends the character at the start of a route along it. The result is told when it arrives or gets stuck. */
     public Walk walk(Project p, String route, Consumer<Component> l) throws Refusal {
-        needTestWorld(); if (p.state != Project.State.COMPLETE) throw new Refusal("wrong_state", p.id, p.state.name());
+        needPermission(p.blueprint, p.site, p.level); if (p.state != Project.State.COMPLETE) throw new Refusal("wrong_state", p.id, p.state.name());
         Blueprint.Route r = p.blueprint.routes.stream().filter(q -> q.id().equalsIgnoreCase(route)).findFirst().orElseThrow(() -> new Refusal("no_route", route));
         Blueprint.Anchor a = p.blueprint.anchors.stream().filter(q -> q.id().equals(r.from())).findFirst().orElse(null); int[] s = r.waypoints().getFirst();
         if (a == null) a = new Blueprint.Anchor("GATE", p.blueprint.anchors.getFirst().character(), "GB", s[0], s[2] + 1, s[1], "north");

@@ -84,7 +84,7 @@ final class QaConstruction {
     void server(Runnable r) { Objects.requireNonNull(mc.getSingleplayerServer()).executeBlocking(r); }
     /** The command line of the player, exactly as an operator would type it. */
     void type(String c) { server(() -> { ServerPlayer p = mc.getSingleplayerServer().getPlayerList().getPlayers().getFirst(); mc.getSingleplayerServer().getCommands().performPrefixedCommand(p.createCommandSourceStack().withPermission(4), c); }); }
-    private String code() { try { Field f = ConstructionManager.class.getDeclaredField("surveys"); f.setAccessible(true); return ((Map<?, ?>) f.get(manager())).keySet().iterator().next().toString(); } catch (ReflectiveOperationException e) { throw new IllegalStateException(e); } }
+    String code() { try { Field f = ConstructionManager.class.getDeclaredField("surveys"); f.setAccessible(true); return ((Map<?, ?>) f.get(manager())).keySet().iterator().next().toString(); } catch (ReflectiveOperationException e) { throw new IllegalStateException(e); } }
     String digest() { Snapshot s = new Snapshot(SITE.box(blueprint())); s.readFrom(qa.level(), Long.MAX_VALUE); return s.digest(); }
     Blueprint blueprint() { try { return manager().blueprint("jingren_gong"); } catch (ConstructionManager.Refusal e) { throw new IllegalStateException(e.text.getString()); } }
     void need(boolean b, String what) { if (!b) throw new IllegalStateException(what); }

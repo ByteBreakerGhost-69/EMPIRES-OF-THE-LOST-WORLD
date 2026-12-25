@@ -1,0 +1,35 @@
+{
+  "resumed": true,
+  "found": {
+    "state": "PAUSED",
+    "note": "interrupted while building",
+    "units_kept": 310
+  },
+  "placement": {
+    "project": "jingren_gong-97c5b142",
+    "state": "COMPLETE",
+    "note": "matches the blueprint",
+    "units_done": 585,
+    "units": 585,
+    "blocks_changed": 19715,
+    "cells_checked": 202399,
+    "work_ms": 2907,
+    "steps": 68,
+    "longest_step_ms": 278.6,
+    "world_saves": 5,
+    "world_save_ms": 901,
+    "units_redone": 40,
+    "wall_clock_s": 3.7,
+    "seconds": 3.7,
+    "same_as_blueprint": true
+  },
+  "after_reopening": {
+    "state": "COMPLETE",
+    "same_as_blueprint": true
+  },
+  "game_rules_unchanged": true,
+  "characters_placed": 0,
+  "phase": "production",
+  "minecraft": "1.21.1",
+  "renderer": "Intel(R) Graphics"
+}

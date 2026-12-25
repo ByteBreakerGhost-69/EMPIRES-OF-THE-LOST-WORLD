@@ -3,7 +3,7 @@
  "structure_id": "qing:forbidden_city/inner/jingrengong",
  "geometry_revision": 3,
  "quantization": "ADR-012",
- "status": "FOR_OWNER_REVIEW",
+ "status": "OWNER_APPROVED_REFERENCE",
  "minecraft": {
   "edition": "java",
   "version": "1.21.1",

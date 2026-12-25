@@ -226,7 +226,11 @@
   "read.empires.palace.2": "Singgasana hanya untuk tuan rumah.\n\nJubah dikembalikan ke gantungannya.\n\n(Teks ini karangan untuk permainan.)",
   "read.empires.painting.1": "Lukisan yang belum selesai\n\nDua kuntum bunga di dahan muda. Tintanya masih basah.\n\n(Karangan untuk permainan.)",
   "item.empires.dragon_robe": "Jubah naga",
-  "commands.empires.construct.production_world": "Ditolak: \"%s\" adalah dunia produksi. Tidak ada yang boleh dipasang di sini, dan dunia ini tidak bisa dijadikan dunia uji. Untuk percobaan, pakai salinan dengan nama lain.",
+  "commands.empires.construct.production_world": "Ditolak: \"%s\" adalah dunia produksi. Tanpa izin konstruksi dari pemilik tidak ada yang boleh dipasang, dan dunia ini tidak bisa dijadikan dunia uji. Untuk percobaan, pakai salinan dengan nama lain.",
+  "commands.empires.construct.permit_wrong": "Ditolak: izin konstruksi di dunia ini tidak berlaku untuk pekerjaan ini. Yang tidak cocok: %s",
+  "commands.empires.construct.production_replacing": "Ditolak: di dunia produksi, blok yang sudah ada tidak boleh diganti.",
+  "commands.empires.construct.is_production_locked": "Dunia produksi, terkunci: belum ada izin konstruksi.",
+  "commands.empires.construct.is_production_permitted": "Dunia produksi dengan izin konstruksi untuk satu bangunan.",
   "commands.empires.construct.court_height": "Ditolak: halaman diminta di Y %s, padahal harus Y %s.",
   "commands.empires.construct.uneven": "Lahan tidak rata di Y %s: %s kolom terlalu rendah atau berair, %s terlalu tinggi, %s berongga di bawah tanah. Contoh: %s"
 }

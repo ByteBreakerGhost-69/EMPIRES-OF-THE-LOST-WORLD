@@ -1,5 +1,5 @@
 {
-  "note": "The construction tool refuses every world with one of these names, also when somebody declares it a test world. Give a copy another name before a rehearsal.",
+  "note": "A world with one of these names never becomes a test world. The construction tool builds there only what the permit file of the owner names, see tools/production_build.py. Give a copy another name for free trials.",
   "names": [
     "EMPIRES OF THE LOST WORLD"
   ]

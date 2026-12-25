@@ -50,7 +50,8 @@ Profesi, perdagangan, dan jadwal bisa ditambahkan sebagai data per `character_id
 | `Survey` | Memeriksa lahan: benturan, dan kolom yang tidak rata di Y 64, berair, atau berongga. Lahan seperti itu ditolak |
 | `Snapshot` | Backup blok dan isi peti; ditulis, dipaksa ke disk, lalu dibaca ulang |
 | `Project` | Satu bangunan di satu dunia: pemasangan, pemeriksaan, catatan, rollback |
-| `ConstructionManager` | Menjalankan satu pekerjaan, 25 milidetik per tick. Menolak dunia yang namanya ada di `data/empires/production_worlds.json` |
+| `ConstructionManager` | Menjalankan satu pekerjaan, 25 milidetik per tick. Menolak dunia yang namanya ada di `data/empires/production_worlds.json`, kecuali untuk satu bangunan yang disebut dalam izinnya |
+| `ProductionPermit` | Membaca `empires_construction/PRODUCTION_PERMIT.json` di folder dunia sebelum setiap pekerjaan. Izin cocok hanya untuk satu blueprint, satu titik, satu arah, dan satu folder dunia. Rollback tidak memerlukannya |
 | `GhostPreview` | Preview yang hanya dikirim ke satu pemain |
 | `ConstructionCommand` | Perintah `/empires construct` |
 

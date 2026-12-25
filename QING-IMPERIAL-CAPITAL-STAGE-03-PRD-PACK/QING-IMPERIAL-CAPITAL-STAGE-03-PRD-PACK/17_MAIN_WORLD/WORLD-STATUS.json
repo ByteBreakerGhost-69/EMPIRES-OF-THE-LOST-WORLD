@@ -11,7 +11,9 @@
  "jingren_gong_coordinate": {
   "x": 24009,
   "z": -2359,
-  "status": "CANDIDATE_NOT_CANONICAL"
+  "status": "ACCEPTED",
+  "decision": "ADR-018",
+  "approved_on": "2026-12-25"
  },
  "keep_backups": [
   "local",
@@ -23,5 +25,6 @@
   "bytes": 5059173
  },
  "backup_sha256": "b55fa1f97d53b3572c29f42d62ed2b78724ba1c5c10deb1bb700ced7718dccc0",
- "note": "This file is the current status. WORLD-CONFIG.json and WORLD-RECORD.json describe the making of the world and keep the status it had then."
+ "note": "This file is the current status. WORLD-CONFIG.json and WORLD-RECORD.json describe the making of the world and keep the status it had then.",
+ "construction_permission": "CONSTRUCTION-PERMISSION.json"
 }

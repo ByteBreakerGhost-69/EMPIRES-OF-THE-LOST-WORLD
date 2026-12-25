@@ -3,7 +3,7 @@
   python tools/rehearse.py WORLD OUT [--stage survey,terrain,construct,palace,crash] [--x 23970] [--z -2407] [--overlay FILE]
 
 Every stage gets its own fresh copy, checked against the world by fingerprint. The survey keeps the name of the world, to prove that the tool refuses it; for all other stages the copy is renamed, because the tool never builds in a world with the name of the production world.
-Afterwards tools/compare_worlds.py compares the copy with the world, block by block, from the files. --x and --z are the corner of the candidate place; they are given here and never stored in the mod.
+Afterwards tools/compare_worlds.py compares the copy with the world, block by block, from the files. --x and --z are the corner of the place fixed by ADR-018; they are given here and never stored in the mod.
 OUT/<stage> keeps report.json, compare.json, pictures and a summary of the log."""
 import gzip, json, os, re, shutil, struct, subprocess, sys, time
 import compare_worlds as cw, world_files as wf

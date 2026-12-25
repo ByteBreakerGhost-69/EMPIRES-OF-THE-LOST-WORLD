@@ -2,7 +2,9 @@
 
 Tanggal: 25 Desember 2026. Mod 0.6.0 untuk Minecraft 1.21.1, blueprint revisi 3. Status: **tampilan disetujui pemilik pada 25 Desember 2026; izin konstruksi belum diberikan**.
 
-Bangunan ini hanya pernah didirikan di dunia uji yang dibuat dan dihapus oleh pengujian. **Dunia utama tidak disentuh.** Koordinat calon (24009, −2359) tidak ada di kode mod.
+Bangunan ini hanya pernah didirikan di dunia uji yang dibuat dan dihapus oleh pengujian. **Dunia utama tidak disentuh.** Koordinat (24009, −2359) tidak ada di kode mod.
+
+> **Pembaruan:** laporan ini dibuat untuk mod 0.6.0. Sesudahnya, 0.7.0 menolak lahan yang tidak rata dan mengunci dunia produksi, dan 0.8.0 menambahkan izin khusus untuk satu bangunan di dunia produksi. Lihat [permintaan izin konstruksi](../../17_MAIN_WORLD/JINGREN-GONG-CONSTRUCTION-PERMISSION-REQUEST.md).
 
 ![Jingren Gong di dalam Minecraft](../../../../mod-java/QA/acceptance/construct/10_compound_southeast.jpg)
 
@@ -221,6 +223,7 @@ Status sejarah tidak berubah. Tinggi, fungsi ruang, perabot, dan ornamen tetap *
 | Penilaian tampilan oleh pemilik | Disetujui, 25 Desember 2026 |
 | [Survei lokasi](SITE_SURVEY/JINGREN-GONG-SITE-FEASIBILITY-REPORT.md) | Cocok dengan rancangan. Lahan rata di [dunia produksi](../../17_MAIN_WORLD/PRODUCTION-WORLD-STATUS.md); koordinat **belum kanonis** |
 | [Gladi bersih lengkap](REHEARSAL/JINGREN-GONG-FULL-REHEARSAL-REPORT.md) di salinan dunia produksi, mod 0.7.0 | Lulus |
+| Koordinat, [ADR-018](../../../../docs/decisions/ADR-018-JINGREN-GONG-PLACEMENT.md) | Ditetapkan pemilik |
 | Izin konstruksi | **Menunggu** |
 
 Belum ada pembangunan di dunia utama sampai pemilik memberi izin.

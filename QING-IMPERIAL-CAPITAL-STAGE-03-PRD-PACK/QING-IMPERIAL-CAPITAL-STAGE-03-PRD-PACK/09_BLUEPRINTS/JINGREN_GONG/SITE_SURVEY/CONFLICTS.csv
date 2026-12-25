@@ -1,8 +1,8 @@
 ﻿id,conflict,level,how_to_close,status
 K1,"Dunia utama tidak ada, jadi lahan belum disurvei",menghalangi,Anda menentukan dunianya (bagian 5),ditutup 2026-12-25: dunia produksi ditetapkan dan lahannya sudah disurvei
-K2,"Titik ini belum kanonis. Data kanonis masih memuat Forbidden City lama di (24000, 0), dan Jingren Gong belum ada di registri",menghalangi,"Keputusan Anda, lalu satu perubahan data bersama validator",terbuka
+K2,"Titik ini belum kanonis. Data kanonis masih memuat Forbidden City lama di (24000, 0), dan Jingren Gong belum ada di registri",menghalangi,"Keputusan Anda, lalu satu perubahan data bersama validator","ditutup 2026-12-25: letak ditetapkan ADR-018 dan dicatat di manifest. Data kanonis lama menunggu paket migrasi ADR-002, dan tidak menghalangi"
 K3,Alat belum menolak atau mengurug lahan yang tidak rata,menghalangi di lahan tak rata,Tambah pemeriksaan sebelum konstruksi,ditutup 2026-12-25: mod 0.7.0 menolak lahan yang tidak rata
-K4,Gerbang Chengqian memakai 12 kotak lorong utara,kecil,Alternatif A di bagian 5,terbuka
+K4,Gerbang Chengqian memakai 12 kotak lorong utara,kecil,Alternatif A di bagian 5,pekerjaan desain gerbang itu menurut ADR-018; Jingren Gong tidak digeser
 K5,Aturan jarak 32 blok antarbangunan besar tidak mungkin dipenuhi di dalam istana; tetangga berjarak 4–9 blok,kecil,Tetapkan pengecualian tertulis untuk kompleks istana,terbuka
 K6,"Peta hanya memuat sebagian tembok tetangga, jadi lorong bisa lebih sempit",kecil,Diperiksa saat tetangga digambar,terbuka
 K7,Empat lubang air hujan keluar ke lorong selatan tanpa saluran penampung. Air terencana terdekat berjarak 484 blok,kecil,Masuk rancangan drainase istana; air hujan di Minecraft tidak mengalir,terbuka

@@ -1,0 +1,46 @@
+{
+ "schema": "empires.placement_manifest/1",
+ "note": "Places the owner has fixed for the new Forbidden City. A building is listed only after its own decision. SITE_PLACEMENT_MASTER.json stays as it is until the migration of ADR-002 is approved. This file gives no permission to build.",
+ "frame": "world blocks; x east, z south; minimum inclusive, maximum exclusive",
+ "capital_to_world": {
+  "x": 21500,
+  "z": -5000
+ },
+ "placements": [
+  {
+   "structure_id": "qing:forbidden_city/inner/jingrengong",
+   "name": "Jingren Gong 景仁宫",
+   "status": "ACCEPTED",
+   "decision": "ADR-018",
+   "approved_by": "project owner",
+   "approved_on": "2026-12-25",
+   "blueprint": "jingren_gong",
+   "geometry_revision": 3,
+   "blueprint_sha256": "e1aedcebd3e3dc703eda1a91cc21b7abb3bd41929205c1c2a3dd63fb9928d7e6",
+   "anchor": {
+    "meaning": "centre block of the main hall",
+    "x": 24009,
+    "z": -2359,
+    "capital_local": [
+     2509,
+     2641
+    ],
+    "in_blueprint": [
+     39,
+     48
+    ]
+   },
+   "area": {
+    "x_min": 23970,
+    "x_max_exclusive": 24049,
+    "z_min": -2407,
+    "z_max_exclusive": -2312,
+    "width_x": 79,
+    "length_z": 95
+   },
+   "court_y": 64,
+   "rotation": "NONE",
+   "untouched_cells": "z -2407 to -2405, the place of a neighbouring wall"
+  }
+ ]
+}

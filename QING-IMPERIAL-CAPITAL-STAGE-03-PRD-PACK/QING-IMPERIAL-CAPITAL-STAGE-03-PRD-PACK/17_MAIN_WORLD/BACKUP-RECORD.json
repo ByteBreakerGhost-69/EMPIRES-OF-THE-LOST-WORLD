@@ -42,5 +42,18 @@
   "files": 14,
   "bytes": 5059173
  },
- "candidate_unchanged": true
+ "candidate_unchanged": true,
+ "before_construction": {
+  "file": "EMPIRES_OF_THE_LOST_WORLD-0002-pre-construction.zip",
+  "place": "MAIN_WORLD_CANDIDATE/backups on D:",
+  "made": "2026-12-25",
+  "zip_sha256": "b55fa1f97d53b3572c29f42d62ed2b78724ba1c5c10deb1bb700ced7718dccc0",
+  "restored_world": {
+   "sha256": "1335aff6490e68d70bd2ef7513e6fd9b44405cab2071c85d0305e4e50acef1ad",
+   "files": 14,
+   "bytes": 5059173
+  },
+  "restores_the_same_world": true,
+  "note": "The world had not changed since the first backup, so this file is identical to it, and the copy in the cloud storage holds the same state."
+ }
 }

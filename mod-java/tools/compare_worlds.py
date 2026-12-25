@@ -46,7 +46,8 @@ def blocks(c):
         if len(pal) == 1: out[s["Y"]] = np.full(4096, pal[0]); continue
         bits = max(4, math.ceil(math.log2(len(pal)))); per = 64//bits; L = q["data"].astype(np.uint64); v = ((L[:, None] >> (np.arange(per, dtype=np.uint64)*np.uint64(bits))) & np.uint64((1 << bits)-1)).reshape(-1)[:4096]; out[s["Y"]] = pal[v.astype(int)]
     return out
-def compare(original, copy):
+def compare(original, copy, building=None):
+    """With a building, (cells, area), its cells must hold the building and every other cell the original; grass under it may have turned to dirt."""
     air = number({"Name": "minecraft:air"}); flat = None; n0 = 0
     for x, z, c in chunks(original):
         if c["Status"] != "minecraft:full": continue
@@ -55,11 +56,21 @@ def compare(original, copy):
         col = {y: tuple(v[:, 0]) for y, v in layers.items() if (v != air).any()}
         if flat is None: flat = col
         elif col != flat: sys.exit(f"The original has different layers in chunk {x} {z}")
-    r = dict(original_chunks=n0, layers={str(y): [k for k, v in NAMES.items() if v in set(col)] for y, col in flat.items()}, chunks_compared=0, unfinished_chunks=0, blocks_compared=0, different_blocks=0, examples=[], block_entities=0, entities=0, sections_with_block_light=0, points_of_interest=0); full = {y: np.repeat(np.array(c), 256) for y, c in flat.items()}; empty = np.full(4096, air)
+    r = dict(original_chunks=n0, layers={str(y): [k for k, v in NAMES.items() if v in set(col)] for y, col in flat.items()}, chunks_compared=0, unfinished_chunks=0, blocks_compared=0, different_blocks=0, examples=[], block_entities=0, entities=0, sections_with_block_light=0, points_of_interest=0, building_cells_right=0, building_cells_wrong=0, grass_turned_to_dirt=0, wrong_examples=[]); full = {y: np.repeat(np.array(c), 256) for y, c in flat.items()}; empty = np.full(4096, air)
+    places = {}; area = building[1] if building else None; grass, dirt = number({"Name": "minecraft:grass_block", "Properties": {"snowy": "false"}}), number({"Name": "minecraft:dirt"})
+    if building:
+        for (x, y, z), s in building[0].items(): places.setdefault((x >> 4, z >> 4), {}).setdefault(y >> 4, []).append(((y & 15) << 8 | (z & 15) << 4 | x & 15, s))
     for x, z, c in chunks(copy):
-        done = c["Status"] == "minecraft:full"; b = blocks(c); r["chunks_compared" if done else "unfinished_chunks"] += 1
+        done = c["Status"] == "minecraft:full"; b = blocks(c); mine = places.pop((x, z), {}) if done else {}; r["chunks_compared" if done else "unfinished_chunks"] += 1
         for y in (range(-4, 20) if done else sorted(b)):
             have, want = b.get(y, empty), full.get(y, empty); bad = have != want
+            if y in mine:                                          # the cells of the building are judged by the blueprint, not by the old ground
+                back = {v: k for k, v in NAMES.items()}
+                for i, (name, props) in mine[y]:
+                    n = back[int(have[i])]; got = dict(q.split("=") for q in n[n.index("[")+1:-1].split(",")) if "[" in n else {}; right = n.split("[")[0] == name and all(got.get(k) == v for k, v in props.items()); r["building_cells_right" if right else "building_cells_wrong"] += 1; bad[i] = False
+                    if not right and len(r["wrong_examples"]) < 8: r["wrong_examples"].append(f"{x*16+i % 16} {y*16+i//256} {z*16+i//16 % 16}: {n} instead of {name}{props or ''}")
+            if area and done and y == 4 and x*16 < area[2] and x*16+16 > area[0] and z*16 < area[3] and z*16+16 > area[1]:
+                i = np.arange(4096); wx, wz = x*16+i % 16, z*16+i//16 % 16; turned = bad & (have == dirt) & (want == grass) & (wx >= area[0]) & (wx < area[2]) & (wz >= area[1]) & (wz < area[3]); r["grass_turned_to_dirt"] += int(turned.sum()); bad = bad & ~turned
             if not done: bad &= have != air                     # a chunk at the edge that the game had not finished: empty, or already the right layer
             r["blocks_compared"] += 4096
             if bad.any():
@@ -68,7 +79,8 @@ def compare(original, copy):
         r["block_entities"] += len(c.get("block_entities", [])); r["sections_with_block_light"] += sum(bool(np.any(s["BlockLight"])) for s in c.get("sections", []) if "BlockLight" in s)
     for x, z, c in chunks(copy, "entities"): r["entities"] += len(c.get("Entities", []))
     for x, z, c in chunks(copy, "poi"): r["points_of_interest"] += sum(len(s.get("Records", [])) for s in c.get("Sections", {}).values())
-    a, b = (wf.nbt(os.path.join(p, "level.dat"))["Data"] for p in (original, copy)); r["world_settings_changed"] = sorted(k for k in ("WorldGenSettings", "SpawnX", "SpawnY", "SpawnZ", "DataVersion", "Difficulty", "GameType", "allowCommands") if a.get(k) != b.get(k)); r["same_as_original"] = r["different_blocks"] == 0 and r["block_entities"] == 0 and r["entities"] == 0 and not r["world_settings_changed"]
+    a, b = (wf.nbt(os.path.join(p, "level.dat"))["Data"] for p in (original, copy)); r["world_settings_changed"] = sorted(k for k in ("WorldGenSettings", "SpawnX", "SpawnY", "SpawnZ", "DataVersion", "Difficulty", "GameType", "allowCommands", "GameRules") if a.get(k) != b.get(k)); r["building_cells_wrong"] += sum(len(v) for q in places.values() for v in q.values())
+    r["same_as_original"] = r["different_blocks"] == 0 and r["entities"] == 0 and not r["world_settings_changed"] and (r["block_entities"] == 0 if not building else r["building_cells_wrong"] == 0 and r["building_cells_right"] == len(building[0]))
     r["left_by_the_tool"] = sorted(os.listdir(os.path.join(copy, "empires_construction"))) if os.path.isdir(os.path.join(copy, "empires_construction")) else []; return r
 if __name__ == "__main__":
     if len(sys.argv) < 3: sys.exit(__doc__)

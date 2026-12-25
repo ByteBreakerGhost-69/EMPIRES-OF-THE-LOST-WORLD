@@ -220,6 +220,17 @@ public class ConstructionGameTests implements FabricGameTest {
         for (String n : List.of("EMPIRES OF THE LOST WORLD - REHEARSAL COPY", "empires_construct_test", "world")) t.assertFalse(ConstructionManager.isProduction(n), "locked: " + n); t.succeed();
     }
 
+    /** The permit of the owner fits one blueprint, at one place, in one folder. Whatever differs is named. */
+    @GameTest(template = EMPTY_STRUCTURE, batch = "construct19")
+    public void permitCoversOneBuildingOnly(GameTestHelper t) {
+        level0 = t.getLevel(); Blueprint b = blueprint(); Site s = new Site(100, 64, 200, Rotation.NONE); String world = "EMPIRES OF THE LOST WORLD", folder = "f".repeat(64), d = "minecraft:overworld"; JsonObject good = new JsonObject();
+        for (String[] q : new String[][] {{"schema", empires.lostworld.construction.ProductionPermit.SCHEMA}, {"world", world}, {"folder", folder}, {"blueprint", b.name}, {"blueprint_sha256", b.sha256}, {"dimension", d}, {"x", "100"}, {"court_y", "64"}, {"z", "200"}, {"rotation", "NONE"}, {"approved_by", "owner"}, {"approved_on", "a day"}, {"owner_words", "yes"}, {"backup_sha256", "a"}}) good.addProperty(q[0], q[1]);
+        t.assertTrue(empires.lostworld.construction.ProductionPermit.problems(good, world, folder, b, s, d).isEmpty(), "a good permit is refused"); int all = good.size();
+        for (String k : List.copyOf(good.keySet())) for (String v : new String[] {null, ""}) { JsonObject bad = good.deepCopy(); bad.remove(k); if (v != null) bad.addProperty(k, v); t.assertTrue(empires.lostworld.construction.ProductionPermit.problems(bad, world, folder, b, s, d).equals(List.of(k)), "not noticed: " + k); }
+        for (Site w : List.of(new Site(101, 64, 200, Rotation.NONE), new Site(100, 65, 200, Rotation.NONE), new Site(100, 64, 199, Rotation.NONE), new Site(100, 64, 200, Rotation.CLOCKWISE_90))) t.assertTrue(empires.lostworld.construction.ProductionPermit.problems(good, world, folder, b, w, d).size() == 1, "fits another place: " + w);
+        t.assertTrue(empires.lostworld.construction.ProductionPermit.problems(new JsonObject(), world, folder, b, s, d).size() == all, "an empty permit"); t.assertTrue(empires.lostworld.construction.ProductionPermit.problems(good, world, folder, b, s, "minecraft:the_nether").equals(List.of("dimension")), "another dimension"); t.succeed();
+    }
+
     // ------------------------------------------------------------ whole building, four directions
     private void turned(GameTestHelper t, int n, Rotation r) {
         Site s = land(t, n, r); allow(); String before = digest(s); Survey[] again = {null};

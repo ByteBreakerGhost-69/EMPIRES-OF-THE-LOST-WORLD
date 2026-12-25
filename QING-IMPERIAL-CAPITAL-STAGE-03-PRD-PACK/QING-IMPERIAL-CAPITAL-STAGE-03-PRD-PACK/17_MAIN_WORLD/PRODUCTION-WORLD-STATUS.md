@@ -7,11 +7,11 @@ Tanggal: 25 Desember 2026. **EMPIRES OF THE LOST WORLD adalah dunia produksi uta
 | Hal | Status |
 |---|---|
 | Dunia | **Produksi** |
-| Konstruksi | **Belum diizinkan**; belum ada yang dibangun |
+| Konstruksi | **Belum diizinkan**; belum ada yang dibangun. Permintaan izinnya: [Jingren Gong](JINGREN-GONG-CONSTRUCTION-PERMISSION-REQUEST.md) |
 | Perubahan medan | **Tidak diizinkan**; rencana medan yang masih usulan tidak diterapkan |
-| Koordinat Jingren Gong (24009, −2359) | Kandidat, **belum kanonis** |
+| Koordinat Jingren Gong (24009, −2359) | **Ditetapkan pemilik**, [ADR-018](../../../docs/decisions/ADR-018-JINGREN-GONG-PLACEMENT.md) |
 | Isi dunia | Sama persis dengan saat dibuat |
-| Backup lokal dan backup awan | Keduanya dipertahankan, hash cocok |
+| Backup lokal dan backup awan | Keduanya dipertahankan, hash cocok. Backup 0002 dibuat sebagai persiapan konstruksi |
 | Data kanonis dan ADR Accepted | Tidak berubah |
 
 Penetapan ini hanya mengubah status di dokumen. Tidak ada berkas dunia yang disentuh.
@@ -21,7 +21,7 @@ Penetapan ini hanya mengubah status di dokumen. Tidak ada berkas dunia yang dise
 | Hal | Nilai |
 |---|---|
 | Path | `D:\EMPIRES_OF_THE_LOST_WORLD_CONSTRUCTION_PRD_PACK_v3.0\MAIN_WORLD_CANDIDATE\saves\EMPIRES_OF_THE_LOST_WORLD` |
-| Versi | Minecraft Java 1.21.1, mod proyek 0.6.0 |
+| Versi | Minecraft Java 1.21.1, mod proyek 0.8.0 |
 | Seed | 1790 |
 | Permukaan | Rumput di Y 64, lapisan khusus |
 | Envelope Qing | X 19000 sampai 29000, Z −15000 sampai 15000 |
@@ -37,16 +37,17 @@ Nama folder `MAIN_WORLD_CANDIDATE` sengaja tidak diganti, agar path dan catatan 
 3. Survei dan percobaan dijalankan di **salinan**, bukan di dunia ini.
 4. Tidak ada blok atau medan yang diubah tanpa izin tertulis dari pemilik.
 5. Dunia ini **tidak boleh didaftarkan sebagai dunia uji** pada alat konstruksi. Pendaftaran itulah yang membuka kunci pemasangan. Sejak mod 0.7.0 alat menolaknya berdasarkan nama dunia.
+6. Pembangunan hanya lewat [`production_build.py`](../../../mod-java/tools/production_build.py), dan hanya untuk bangunan yang izinnya tercatat di [`CONSTRUCTION-PERMISSION.json`](CONSTRUCTION-PERMISSION.json).
 
 ## 4. Yang harus selesai sebelum Jingren Gong dibangun
 
 | # | Syarat | Siapa | Status |
 |---|---|---|---|
-| 1 | Koordinat ditetapkan dan data kanonis diperbarui | Pemilik, lalu data proyek | Terbuka |
+| 1 | Koordinat ditetapkan | Pemilik | **Selesai**, ADR-018. Data kanonis lama menunggu paket migrasi tersendiri (ADR-002) dan tidak menghalangi |
 | 2 | Alat menolak tanah yang tidak rata di Y 64 | Proyek | **Selesai**, mod 0.7.0 |
-| 3 | Alat punya izin khusus untuk dunia produksi. Sejak mod 0.7.0 alat selalu menolak dunia ini | Proyek | Dibuat setelah izin konstruksi diberikan |
-| 4 | Gladi bersih di salinan dunia ini, termasuk rollback | Proyek | **Lulus** di titik kandidat: [laporan](../09_BLUEPRINTS/JINGREN_GONG/REHEARSAL/JINGREN-GONG-FULL-REHEARSAL-REPORT.md) |
-| 5 | Backup baru tepat sebelum pemasangan | Proyek | Menunggu |
+| 3 | Alat punya izin khusus untuk dunia produksi. Tanpa izin itu alat menolak dunia ini | Proyek | **Selesai**, mod 0.8.0; masih terkunci |
+| 4 | Gladi bersih di salinan dunia ini, termasuk rollback | Proyek | **Lulus**: [laporan](../09_BLUEPRINTS/JINGREN_GONG/REHEARSAL/JINGREN-GONG-FULL-REHEARSAL-REPORT.md) |
+| 5 | Backup terbaru | Proyek | **Selesai**, backup 0002. Alat memeriksanya lagi tepat sebelum memasang |
 | 6 | **Izin konstruksi** | Pemilik | Menunggu |
 
 Gladi bersih tidak menyentuh dunia produksi. Bila koordinatnya berubah, survei dan gladi bersih diulang di titik yang baru.
