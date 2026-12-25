@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "note": "The owner's decision about building in the production world. Only the owner changes this from REQUESTED to GRANTED, in their own words. The approval of a coordinate, a blueprint or a rehearsal is not a permission to build.",
+ "note": "The owner's decision about building in the production world. Only the owner changes this from REQUESTED to GRANTED, in their own words. The tool sets USED when the one attempt begins. The approval of a coordinate, a blueprint or a rehearsal is not a permission to build.",
  "status": "REQUESTED",
  "granted": false,
  "granted_by": null,
@@ -18,10 +18,20 @@
   "mod_version": "0.8.0",
   "mod_jar_sha256": "b99f6009149004f02d4a35e090c4f107204830c05e654688b1f76e81b954b09d",
   "not_included": [
-   "other palaces",
+   "every other building",
    "terrain changes",
+   "other coordinates",
    "characters",
    "Chengqian Gate"
-  ]
- }
+  ],
+  "point_is": "centre block of the main hall, not the geometric centre of the compound",
+  "footprint": {
+   "x_min": 23970,
+   "x_max_exclusive": 24049,
+   "z_min": -2407,
+   "z_max_exclusive": -2312
+  }
+ },
+ "one_attempt": true,
+ "on_failure": "Stop. Never continue by itself. Put back only the footprint of Jingren Gong, and only if the rollback is proven safe; otherwise touch nothing and report."
 }

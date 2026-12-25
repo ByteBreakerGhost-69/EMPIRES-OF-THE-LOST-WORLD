@@ -20,7 +20,7 @@ import net.minecraft.world.phys.Vec3;
 
 /**
  * Builds with a permit in a world that carries the name of the production world, through the ordinary commands, and changes nothing else: no rule, no time, no weather, no character. The player is put back where it stood.
- * In a rehearsal it first tries everything that must be refused, and it can stop the process on the way.
+ * It never goes on with a project that is already there. In a rehearsal it first tries everything that must be refused, and it can make the work fail in three ways.
  */
 final class QaProduction {
     private final QaClient qa;
@@ -43,7 +43,7 @@ final class QaProduction {
         qa.until(2400, () -> mc.level != null && mc.player != null && mc.screen == null && mc.getSingleplayerServer() != null);
         qa.step(40, () -> {
             mc.options.hideGui = true; mc.options.fov().set(60); mc.options.enableVsync().set(false); mc.options.framerateLimit().set(260);
-            site.server(() -> { ServerPlayer p = player(); if (first) { stood = p.position(); yaw = p.getYRot(); pitch = p.getXRot(); rules = qa.level().getGameRules().createTag(); } p.setGameMode(GameType.SPECTATOR); });
+            site.server(() -> { ServerPlayer p = player(); if (first) { JsonArray s = order.has("stand") ? order.getAsJsonArray("stand") : null; stood = s == null ? p.position() : new Vec3(s.get(0).getAsDouble(), s.get(1).getAsDouble(), s.get(2).getAsDouble()); yaw = s == null ? p.getYRot() : s.get(3).getAsFloat(); pitch = s == null ? p.getXRot() : s.get(4).getAsFloat(); rules = qa.level().getGameRules().createTag(); } p.setGameMode(GameType.SPECTATOR); });
             site.need(ConstructionManager.isProduction(name()), "this is not the production world: " + name());
         });
     }
@@ -83,18 +83,17 @@ final class QaProduction {
     // ------------------------------------------------------------ phases
     void build() {
         open(true); qa.step(40, () -> qa.camera(new Vec3(site.x0 + 100, 107, site.z0 + 122), new Vec3(site.x0 + 39, 67, site.z0 + 50))); qa.until(2400, () -> mc.levelRenderer.hasRenderedAllSections());
-        boolean[] resumed = {false};
-        qa.step(0, () -> {
-            resumed[0] = !site.manager().projects.isEmpty(); qa.report.addProperty("resumed", resumed[0]); site.before = site.digest(); if (!resumed[0] || site.project().state == Project.State.ROLLED_BACK) { resumed[0] = false; site.type("empires construct preview jingren_gong " + site.x0 + " 64 " + site.z0); return; }
-            JsonObject o = new JsonObject(); o.addProperty("state", site.project().state.name()); o.addProperty("note", site.project().note); o.addProperty("units_kept", site.project().done.size()); qa.report.add("found", o); qa.shot("01_found");
-        });
+        qa.step(0, () -> { site.need(site.manager().projects.values().stream().allMatch(p -> p.state == Project.State.ROLLED_BACK), "a project is already here; it is not continued"); site.before = site.digest(); site.type("empires construct preview jingren_gong " + site.x0 + " 64 " + site.z0); });
         qa.until(2400, () -> !site.manager().busy()); if (rehearsal && order.has("refusals")) refusals();
-        qa.step(0, () -> { began = System.nanoTime(); site.type(resumed[0] ? "empires construct resume " + site.project().id : "empires construct start " + site.code()); site.need(site.manager().busy(), "did not start"); });
+        qa.step(0, () -> { began = System.nanoTime(); site.type("empires construct start " + site.code()); site.need(site.manager().busy(), "did not start"); });
         if (rehearsal && order.has("kill_at")) {
             qa.until(200, () -> !site.manager().projects.isEmpty()); qa.until(6000, () -> site.project().state == Project.State.BUILDING && site.project().percent() >= order.get("kill_at").getAsInt());
             qa.step(0, () -> { System.out.println("QA_CRASH at " + site.project().percent() + " percent, " + site.project().done.size() + " units"); System.out.flush(); Runtime.getRuntime().halt(137); });
         }
-        qa.until(12000, () -> !site.manager().busy());
+        BlockPos ridge = new BlockPos(site.x0 + 39, 84, site.z0 + 48);
+        if (rehearsal && order.has("foreign_at")) { qa.until(200, () -> !site.manager().projects.isEmpty()); qa.until(6000, () -> site.project().percent() >= order.get("foreign_at").getAsInt()); qa.step(0, () -> { site.need(qa.level().getBlockState(ridge).isAir(), "the roof is already there"); site.server(() -> qa.level().setBlock(ridge, net.minecraft.world.level.block.Blocks.DIAMOND_BLOCK.defaultBlockState(), 2 | 16)); }); }
+        qa.until(12000, () -> !site.manager().busy()); if (rehearsal && order.has("break_at_end")) qa.step(0, () -> site.server(() -> qa.level().setBlock(ridge, net.minecraft.world.level.block.Blocks.AIR.defaultBlockState(), 2 | 16)));
+        qa.step(20, () -> {}); qa.step(0, () -> qa.shot("02_after_the_work"));
         qa.step(0, () -> { Project p = site.project(); JsonObject o = p.report(); o.addProperty("state", p.state.name()); o.addProperty("seconds", Math.round((System.nanoTime() - began) / 1e8) / 10.0); o.addProperty("same_as_blueprint", p.worldDigest().equals(site.blueprint().sha256)); qa.report.add("placement", o); site.need(p.state == Project.State.COMPLETE && p.worldDigest().equals(site.blueprint().sha256), p.state + " " + p.note); });
         picture("10_compound_southeast", 100, 42, 122, 39, 2, 50); picture("11_compound_southwest", -24, 34, 120, 40, 2, 48); picture("12_top", 39, 95, 47.6, 39, 0, 47.5); picture("20_gate", 39.5, 2.4, 106, 39.5, 5, 92); picture("21_front_court", 23, 3, 88, 44, 8, 56);
         picture("22_main_hall_front", 39.5, 4, 78, 39.5, 8.5, 56); picture("24_roof", 68, 24, 52, 54, 16, 49); picture("30_throne", 39.5, 4.4, 55, 39.5, 4.6, 44); picture("34_bedroom", 33.5, 4.8, 19.5, 21, 2.8, 12); picture("50_rear_court", 44, 6, 36, 20, 3, 30);

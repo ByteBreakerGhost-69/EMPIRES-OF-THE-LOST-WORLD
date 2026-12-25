@@ -1,6 +1,6 @@
 # Permintaan Izin Konstruksi: Jingren Gong
 
-Tanggal: 25 Desember 2026. Diajukan kepada pemilik proyek. Status: **menunggu keputusan**.
+Tanggal: 25 Desember 2026. Diajukan kembali setelah tinjauan pemilik. Status: **menunggu keputusan**.
 
 **Semua persiapan selesai. Yang belum ada hanya izin Anda.** Persetujuan koordinat dan blueprint tidak dihitung sebagai izin membangun.
 
@@ -21,7 +21,7 @@ Izin untuk memasang **satu** bangunan di dunia produksi:
 
 **Tidak termasuk:** istana lain, Gerbang Chengqian, perubahan medan, dan penempatan NPC. NPC bisa ditambahkan setelah Anda melihat bangunannya.
 
-**Arti "pusat".** Titik ini adalah pusat aula utama. Tengah area 79 × 95 ada satu blok di utaranya, di Z −2360. Area ini persis yang disurvei dan digladi.
+**(24009, −2359) adalah pusat aula utama, bukan pusat geometris kompleks.** Tengah area 79 × 95 ada satu blok di utaranya, di Z −2360. Area ini persis yang disurvei dan digladi.
 
 ## 2. Kesiapan
 
@@ -29,20 +29,20 @@ Izin untuk memasang **satu** bangunan di dunia produksi:
 |---|---|
 | Koordinat dan blueprint | Ditetapkan pemilik |
 | Lahan | Rata di Y 64, tanpa air dan tanpa benturan |
-| Alat | Mod 0.8.0; 38 dari 38 uji server lulus |
+| Alat | Mod 0.8.0, identik dengan yang diuji; 38 dari 38 uji server lulus. Hanya memuat satu blueprint, yaitu Jingren Gong revisi 3 |
 | Izin khusus produksi | Dibuat, dan **masih terkunci** |
-| Backup | Tiga: lokal 0001, lokal 0002 yang baru, dan salinan di awan. Ketiganya memulihkan dunia yang sama |
+| Backup | Lokal 0001, 0002, dan **0003 yang terakhir**, ditambah salinan di awan. Semuanya memulihkan dunia yang sama |
 | Rollback | Diuji di jalur produksi, juga tanpa berkas izin |
 | Pemeriksaan pada dunia asli | Hanya satu hal terbuka: *"the owner has not given permission to build"* |
 
 | Sidik jari sebelum pemasangan | SHA-256 |
 |---|---|
 | Dunia produksi, 14 berkas | `1335aff6490e68d70bd2ef7513e6fd9b44405cab2071c85d0305e4e50acef1ad` |
-| Backup 0001, 0002, dan awan | `b55fa1f97d53b3572c29f42d62ed2b78724ba1c5c10deb1bb700ced7718dccc0` |
+| Backup 0001, 0002, 0003, dan awan | `b55fa1f97d53b3572c29f42d62ed2b78724ba1c5c10deb1bb700ced7718dccc0` |
 | Blueprint revisi 3 | `e1aedcebd3e3dc703eda1a91cc21b7abb3bd41929205c1c2a3dd63fb9928d7e6` |
 | Mod 0.8.0 | `b99f6009149004f02d4a35e090c4f107204830c05e654688b1f76e81b954b09d` |
 
-Backup 0002 identik dengan 0001 karena dunia belum berubah sejak dibuat.
+Semua backup identik karena dunia belum berubah sejak dibuat.
 
 ## 3. Cara kerja kuncinya
 
@@ -51,7 +51,9 @@ Dunia produksi terbuka hanya bila **dua** hal ada:
 1. Keputusan Anda, dengan kata-kata Anda sendiri, tercatat di [`CONSTRUCTION-PERMISSION.json`](CONSTRUCTION-PERMISSION.json).
 2. Berkas izin di dalam dunia, yang hanya ditulis alat setelah nomor 1 ada dan semua pemeriksaan lolos.
 
-Izin itu berlaku untuk satu blueprint, satu titik, satu arah, dan satu folder dunia. Mod membacanya lagi sebelum setiap pekerjaan. Bila berkasnya dihapus, dunia langsung terkunci. Rollback selalu bisa, tanpa izin.
+Izin itu berlaku **hanya untuk Jingren Gong**: satu blueprint, satu titik, satu arah, dan satu folder dunia. Mod membacanya lagi sebelum setiap pekerjaan.
+
+**Satu izin berlaku untuk satu percobaan.** Sesudahnya dunia langsung terkunci lagi, berhasil atau tidak. Percobaan kedua memerlukan izin baru.
 
 Kunci ini mencegah kekeliruan. Ia tidak menahan orang yang sengaja mengubah berkas di PC ini.
 
@@ -62,14 +64,21 @@ Dijalankan di salinan yang **tetap bernama** EMPIRES OF THE LOST WORLD, dengan p
 | Uji | Hasil |
 |---|---|
 | Sepuluh percobaan tanpa izin yang benar | Semuanya ditolak, tidak ada blok yang berubah |
-| Pemasangan lengkap | 4,4 detik, sama persis dengan blueprint |
+| Pemasangan lengkap | 10,7 detik, sama persis dengan blueprint |
 | Berkas dunia dibaca tanpa Minecraft | 40.200 sel bangunan benar, 0 salah; 0 blok berubah di luar bangunan |
 | Rollback tanpa izin | 0 blok berbeda dari kondisi awal |
-| Proses dimatikan pada 52% | Dilanjutkan, lalu selesai dengan benar |
 | Aturan gim, titik lahir, dan posisi pemain | Tidak berubah |
 | Gambar | Dilihat langsung; tidak ada tekstur hilang atau blok melayang |
 
 Yang wajar ikut berubah: waktu di dunia maju sekitar satu setengah menit, dan Minecraft mencatat daftar mod yang aktif.
+
+### Tiga kegagalan yang disengaja
+
+| Kegagalan | Yang dilakukan alat |
+|---|---|
+| Proses Minecraft dimatikan pada 51% | Berhenti, terkunci, footprint dipulihkan; 0 blok berbeda |
+| Hasil akhir tidak cocok: satu blok atap hilang | Berhenti, terkunci, footprint dipulihkan; 0 blok berbeda |
+| Ada blok asing di dalam footprint | Berhenti dan terkunci. Rollback dinilai **tidak aman**, jadi tidak ada lagi yang disentuh |
 
 **Ditemukan saat persiapan:** alat penguji lama mengubah waktu, cuaca, dan aturan gim setiap kali membuka dunia. Untuk salinan itu tidak masalah, tetapi tidak boleh terjadi di dunia produksi. Jalur produksi sekarang memakai penguji sendiri yang tidak menyentuhnya.
 
@@ -78,9 +87,18 @@ Yang wajar ikut berubah: waktu di dunia maju sekitar satu setengah menit, dan Mi
 1. Kata-kata izin Anda dicatat, dan backup diperiksa sekali lagi. Bila dunia sudah berubah sejak backup terakhir, alat berhenti.
 2. Kompleks dipasang lengkap, lalu dunia ditutup, dibuka lagi, dan diperiksa.
 3. Berkas dunia dibandingkan dengan blueprint, blok demi blok.
-4. Backup 0003 dibuat. Anda menerima gambar dan laporan hasilnya.
+4. Backup 0004 dibuat. Anda menerima gambar dan laporan hasilnya.
 
-Tutup Minecraft selama proses ini. Bila ada yang tidak cocok, saya berhenti, melaporkannya, dan menanyakan Anda sebelum rollback.
+Tutup Minecraft selama proses ini.
+
+### Bila gagal atau tidak cocok
+1. Alat **berhenti** dan mengunci dunia. Pemasangan tidak pernah dilanjutkan otomatis.
+2. Alat memeriksa berkas dunia, apakah rollback aman:
+   - setiap sel bangunan berisi blok lama atau blok blueprint;
+   - tidak ada yang berubah di luar area;
+   - backup milik alat utuh.
+3. **Bila aman,** hanya footprint Jingren Gong yang dipulihkan, lalu dibandingkan lagi dengan kondisi awal.
+4. **Bila tidak aman,** tidak ada lagi yang disentuh, dan Anda menerima laporannya.
 
 ## 6. Batas
 

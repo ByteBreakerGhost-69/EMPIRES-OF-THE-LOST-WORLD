@@ -13,7 +13,8 @@
   "z": -2359,
   "status": "ACCEPTED",
   "decision": "ADR-018",
-  "approved_on": "2026-12-25"
+  "approved_on": "2026-12-25",
+  "meaning": "centre block of the main hall, not the geometric centre of the compound"
  },
  "keep_backups": [
   "local",

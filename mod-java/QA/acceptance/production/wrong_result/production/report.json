@@ -1,0 +1,24 @@
+{
+  "placement": {
+    "project": "jingren_gong-97c5b142",
+    "state": "COMPLETE",
+    "note": "matches the blueprint",
+    "units_done": 585,
+    "units": 585,
+    "blocks_changed": 40183,
+    "cells_checked": 222868,
+    "work_ms": 4936,
+    "steps": 135,
+    "longest_step_ms": 314.16,
+    "world_saves": 7,
+    "world_save_ms": 1027,
+    "units_redone": 0,
+    "wall_clock_s": 8.0,
+    "seconds": 8.4,
+    "same_as_blueprint": false
+  },
+  "error": "java.lang.IllegalStateException: COMPLETE matches the blueprint",
+  "phase": "production",
+  "minecraft": "1.21.1",
+  "renderer": "Intel(R) Graphics"
+}

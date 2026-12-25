@@ -28,110 +28,121 @@
   "the newest backup is older than the world"
  ],
  "ready": [],
- "build": {
-  "phase": "production",
-  "seconds": 176,
-  "warnings_and_errors": {
-   "WARN Client disconnected with reason: Quitting": 2,
-   "WARN Reference map 'geckolib.refmap.json' for geckolib.mixins.json could not be read. If this is a development environment you can ignore this message": 1,
-   "WARN Missing sound for event: minecraft:item.goat_horn.play": 1,
-   "WARN Missing sound for event: minecraft:entity.goat.screaming.horn_break": 1,
-   "WARN Shader rendertype_entity_translucent_emissive could not find sampler named Sampler# in the specified shader program.": 1
-  },
-  "crash_reports": 0,
-  "marks": [],
-  "error": null,
-  "files": {
-   "original_chunks": 169,
-   "layers": {
-    "-4": [
-     "minecraft:bedrock",
-     "minecraft:deepslate[axis=y]"
-    ],
-    "-3": [
-     "minecraft:deepslate[axis=y]"
-    ],
-    "-2": [
-     "minecraft:deepslate[axis=y]"
-    ],
-    "-1": [
-     "minecraft:deepslate[axis=y]"
-    ],
-    "0": [
-     "minecraft:stone"
-    ],
-    "1": [
-     "minecraft:stone"
-    ],
-    "2": [
-     "minecraft:stone"
-    ],
-    "3": [
-     "minecraft:stone",
-     "minecraft:dirt"
-    ],
-    "4": [
-     "minecraft:air",
-     "minecraft:grass_block[snowy=false]"
-    ]
+ "success": {
+  "build": {
+   "phase": "production",
+   "seconds": 399,
+   "warnings_and_errors": {
+    "WARN Client disconnected with reason: Quitting": 2,
+    "WARN Reference map 'geckolib.refmap.json' for geckolib.mixins.json could not be read. If this is a development environment you can ignore this message": 1,
+    "WARN Missing sound for event: minecraft:item.goat_horn.play": 1,
+    "WARN Missing sound for event: minecraft:entity.goat.screaming.horn_break": 1,
+    "WARN Shader rendertype_entity_translucent_emissive could not find sampler named Sampler# in the specified shader program.": 1
    },
-   "chunks_compared": 1237,
-   "unfinished_chunks": 3058,
-   "blocks_compared": 422215680,
-   "different_blocks": 0,
-   "examples": [],
-   "block_entities": 165,
-   "entities": 0,
-   "sections_with_block_light": 52,
-   "points_of_interest": 4,
-   "building_cells_right": 40200,
-   "building_cells_wrong": 0,
-   "grass_turned_to_dirt": 0,
-   "wrong_examples": [],
-   "world_settings_changed": [],
-   "same_as_original": true,
-   "left_by_the_tool": [
-    "PRODUCTION_PERMIT.json",
-    "jingren_gong-97c5b142"
-   ],
-   "level_data_changed": [
-    "DataPacks",
-    "DayTime",
-    "LastPlayed",
-    "Player",
-    "Time",
-    "rainTime",
-    "thunderTime"
-   ],
-   "unusual_changes": [],
-   "as_wanted": true
+   "crash_reports": 0,
+   "marks": [],
+   "error": null,
+   "files": {
+    "original_chunks": 169,
+    "layers": {
+     "-4": [
+      "minecraft:bedrock",
+      "minecraft:deepslate[axis=y]"
+     ],
+     "-3": [
+      "minecraft:deepslate[axis=y]"
+     ],
+     "-2": [
+      "minecraft:deepslate[axis=y]"
+     ],
+     "-1": [
+      "minecraft:deepslate[axis=y]"
+     ],
+     "0": [
+      "minecraft:stone"
+     ],
+     "1": [
+      "minecraft:stone"
+     ],
+     "2": [
+      "minecraft:stone"
+     ],
+     "3": [
+      "minecraft:stone",
+      "minecraft:dirt"
+     ],
+     "4": [
+      "minecraft:air",
+      "minecraft:grass_block[snowy=false]"
+     ]
+    },
+    "chunks_compared": 1137,
+    "unfinished_chunks": 3067,
+    "blocks_compared": 413270016,
+    "different_blocks": 0,
+    "examples": [],
+    "block_entities": 165,
+    "entities": 0,
+    "sections_with_block_light": 52,
+    "points_of_interest": 4,
+    "building_cells_right": 40200,
+    "building_cells_wrong": 0,
+    "building_cells_still_old": 0,
+    "grass_turned_to_dirt": 0,
+    "wrong_examples": [],
+    "foreign_examples": [],
+    "world_settings_changed": [],
+    "same_as_original": true,
+    "left_by_the_tool": [
+     "PRODUCTION_PERMIT.json",
+     "jingren_gong-97c5b142"
+    ],
+    "level_data_changed": [
+     "DataPacks",
+     "DayTime",
+     "LastPlayed",
+     "Player",
+     "Time",
+     "rainTime",
+     "thunderTime"
+    ],
+    "unusual_changes": [],
+    "as_wanted": true
+   },
+   "ok": true
   },
-  "ok": true
+  "permit": {
+   "schema": "empires.production_permit/1",
+   "purpose": "REHEARSAL",
+   "world": "EMPIRES OF THE LOST WORLD",
+   "blueprint": "jingren_gong",
+   "blueprint_sha256": "e1aedcebd3e3dc703eda1a91cc21b7abb3bd41929205c1c2a3dd63fb9928d7e6",
+   "dimension": "minecraft:overworld",
+   "x": "23970",
+   "court_y": "64",
+   "z": "-2407",
+   "rotation": "NONE",
+   "approved_by": "nobody, this is a rehearsal",
+   "approved_on": "rehearsal",
+   "owner_words": "REHEARSAL ONLY, in a copy",
+   "backup_sha256": "b55fa1f97d53b3572c29f42d62ed2b78724ba1c5c10deb1bb700ced7718dccc0"
+  },
+  "outcome": "BUILT"
  },
- "permit": {
-  "schema": "empires.production_permit/1",
-  "purpose": "REHEARSAL",
-  "world": "EMPIRES OF THE LOST WORLD",
-  "blueprint": "jingren_gong",
-  "blueprint_sha256": "e1aedcebd3e3dc703eda1a91cc21b7abb3bd41929205c1c2a3dd63fb9928d7e6",
-  "dimension": "minecraft:overworld",
-  "x": "23970",
-  "court_y": "64",
-  "z": "-2407",
-  "rotation": "NONE",
-  "approved_by": "nobody, this is a rehearsal",
-  "approved_on": "rehearsal",
-  "owner_words": "REHEARSAL ONLY, in a copy",
-  "backup_sha256": "b55fa1f97d53b3572c29f42d62ed2b78724ba1c5c10deb1bb700ced7718dccc0"
- },
+ "second_attempt": [
+  "the newest backup is older than the world",
+  "a building project is already in the world; it is not continued"
+ ],
+ "rollback_unsafe_because": [],
  "rollback_without_permit": {
   "phase": "rollback",
-  "seconds": 86,
+  "seconds": 181,
   "warnings_and_errors": {
    "WARN Reference map 'geckolib.refmap.json' for geckolib.mixins.json could not be read. If this is a development environment you can ignore this message": 1,
    "WARN Missing sound for event: minecraft:item.goat_horn.play": 1,
    "WARN Missing sound for event: minecraft:entity.goat.screaming.horn_break": 1,
    "WARN Shader rendertype_entity_translucent_emissive could not find sampler named Sampler# in the specified shader program.": 1,
+   "WARN Can't keep up! Is the server overloaded? Running #ms or # ticks behind": 1,
    "WARN Client disconnected with reason: Quitting": 1
   },
   "crash_reports": 0,
@@ -171,9 +182,9 @@
      "minecraft:grass_block[snowy=false]"
     ]
    },
-   "chunks_compared": 1253,
-   "unfinished_chunks": 3151,
-   "blocks_compared": 432930816,
+   "chunks_compared": 1137,
+   "unfinished_chunks": 3067,
+   "blocks_compared": 413270016,
    "different_blocks": 0,
    "examples": [],
    "block_entities": 0,
@@ -182,8 +193,10 @@
    "points_of_interest": 0,
    "building_cells_right": 0,
    "building_cells_wrong": 0,
+   "building_cells_still_old": 0,
    "grass_turned_to_dirt": 0,
    "wrong_examples": [],
+   "foreign_examples": [],
    "world_settings_changed": [],
    "same_as_original": true,
    "left_by_the_tool": [
@@ -204,102 +217,513 @@
   "ok": true
  },
  "killed": {
-  "phase": "production",
-  "seconds": 96,
-  "warnings_and_errors": {
-   "WARN Reference map 'geckolib.refmap.json' for geckolib.mixins.json could not be read. If this is a development environment you can ignore this message": 1,
-   "WARN Missing sound for event: minecraft:item.goat_horn.play": 1,
-   "WARN Missing sound for event: minecraft:entity.goat.screaming.horn_break": 1,
-   "WARN Shader rendertype_entity_translucent_emissive could not find sampler named Sampler# in the specified shader program.": 1
-  },
-  "crash_reports": 0,
-  "marks": [
-   "QA_CRASH at 52 percent, 310 units"
-  ],
-  "error": "no report"
- },
- "resumed": {
-  "phase": "production",
-  "seconds": 155,
-  "warnings_and_errors": {
-   "WARN Client disconnected with reason: Quitting": 2,
-   "WARN Reference map 'geckolib.refmap.json' for geckolib.mixins.json could not be read. If this is a development environment you can ignore this message": 1,
-   "WARN Missing sound for event: minecraft:item.goat_horn.play": 1,
-   "WARN Missing sound for event: minecraft:entity.goat.screaming.horn_break": 1,
-   "WARN Shader rendertype_entity_translucent_emissive could not find sampler named Sampler# in the specified shader program.": 1
-  },
-  "crash_reports": 0,
-  "marks": [],
-  "error": null,
-  "files": {
-   "original_chunks": 169,
-   "layers": {
-    "-4": [
-     "minecraft:bedrock",
-     "minecraft:deepslate[axis=y]"
-    ],
-    "-3": [
-     "minecraft:deepslate[axis=y]"
-    ],
-    "-2": [
-     "minecraft:deepslate[axis=y]"
-    ],
-    "-1": [
-     "minecraft:deepslate[axis=y]"
-    ],
-    "0": [
-     "minecraft:stone"
-    ],
-    "1": [
-     "minecraft:stone"
-    ],
-    "2": [
-     "minecraft:stone"
-    ],
-    "3": [
-     "minecraft:stone",
-     "minecraft:dirt"
-    ],
-    "4": [
-     "minecraft:air",
-     "minecraft:grass_block[snowy=false]"
-    ]
+  "build": {
+   "phase": "production",
+   "seconds": 168,
+   "warnings_and_errors": {
+    "WARN Reference map 'geckolib.refmap.json' for geckolib.mixins.json could not be read. If this is a development environment you can ignore this message": 1,
+    "WARN Missing sound for event: minecraft:item.goat_horn.play": 1,
+    "WARN Missing sound for event: minecraft:entity.goat.screaming.horn_break": 1,
+    "WARN Shader rendertype_entity_translucent_emissive could not find sampler named Sampler# in the specified shader program.": 1
    },
-   "chunks_compared": 1253,
-   "unfinished_chunks": 3151,
-   "blocks_compared": 432930816,
-   "different_blocks": 0,
-   "examples": [],
-   "block_entities": 165,
-   "entities": 0,
-   "sections_with_block_light": 52,
-   "points_of_interest": 4,
-   "building_cells_right": 40200,
-   "building_cells_wrong": 0,
-   "grass_turned_to_dirt": 0,
-   "wrong_examples": [],
-   "world_settings_changed": [],
-   "same_as_original": true,
-   "left_by_the_tool": [
-    "PRODUCTION_PERMIT.json",
-    "jingren_gong-97c5b142"
+   "crash_reports": 0,
+   "marks": [
+    "QA_CRASH at 51 percent, 301 units"
    ],
-   "level_data_changed": [
-    "DataPacks",
-    "DayTime",
-    "LastPlayed",
-    "Player",
-    "Time",
-    "rainTime",
-    "thunderTime"
-   ],
-   "unusual_changes": [],
-   "as_wanted": true
+   "error": "no report",
+   "files": {
+    "original_chunks": 169,
+    "layers": {
+     "-4": [
+      "minecraft:bedrock",
+      "minecraft:deepslate[axis=y]"
+     ],
+     "-3": [
+      "minecraft:deepslate[axis=y]"
+     ],
+     "-2": [
+      "minecraft:deepslate[axis=y]"
+     ],
+     "-1": [
+      "minecraft:deepslate[axis=y]"
+     ],
+     "0": [
+      "minecraft:stone"
+     ],
+     "1": [
+      "minecraft:stone"
+     ],
+     "2": [
+      "minecraft:stone"
+     ],
+     "3": [
+      "minecraft:stone",
+      "minecraft:dirt"
+     ],
+     "4": [
+      "minecraft:air",
+      "minecraft:grass_block[snowy=false]"
+     ]
+    },
+    "chunks_compared": 794,
+    "unfinished_chunks": 1136,
+    "blocks_compared": 189726720,
+    "different_blocks": 0,
+    "examples": [],
+    "block_entities": 0,
+    "entities": 0,
+    "sections_with_block_light": 0,
+    "points_of_interest": 0,
+    "building_cells_right": 21240,
+    "building_cells_wrong": 18960,
+    "building_cells_still_old": 18960,
+    "grass_turned_to_dirt": 0,
+    "wrong_examples": [
+     "23974 65 -2402: minecraft:air instead of empires:stone_lantern{'facing': 'south', 'lit': 'true'}",
+     "23985 65 -2402: minecraft:air instead of empires:stone_lantern{'facing': 'south', 'lit': 'true'}",
+     "23997 65 -2402: minecraft:air instead of empires:stone_lantern{'facing': 'south', 'lit': 'true'}",
+     "24009 65 -2401: minecraft:air instead of empires:stone_lantern{'facing': 'south', 'lit': 'true'}",
+     "24021 65 -2402: minecraft:air instead of empires:stone_lantern{'facing': 'south', 'lit': 'true'}",
+     "24033 65 -2402: minecraft:air instead of empires:stone_lantern{'facing': 'south', 'lit': 'true'}",
+     "24044 65 -2402: minecraft:air instead of empires:stone_lantern{'facing': 'south', 'lit': 'true'}",
+     "23970 65 -2399: minecraft:air instead of minecraft:stone_bricks"
+    ],
+    "foreign_examples": [],
+    "world_settings_changed": [],
+    "same_as_original": false,
+    "left_by_the_tool": [
+     "PRODUCTION_PERMIT.json",
+     "jingren_gong-97c5b142"
+    ],
+    "level_data_changed": [
+     "DataPacks",
+     "LastPlayed"
+    ],
+    "unusual_changes": [],
+    "as_wanted": false
+   },
+   "ok": false
   },
-  "ok": true
+  "permit": {
+   "schema": "empires.production_permit/1",
+   "purpose": "REHEARSAL",
+   "world": "EMPIRES OF THE LOST WORLD",
+   "blueprint": "jingren_gong",
+   "blueprint_sha256": "e1aedcebd3e3dc703eda1a91cc21b7abb3bd41929205c1c2a3dd63fb9928d7e6",
+   "dimension": "minecraft:overworld",
+   "x": "23970",
+   "court_y": "64",
+   "z": "-2407",
+   "rotation": "NONE",
+   "approved_by": "nobody, this is a rehearsal",
+   "approved_on": "rehearsal",
+   "owner_words": "REHEARSAL ONLY, in a copy",
+   "backup_sha256": "b55fa1f97d53b3572c29f42d62ed2b78724ba1c5c10deb1bb700ced7718dccc0"
+  },
+  "rollback_unsafe_because": [],
+  "rollback": {
+   "phase": "rollback",
+   "seconds": 157,
+   "warnings_and_errors": {
+    "WARN Reference map 'geckolib.refmap.json' for geckolib.mixins.json could not be read. If this is a development environment you can ignore this message": 1,
+    "WARN Missing sound for event: minecraft:item.goat_horn.play": 1,
+    "WARN Missing sound for event: minecraft:entity.goat.screaming.horn_break": 1,
+    "WARN Shader rendertype_entity_translucent_emissive could not find sampler named Sampler# in the specified shader program.": 1,
+    "WARN Can't keep up! Is the server overloaded? Running #ms or # ticks behind": 1,
+    "WARN Client disconnected with reason: Quitting": 1
+   },
+   "crash_reports": 0,
+   "marks": [],
+   "error": null,
+   "files": {
+    "original_chunks": 169,
+    "layers": {
+     "-4": [
+      "minecraft:bedrock",
+      "minecraft:deepslate[axis=y]"
+     ],
+     "-3": [
+      "minecraft:deepslate[axis=y]"
+     ],
+     "-2": [
+      "minecraft:deepslate[axis=y]"
+     ],
+     "-1": [
+      "minecraft:deepslate[axis=y]"
+     ],
+     "0": [
+      "minecraft:stone"
+     ],
+     "1": [
+      "minecraft:stone"
+     ],
+     "2": [
+      "minecraft:stone"
+     ],
+     "3": [
+      "minecraft:stone",
+      "minecraft:dirt"
+     ],
+     "4": [
+      "minecraft:air",
+      "minecraft:grass_block[snowy=false]"
+     ]
+    },
+    "chunks_compared": 794,
+    "unfinished_chunks": 2712,
+    "blocks_compared": 344653824,
+    "different_blocks": 0,
+    "examples": [],
+    "block_entities": 0,
+    "entities": 0,
+    "sections_with_block_light": 0,
+    "points_of_interest": 0,
+    "building_cells_right": 0,
+    "building_cells_wrong": 0,
+    "building_cells_still_old": 0,
+    "grass_turned_to_dirt": 0,
+    "wrong_examples": [],
+    "foreign_examples": [],
+    "world_settings_changed": [],
+    "same_as_original": true,
+    "left_by_the_tool": [
+     "jingren_gong-97c5b142"
+    ],
+    "level_data_changed": [
+     "DataPacks",
+     "DayTime",
+     "LastPlayed",
+     "Player",
+     "Time",
+     "rainTime",
+     "thunderTime"
+    ],
+    "unusual_changes": [],
+    "as_wanted": true
+   },
+   "ok": true
+  },
+  "outcome": "RESTORED",
+  "locked_again": true
+ },
+ "foreign_block": {
+  "build": {
+   "phase": "production",
+   "seconds": 134,
+   "warnings_and_errors": {
+    "WARN Reference map 'geckolib.refmap.json' for geckolib.mixins.json could not be read. If this is a development environment you can ignore this message": 1,
+    "WARN Missing sound for event: minecraft:item.goat_horn.play": 1,
+    "WARN Missing sound for event: minecraft:entity.goat.screaming.horn_break": 1,
+    "WARN Shader rendertype_entity_translucent_emissive could not find sampler named Sampler# in the specified shader program.": 1
+   },
+   "crash_reports": 0,
+   "marks": [],
+   "error": "java.lang.IllegalStateException: PAUSED 5/JRG-R3-C34/main: changed since the backup at 24009, 84, -2359: Block{minecraft:diamond_block}",
+   "files": {
+    "original_chunks": 169,
+    "layers": {
+     "-4": [
+      "minecraft:bedrock",
+      "minecraft:deepslate[axis=y]"
+     ],
+     "-3": [
+      "minecraft:deepslate[axis=y]"
+     ],
+     "-2": [
+      "minecraft:deepslate[axis=y]"
+     ],
+     "-1": [
+      "minecraft:deepslate[axis=y]"
+     ],
+     "0": [
+      "minecraft:stone"
+     ],
+     "1": [
+      "minecraft:stone"
+     ],
+     "2": [
+      "minecraft:stone"
+     ],
+     "3": [
+      "minecraft:stone",
+      "minecraft:dirt"
+     ],
+     "4": [
+      "minecraft:air",
+      "minecraft:grass_block[snowy=false]"
+     ]
+    },
+    "chunks_compared": 794,
+    "unfinished_chunks": 2661,
+    "blocks_compared": 339640320,
+    "different_blocks": 0,
+    "examples": [],
+    "block_entities": 0,
+    "entities": 0,
+    "sections_with_block_light": 0,
+    "points_of_interest": 0,
+    "building_cells_right": 35089,
+    "building_cells_wrong": 5111,
+    "building_cells_still_old": 5110,
+    "grass_turned_to_dirt": 0,
+    "wrong_examples": [
+     "23974 65 -2402: minecraft:air instead of empires:stone_lantern{'facing': 'south', 'lit': 'true'}",
+     "23985 65 -2402: minecraft:air instead of empires:stone_lantern{'facing': 'south', 'lit': 'true'}",
+     "23997 65 -2402: minecraft:air instead of empires:stone_lantern{'facing': 'south', 'lit': 'true'}",
+     "24009 65 -2401: minecraft:air instead of empires:stone_lantern{'facing': 'south', 'lit': 'true'}",
+     "24021 65 -2402: minecraft:air instead of empires:stone_lantern{'facing': 'south', 'lit': 'true'}",
+     "24033 65 -2402: minecraft:air instead of empires:stone_lantern{'facing': 'south', 'lit': 'true'}",
+     "24044 65 -2402: minecraft:air instead of empires:stone_lantern{'facing': 'south', 'lit': 'true'}",
+     "23976 65 -2388: minecraft:air instead of empires:stone_lantern{'facing': 'south', 'lit': 'true'}"
+    ],
+    "foreign_examples": [
+     "24009 84 -2359 minecraft:diamond_block"
+    ],
+    "world_settings_changed": [],
+    "same_as_original": false,
+    "left_by_the_tool": [
+     "PRODUCTION_PERMIT.json",
+     "jingren_gong-97c5b142"
+    ],
+    "level_data_changed": [
+     "DataPacks",
+     "DayTime",
+     "LastPlayed",
+     "Player",
+     "Time",
+     "rainTime",
+     "thunderTime"
+    ],
+    "unusual_changes": [
+     "Player.Pos",
+     "Player.Rotation",
+     "Player.playerGameType"
+    ],
+    "as_wanted": false
+   },
+   "ok": false
+  },
+  "permit": {
+   "schema": "empires.production_permit/1",
+   "purpose": "REHEARSAL",
+   "world": "EMPIRES OF THE LOST WORLD",
+   "blueprint": "jingren_gong",
+   "blueprint_sha256": "e1aedcebd3e3dc703eda1a91cc21b7abb3bd41929205c1c2a3dd63fb9928d7e6",
+   "dimension": "minecraft:overworld",
+   "x": "23970",
+   "court_y": "64",
+   "z": "-2407",
+   "rotation": "NONE",
+   "approved_by": "nobody, this is a rehearsal",
+   "approved_on": "rehearsal",
+   "owner_words": "REHEARSAL ONLY, in a copy",
+   "backup_sha256": "b55fa1f97d53b3572c29f42d62ed2b78724ba1c5c10deb1bb700ced7718dccc0"
+  },
+  "rollback_unsafe_because": [
+   "1 cells hold neither the old ground nor the blueprint: 24009 84 -2359 minecraft:diamond_block"
+  ],
+  "outcome": "UNTOUCHED",
+  "locked_again": true
+ },
+ "wrong_result": {
+  "build": {
+   "phase": "production",
+   "seconds": 147,
+   "warnings_and_errors": {
+    "WARN Reference map 'geckolib.refmap.json' for geckolib.mixins.json could not be read. If this is a development environment you can ignore this message": 1,
+    "WARN Missing sound for event: minecraft:item.goat_horn.play": 1,
+    "WARN Missing sound for event: minecraft:entity.goat.screaming.horn_break": 1,
+    "WARN Shader rendertype_entity_translucent_emissive could not find sampler named Sampler# in the specified shader program.": 1,
+    "WARN Can't keep up! Is the server overloaded? Running #ms or # ticks behind": 1
+   },
+   "crash_reports": 0,
+   "marks": [],
+   "error": "java.lang.IllegalStateException: COMPLETE matches the blueprint",
+   "files": {
+    "original_chunks": 169,
+    "layers": {
+     "-4": [
+      "minecraft:bedrock",
+      "minecraft:deepslate[axis=y]"
+     ],
+     "-3": [
+      "minecraft:deepslate[axis=y]"
+     ],
+     "-2": [
+      "minecraft:deepslate[axis=y]"
+     ],
+     "-1": [
+      "minecraft:deepslate[axis=y]"
+     ],
+     "0": [
+      "minecraft:stone"
+     ],
+     "1": [
+      "minecraft:stone"
+     ],
+     "2": [
+      "minecraft:stone"
+     ],
+     "3": [
+      "minecraft:stone",
+      "minecraft:dirt"
+     ],
+     "4": [
+      "minecraft:air",
+      "minecraft:grass_block[snowy=false]"
+     ]
+    },
+    "chunks_compared": 794,
+    "unfinished_chunks": 2663,
+    "blocks_compared": 339836928,
+    "different_blocks": 0,
+    "examples": [],
+    "block_entities": 165,
+    "entities": 0,
+    "sections_with_block_light": 52,
+    "points_of_interest": 4,
+    "building_cells_right": 40199,
+    "building_cells_wrong": 1,
+    "building_cells_still_old": 1,
+    "grass_turned_to_dirt": 0,
+    "wrong_examples": [
+     "24009 84 -2359: minecraft:air instead of empires:yellow_glazed_tile{'axis': 'z'}"
+    ],
+    "foreign_examples": [],
+    "world_settings_changed": [],
+    "same_as_original": false,
+    "left_by_the_tool": [
+     "PRODUCTION_PERMIT.json",
+     "jingren_gong-97c5b142"
+    ],
+    "level_data_changed": [
+     "DataPacks",
+     "DayTime",
+     "LastPlayed",
+     "Player",
+     "Time",
+     "rainTime",
+     "thunderTime"
+    ],
+    "unusual_changes": [
+     "Player.Pos",
+     "Player.Rotation",
+     "Player.playerGameType"
+    ],
+    "as_wanted": false
+   },
+   "ok": false
+  },
+  "permit": {
+   "schema": "empires.production_permit/1",
+   "purpose": "REHEARSAL",
+   "world": "EMPIRES OF THE LOST WORLD",
+   "blueprint": "jingren_gong",
+   "blueprint_sha256": "e1aedcebd3e3dc703eda1a91cc21b7abb3bd41929205c1c2a3dd63fb9928d7e6",
+   "dimension": "minecraft:overworld",
+   "x": "23970",
+   "court_y": "64",
+   "z": "-2407",
+   "rotation": "NONE",
+   "approved_by": "nobody, this is a rehearsal",
+   "approved_on": "rehearsal",
+   "owner_words": "REHEARSAL ONLY, in a copy",
+   "backup_sha256": "b55fa1f97d53b3572c29f42d62ed2b78724ba1c5c10deb1bb700ced7718dccc0"
+  },
+  "rollback_unsafe_because": [],
+  "rollback": {
+   "phase": "rollback",
+   "seconds": 160,
+   "warnings_and_errors": {
+    "WARN Reference map 'geckolib.refmap.json' for geckolib.mixins.json could not be read. If this is a development environment you can ignore this message": 1,
+    "WARN Missing sound for event: minecraft:item.goat_horn.play": 1,
+    "WARN Missing sound for event: minecraft:entity.goat.screaming.horn_break": 1,
+    "WARN Shader rendertype_entity_translucent_emissive could not find sampler named Sampler# in the specified shader program.": 1,
+    "WARN Can't keep up! Is the server overloaded? Running #ms or # ticks behind": 1,
+    "WARN Client disconnected with reason: Quitting": 1
+   },
+   "crash_reports": 0,
+   "marks": [],
+   "error": null,
+   "files": {
+    "original_chunks": 169,
+    "layers": {
+     "-4": [
+      "minecraft:bedrock",
+      "minecraft:deepslate[axis=y]"
+     ],
+     "-3": [
+      "minecraft:deepslate[axis=y]"
+     ],
+     "-2": [
+      "minecraft:deepslate[axis=y]"
+     ],
+     "-1": [
+      "minecraft:deepslate[axis=y]"
+     ],
+     "0": [
+      "minecraft:stone"
+     ],
+     "1": [
+      "minecraft:stone"
+     ],
+     "2": [
+      "minecraft:stone"
+     ],
+     "3": [
+      "minecraft:stone",
+      "minecraft:dirt"
+     ],
+     "4": [
+      "minecraft:air",
+      "minecraft:grass_block[snowy=false]"
+     ]
+    },
+    "chunks_compared": 794,
+    "unfinished_chunks": 2663,
+    "blocks_compared": 339836928,
+    "different_blocks": 0,
+    "examples": [],
+    "block_entities": 0,
+    "entities": 0,
+    "sections_with_block_light": 0,
+    "points_of_interest": 0,
+    "building_cells_right": 0,
+    "building_cells_wrong": 0,
+    "building_cells_still_old": 0,
+    "grass_turned_to_dirt": 0,
+    "wrong_examples": [],
+    "foreign_examples": [],
+    "world_settings_changed": [],
+    "same_as_original": true,
+    "left_by_the_tool": [
+     "jingren_gong-97c5b142"
+    ],
+    "level_data_changed": [
+     "DataPacks",
+     "DayTime",
+     "LastPlayed",
+     "Player",
+     "Time",
+     "rainTime",
+     "thunderTime"
+    ],
+    "unusual_changes": [],
+    "as_wanted": true
+   },
+   "ok": true
+  },
+  "outcome": "RESTORED",
+  "locked_again": true
  },
  "restored_from_the_backup": true,
  "world_unchanged": true,
  "mod_jar_sha256": "b99f6009149004f02d4a35e090c4f107204830c05e654688b1f76e81b954b09d",
+ "outcomes": {
+  "success": "BUILT",
+  "killed": "RESTORED",
+  "foreign_block": "UNTOUCHED",
+  "wrong_result": "RESTORED"
+ },
  "passed": true
 }

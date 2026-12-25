@@ -1,5 +1,4 @@
 {
-  "resumed": false,
   "refusals": [
     {
       "case": "no permit",
@@ -50,14 +49,14 @@
     "units": 585,
     "blocks_changed": 40183,
     "cells_checked": 222868,
-    "work_ms": 3082,
-    "steps": 85,
-    "longest_step_ms": 222.86,
+    "work_ms": 7544,
+    "steps": 140,
+    "longest_step_ms": 1901.16,
     "world_saves": 7,
-    "world_save_ms": 813,
+    "world_save_ms": 3258,
     "units_redone": 0,
-    "wall_clock_s": 4.2,
-    "seconds": 4.4,
+    "wall_clock_s": 10.1,
+    "seconds": 10.7,
     "same_as_blueprint": true
   },
   "after_reopening": {

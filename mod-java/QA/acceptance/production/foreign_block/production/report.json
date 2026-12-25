@@ -1,0 +1,24 @@
+{
+  "placement": {
+    "project": "jingren_gong-97c5b142",
+    "state": "PAUSED",
+    "note": "5/JRG-R3-C34/main: changed since the backup at 24009, 84, -2359: Block{minecraft:diamond_block}",
+    "units_done": 435,
+    "units": 585,
+    "blocks_changed": 35072,
+    "cells_checked": 217741,
+    "work_ms": 3904,
+    "steps": 111,
+    "longest_step_ms": 236.11,
+    "world_saves": 4,
+    "world_save_ms": 591,
+    "units_redone": 0,
+    "wall_clock_s": 7.1,
+    "seconds": 7.4,
+    "same_as_blueprint": false
+  },
+  "error": "java.lang.IllegalStateException: PAUSED 5/JRG-R3-C34/main: changed since the backup at 24009, 84, -2359: Block{minecraft:diamond_block}",
+  "phase": "production",
+  "minecraft": "1.21.1",
+  "renderer": "Intel(R) Graphics"
+}

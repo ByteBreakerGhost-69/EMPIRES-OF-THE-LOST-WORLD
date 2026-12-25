@@ -9,7 +9,7 @@
 Titik ini sudah dihitung, disurvei di salinan dunia produksi, dan lulus gladi bersih lengkap. Statusnya selama itu masih kandidat.
 
 ## Keputusan
-**Pusat Jingren Gong adalah (24009, −2359), dengan area 79 × 95 blok. Blueprint revisi 3 menjadi acuan konstruksi.**
+**(24009, −2359) adalah koordinat pusat aula utama Jingren Gong, bukan pusat geometris kompleks. Areanya 79 × 95 blok, dan blueprint revisi 3 menjadi acuan konstruksi.**
 
 | Hal | Lokal ibu kota | Dunia |
 |---|---|---|
@@ -19,7 +19,7 @@ Titik ini sudah dihitung, disurvei di salinan dunia produksi, dan lulus gladi be
 | Halaman | Y 64 | Y 64 |
 | Arah | Sejajar grid, gerbang di selatan | Sama |
 
-**Arti kata "pusat".** Di blueprint revisi 3, titik ini adalah blok pusat **aula utama**. Tengah geometris area 79 × 95 berada satu blok di utaranya, di Z −2360, karena halaman depan dan belakang tidak sama dalam. Arti menurut blueprint yang dipakai, sehingga area ini persis sama dengan yang sudah disurvei dan digladi.
+**Arti kata "pusat", ditegaskan pemilik pada 25 Desember 2026.** Titik ini adalah blok pusat **aula utama**, sesuai blueprint revisi 3. Tengah geometris area 79 × 95 berada satu blok di utaranya, di Z −2360, karena halaman depan dan belakang tidak sama dalam. Arti menurut blueprint yang dipakai, sehingga area ini persis sama dengan yang sudah disurvei dan digladi.
 
 ### Yang ditetapkan dan yang tidak
 

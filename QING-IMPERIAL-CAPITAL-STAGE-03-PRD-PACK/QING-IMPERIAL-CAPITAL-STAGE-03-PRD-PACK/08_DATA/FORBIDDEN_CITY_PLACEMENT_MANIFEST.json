@@ -18,7 +18,7 @@
    "geometry_revision": 3,
    "blueprint_sha256": "e1aedcebd3e3dc703eda1a91cc21b7abb3bd41929205c1c2a3dd63fb9928d7e6",
    "anchor": {
-    "meaning": "centre block of the main hall",
+    "meaning": "centre block of the main hall, not the geometric centre of the compound",
     "x": 24009,
     "z": -2359,
     "capital_local": [
@@ -36,7 +36,11 @@
     "z_min": -2407,
     "z_max_exclusive": -2312,
     "width_x": 79,
-    "length_z": 95
+    "length_z": 95,
+    "geometric_centre_block": [
+     24009,
+     -2360
+    ]
    },
    "court_y": 64,
    "rotation": "NONE",

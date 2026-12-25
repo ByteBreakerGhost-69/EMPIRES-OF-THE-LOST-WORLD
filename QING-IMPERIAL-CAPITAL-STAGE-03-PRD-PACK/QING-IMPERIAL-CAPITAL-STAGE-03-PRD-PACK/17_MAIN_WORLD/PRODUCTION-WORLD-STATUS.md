@@ -9,9 +9,9 @@ Tanggal: 25 Desember 2026. **EMPIRES OF THE LOST WORLD adalah dunia produksi uta
 | Dunia | **Produksi** |
 | Konstruksi | **Belum diizinkan**; belum ada yang dibangun. Permintaan izinnya: [Jingren Gong](JINGREN-GONG-CONSTRUCTION-PERMISSION-REQUEST.md) |
 | Perubahan medan | **Tidak diizinkan**; rencana medan yang masih usulan tidak diterapkan |
-| Koordinat Jingren Gong (24009, −2359) | **Ditetapkan pemilik**, [ADR-018](../../../docs/decisions/ADR-018-JINGREN-GONG-PLACEMENT.md) |
+| Koordinat pusat **aula utama** Jingren Gong (24009, −2359) | **Ditetapkan pemilik**, [ADR-018](../../../docs/decisions/ADR-018-JINGREN-GONG-PLACEMENT.md) |
 | Isi dunia | Sama persis dengan saat dibuat |
-| Backup lokal dan backup awan | Keduanya dipertahankan, hash cocok. Backup 0002 dibuat sebagai persiapan konstruksi |
+| Backup lokal dan backup awan | Keduanya dipertahankan, hash cocok. Backup 0002 dan 0003 dibuat sebagai persiapan konstruksi |
 | Data kanonis dan ADR Accepted | Tidak berubah |
 
 Penetapan ini hanya mengubah status di dokumen. Tidak ada berkas dunia yang disentuh.
@@ -47,7 +47,7 @@ Nama folder `MAIN_WORLD_CANDIDATE` sengaja tidak diganti, agar path dan catatan 
 | 2 | Alat menolak tanah yang tidak rata di Y 64 | Proyek | **Selesai**, mod 0.7.0 |
 | 3 | Alat punya izin khusus untuk dunia produksi. Tanpa izin itu alat menolak dunia ini | Proyek | **Selesai**, mod 0.8.0; masih terkunci |
 | 4 | Gladi bersih di salinan dunia ini, termasuk rollback | Proyek | **Lulus**: [laporan](../09_BLUEPRINTS/JINGREN_GONG/REHEARSAL/JINGREN-GONG-FULL-REHEARSAL-REPORT.md) |
-| 5 | Backup terbaru | Proyek | **Selesai**, backup 0002. Alat memeriksanya lagi tepat sebelum memasang |
+| 5 | Backup terbaru | Proyek | **Selesai**, backup 0003. Alat memeriksanya lagi tepat sebelum memasang |
 | 6 | **Izin konstruksi** | Pemilik | Menunggu |
 
 Gladi bersih tidak menyentuh dunia produksi. Bila koordinatnya berubah, survei dan gladi bersih diulang di titik yang baru.
