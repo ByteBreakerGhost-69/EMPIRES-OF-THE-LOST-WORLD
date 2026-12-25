@@ -54,7 +54,7 @@ Dunia disimpan **di luar repositori**, di folder `MAIN_WORLD_CANDIDATE` di sebel
 | `backups/` | `EMPIRES_OF_THE_LOST_WORLD-0001-pristine.zip` dan sidik jarinya |
 
 - Backup dipulihkan ke folder lain sebagai uji. Sidik jarinya sama dengan dunia asli.
-- Backup ini masih di drive yang sama. **Salinan kedua di drive lain diperlukan sebelum konstruksi.**
+- **Salinan kedua** ada di penyimpanan awan pribadi pemilik dan sudah diuji dengan mengunduhnya kembali. Rincian: [laporan kesiapan](MAIN-WORLD-READINESS-REPORT.md).
 - Alat pembuatnya menolak berjalan bila dunianya sudah ada, sehingga tidak bisa menimpanya.
 
 ## 4. Survei Forbidden City

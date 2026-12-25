@@ -17,6 +17,14 @@ class World(unittest.TestCase):
         for u, v in ((0, 0), (1200, 0), (0, 1550), (1200, 1550)): _, (x, z) = job.r.block(u, v); s.assertTrue(x0+80 < x < x1-80 and z0+80 < z < z1-80)
     def test_site_of_jingren_gong(s): g = S['ground']; s.assertEqual((g['columns'], g['lowest'], g['highest'], g['water_columns'], g['cave_cells_y57_to_63'], g['fill_to_y64'], g['cut_to_y64'], g['placed_by_people_or_structures'], S['tool_survey']['conflicts']), (79*95, 64, 64, 0, 0, 0, 0, {}, 0))
     def test_world_is_a_candidate_outside_the_repository(s): s.assertEqual((C['status'], REC['status'], C['terrain_plan_applied']), ('CANDIDATE_MAIN_WORLD', 'CANDIDATE_MAIN_WORLD', False)); s.assertFalse([p for d in (HERE, ROOT/'mod-java/QA', ROOT/'data', ROOT/'docs') for p in d.rglob('*') if p.suffix == '.mca' or p.name == 'level.dat'])
+class Ready(unittest.TestCase):
+    B = J(HERE/'BACKUP-RECORD.json'); R = (HERE/'MAIN-WORLD-READINESS-REPORT.md').read_text(encoding='utf-8')
+    def test_both_backups_restore_the_recorded_world(s):
+        for k in ('first', 'second'): b = s.B[k]; s.assertEqual((b['zip_sha256'], b['restored_world'], b['settings_differences']), (REC['backup']['sha256'], REC['fingerprint'], []), k)
+        s.assertEqual(s.B['candidate_world_after_all_checks'], REC['fingerprint']); s.assertEqual((s.B['second']['local_bytes_before_download'], s.B['second']['local_bytes_after_download']), (0, REC['backup']['bytes'])); o = s.B['second']['opened_in_minecraft']; s.assertEqual((o['version'], o['lowest_ground'], o['highest_ground'], o['blocks_unchanged'], o['projects_started']), ('1.21.1', 64, 64, True, 0))
+    def test_report_quotes_the_records(s):
+        for q in (REC['fingerprint']['sha256'], REC['backup']['sha256'], str(C['seed']), 'MAIN_WORLD_CANDIDATE', 'Belum ada konstruksi', 'KANDIDAT', dot(S['area']['chunks'])): s.assertIn(q, s.R)
+        s.assertEqual(len(re.findall(r'`[0-9a-f]{40}`', s.R)), 3); s.assertFalse([p for p in re.findall(r'\]\(([^)#]+)\)', s.R) if not (HERE/p).exists()]); s.assertFalse(re.search(r'Users|gmail|WORLD_BACKUPS', s.R+json.dumps(s.B)))
 class Terrain(unittest.TestCase):
     def test_files_are_current(s):
         with tempfile.TemporaryDirectory() as d:

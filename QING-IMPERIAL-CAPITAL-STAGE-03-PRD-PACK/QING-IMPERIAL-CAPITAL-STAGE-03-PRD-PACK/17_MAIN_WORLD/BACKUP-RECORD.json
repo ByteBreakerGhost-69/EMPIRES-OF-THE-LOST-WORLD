@@ -1,0 +1,46 @@
+{
+ "schema_version": 1,
+ "checked": "2026-12-25",
+ "file": "EMPIRES_OF_THE_LOST_WORLD-0001-pristine.zip",
+ "disks": "C: and D: are partitions of one physical SSD, so a copy on C: would not be a second medium",
+ "first": {
+  "place": "MAIN_WORLD_CANDIDATE/backups on D:, the same disk as the world",
+  "zip_sha256": "b55fa1f97d53b3572c29f42d62ed2b78724ba1c5c10deb1bb700ced7718dccc0",
+  "zip_as_recorded": true,
+  "restored_world": {
+   "sha256": "1335aff6490e68d70bd2ef7513e6fd9b44405cab2071c85d0305e4e50acef1ad",
+   "files": 14,
+   "bytes": 5059173
+  },
+  "restores_the_same_world": true,
+  "settings_differences": []
+ },
+ "second": {
+  "place": "the owner's private cloud storage, in a new folder of its own; its name is not published",
+  "local_bytes_before_download": 0,
+  "local_bytes_after_download": 381954,
+  "zip_sha256": "b55fa1f97d53b3572c29f42d62ed2b78724ba1c5c10deb1bb700ced7718dccc0",
+  "zip_as_recorded": true,
+  "restored_world": {
+   "sha256": "1335aff6490e68d70bd2ef7513e6fd9b44405cab2071c85d0305e4e50acef1ad",
+   "files": 14,
+   "bytes": 5059173
+  },
+  "restores_the_same_world": true,
+  "settings_differences": [],
+  "opened_in_minecraft": {
+   "version": "1.21.1",
+   "lowest_ground": 64,
+   "highest_ground": 64,
+   "conflicts": 0,
+   "blocks_unchanged": true,
+   "projects_started": 0
+  }
+ },
+ "candidate_world_after_all_checks": {
+  "sha256": "1335aff6490e68d70bd2ef7513e6fd9b44405cab2071c85d0305e4e50acef1ad",
+  "files": 14,
+  "bytes": 5059173
+ },
+ "candidate_unchanged": true
+}
