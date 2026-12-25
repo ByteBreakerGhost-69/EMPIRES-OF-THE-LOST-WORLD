@@ -12,7 +12,7 @@ Tanggal: 25 Desember 2026. **EMPIRES OF THE LOST WORLD adalah dunia produksi uta
 | Perubahan medan | **Tidak diizinkan**; rencana medan yang masih usulan tidak diterapkan |
 | Koordinat pusat **aula utama** Jingren Gong (24009, −2359) | **Ditetapkan pemilik**, [ADR-018](../../../docs/decisions/ADR-018-JINGREN-GONG-PLACEMENT.md) |
 | Isi dunia | Kompleks Jingren Gong; selebihnya sama persis dengan saat dibuat |
-| Backup lokal dan backup awan | Keduanya dipertahankan, hash cocok. Backup 0002 dan 0003 dibuat sebelum konstruksi, 0004 sesudahnya. Backup awan masih berisi dunia kosong |
+| Backup lokal dan backup awan | Keduanya dipertahankan, hash cocok. Backup 0002 dan 0003 dibuat sebelum konstruksi, 0004 sesudahnya. Di awan ada 0001 dan 0004 |
 | Data kanonis dan ADR Accepted | Tidak berubah |
 
 Penetapan sebagai dunia produksi hanya mengubah status di dokumen. Konstruksi pertama dilakukan sesudahnya, dengan izin tersendiri.
@@ -28,8 +28,8 @@ Penetapan sebagai dunia produksi hanya mengubah status di dokumen. Konstruksi pe
 | Envelope Qing | X 19000 sampai 29000, Z −15000 sampai 15000 |
 | Sidik jari saat dibuat | `1335aff6490e68d70bd2ef7513e6fd9b44405cab2071c85d0305e4e50acef1ad` |
 | Sidik jari setelah konstruksi | `96f793d17bb7ec90b87518a37a4dcfe723d872dbdf51fd77151b039655385b09` |
-| SHA-256 backup 0001 sampai 0003 dan awan | `b55fa1f97d53b3572c29f42d62ed2b78724ba1c5c10deb1bb700ced7718dccc0` |
-| SHA-256 backup 0004 | `4069c5c25996fcc1801f2b688fba139ed4c3f5bfcf0c4f5aff5affe9db21f612` |
+| SHA-256 backup 0001 sampai 0003 | `b55fa1f97d53b3572c29f42d62ed2b78724ba1c5c10deb1bb700ced7718dccc0` |
+| SHA-256 backup 0004, lokal dan awan | `4069c5c25996fcc1801f2b688fba139ed4c3f5bfcf0c4f5aff5affe9db21f612` |
 
 Sidik jari berubah setiap kali dunia dibuka, karena waktu di dalamnya berjalan.
 

@@ -80,6 +80,25 @@
    "bytes": 17516422
   },
   "restores_the_same_world": true,
-  "note": "The first backup with Jingren Gong. It lies only on the disk of the world; the cloud storage still holds the empty world."
+  "note": "The first backup with Jingren Gong. A copy lies in the cloud storage of the owner, beside the older one.",
+  "cloud_copy": {
+   "place": "the owner's private cloud storage; the name of the folder is not published",
+   "made": "2026-12-25",
+   "bytes": 1555984,
+   "bytes_reported_by_the_cloud": 1555984,
+   "local_bytes_before_download": 0,
+   "local_bytes_after_download": 1555984,
+   "zip_sha256": "4069c5c25996fcc1801f2b688fba139ed4c3f5bfcf0c4f5aff5affe9db21f612",
+   "restored_world": {
+    "sha256": "96f793d17bb7ec90b87518a37a4dcfe723d872dbdf51fd77151b039655385b09",
+    "files": 37,
+    "bytes": 17516422
+   },
+   "restores_the_same_world": true,
+   "restored_in": "a separate folder, removed afterwards",
+   "blocks_of_jingren_gong_right": 40197,
+   "blocks_wrong": 0,
+   "changed_outside_the_footprint": 0
+  }
  }
 }

@@ -56,8 +56,10 @@ Gambar dilihat langsung: tidak ada tekstur hilang, blok melayang, atau lubang di
 | Bangunan | Jingren Gong, satu-satunya |
 | Izin konstruksi | **Tidak ada yang berlaku.** Bangunan lain memerlukan izin baru |
 | Sidik jari dunia | `96f793d17bb7ec90b87518a37a4dcfe723d872dbdf51fd77151b039655385b09` |
-| Backup 0004 | `4069c5c25996fcc1801f2b688fba139ed4c3f5bfcf0c4f5aff5affe9db21f612` |
-| Backup 0001 sampai 0003 dan awan | Tidak berubah; isinya dunia kosong sebelum konstruksi |
+| Backup 0004, lokal dan awan | `4069c5c25996fcc1801f2b688fba139ed4c3f5bfcf0c4f5aff5affe9db21f612` |
+| Backup 0001 sampai 0003 | Tidak berubah; isinya dunia kosong sebelum konstruksi |
+
+**Salinan awan backup 0004 sudah diuji.** File diunduh kembali dari awan, hash-nya cocok, dan dunia yang dipulihkan di folder terpisah memuat ke-40.197 blok dengan benar.
 
 Rollback tetap tersedia tanpa izin, selama belum ada yang mengubah bangunannya.
 
@@ -73,7 +75,6 @@ Pakai Minecraft Java 1.21.1 dengan Fabric, mod proyek 0.8.0, Fabric API, dan Gec
 
 ## 6. Yang masih terbuka
 
-- **Backup 0004 baru ada di satu disk.** Salinan di awan masih berisi dunia kosong.
 - **NPC belum ditempatkan.** Itu memerlukan izin tersendiri.
 - Sebelum bangunan kedua, alat gladi dan pembanding perlu disesuaikan. Sekarang keduanya menganggap dunia asal datar dan kosong.
 - Dua kekurangan kecil alat dari audit sebelumnya belum diperbaiki. Keduanya tidak muncul pada konstruksi ini.
