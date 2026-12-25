@@ -1,6 +1,6 @@
 # Permintaan Izin Konstruksi: Jingren Gong
 
-Tanggal: 25 Desember 2026. Diajukan kembali setelah tinjauan pemilik. Status: **menunggu keputusan**.
+Tanggal: 25 Desember 2026. Diajukan kembali setelah tinjauan pemilik. Status: **diberikan pemilik pada 25 Desember 2026 dan sudah terpakai**. Hasilnya: [laporan konstruksi](JINGREN-GONG-FIRST-CONSTRUCTION-REPORT.md). Isi di bawah adalah permintaan sebelum izin diberikan.
 
 **Semua persiapan selesai. Yang belum ada hanya izin Anda.** Persetujuan koordinat dan blueprint tidak dihitung sebagai izin membangun.
 

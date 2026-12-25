@@ -1,6 +1,6 @@
 # Laporan Alat Konstruksi Jingren Gong
 
-Tanggal: 25 Desember 2026. Mod 0.6.0 untuk Minecraft 1.21.1, blueprint revisi 3. Status: **tampilan disetujui pemilik pada 25 Desember 2026; izin konstruksi belum diberikan**.
+Tanggal: 25 Desember 2026. Mod 0.6.0 untuk Minecraft 1.21.1, blueprint revisi 3. Status: **tampilan disetujui pemilik pada 25 Desember 2026; dibangun di dunia produksi pada tanggal yang sama**, lihat [laporan konstruksi](../../17_MAIN_WORLD/JINGREN-GONG-FIRST-CONSTRUCTION-REPORT.md).
 
 Bangunan ini hanya pernah didirikan di dunia uji yang dibuat dan dihapus oleh pengujian. **Dunia utama tidak disentuh.** Koordinat (24009, −2359) tidak ada di kode mod.
 
@@ -224,6 +224,6 @@ Status sejarah tidak berubah. Tinggi, fungsi ruang, perabot, dan ornamen tetap *
 | [Survei lokasi](SITE_SURVEY/JINGREN-GONG-SITE-FEASIBILITY-REPORT.md) | Cocok dengan rancangan. Lahan rata di [dunia produksi](../../17_MAIN_WORLD/PRODUCTION-WORLD-STATUS.md); koordinat **belum kanonis** |
 | [Gladi bersih lengkap](REHEARSAL/JINGREN-GONG-FULL-REHEARSAL-REPORT.md) di salinan dunia produksi, mod 0.7.0 | Lulus |
 | Koordinat, [ADR-018](../../../../docs/decisions/ADR-018-JINGREN-GONG-PLACEMENT.md) | Ditetapkan pemilik |
-| Izin konstruksi | **Menunggu** |
+| Izin konstruksi | Diberikan dan terpakai |
 
 Belum ada pembangunan di dunia utama sampai pemilik memberi izin.

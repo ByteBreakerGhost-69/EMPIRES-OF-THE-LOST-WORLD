@@ -27,5 +27,24 @@
  },
  "backup_sha256": "b55fa1f97d53b3572c29f42d62ed2b78724ba1c5c10deb1bb700ced7718dccc0",
  "note": "This file is the current status. WORLD-CONFIG.json and WORLD-RECORD.json describe the making of the world and keep the status it had then.",
- "construction_permission": "CONSTRUCTION-PERMISSION.json"
+ "construction_permission": "CONSTRUCTION-PERMISSION.json",
+ "buildings": [
+  {
+   "structure_id": "qing:forbidden_city/inner/jingrengong",
+   "status": "BUILT",
+   "built_on": "2026-12-25",
+   "geometry_revision": 3,
+   "blocks": 40197,
+   "report": "JINGREN-GONG-FIRST-CONSTRUCTION-REPORT.md"
+  }
+ ],
+ "fingerprint_after_construction": {
+  "sha256": "96f793d17bb7ec90b87518a37a4dcfe723d872dbdf51fd77151b039655385b09",
+  "files": 37,
+  "bytes": 17516422
+ },
+ "newest_backup": {
+  "file": "EMPIRES_OF_THE_LOST_WORLD-0004-jingren-gong-built.zip",
+  "sha256": "4069c5c25996fcc1801f2b688fba139ed4c3f5bfcf0c4f5aff5affe9db21f612"
+ }
 }

@@ -27,7 +27,7 @@ Tanggal: {R['date']}. Mod {R['mod_version']}, Minecraft Java 1.21.1, blueprint r
 
 **Hasil: lulus.** Dunia produksi tidak disentuh dan **belum ada izin konstruksi**. Titik (24009, −2359) tetap kandidat, belum kanonis.
 
-> **Pembaruan, 25 Desember 2026, setelah gladi bersih:** pemilik menetapkan titik ini lewat [ADR-018](../../../../../docs/decisions/ADR-018-JINGREN-GONG-PLACEMENT.md), dan mod 0.8.0 menambahkan izin khusus untuk dunia produksi. Yang masih menunggu hanya izin konstruksi: [permintaannya](../../../17_MAIN_WORLD/JINGREN-GONG-CONSTRUCTION-PERMISSION-REQUEST.md). Laporan di bawah tetap menggambarkan keadaan saat gladi bersih.
+> **Pembaruan, 25 Desember 2026, setelah gladi bersih:** pemilik menetapkan titik ini lewat [ADR-018](../../../../../docs/decisions/ADR-018-JINGREN-GONG-PLACEMENT.md), dan mod 0.8.0 menambahkan izin khusus untuk dunia produksi. Pemilik lalu memberi izin, dan bangunannya sudah berdiri: [laporan konstruksi](../../../17_MAIN_WORLD/JINGREN-GONG-FIRST-CONSTRUCTION-REPORT.md). Laporan di bawah tetap menggambarkan keadaan saat gladi bersih.
 
 ![Jingren Gong di salinan dunia produksi]({IMG}/construct/10_compound_southeast.jpg)
 

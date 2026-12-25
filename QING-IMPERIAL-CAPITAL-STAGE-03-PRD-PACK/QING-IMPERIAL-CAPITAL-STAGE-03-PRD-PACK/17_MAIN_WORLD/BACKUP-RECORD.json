@@ -68,5 +68,18 @@
   },
   "restores_the_same_world": true,
   "note": "The world had not changed since the first backup, so this file is identical to it, and the copy in the cloud storage holds the same state."
+ },
+ "after_construction": {
+  "file": "EMPIRES_OF_THE_LOST_WORLD-0004-jingren-gong-built.zip",
+  "place": "MAIN_WORLD_CANDIDATE/backups on D:",
+  "made": "2026-12-25",
+  "zip_sha256": "4069c5c25996fcc1801f2b688fba139ed4c3f5bfcf0c4f5aff5affe9db21f612",
+  "restored_world": {
+   "sha256": "96f793d17bb7ec90b87518a37a4dcfe723d872dbdf51fd77151b039655385b09",
+   "files": 37,
+   "bytes": 17516422
+  },
+  "restores_the_same_world": true,
+  "note": "The first backup with Jingren Gong. It lies only on the disk of the world; the cloud storage still holds the empty world."
  }
 }

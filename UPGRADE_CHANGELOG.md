@@ -26,7 +26,7 @@ Rebuilt the specification as a construction-first world engineering pack. The pr
 
 ## Jingren Gong, 2026-12-25
 - ADR-018: the owner fixed the place of Jingren Gong at (24009, -2359), the centre block of its main hall, with an area of 79 × 95 blocks. The numbers live in `08_DATA/FORBIDDEN_CITY_PLACEMENT_MANIFEST.json` of the Stage 03 pack. The master JSON files are unchanged.
-- Mod 0.8.0 builds in the production world only with a permit for one building. No permission has been given and nothing has been built there.
+- Mod 0.8.0 builds in the production world only with a permit for one building. With the owner's permission for one attempt, Jingren Gong revision 3 was built there: 40,197 blocks, all equal to the blueprint, nothing changed outside its footprint.
 
 ## Status honesty
 This ZIP is a design/engineering specification, not a built Minecraft world. JSON and geometry checks do not demonstrate successful game import, mod compilation, Script API compatibility, FPS, persistence or visual playtesting. Those must be tested separately.

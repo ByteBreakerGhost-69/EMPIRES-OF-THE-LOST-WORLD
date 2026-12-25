@@ -1,0 +1,29 @@
+{
+  "placement": {
+    "project": "jingren_gong-97c5b142",
+    "state": "COMPLETE",
+    "note": "matches the blueprint",
+    "units_done": 585,
+    "units": 585,
+    "blocks_changed": 40183,
+    "cells_checked": 222868,
+    "work_ms": 5539,
+    "steps": 141,
+    "longest_step_ms": 325.4,
+    "world_saves": 7,
+    "world_save_ms": 1104,
+    "units_redone": 0,
+    "wall_clock_s": 9.0,
+    "seconds": 9.3,
+    "same_as_blueprint": true
+  },
+  "after_reopening": {
+    "state": "COMPLETE",
+    "same_as_blueprint": true
+  },
+  "game_rules_unchanged": true,
+  "characters_placed": 0,
+  "phase": "production",
+  "minecraft": "1.21.1",
+  "renderer": "Intel(R) Graphics"
+}

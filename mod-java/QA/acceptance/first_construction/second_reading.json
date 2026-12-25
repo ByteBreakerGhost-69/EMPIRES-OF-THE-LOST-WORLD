@@ -1,0 +1,25 @@
+{
+ "chunks_read": 1160,
+ "blocks_in_the_blueprint": 40197,
+ "blocks_right": 40197,
+ "cells_wrong": 0,
+ "changed_outside_the_footprint": 0,
+ "changed_inside_but_not_in_the_blueprint": 0,
+ "lowest": [
+  23970,
+  59,
+  -2404
+ ],
+ "highest": [
+  24048,
+  85,
+  -2313
+ ],
+ "custom_blocks": 14276,
+ "blocks_that_hold_data": {
+  "empires:palace_cabinet": 114,
+  "empires:palace_mirror": 7,
+  "empires:palace_stove": 2,
+  "empires:palace_table": 42
+ }
+}
