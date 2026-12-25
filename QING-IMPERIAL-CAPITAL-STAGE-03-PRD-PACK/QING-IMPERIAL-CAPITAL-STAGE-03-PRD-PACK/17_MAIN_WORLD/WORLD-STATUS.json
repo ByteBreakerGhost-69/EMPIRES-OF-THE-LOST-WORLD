@@ -1,0 +1,27 @@
+{
+ "schema_version": 1,
+ "world": "EMPIRES OF THE LOST WORLD",
+ "status": "PRODUCTION_WORLD",
+ "approved_by": "project owner",
+ "approved_on": "2026-12-25",
+ "previous_status": "CANDIDATE_MAIN_WORLD",
+ "construction_allowed": false,
+ "terrain_changes_allowed": false,
+ "proposed_terrain_applied": false,
+ "jingren_gong_coordinate": {
+  "x": 24009,
+  "z": -2359,
+  "status": "CANDIDATE_NOT_CANONICAL"
+ },
+ "keep_backups": [
+  "local",
+  "owner cloud storage"
+ ],
+ "fingerprint_when_approved": {
+  "sha256": "1335aff6490e68d70bd2ef7513e6fd9b44405cab2071c85d0305e4e50acef1ad",
+  "files": 14,
+  "bytes": 5059173
+ },
+ "backup_sha256": "b55fa1f97d53b3572c29f42d62ed2b78724ba1c5c10deb1bb700ced7718dccc0",
+ "note": "This file is the current status. WORLD-CONFIG.json and WORLD-RECORD.json describe the making of the world and keep the status it had then."
+}

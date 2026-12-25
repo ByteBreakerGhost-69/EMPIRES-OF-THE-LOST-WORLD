@@ -25,6 +25,10 @@ class Ready(unittest.TestCase):
     def test_report_quotes_the_records(s):
         for q in (REC['fingerprint']['sha256'], REC['backup']['sha256'], str(C['seed']), 'MAIN_WORLD_CANDIDATE', 'Belum ada konstruksi', 'KANDIDAT', dot(S['area']['chunks'])): s.assertIn(q, s.R)
         s.assertEqual(len(re.findall(r'`[0-9a-f]{40}`', s.R)), 3); s.assertFalse([p for p in re.findall(r'\]\(([^)#]+)\)', s.R) if not (HERE/p).exists()]); s.assertFalse(re.search(r'Users|gmail|WORLD_BACKUPS', s.R+json.dumps(s.B)))
+class Production(unittest.TestCase):
+    def test_status_is_production_without_any_permission_to_build(s):
+        q = J(HERE/'WORLD-STATUS.json'); r = (HERE/'PRODUCTION-WORLD-STATUS.md').read_text(encoding='utf-8'); s.assertEqual((q['status'], q['construction_allowed'], q['terrain_changes_allowed'], q['proposed_terrain_applied'], q['jingren_gong_coordinate']['status']), ('PRODUCTION_WORLD', False, False, False, 'CANDIDATE_NOT_CANONICAL'))
+        s.assertEqual((q['fingerprint_when_approved'], q['backup_sha256']), (REC['fingerprint'], REC['backup']['sha256'])); [s.assertIn(x, r) for x in (REC['fingerprint']['sha256'], REC['backup']['sha256'], str(C['seed']), 'belum kanonis', 'Belum diizinkan')]; s.assertFalse([p for p in re.findall(r'\]\(([^)#]+)\)', r) if not (HERE/p).exists()]); s.assertFalse(re.search(r'Users|gmail|WORLD_BACKUPS', r))
 class Terrain(unittest.TestCase):
     def test_files_are_current(s):
         with tempfile.TemporaryDirectory() as d:

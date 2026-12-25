@@ -2,6 +2,8 @@
 
 Tanggal: 25 Desember 2026. Status dunia: **KANDIDAT**. Belum ditetapkan sebagai dunia produksi.
 
+> **Pembaruan, 25 Desember 2026:** pemilik menetapkan dunia ini sebagai **dunia produksi utama**. Status yang berlaku ada di [status dunia produksi](PRODUCTION-WORLD-STATUS.md). Laporan ini adalah keadaan sebelum penetapan.
+
 ## 1. Ringkasan
 
 | Syarat | Status |

@@ -1,0 +1,58 @@
+# Status Dunia Produksi
+
+Tanggal: 25 Desember 2026. **EMPIRES OF THE LOST WORLD adalah dunia produksi utama**, ditetapkan oleh pemilik pada tanggal ini.
+
+## 1. Status sekarang
+
+| Hal | Status |
+|---|---|
+| Dunia | **Produksi** |
+| Konstruksi | **Belum diizinkan**; belum ada yang dibangun |
+| Perubahan medan | **Tidak diizinkan**; rencana medan yang masih usulan tidak diterapkan |
+| Koordinat Jingren Gong (24009, −2359) | Kandidat, **belum kanonis** |
+| Isi dunia | Sama persis dengan saat dibuat |
+| Backup lokal dan backup awan | Keduanya dipertahankan, hash cocok |
+| Data kanonis dan ADR Accepted | Tidak berubah |
+
+Penetapan ini hanya mengubah status di dokumen. Tidak ada berkas dunia yang disentuh.
+
+## 2. Identitas dunia
+
+| Hal | Nilai |
+|---|---|
+| Path | `D:\EMPIRES_OF_THE_LOST_WORLD_CONSTRUCTION_PRD_PACK_v3.0\MAIN_WORLD_CANDIDATE\saves\EMPIRES_OF_THE_LOST_WORLD` |
+| Versi | Minecraft Java 1.21.1, mod proyek 0.6.0 |
+| Seed | 1790 |
+| Permukaan | Rumput di Y 64, lapisan khusus |
+| Envelope Qing | X 19000 sampai 29000, Z −15000 sampai 15000 |
+| Sidik jari isi | `1335aff6490e68d70bd2ef7513e6fd9b44405cab2071c85d0305e4e50acef1ad` |
+| SHA-256 kedua backup | `b55fa1f97d53b3572c29f42d62ed2b78724ba1c5c10deb1bb700ced7718dccc0` |
+
+Nama folder `MAIN_WORLD_CANDIDATE` sengaja tidak diganti, agar path dan catatan backup tetap cocok. Yang berlaku adalah status di laporan ini dan di [`WORLD-STATUS.json`](WORLD-STATUS.json).
+
+## 3. Aturan yang berlaku
+
+1. Seed, konfigurasi, dan envelope tidak diubah.
+2. Kedua backup tidak dihapus atau ditimpa. Backup baru memakai nomor berikutnya.
+3. Survei dan percobaan dijalankan di **salinan**, bukan di dunia ini.
+4. Tidak ada blok atau medan yang diubah tanpa izin tertulis dari pemilik.
+5. Dunia ini **tidak boleh didaftarkan sebagai dunia uji** pada alat konstruksi. Pendaftaran itulah yang membuka kunci pemasangan.
+
+## 4. Yang harus selesai sebelum Jingren Gong dibangun
+
+| # | Syarat | Siapa | Status |
+|---|---|---|---|
+| 1 | Koordinat ditetapkan dan data kanonis diperbarui | Pemilik, lalu data proyek | Terbuka |
+| 2 | Alat menolak tanah yang tidak rata di Y 64 | Proyek | Terbuka |
+| 3 | Alat punya izin khusus untuk dunia produksi. Sekarang alat hanya mengenal dunia uji | Proyek | Terbuka |
+| 4 | Gladi bersih di salinan dunia ini, pada koordinat yang dipilih, termasuk rollback | Proyek | Terbuka |
+| 5 | Backup baru tepat sebelum pemasangan | Proyek | Menunggu |
+| 6 | **Izin konstruksi** | Pemilik | Menunggu |
+
+Syarat 2 sampai 4 bisa dikerjakan sekarang tanpa menyentuh dunia produksi.
+
+## 5. Menuju seluruh Forbidden City
+
+Urutannya mengikuti [laporan kesiapan Forbidden City](../16_FORBIDDEN_CITY_READINESS/FORBIDDEN-CITY-CONSTRUCTION-READINESS-REPORT.md): Jingren Gong sebagai prototipe, tiga aula utama, poros upacara, tembok dan moat, istana dalam, lalu kompleks lainnya. Sekarang baru **satu dari 64 bagian**, yaitu Jingren Gong, yang punya blueprint siap bangun.
+
+Rincian sebelumnya: [laporan kesiapan dunia](MAIN-WORLD-READINESS-REPORT.md), [survei dan konfigurasi](MAIN-WORLD-CANDIDATE-REPORT.md), [catatan backup](BACKUP-RECORD.json).

@@ -2,7 +2,7 @@
 
 Tanggal: 25 Desember 2026. Titik yang disurvei: pusat aula utama di dunia (24009, −2359), **masih calon, belum kanonis**. Tidak ada blok yang dipasang dan tidak ada koordinat yang diubah.
 
-> **Pembaruan, 25 Desember 2026:** pemilik memilih membuat dunia baru. Kandidatnya sudah dibuat dan lahannya sudah disurvei: rata di Y 64, tanpa air dan tanpa benturan. Lihat [laporan kandidat dunia utama](../../../17_MAIN_WORLD/MAIN-WORLD-CANDIDATE-REPORT.md). Itu menutup K1 begitu dunianya disetujui, dan K3 tidak menghalangi di dunia tersebut. Bagian di bawah adalah keadaan sebelum dunia itu dibuat.
+> **Pembaruan, 25 Desember 2026:** pemilik memilih membuat dunia baru. Kandidatnya sudah dibuat dan lahannya sudah disurvei: rata di Y 64, tanpa air dan tanpa benturan. Lihat [laporan kandidat dunia utama](../../../17_MAIN_WORLD/MAIN-WORLD-CANDIDATE-REPORT.md). Pemilik menetapkannya sebagai dunia produksi pada tanggal yang sama, sehingga K1 tertutup. K2 dan izin konstruksi tetap terbuka. Bagian di bawah adalah keadaan sebelum dunia itu dibuat.
 
 ## 1. Kesimpulan
 

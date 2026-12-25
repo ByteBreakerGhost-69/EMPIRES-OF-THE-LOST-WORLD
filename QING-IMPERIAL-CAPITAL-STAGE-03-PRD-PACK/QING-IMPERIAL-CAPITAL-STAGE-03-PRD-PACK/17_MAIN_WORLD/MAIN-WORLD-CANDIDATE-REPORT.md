@@ -2,6 +2,8 @@
 
 Tanggal: 25 Desember 2026. Status: **KANDIDAT**. Dunia ini belum menjadi dunia produksi dan belum ada yang dibangun di dalamnya.
 
+> **Pembaruan, 25 Desember 2026:** pemilik menetapkan dunia ini sebagai **dunia produksi utama**. Status yang berlaku ada di [status dunia produksi](PRODUCTION-WORLD-STATUS.md). Laporan ini adalah keadaan sebelum penetapan.
+
 ## 1. Ringkasan
 
 | Pertanyaan | Jawaban |
@@ -132,7 +134,7 @@ PC ini belum punya launcher Minecraft. Saya mengujinya dengan klien yang disiapk
 | GeckoLib | 4.9.3 |
 | Mod proyek | 0.6.0 |
 
-**Bukalah salinannya, bukan folder aslinya**, selama statusnya masih kandidat. Membuka dunia saja sudah mengubah berkasnya.
+**Bukalah salinannya, bukan folder aslinya.** Membuka dunia saja sudah mengubah berkasnya.
 
 ## 8. Batas laporan ini
 

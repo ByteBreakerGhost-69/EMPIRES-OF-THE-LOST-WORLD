@@ -36,7 +36,7 @@ Alat konstruksi terkunci sampai dunia itu dinamai sebagai dunia uji. **Jangan me
 
 Survei lahan tanpa membangun, pada salinan dunia: `python tools/survey_site.py "<folder dunia>"`. Dunia aslinya hanya dibaca.
 
-Dunia proyek dibuat dengan `python tools/create_main_world.py` dari `17_MAIN_WORLD/WORLD-CONFIG.json`, di folder `MAIN_WORLD_CANDIDATE` di sebelah repositori. Statusnya kandidat; jangan membangun di sana sebelum pemilik menyetujuinya.
+Dunia proyek dibuat dengan `python tools/create_main_world.py` dari `17_MAIN_WORLD/WORLD-CONFIG.json`, di folder `MAIN_WORLD_CANDIDATE` di sebelah repositori. Sejak 25 Desember 2026 itu **dunia produksi**: jangan membangun atau mengubah medan di sana tanpa izin pemilik, dan jangan mendaftarkannya sebagai dunia uji.
 
 Backup dan catatan tiap proyek ada di folder `empires_construction` di dalam folder dunia. Panduan lengkap dan hasil uji: `JINGREN-GONG-CONSTRUCTION-TOOL-REPORT.md` di folder blueprint.
 
