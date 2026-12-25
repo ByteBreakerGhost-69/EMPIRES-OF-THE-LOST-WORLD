@@ -1,0 +1,41 @@
+{
+  "permit_present": false,
+  "rollback": {
+    "project": "jingren_gong-afe7c2f1",
+    "state": "ROLLED_BACK",
+    "note": "all 182668 cells are as in the backup",
+    "units_done": 0,
+    "units": 585,
+    "blocks_changed": 40183,
+    "cells_checked": 182668,
+    "work_ms": 2637,
+    "steps": 36,
+    "longest_step_ms": 782.24,
+    "world_saves": 1,
+    "world_save_ms": 750,
+    "units_redone": 0,
+    "cells_compared_with_the_backup": 182668,
+    "cells_different": 0,
+    "wall_clock_s": 1.6,
+    "seconds": 3.0,
+    "site_exactly_as_in_the_backup_of_the_tool": true
+  },
+  "other_buildings": [
+    {
+      "project": "jingren_gong-97c5b142",
+      "as_before": true,
+      "as_its_blueprint": true
+    }
+  ],
+  "light_after_the_rollback": {
+    "cells": 338328,
+    "sky_light_different_on_the_screen": 0,
+    "lamp_light_different_on_the_screen": 0,
+    "black_on_the_screen_under_open_sky": 0
+  },
+  "game_rules_unchanged": true,
+  "characters_placed": 0,
+  "phase": "rollback",
+  "minecraft": "1.21.1",
+  "renderer": "Intel(R) Graphics"
+}

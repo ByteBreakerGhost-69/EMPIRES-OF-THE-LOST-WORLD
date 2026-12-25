@@ -1,7 +1,7 @@
 """Starts the released jar in an ordinary Minecraft 1.21.1 with Fabric Loader: no Gradle, no development classes.
 
   python tools/run_prod.py --learn                      let Loom start Minecraft once and remember how it is started
-  python tools/run_prod.py NAME [--fresh] [--qa PHASE] [--ids A,B] [--xmx 2G] [--size 1920x974] [--render 6] [--site FILE.json] [--out FOLDER] [--home FOLDER] [--seconds N] [-- extra game args]
+  python tools/run_prod.py NAME [--fresh] [--qa PHASE] [--ids A,B] [--xmx 2G] [--size 1920x974] [--render 6] [--site FILE.json] [--out FOLDER] [--home FOLDER] [--session MARK] [--seconds N] [-- extra game args]
 
 Every NAME is its own game folder, build/prod/NAME, with a mods folder that holds exactly what a player installs
 (--qa adds the development-only test driver). --home plays in another folder that has its own saves; the mods still come from build/prod/NAME. --seconds stops the game after that time; it only ever stops the process it started."""
@@ -55,6 +55,7 @@ def command(name, d):
         while k in game: i = game.index(k); del game[i:i+2]
     w, h = opt("--size", "1920x974").split("x"); qa = opt("--qa"); shared = os.path.abspath(opt("--out", os.path.join(MOD, "QA", "acceptance")))
     props = [f"-Dempires.qa.phase={qa}", f"-Dempires.qa.out={shared}", f"-Dempires.qa.ids={opt('--ids', '')}", f"-Dempires.qa.shared={os.path.join(P, 'shared')}", f"-Dempires.qa.site={opt('--site', '')}"] if qa else []
+    if opt("--session"): props.append("-Dempires.construction.session="+opt("--session"))
     if opt("--home"): props.append("-Dfabric.modsFolder="+os.path.join(d, "mods"))
     return [java, "-Xmx"+opt("--xmx", "2G"), *props, *t[:main+1], *game, "--gameDir", opt("--home", d), "--username", "Tester_"+name[:8], "--width", w, "--height", h, *(sys.argv[sys.argv.index("--")+1:] if "--" in sys.argv else [])]
 if __name__ == "__main__":

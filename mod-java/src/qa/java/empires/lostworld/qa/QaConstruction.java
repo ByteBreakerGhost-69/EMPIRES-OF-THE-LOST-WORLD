@@ -80,18 +80,34 @@ final class QaConstruction {
     }
 
     ConstructionManager manager() { return ConstructionManager.get(); }
-    Project project() { return manager().projects.values().stream().findFirst().orElseThrow(); }
+    /** The project at the place of this run. Other buildings may stand in the same world; they are never picked. */
+    Project project() { return manager().projects.values().stream().filter(p -> p.site.equals(SITE)).findFirst().orElseThrow(); }
+    boolean begun() { return manager().projects.values().stream().anyMatch(p -> p.site.equals(SITE)); }
+    List<Project> others() { return manager().projects.values().stream().filter(p -> !p.site.equals(SITE)).toList(); }
     void server(Runnable r) { Objects.requireNonNull(mc.getSingleplayerServer()).executeBlocking(r); }
     /** The command line of the player, exactly as an operator would type it. */
     void type(String c) { server(() -> { ServerPlayer p = mc.getSingleplayerServer().getPlayerList().getPlayers().getFirst(); mc.getSingleplayerServer().getCommands().performPrefixedCommand(p.createCommandSourceStack().withPermission(4), c); }); }
-    String code() { try { Field f = ConstructionManager.class.getDeclaredField("surveys"); f.setAccessible(true); return ((Map<?, ?>) f.get(manager())).keySet().iterator().next().toString(); } catch (ReflectiveOperationException e) { throw new IllegalStateException(e); } }
+    String code() { try { Field f = ConstructionManager.class.getDeclaredField("surveys"); f.setAccessible(true); return ((Map<?, ?>) f.get(manager())).values().stream().map(v -> (Survey) v).filter(v -> v.site.equals(SITE)).reduce((a, b) -> b).orElseThrow().code; } catch (ReflectiveOperationException e) { throw new IllegalStateException(e); } }
     String digest() { Snapshot s = new Snapshot(SITE.box(blueprint())); s.readFrom(qa.level(), Long.MAX_VALUE); return s.digest(); }
-    Blueprint blueprint() { try { return manager().blueprint("jingren_gong"); } catch (ConstructionManager.Refusal e) { throw new IllegalStateException(e.text.getString()); } }
+    String name() { return order != null && order.has("blueprint") ? order.get("blueprint").getAsString() : "jingren_gong"; }
+    Blueprint blueprint() { try { return manager().blueprint(name()); } catch (ConstructionManager.Refusal e) { throw new IllegalStateException(e.text.getString()); } }
     void need(boolean b, String what) { if (!b) throw new IllegalStateException(what); }
 
     /** Camera in blueprint coordinates; y counts from the court. */
     private void look(double x, double y, double z, double tx, double ty, double tz) { qa.camera(new Vec3(x0 + x, 65 + y, z0 + z), new Vec3(x0 + tx, 65 + ty, z0 + tz)); }
-    void picture(String name, double x, double y, double z, double tx, double ty, double tz) { qa.step(50, () -> look(x, y, z, tx, ty, tz)); qa.until(1200, () -> mc.levelRenderer.hasRenderedAllSections()); qa.step(10, () -> {}); qa.step(0, () -> qa.shot(name)); }
+    /** Every chunk that the player can see from here has arrived. */
+    boolean loaded() {
+        int r = mc.options.renderDistance().get() - 2, cx = mc.player.chunkPosition().x, cz = mc.player.chunkPosition().z; for (int a = -r; a <= r; a++) for (int b = -r; b <= r; b++) if (a * a + b * b <= r * r && mc.level.getChunkSource().getChunk(cx + a, cz + b, net.minecraft.world.level.chunk.status.ChunkStatus.FULL, false) == null) return false; return true;
+    }
+
+    /** Light on this screen against the light of the server, in the air above the site and 16 blocks around it. */
+    JsonObject light() {
+        int cells = 0, sky = 0, block = 0, black = 0; Blueprint b = blueprint();
+        for (BlockPos p : BlockPos.betweenClosed(x0 - 16, 65, z0 - 16, x0 + b.sizeX + 15, 88, z0 + b.sizeZ + 15)) { cells++; int s = mc.level.getBrightness(net.minecraft.world.level.LightLayer.SKY, p), t = qa.level().getBrightness(net.minecraft.world.level.LightLayer.SKY, p); if (s != t) sky++; if (s == 0 && t == 15) black++; if (mc.level.getBrightness(net.minecraft.world.level.LightLayer.BLOCK, p) != qa.level().getBrightness(net.minecraft.world.level.LightLayer.BLOCK, p)) block++; }
+        JsonObject o = new JsonObject(); o.addProperty("cells", cells); o.addProperty("sky_light_different_on_the_screen", sky); o.addProperty("lamp_light_different_on_the_screen", block); o.addProperty("black_on_the_screen_under_open_sky", black); return o;
+    }
+
+    void picture(String name, double x, double y, double z, double tx, double ty, double tz) { qa.step(50, () -> look(x, y, z, tx, ty, tz)); qa.until(4800, this::loaded); qa.until(1200, () -> mc.levelRenderer.hasRenderedAllSections()); qa.step(10, () -> {}); qa.step(0, () -> qa.shot(name)); }
 
     void measure(String name, int seconds) {
         qa.until(1200, () -> mc.levelRenderer.hasRenderedAllSections());
@@ -130,7 +146,7 @@ final class QaConstruction {
     }
 
     void survey() {
-        qa.step(0, () -> { before = digest(); type("empires construct testworld " + mc.getSingleplayerServer().getWorldData().getLevelName()); type("empires construct preview jingren_gong " + x0 + " 64 " + z0); });
+        qa.step(0, () -> { before = digest(); type("empires construct testworld " + mc.getSingleplayerServer().getWorldData().getLevelName()); type("empires construct preview " + name() + " " + x0 + " 64 " + z0); });
         qa.until(1200, () -> !manager().busy());
     }
 
@@ -146,7 +162,7 @@ final class QaConstruction {
         });
         qa.step(20, () -> type("empires construct hide")); qa.step(0, () -> { boolean gone = mc.level.getBlockState(new BlockPos(x0 + 39, 84, z0 + 48)).isAir(); qa.report.getAsJsonObject("preview").addProperty("hidden_again", gone); need(gone, "preview stayed"); });
         begin(); qa.step(0, () -> { qa.frames.clear(); qa.timing = true; });
-        qa.until(200, () -> !manager().projects.isEmpty()); qa.until(6000, () -> project().percent() >= 55); qa.step(0, () -> qa.shot("02_while_building"));
+        qa.until(200, () -> begun()); qa.until(6000, () -> project().percent() >= 55); qa.step(0, () -> qa.shot("02_while_building"));
         qa.until(12000, () -> !manager().busy());
         qa.step(0, () -> { qa.timing = false; need(project().state == Project.State.COMPLETE, project().state + " " + project().note); JsonObject o = figures(); o.addProperty("seconds", Math.round((System.nanoTime() - began) / 1e8) / 10.0); o.add("tool", project().report()); qa.report.add("placement", o); need(project().worldDigest().equals(blueprint().sha256), "not as in the blueprint"); });
         qa.step(40, () -> mc.options.fov().set(60));
@@ -190,23 +206,23 @@ final class QaConstruction {
         }
     }
 
-    /** Every custom block once, sixteen in a picture, beside the building. They exist only on this screen. */
+    /** Every custom block once, sixteen in a picture, on the open ground to the south. They exist only on this screen. */
     private void showcase() {
         List<BlockState> all = new ArrayList<>(); GlazedRoofBlocks.all().forEach(b -> all.add(b.defaultBlockState())); JsonArray names = new JsonArray(); var facing = net.minecraft.world.level.block.state.properties.BlockStateProperties.HORIZONTAL_FACING;
         for (Block b : PalaceBlocks.ALL.values()) { BlockState s = b.defaultBlockState().setValue(facing, Direction.SOUTH); if (PalaceBlocks.info(b).is("door") && !PalaceBlocks.info(b).name().contains("leaf")) s = s.setValue(empires.lostworld.palace.PalaceBlock.OPEN, false); all.add(s); }
         for (int g = 0; g * 16 < all.size(); g++) {
             List<BlockState> part = all.subList(g * 16, Math.min(all.size(), g * 16 + 16)); int n = g; JsonArray row = new JsonArray(); part.forEach(s -> row.add(net.minecraft.core.registries.BuiltInRegistries.BLOCK.getKey(s.getBlock()).getPath())); names.add(row);
-            qa.step(30, () -> { for (int i = 0; i < 16; i++) { BlockPos p = new BlockPos(x0 - 52 + i % 8 * 3, 65, z0 + 60 + i / 8 * 4); BlockState s = i < part.size() ? part.get(i) : Blocks.AIR.defaultBlockState(); mc.level.setBlock(p, s, 19); mc.level.setBlock(p.south(), s.getBlock() instanceof net.minecraft.world.level.block.BedBlock ? s.setValue(facing, Direction.NORTH) : Blocks.AIR.defaultBlockState(), 19); if (s.getBlock() instanceof net.minecraft.world.level.block.BedBlock) mc.level.setBlock(p, s.setValue(facing, Direction.NORTH).setValue(net.minecraft.world.level.block.BedBlock.PART, net.minecraft.world.level.block.state.properties.BedPart.HEAD), 19); } look(-41, 6.2, 72.5, -41, .6, 62); });
+            qa.step(30, () -> { for (int i = 0; i < 16; i++) { BlockPos p = new BlockPos(x0 + 28 + i % 8 * 3, 65, z0 + 130 + i / 8 * 4); BlockState s = i < part.size() ? part.get(i) : Blocks.AIR.defaultBlockState(); mc.level.setBlock(p, s, 19); mc.level.setBlock(p.south(), s.getBlock() instanceof net.minecraft.world.level.block.BedBlock ? s.setValue(facing, Direction.NORTH) : Blocks.AIR.defaultBlockState(), 19); if (s.getBlock() instanceof net.minecraft.world.level.block.BedBlock) mc.level.setBlock(p, s.setValue(facing, Direction.NORTH).setValue(net.minecraft.world.level.block.BedBlock.PART, net.minecraft.world.level.block.state.properties.BedPart.HEAD), 19); } look(39, 6.2, 142.5, 39, 0.6, 132); });
             qa.until(1200, () -> mc.levelRenderer.hasRenderedAllSections()); qa.step(10, () -> {}); qa.step(0, () -> qa.shot("14_blocks_" + (n + 1)));
         }
-        qa.step(20, () -> { for (BlockPos p : BlockPos.betweenClosed(x0 - 53, 65, z0 + 59, x0 - 28, 65, z0 + 66)) mc.level.setBlock(p.immutable(), Blocks.AIR.defaultBlockState(), 19); JsonArray copy = names; qa.report.add("custom_blocks_shown", copy); });
+        qa.step(20, () -> { for (BlockPos p : BlockPos.betweenClosed(x0 + 27, 65, z0 + 129, x0 + 52, 65, z0 + 136)) mc.level.setBlock(p.immutable(), Blocks.AIR.defaultBlockState(), 19); JsonArray copy = names; qa.report.add("custom_blocks_shown", copy); });
     }
 
     private void open() { qa.step(0, () -> mc.createWorldOpenFlows().openWorld(folder, () -> { throw new IllegalStateException("world did not open"); })); qa.enter(); }
 
     /** Stops the whole process in the middle of the work, without saving, as a power cut would. */
     void crash() {
-        create(); survey(); qa.step(0, () -> { try { Files.writeString(qa.out.resolve("before.txt"), before); } catch (IOException e) { throw new IllegalStateException(e); } }); begin(); qa.until(200, () -> !manager().projects.isEmpty());
+        create(); survey(); qa.step(0, () -> { try { Files.writeString(qa.out.resolve("before.txt"), before); } catch (IOException e) { throw new IllegalStateException(e); } }); begin(); qa.until(200, () -> begun());
         if (order != null) {                                                                   // first an orderly stop: pause, close the world, open it again, go on
             int[] n = {0}; qa.until(6000, () -> project().percent() >= 25); qa.step(5, () -> type("empires construct pause " + project().id)); qa.step(0, () -> { need(project().state == Project.State.PAUSED && !manager().busy(), "not paused: " + project().state); n[0] = project().done.size(); qa.shot("79_paused"); }); leave(); open();
             qa.step(40, () -> look(100, 42, 122, 39, 2, 50)); qa.step(0, () -> { Project p = project(); need(p.state == Project.State.PAUSED && p.done.size() == n[0], "progress lost: " + p.state + " " + p.done.size() + " of " + n[0]); System.out.println("QA_PAUSED " + p.percent() + " percent, " + n[0] + " units kept after closing and opening the world"); type("empires construct resume " + p.id); });

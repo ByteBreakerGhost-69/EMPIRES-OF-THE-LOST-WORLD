@@ -1,0 +1,138 @@
+{
+  "already_standing": [
+    "jingren_gong-97c5b142 COMPLETE"
+  ],
+  "refusals": [
+    {
+      "case": "no permit",
+      "refused": true,
+      "permit_left_alone": true
+    },
+    {
+      "case": "no permit, declared a test world",
+      "refused": true,
+      "permit_left_alone": true
+    },
+    {
+      "case": "damaged permit",
+      "refused": true,
+      "permit_left_alone": true
+    },
+    {
+      "case": "permit for a place one block away",
+      "refused": true,
+      "permit_left_alone": true
+    },
+    {
+      "case": "permit for another blueprint",
+      "refused": true,
+      "permit_left_alone": true
+    },
+    {
+      "case": "permit for another revision",
+      "refused": true,
+      "permit_left_alone": true
+    },
+    {
+      "case": "permit from another folder",
+      "refused": true,
+      "permit_left_alone": true
+    },
+    {
+      "case": "permit of another run of the game",
+      "refused": true,
+      "permit_left_alone": true
+    },
+    {
+      "case": "permit without the words of the owner",
+      "refused": true,
+      "permit_left_alone": true
+    },
+    {
+      "case": "permit without a backup",
+      "refused": true,
+      "permit_left_alone": true
+    },
+    {
+      "case": "replacing existing blocks",
+      "refused": true,
+      "permit_left_alone": true
+    },
+    {
+      "case": "one column over Jingren Gong 景仁宫",
+      "refused": true,
+      "permit_left_alone": true,
+      "columns_of_a_standing_building": 92,
+      "conflicts": 87,
+      "answers": [
+        "Only you see the preview; the world has not changed. Start with: /empires construct start 679d6c66",
+        "Refused: this site covers a building that already stands, jingren_gong-97c5b142, in 92 columns. 24048 -2404"
+      ]
+    },
+    {
+      "case": "in the middle of Jingren Gong 景仁宫",
+      "refused": true,
+      "permit_left_alone": true,
+      "columns_of_a_standing_building": 3835,
+      "conflicts": 12981,
+      "answers": [
+        "Refused: this site covers a building that already stands, jingren_gong-97c5b142, in 3835 columns. 23990 -2377"
+      ]
+    }
+  ],
+  "other_buildings_after_the_refusals": [
+    {
+      "project": "jingren_gong-97c5b142",
+      "as_before": true,
+      "as_its_blueprint": true
+    }
+  ],
+  "permit_gone_when_the_work_began": true,
+  "placement": {
+    "project": "jingren_gong-afe7c2f1",
+    "state": "COMPLETE",
+    "note": "matches the blueprint",
+    "units_done": 585,
+    "units": 585,
+    "blocks_changed": 40183,
+    "cells_checked": 222868,
+    "work_ms": 6394,
+    "steps": 130,
+    "longest_step_ms": 451.41,
+    "world_saves": 7,
+    "world_save_ms": 1646,
+    "units_redone": 0,
+    "wall_clock_s": 8.7,
+    "seconds": 9.3,
+    "same_as_blueprint": true
+  },
+  "other_buildings": [
+    {
+      "project": "jingren_gong-97c5b142",
+      "as_before": true,
+      "as_its_blueprint": true
+    }
+  ],
+  "light_after_the_work": {
+    "cells": 338328,
+    "sky_light_different_on_the_screen": 0,
+    "lamp_light_different_on_the_screen": 0,
+    "black_on_the_screen_under_open_sky": 0
+  },
+  "other_buildings_after_reopening": [
+    {
+      "project": "jingren_gong-97c5b142",
+      "as_before": true,
+      "as_its_blueprint": true
+    }
+  ],
+  "after_reopening": {
+    "state": "COMPLETE",
+    "same_as_blueprint": true
+  },
+  "game_rules_unchanged": true,
+  "characters_placed": 0,
+  "phase": "production",
+  "minecraft": "1.21.1",
+  "renderer": "Intel(R) Graphics"
+}

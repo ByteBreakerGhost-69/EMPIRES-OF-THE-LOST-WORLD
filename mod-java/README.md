@@ -34,9 +34,9 @@ Alat konstruksi terkunci sampai dunia itu dinamai sebagai dunia uji. **Jangan me
 - `/empires construct start <kode>` membuat backup, lalu memasang.
 - `/empires construct rollback <proyek>` mengembalikan lahan semula.
 
-Gladi bersih lengkap pada salinan dunia: `python tools/rehearse.py <dunia> <folder hasil>`. Dunia bernama EMPIRES OF THE LOST WORLD ditolak alat konstruksi, jadi salinannya diganti nama lebih dulu.
+Gladi bersih lengkap pada salinan dunia: `python tools/rehearse.py <dunia> <folder hasil>`. Dunia bernama EMPIRES OF THE LOST WORLD ditolak alat konstruksi, jadi salinannya diganti nama lebih dulu. Lokasinya diberikan dengan `--building`; tanpa itu dipakai bangunan simulasi. Bangunan yang sudah berdiri ikut disalin dan harus tetap sama.
 
-Dunia produksi: `python tools/production_build.py check` memeriksa kesiapan tanpa mengubah apa pun. `build` hanya berjalan bila izin pemilik tercatat di `17_MAIN_WORLD/CONSTRUCTION-PERMISSION.json`. Satu izin untuk satu percobaan; bila gagal, alat berhenti dan memulihkan footprint hanya kalau terbukti aman. `rollback` tidak memerlukan izin. `python tools/recheck_building.py` membaca ulang setiap blok tanpa mengubah apa pun. **Jangan membuka dunia ini tanpa mod proyek:** blok kustomnya akan hilang. `rehearse` menjalankan semuanya di salinan.
+Dunia produksi: `python tools/production_build.py check` memeriksa kesiapan tanpa mengubah apa pun. `build` hanya berjalan bila izin pemilik tercatat di `17_MAIN_WORLD/CONSTRUCTION-PERMISSION.json`. Satu izin untuk satu percobaan; bila gagal, alat berhenti dan memulihkan footprint hanya kalau terbukti aman. `rollback` tidak memerlukan izin. `python tools/recheck_building.py` membaca ulang setiap blok tanpa mengubah apa pun. **Jangan membuka dunia ini tanpa mod proyek:** blok kustomnya akan hilang. `rehearse <bangunan>` menjalankan semuanya di salinan. Sebelum bangunan baru: `python tools/site_check.py <bangunan>`. Urutan lengkapnya: [laporan alat konstruksi untuk bangunan berikutnya](../QING-IMPERIAL-CAPITAL-STAGE-03-PRD-PACK/QING-IMPERIAL-CAPITAL-STAGE-03-PRD-PACK/17_MAIN_WORLD/NEXT-BUILDING-PIPELINE-REPORT.md).
 
 Survei lahan tanpa membangun, pada salinan dunia: `python tools/survey_site.py "<folder dunia>"`. Dunia aslinya hanya dibaca.
 

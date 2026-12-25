@@ -1,0 +1,121 @@
+{
+  "refusals": [
+    {
+      "ground": "one missing block",
+      "columns_too_low_or_wet": 1,
+      "columns_too_high": 0,
+      "columns_hollow": 0,
+      "conflicts": 0,
+      "answers": [
+        "The ground is not level at Y 64: 1 columns are too low or under water, 0 too high, 0 hollow below. Examples: low 24094 64 -2367",
+        "The ground is not level at Y 64: 1 columns are too low or under water, 0 too high, 0 hollow below. Examples: low 24094 64 -2367"
+      ],
+      "refused_and_untouched": true
+    },
+    {
+      "ground": "a pit, 20 x 20, 4 deep",
+      "columns_too_low_or_wet": 400,
+      "columns_too_high": 0,
+      "columns_hollow": 0,
+      "conflicts": 0,
+      "answers": [
+        "The ground is not level at Y 64: 400 columns are too low or under water, 0 too high, 0 hollow below. Examples: low 24084 64 -2347, low 24084 64 -2346, low 24084 64 -2345, low 24084 64 -2344, low 24084 64 -2343",
+        "The ground is not level at Y 64: 400 columns are too low or under water, 0 too high, 0 hollow below. Examples: low 24084 64 -2347, low 24084 64 -2346, low 24084 64 -2345, low 24084 64 -2344, low 24084 64 -2343"
+      ],
+      "refused_and_untouched": true
+    },
+    {
+      "ground": "a mound, 20 x 20, 3 high",
+      "columns_too_low_or_wet": 0,
+      "columns_too_high": 400,
+      "columns_hollow": 0,
+      "conflicts": 0,
+      "answers": [
+        "The ground is not level at Y 64: 0 columns are too low or under water, 400 too high, 0 hollow below. Examples: high 24084 65 -2347, high 24084 65 -2346, high 24084 65 -2345, high 24084 65 -2344, high 24084 65 -2343",
+        "The ground is not level at Y 64: 0 columns are too low or under water, 400 too high, 0 hollow below. Examples: high 24084 65 -2347, high 24084 65 -2346, high 24084 65 -2345, high 24084 65 -2344, high 24084 65 -2343"
+      ],
+      "refused_and_untouched": true
+    },
+    {
+      "ground": "a pond, 24 x 16",
+      "columns_too_low_or_wet": 384,
+      "columns_too_high": 0,
+      "columns_hollow": 0,
+      "conflicts": 768,
+      "answers": [
+        "The ground is not level at Y 64: 384 columns are too low or under water, 0 too high, 0 hollow below. Examples: water 24082 64 -2345, water 24082 64 -2344, water 24082 64 -2343, water 24082 64 -2342, water 24082 64 -2341",
+        "The ground is not level at Y 64: 384 columns are too low or under water, 0 too high, 0 hollow below. Examples: water 24082 64 -2345, water 24082 64 -2344, water 24082 64 -2343, water 24082 64 -2342, water 24082 64 -2341"
+      ],
+      "refused_and_untouched": true
+    },
+    {
+      "ground": "a cave below the hall",
+      "columns_too_low_or_wet": 0,
+      "columns_too_high": 0,
+      "columns_hollow": 208,
+      "conflicts": 0,
+      "answers": [
+        "The ground is not level at Y 64: 0 columns are too low or under water, 0 too high, 208 hollow below. Examples: hollow 24084 62 -2367, hollow 24084 62 -2366, hollow 24084 62 -2365, hollow 24084 62 -2364, hollow 24084 62 -2363",
+        "The ground is not level at Y 64: 0 columns are too low or under water, 0 too high, 208 hollow below. Examples: hollow 24084 62 -2367, hollow 24084 62 -2366, hollow 24084 62 -2365, hollow 24084 62 -2364, hollow 24084 62 -2363"
+      ],
+      "refused_and_untouched": true
+    },
+    {
+      "ground": "half of the site one step higher",
+      "columns_too_low_or_wet": 0,
+      "columns_too_high": 3705,
+      "columns_hollow": 0,
+      "conflicts": 0,
+      "answers": [
+        "The ground is not level at Y 64: 0 columns are too low or under water, 3705 too high, 0 hollow below. Examples: high 24094 65 -2407, high 24094 65 -2406, high 24094 65 -2405, high 24094 65 -2404, high 24094 65 -2403",
+        "The ground is not level at Y 64: 0 columns are too low or under water, 3705 too high, 0 hollow below. Examples: high 24094 65 -2407, high 24094 65 -2406, high 24094 65 -2405, high 24094 65 -2404, high 24094 65 -2403"
+      ],
+      "refused_and_untouched": true
+    },
+    {
+      "ground": "a ditch just outside the gate",
+      "columns_too_low_or_wet": 19,
+      "columns_too_high": 0,
+      "columns_hollow": 0,
+      "conflicts": 0,
+      "answers": [
+        "The ground is not level at Y 64: 19 columns are too low or under water, 0 too high, 0 hollow below. Examples: low 24084 64 -2312, low 24085 64 -2312, low 24086 64 -2312, low 24087 64 -2312, low 24088 64 -2312",
+        "The ground is not level at Y 64: 19 columns are too low or under water, 0 too high, 0 hollow below. Examples: low 24084 64 -2312, low 24085 64 -2312, low 24086 64 -2312, low 24087 64 -2312, low 24088 64 -2312"
+      ],
+      "refused_and_untouched": true
+    },
+    {
+      "ground": "a house in the way",
+      "columns_too_low_or_wet": 0,
+      "columns_too_high": 0,
+      "columns_hollow": 0,
+      "conflicts": 379,
+      "answers": [
+        "379 conflicts with things already there: 24088, 65, -2338 minecraft:stone_bricks, 24088, 65, -2337 minecraft:stone_bricks, 24088, 65, -2336 minecraft:stone_bricks, 24089, 65, -2336 minecraft:stone_bricks, 24090, 65, -2336 minecraft:stone_bricks, 24091, 65, -2336 minecraft:stone_bricks, 24092, 65, -2336 minecraft:stone_bricks, 24093, 65, -2336 minecraft:stone_bricks, 24088, 65, -2335 minecraft:stone_bricks, 24089, 65, -2335 minecraft:stone_bricks",
+        "Code 00000000 is not valid. Make a new preview."
+      ],
+      "refused_and_untouched": true
+    },
+    {
+      "ground": "level ground, but the court asked for at Y 63",
+      "answers": [
+        "Refused: the court was asked for at Y 63, but it must be at Y 64."
+      ],
+      "refused_and_untouched": true
+    },
+    {
+      "ground": "level ground, but the court asked for at Y 65",
+      "answers": [
+        "Refused: the court was asked for at Y 65, but it must be at Y 64."
+      ],
+      "refused_and_untouched": true
+    }
+  ],
+  "untouched_ground": {
+    "accepted": true,
+    "ground_as_before": true
+  },
+  "phase": "terrain",
+  "minecraft": "1.21.1",
+  "renderer": "Intel(R) Graphics"
+}

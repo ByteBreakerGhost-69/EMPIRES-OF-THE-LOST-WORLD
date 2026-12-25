@@ -44,7 +44,17 @@
    },
    "court_y": 64,
    "rotation": "NONE",
-   "untouched_cells": "z -2407 to -2405, the place of a neighbouring wall"
+   "untouched_cells": "z -2407 to -2405, the place of a neighbouring wall",
+   "entrances": [
+    {
+     "in_blueprint": [
+      39,
+      95
+     ],
+     "faces": "south",
+     "note": "first block outside the gate Jingrenmen"
+    }
+   ]
   }
  ]
 }

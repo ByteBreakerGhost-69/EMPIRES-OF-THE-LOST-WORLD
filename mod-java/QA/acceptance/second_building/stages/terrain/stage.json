@@ -1,0 +1,54 @@
+{
+ "stage": "terrain",
+ "copy_equals_world": true,
+ "name_of_the_copy": "EMPIRES OF THE LOST WORLD - REHEARSAL COPY",
+ "runs": [
+  {
+   "phase": "terrain",
+   "seconds": 170,
+   "warnings_and_errors": {
+    "WARN Reference map 'geckolib.refmap.json' for geckolib.mixins.json could not be read. If this is a development environment you can ignore this message": 1,
+    "WARN Missing sound for event: minecraft:item.goat_horn.play": 1,
+    "WARN Missing sound for event: minecraft:entity.goat.screaming.horn_break": 1,
+    "WARN Shader rendertype_entity_translucent_emissive could not find sampler named Sampler# in the specified shader program.": 1
+   },
+   "crash_reports": 0,
+   "marks": []
+  }
+ ],
+ "error": null,
+ "copy_after": {
+  "original_chunks": 1160,
+  "chunks_compared": 1251,
+  "chunks_new": 91,
+  "unfinished_chunks": 3190,
+  "chunks_lost": 0,
+  "blocks_compared": 436568064,
+  "different_blocks": 0,
+  "examples": [],
+  "block_entities": 165,
+  "block_entities_changed": 0,
+  "block_entity_examples": [],
+  "entities": 0,
+  "entities_lost": 0,
+  "entities_new": 0,
+  "building_cells_right": 0,
+  "building_cells_wrong": 0,
+  "building_cells_still_old": 0,
+  "grass_turned_to_dirt": 0,
+  "wrong_examples": [],
+  "foreign_examples": [],
+  "entity_examples": [],
+  "world_settings_changed": [
+   "GameRules"
+  ],
+  "surroundings_as_before": true,
+  "blocks_as_wanted": true,
+  "same_as_original": false,
+  "left_by_the_tool": [
+   "TEST_WORLD",
+   "jingren_gong-97c5b142"
+  ]
+ },
+ "world_unchanged": true
+}

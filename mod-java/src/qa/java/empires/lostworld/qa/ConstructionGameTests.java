@@ -69,7 +69,11 @@ public class ConstructionGameTests implements FabricGameTest {
 
     /** Flat ground whose top layer lies at y 64, as the blueprint expects. */
     private static Site land(GameTestHelper t, int n, Rotation r) {
-        level0 = t.getLevel(); Site s = new Site(2000 + n * 160, 64, 2000, r); BoundingBox b = s.box(blueprint()); BlockPos.MutableBlockPos p = new BlockPos.MutableBlockPos();
+        level0 = t.getLevel(); return land(new Site(2000 + n * 160, 64, 2000, r));
+    }
+
+    private static Site land(Site s) {
+        BoundingBox b = s.box(blueprint()); BlockPos.MutableBlockPos p = new BlockPos.MutableBlockPos();
         for (int x = b.minX() - 2; x <= b.maxX() + 2; x++) for (int z = b.minZ() - 2; z <= b.maxZ() + 2; z++) for (int y = 55; y <= 64; y++) level0.setBlock(p.set(x, y, z), (y == 64 ? Blocks.GRASS_BLOCK : y > 60 ? Blocks.DIRT : Blocks.STONE).defaultBlockState(), 2 | 16);
         return s;
     }
@@ -223,12 +227,54 @@ public class ConstructionGameTests implements FabricGameTest {
     /** The permit of the owner fits one blueprint, at one place, in one folder. Whatever differs is named. */
     @GameTest(template = EMPTY_STRUCTURE, batch = "construct19")
     public void permitCoversOneBuildingOnly(GameTestHelper t) {
-        level0 = t.getLevel(); Blueprint b = blueprint(); Site s = new Site(100, 64, 200, Rotation.NONE); String world = "EMPIRES OF THE LOST WORLD", folder = "f".repeat(64), d = "minecraft:overworld"; JsonObject good = new JsonObject();
-        for (String[] q : new String[][] {{"schema", empires.lostworld.construction.ProductionPermit.SCHEMA}, {"world", world}, {"folder", folder}, {"blueprint", b.name}, {"blueprint_sha256", b.sha256}, {"dimension", d}, {"x", "100"}, {"court_y", "64"}, {"z", "200"}, {"rotation", "NONE"}, {"approved_by", "owner"}, {"approved_on", "a day"}, {"owner_words", "yes"}, {"backup_sha256", "a"}}) good.addProperty(q[0], q[1]);
+        level0 = t.getLevel(); System.setProperty(empires.lostworld.construction.ProductionPermit.SESSION, "a run of the game"); Blueprint b = blueprint(); Site s = new Site(100, 64, 200, Rotation.NONE); String world = "EMPIRES OF THE LOST WORLD", folder = "f".repeat(64), d = "minecraft:overworld"; JsonObject good = new JsonObject();
+        for (String[] q : new String[][] {{"schema", empires.lostworld.construction.ProductionPermit.SCHEMA}, {"world", world}, {"folder", folder}, {"blueprint", b.name}, {"blueprint_sha256", b.sha256}, {"dimension", d}, {"x", "100"}, {"court_y", "64"}, {"z", "200"}, {"rotation", "NONE"}, {"session", empires.lostworld.construction.ProductionPermit.session()}, {"approved_by", "owner"}, {"approved_on", "a day"}, {"owner_words", "yes"}, {"backup_sha256", "a"}}) good.addProperty(q[0], q[1]);
         t.assertTrue(empires.lostworld.construction.ProductionPermit.problems(good, world, folder, b, s, d).isEmpty(), "a good permit is refused"); int all = good.size();
         for (String k : List.copyOf(good.keySet())) for (String v : new String[] {null, ""}) { JsonObject bad = good.deepCopy(); bad.remove(k); if (v != null) bad.addProperty(k, v); t.assertTrue(empires.lostworld.construction.ProductionPermit.problems(bad, world, folder, b, s, d).equals(List.of(k)), "not noticed: " + k); }
         for (Site w : List.of(new Site(101, 64, 200, Rotation.NONE), new Site(100, 65, 200, Rotation.NONE), new Site(100, 64, 199, Rotation.NONE), new Site(100, 64, 200, Rotation.CLOCKWISE_90))) t.assertTrue(empires.lostworld.construction.ProductionPermit.problems(good, world, folder, b, w, d).size() == 1, "fits another place: " + w);
-        t.assertTrue(empires.lostworld.construction.ProductionPermit.problems(new JsonObject(), world, folder, b, s, d).size() == all, "an empty permit"); t.assertTrue(empires.lostworld.construction.ProductionPermit.problems(good, world, folder, b, s, "minecraft:the_nether").equals(List.of("dimension")), "another dimension"); t.succeed();
+        t.assertTrue(empires.lostworld.construction.ProductionPermit.problems(new JsonObject(), world, folder, b, s, d).size() == all, "an empty permit"); t.assertTrue(empires.lostworld.construction.ProductionPermit.problems(good, world, folder, b, s, "minecraft:the_nether").equals(List.of("dimension")), "another dimension");
+        System.setProperty(empires.lostworld.construction.ProductionPermit.SESSION, "the next run"); t.assertTrue(empires.lostworld.construction.ProductionPermit.problems(good, world, folder, b, s, d).equals(List.of("session")), "valid in the next run"); System.clearProperty(empires.lostworld.construction.ProductionPermit.SESSION); good.addProperty("session", ""); t.assertTrue(empires.lostworld.construction.ProductionPermit.problems(good, world, folder, b, s, d).equals(List.of("session")), "valid in a game that was started by hand"); t.succeed();
+    }
+
+    /** The world of these tests counts as the production world for a moment. */
+    @SuppressWarnings("unchecked") private static void production(boolean on) { ok(() -> { Field f = ConstructionManager.class.getDeclaredField("PRODUCTION"); f.setAccessible(true); String n = level0.getServer().getWorldData().getLevelName().strip().toUpperCase(java.util.Locale.ROOT); if (on) ((Set<String>) f.get(null)).add(n); else ((Set<String>) f.get(null)).remove(n); }); }
+    private static Path home() { return level0.getServer().getWorldPath(net.minecraft.world.level.storage.LevelResource.ROOT).resolve("empires_construction").normalize(); }
+
+    private static String permit(Site s) {
+        JsonObject o = new JsonObject(); ok(() -> { for (String[] q : new String[][] {{"schema", empires.lostworld.construction.ProductionPermit.SCHEMA}, {"purpose", "TEST"}, {"world", level0.getServer().getWorldData().getLevelName()}, {"folder", empires.lostworld.construction.ProductionPermit.folder(home().getParent())}, {"blueprint", NAME}, {"blueprint_sha256", blueprint().sha256}, {"dimension", level0.dimension().location().toString()}, {"x", "" + s.x()}, {"court_y", "64"}, {"z", "" + s.z()}, {"rotation", s.rotation().name()}, {"session", empires.lostworld.construction.ProductionPermit.session()}, {"approved_by", "a test"}, {"approved_on", "a day"}, {"owner_words", "yes"}, {"backup_sha256", "a"}}) o.addProperty(q[0], q[1]); }); return o.toString();
+    }
+
+    /** A permit opens the world for one piece of work in one run of the game. A crash, a restart and an old file leave it locked; only the way back stays open. */
+    @GameTest(template = EMPTY_STRUCTURE, batch = "construct20", timeoutTicks = 8000)
+    public void permitDiesWithTheGame(GameTestHelper t) {
+        Site s = land(t, 14, Rotation.NONE); allow(); String before = digest(s); Survey[] v = {null}; Path file = home().resolve(empires.lostworld.construction.ProductionPermit.FILE), used = home().resolve(empires.lostworld.construction.ProductionPermit.USED), stale = home().resolve(empires.lostworld.construction.ProductionPermit.STALE); String[] text = {null}; int[] done = {0};
+        t.startSequence().thenExecute(() -> { production(true); System.setProperty(empires.lostworld.construction.ProductionPermit.SESSION, "first run"); ok(() -> manager().survey(level0, blueprint(), s, ConstructionGameTests::hear, r -> v[0] = r)); }).thenWaitUntil(() -> idle(t)).thenExecute(() -> {
+            t.assertFalse(manager().isTestWorld(), "a production world counts as a test world"); t.assertTrue(String.valueOf(refused(() -> manager().start(level0, v[0].code, false, "all", ALL, ConstructionGameTests::hear))).startsWith("production_world"), "started without a permit");
+            text[0] = permit(s); ok(() -> { Files.deleteIfExists(used); Files.deleteIfExists(stale); Files.writeString(file, text[0]); }); manager().budgetMillis = 5; ok(() -> { ConstructionManager m = ConstructionManager.get(); m.start(level0, v[0].code, false, "all", ALL, ConstructionGameTests::hear); m.budgetMillis = 5; });
+            t.assertTrue(!Files.exists(file) && Files.exists(used), "the permit is still in the world while the work runs");
+        }).thenWaitUntil(() -> { ConstructionManager.get().budgetMillis = 5; t.assertTrue(ConstructionManager.get().projects.values().stream().anyMatch(p -> p.site.equals(s) && p.done.size() > 60), "not begun"); }).thenExecute(() -> {
+            ok(() -> ConstructionManager.get().pause(project(s))); ok(() -> ConstructionManager.get().run(project(s), "all", ALL, ConstructionGameTests::hear)); done[0] = project(s).done.size(); t.assertTrue(project(s).state == Project.State.BUILDING, "a pause within the same run cannot be ended");       // the same run of the game may go on
+            ok(() -> Files.writeString(file, text[0])); System.setProperty(empires.lostworld.construction.ProductionPermit.SESSION, "second run"); crash();                                                                   // the process dies; somebody even left the permit in the folder
+            Project p = project(s); t.assertTrue(p.state == Project.State.PAUSED && p.done.size() == done[0] && !ConstructionManager.get().busy(), "went on by itself: " + p.state); t.assertTrue(!Files.exists(file) && Files.exists(stale) && ConstructionManager.get().standing().equals("is_production_locked"), "the old permit still lies there");
+            t.assertTrue(String.valueOf(refused(() -> manager().run(p, "all", ALL, ConstructionGameTests::hear))).startsWith("production_not_continued"), "continued after a restart"); ok(() -> Files.writeString(file, permit(s))); t.assertTrue(String.valueOf(refused(() -> manager().run(p, "all", ALL, ConstructionGameTests::hear))).startsWith("production_not_continued"), "continued with a new permit"); t.assertTrue(String.valueOf(refused(() -> manager().placeCharacters(p))).startsWith("production_not_continued"), "characters without a permit"); ok(() -> Files.delete(file));
+            ok(() -> manager().rollback(p, manager().rollbackCode(p), false, ConstructionGameTests::hear));
+        }).thenWaitUntil(() -> idle(t)).thenExecute(() -> {
+            Project p = project(s); production(false); System.clearProperty(empires.lostworld.construction.ProductionPermit.SESSION); ok(() -> Files.deleteIfExists(stale)); t.assertTrue(p.state == Project.State.ROLLED_BACK && p.cellsCompared == p.blueprint.cells && p.cellsDifferent == 0 && digest(s).equals(before), "rollback: " + p.state + " " + p.note);
+        }).thenSucceed();
+    }
+
+    /** Two buildings wall to wall. The second never covers the first, and neither its work, a crash nor its rollback changes the first. */
+    @GameTest(template = EMPTY_STRUCTURE, batch = "construct21", timeoutTicks = 12000)
+    public void secondBuildingLeavesTheFirstAlone(GameTestHelper t) {
+        level0 = t.getLevel(); Site a = land(new Site(2000, 64, 2600, Rotation.NONE)), b = land(new Site(2079, 64, 2600, Rotation.NONE)); allow(); String[] first = {null}, ground = {null}; Survey[] v = {null};
+        GameTestSequence q = start(t, t.startSequence(), a, false, "all", ALL).thenExecute(() -> { complete(t, a); first[0] = digest(a); ground[0] = digest(b); });
+        for (int[] at : new int[][] {{2078, 2600}, {2040, 2640}, {2000, 2600 - 91}}) q = q.thenExecute(() -> { v[0] = null; ok(() -> manager().survey(level0, blueprint(), new Site(at[0], 64, at[1], Rotation.NONE), ConstructionGameTests::hear, r -> v[0] = r)); }).thenWaitUntil(() -> { idle(t); t.assertTrue(v[0] != null, "no survey"); }).thenExecute(() -> {
+            t.assertTrue(v[0].overlapping > 0, "the building at " + at[0] + " " + at[1] + " is not seen"); for (boolean replace : new boolean[] {false, true}) t.assertTrue(String.valueOf(refused(() -> manager().start(level0, v[0].code, replace, "all", ALL, ConstructionGameTests::hear))).startsWith("overlaps"), "would cover the first building at " + at[0] + " " + at[1]);
+        });
+        q = q.thenExecute(() -> { v[0] = null; ok(() -> manager().survey(level0, blueprint(), new Site(2000, 64, 2600 - 92, Rotation.NONE), ConstructionGameTests::hear, r -> v[0] = r)); }).thenWaitUntil(() -> { idle(t); t.assertTrue(v[0] != null, "no survey"); }).thenExecute(() -> { t.assertTrue(v[0].overlapping == 0, "the rows left to a neighbour count as used"); t.assertTrue(digest(a).equals(first[0]), "surveys changed the first building"); });
+        q = start(t, q, b, false, "phase 1", u -> u.phase() <= 1).thenExecute(() -> { t.assertTrue(digest(a).equals(first[0]), "phase 1 changed the first building"); crash(); t.assertTrue(project(a).state == Project.State.COMPLETE && project(b).state == Project.State.PAUSED, "after the crash: " + project(a).state + " " + project(b).state); ok(() -> manager().run(project(b), "all", ALL, ConstructionGameTests::hear)); }).thenWaitUntil(() -> idle(t))
+                .thenExecute(() -> { complete(t, b); complete(t, a); t.assertTrue(digest(a).equals(first[0]), "the second building changed the first"); });
+        rollback(t, q, b, false).thenExecute(() -> { t.assertTrue(project(b).state == Project.State.ROLLED_BACK && project(b).cellsDifferent == 0 && digest(b).equals(ground[0]), "the ground of the second is not as it was"); complete(t, a); t.assertTrue(digest(a).equals(first[0]), "the rollback of the second changed the first"); }).thenSucceed();
     }
 
     // ------------------------------------------------------------ whole building, four directions
@@ -338,11 +384,12 @@ public class ConstructionGameTests implements FabricGameTest {
     @GameTest(template = EMPTY_STRUCTURE, batch = "construct13", timeoutTicks = 24000)
     public void charactersWalkEveryRoute(GameTestHelper t) {
         Site s = land(t, 10, Rotation.NONE); allow(); List<ConstructionManager.Walk> walks = new ArrayList<>();
-        start(t, t.startSequence(), s, false, "all", ALL).thenExecute(() -> { t.assertTrue(String.valueOf(refused(() -> manager().walk(project(s), "J1", ConstructionGameTests::hear))).startsWith("too_far"), "a walk began where nothing moves"); BoundingBox b = s.box(blueprint()); for (int x = b.minX() >> 4; x <= b.maxX() >> 4; x++) for (int z = b.minZ() >> 4; z <= b.maxZ() >> 4; z++) level0.setChunkForced(x, z, true); })
-                .thenWaitUntil(() -> { BoundingBox b = s.box(blueprint()); for (int x = b.minX(); x <= b.maxX(); x += 13) for (int z = b.minZ(); z <= b.maxZ(); z += 13) t.assertTrue(level0.isPositionEntityTicking(new BlockPos(x, 65, z)), "not active yet"); }).thenExecute(() -> ok(() -> {
+        start(t, t.startSequence(), s, false, "all", ALL).thenExecute(() -> { t.assertTrue(String.valueOf(refused(() -> manager().walk(project(s), "J1", ConstructionGameTests::hear))).startsWith("too_far"), "a walk began where nothing moves"); BoundingBox b = s.box(blueprint()); for (int x = b.minX() >> 4; x <= b.maxX() >> 4; x++) for (int z = b.minZ() - 40 >> 4; z <= b.maxZ() >> 4; z++) level0.setChunkForced(x, z, true); })
+                .thenWaitUntil(() -> { BoundingBox b = s.box(blueprint()); for (int x = b.minX(); x <= b.maxX(); x += 13) for (int z = b.minZ() - 40; z <= b.maxZ(); z += 13) t.assertTrue(level0.isPositionEntityTicking(new BlockPos(x, 65, z)), "not active yet"); }).thenExecute(() -> ok(() -> {
             complete(t, s); Project p = project(s); BlockPos.MutableBlockPos q = new BlockPos.MutableBlockPos();
             for (Blueprint.Anchor a : p.blueprint.anchors) { p.site.at(p.blueprint, a.x(), a.footY(), a.z(), q); t.assertTrue(level0.getBlockState(q.below()).isCollisionShapeFullBlock(level0, q.below()) && level0.getBlockState(q).getCollisionShape(level0, q).max(Direction.Axis.Y) < .1 && level0.getBlockState(q.above()).getCollisionShape(level0, q.above()).isEmpty(), "no room to stand at " + a.id()); }
-            t.assertTrue(manager().placeCharacters(p) == 8 && manager().placeCharacters(p) == 0 && p.characters().size() == 8, "characters " + p.characters().size()); t.assertTrue(manager().removeCharacters(p) == 8, "not removed");
+            t.assertTrue(manager().placeCharacters(p) == 8 && manager().placeCharacters(p) == 0 && p.characters().size() == 8, "characters " + p.characters().size());
+            BoundingBox far = s.box(blueprint()); p.characters().getFirst().teleportTo(far.minX() + .5, 66, far.minZ() - 39.5); t.assertTrue(p.characters().size() == 8, "the one that walked away is forgotten"); t.assertTrue(manager().removeCharacters(p) == 8 && p.characters().isEmpty(), "not removed");
             Set<BlockPos> shut = new HashSet<>(); for (Blueprint.Unit u : p.blueprint.units) for (int c : u.cells()) { BlockState w = level0.getBlockState(p.site.at(p.blueprint, c, q)); if (PalaceBlocks.is(w, "door") && w.getValue(PalaceBlock.OPEN)) { shut.add(q.immutable()); PalaceUse.toggle(level0, q.immutable(), false); } }
             t.assertTrue(shut.size() == 14, "doors and gates " + shut.size());                               // every door is closed; the characters have to open them
             for (Blueprint.Route r : p.blueprint.routes) walks.add(manager().walk(p, r.id(), ConstructionGameTests::hear));

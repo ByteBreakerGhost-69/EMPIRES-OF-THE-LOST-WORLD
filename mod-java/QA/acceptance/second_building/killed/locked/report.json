@@ -1,0 +1,49 @@
+{
+  "found": {
+    "state": "PAUSED",
+    "note": "interrupted while building",
+    "units": 299,
+    "standing": "is_production_locked",
+    "old_permit_set_aside": true,
+    "busy_by_itself": false
+  },
+  "refusals": [
+    {
+      "case": "resume after the crash",
+      "refused": true,
+      "permit_left_alone": true
+    },
+    {
+      "case": "run after the crash",
+      "refused": true,
+      "permit_left_alone": true
+    },
+    {
+      "case": "resume with the old permit put back",
+      "refused": true,
+      "permit_left_alone": true
+    },
+    {
+      "case": "characters after the crash",
+      "refused": true,
+      "permit_left_alone": true
+    },
+    {
+      "case": "declared a test world",
+      "refused": true,
+      "permit_left_alone": true
+    }
+  ],
+  "other_buildings": [
+    {
+      "project": "jingren_gong-97c5b142",
+      "as_before": true,
+      "as_its_blueprint": true
+    }
+  ],
+  "game_rules_unchanged": true,
+  "characters_placed": 0,
+  "phase": "locked",
+  "minecraft": "1.21.1",
+  "renderer": "Intel(R) Graphics"
+}

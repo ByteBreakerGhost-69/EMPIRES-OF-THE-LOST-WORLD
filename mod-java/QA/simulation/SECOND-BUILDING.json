@@ -1,0 +1,104 @@
+{
+ "note": "A TRIAL. This is no building of the project and no place in it. It borrows the blueprint of Jingren Gong to stand in for a second building, five blocks east of the first, only in copies of the world. The production tool refuses it.",
+ "structure_id": "qing:simulation/second_building",
+ "name": "Bangunan kedua (simulasi)",
+ "status": "SIMULATION",
+ "decision": null,
+ "blueprint": "jingren_gong",
+ "geometry_revision": 3,
+ "blueprint_sha256": "e1aedcebd3e3dc703eda1a91cc21b7abb3bd41929205c1c2a3dd63fb9928d7e6",
+ "anchor": {
+  "meaning": "centre block of the main hall of the borrowed blueprint",
+  "x": 24093,
+  "z": -2359,
+  "in_blueprint": [
+   39,
+   48
+  ]
+ },
+ "area": {
+  "x_min": 24054,
+  "x_max_exclusive": 24133,
+  "z_min": -2407,
+  "z_max_exclusive": -2312,
+  "width_x": 79,
+  "length_z": 95
+ },
+ "court_y": 64,
+ "rotation": "NONE",
+ "entrances": [
+  {
+   "in_blueprint": [
+    39,
+    95
+   ],
+   "faces": "south",
+   "note": "first block outside the gate Jingrenmen"
+  }
+ ],
+ "views": [
+  [
+   "10_both_from_the_south",
+   -2,
+   60,
+   150,
+   -2,
+   0,
+   46
+  ],
+  [
+   "11_both_from_above",
+   -2,
+   120,
+   47.6,
+   -2,
+   0,
+   47.5
+  ],
+  [
+   "12_lane_between_them",
+   -2.5,
+   2.4,
+   100,
+   -2.5,
+   3,
+   40
+  ],
+  [
+   "13_second_gate",
+   39.5,
+   2.4,
+   106,
+   39.5,
+   5,
+   92
+  ],
+  [
+   "14_second_hall",
+   39.5,
+   4,
+   78,
+   39.5,
+   8.5,
+   56
+  ],
+  [
+   "15_first_building_from_the_second",
+   20,
+   26,
+   80,
+   -45,
+   6,
+   50
+  ],
+  [
+   "16_second_throne",
+   39.5,
+   4.4,
+   55,
+   39.5,
+   4.6,
+   44
+  ]
+ ]
+}

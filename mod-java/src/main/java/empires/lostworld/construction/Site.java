@@ -25,6 +25,12 @@ public record Site(int x, int courtY, int z, Rotation rotation) {
         return out.set(x + px, courtY + ly - Blueprint.COURT, z + pz);
     }
 
+    /** The world columns, as packed x and z, that the blueprint really builds in or clears. Rows that it leaves untouched for a neighbour are not among them. */
+    public long[] columns(Blueprint b) {
+        BlockPos.MutableBlockPos p = new BlockPos.MutableBlockPos(); long[] out = new long[b.columns.length];
+        for (int i = 0; i < out.length; i++) { at(b, b.columns[i], p); out[i] = net.minecraft.world.level.ChunkPos.asLong(p.getX(), p.getZ()); } return out;
+    }
+
     public Direction facing(String blueprintFacing) { return rotation.rotate(Direction.byName(blueprintFacing)); }
     public Rotation back() { return rotation == Rotation.CLOCKWISE_90 ? Rotation.COUNTERCLOCKWISE_90 : rotation == Rotation.COUNTERCLOCKWISE_90 ? Rotation.CLOCKWISE_90 : rotation; }
     public BoundingBox box(Blueprint b) { return new BoundingBox(x, courtY + b.minY - Blueprint.COURT, z, x + width(b) - 1, courtY + b.maxY - 1 - Blueprint.COURT, z + depth(b) - 1); }

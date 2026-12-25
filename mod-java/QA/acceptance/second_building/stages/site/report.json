@@ -1,0 +1,71 @@
+{
+  "ground": {
+    "columns": 7505,
+    "lowest": 64,
+    "median": 64,
+    "highest": 64,
+    "columns_at_y64": 7505,
+    "relief_with_32_blocks_around": 21,
+    "water_columns": 0,
+    "tree_columns": 0,
+    "cave_cells_y57_to_63": 0,
+    "fill_to_y64": 0,
+    "cut_to_y64": 0,
+    "top_blocks": {
+      "minecraft:grass_block": 7505
+    },
+    "placed_by_people_or_structures": {
+      "minecraft:stone_bricks": 3244,
+      "empires:yellow_glazed_tile_stairs": 715,
+      "empires:palace_floor": 618,
+      "empires:hall_wall": 541,
+      "empires:yellow_glazed_tile": 496,
+      "minecraft:spruce_planks": 493,
+      "minecraft:smooth_quartz": 478,
+      "minecraft:polished_andesite": 476,
+      "empires:hall_wall_base": 314,
+      "empires:eave_rafters": 257,
+      "empires:yellow_glazed_eave": 201,
+      "empires:yellow_glazed_ridge": 193
+    },
+    "examples": [
+      "24022, 64, -2404 minecraft:polished_andesite",
+      "24022, 64, -2403 minecraft:polished_andesite",
+      "24022, 64, -2402 minecraft:stone_bricks",
+      "24022, 64, -2401 minecraft:stone_bricks",
+      "24022, 64, -2400 minecraft:stone_bricks",
+      "24022, 64, -2399 minecraft:stone_bricks",
+      "24022, 74, -2398 empires:yellow_glazed_eave",
+      "24022, 73, -2398 empires:eave_rafters",
+      "24022, 64, -2398 minecraft:stone_bricks",
+      "24022, 74, -2397 empires:yellow_glazed_tile",
+      "24022, 73, -2397 empires:eave_rafters",
+      "24022, 66, -2397 minecraft:smooth_quartz"
+    ],
+    "structures": [],
+    "biomes": [
+      "minecraft:plains"
+    ],
+    "entities": {}
+  },
+  "tool_survey": {
+    "already_right": 142485,
+    "free": 24695,
+    "natural_ground": 15488,
+    "ground_to_cut": 0,
+    "conflicts": 0,
+    "examples": [],
+    "columns_too_low_or_wet": 0,
+    "columns_too_high": 0,
+    "columns_hollow": 0,
+    "declared_a_test_world": "refused, this is the production world",
+    "start": "refused, this is not a test world"
+  },
+  "nothing_built": {
+    "blocks_on_the_server_unchanged": true,
+    "projects_started": 0
+  },
+  "phase": "site",
+  "minecraft": "1.21.1",
+  "renderer": "Intel(R) Graphics"
+}

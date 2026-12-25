@@ -76,7 +76,6 @@ Pakai Minecraft Java 1.21.1 dengan Fabric, mod proyek 0.8.0, Fabric API, dan Gec
 ## 6. Yang masih terbuka
 
 - **NPC belum ditempatkan.** Itu memerlukan izin tersendiri.
-- Sebelum bangunan kedua, alat gladi dan pembanding perlu disesuaikan. Sekarang keduanya menganggap dunia asal datar dan kosong.
-- Dua kekurangan kecil alat dari audit sebelumnya belum diperbaiki. Keduanya tidak muncul pada konstruksi ini.
+- Alat gladi dan pembanding sudah disesuaikan untuk bangunan berikutnya, dan dua kekurangan kecil dari audit sudah diperbaiki: [laporan](NEXT-BUILDING-PIPELINE-REPORT.md).
 - 12 kotak Gerbang Chengqian diselesaikan saat gerbang itu digambar.
 - Tinggi, perabot, dan ornamen tetap asumsi desain, bukan fakta sejarah.

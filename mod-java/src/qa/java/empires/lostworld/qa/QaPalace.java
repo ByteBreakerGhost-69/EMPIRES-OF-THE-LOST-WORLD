@@ -87,7 +87,7 @@ final class QaPalace {
 
     // ------------------------------------------------------------ the script
     void play() {
-        site.create(); site.survey(); site.begin(); qa.until(200, () -> !site.manager().projects.isEmpty()); qa.until(12000, () -> !site.manager().busy());
+        site.create(); site.survey(); site.begin(); qa.until(200, () -> site.begun()); qa.until(12000, () -> !site.manager().busy());
         qa.step(20, () -> {
             Project p = site.project(); site.need(p.state == Project.State.COMPLETE, p.state + " " + p.note); BlockPos.MutableBlockPos at = new BlockPos.MutableBlockPos();
             for (Blueprint.Unit u : p.blueprint.units) for (int i = 0; i < u.cells().length; i++) { BlockPos q = p.site.at(p.blueprint, u.cells()[i], at).immutable(); BlockState s = u.states()[i]; built.put(q, s); if (PalaceBlocks.info(s.getBlock()) != null) kinds.computeIfAbsent(PalaceBlocks.info(s.getBlock()).name(), k -> new ArrayList<>()).add(q); }
@@ -122,6 +122,7 @@ final class QaPalace {
         boolean panel = List.of("palace_door", "palace_door_lower", "gate_door").contains(kind); if (panel) { qa.step(5, () -> { tidy(); stand(Vec3.atBottomCenterOf(kinds.get(kind).getFirst()).add(0, 0, 4), middleOf(kinds.get(kind).getFirst())); }); qa.step(8, () -> server(p -> PalaceUse.toggle(qa.level(), kinds.get(kind).getFirst(), false))); }
         qa.step(0, () -> { spot = kinds.containsKey(kind) ? reach(kind) : null; if (spot == null) { if (kinds.containsKey(kind)) (kinds.get(kind).stream().allMatch(p -> p.getY() - floor(p) > 5) ? high : unreachable).add(kind); return; } if (!panel) tidy(); stand(spot.feet, spot.aim); });
         qa.step(5, () -> {}); qa.step(5, () -> { if (spot == null) return; if (!(mc.hitResult instanceof BlockHitResult h) || !h.getBlockPos().equals(spot.piece)) { unreachable.add(kind + " at " + spot.piece.toShortString() + " from " + spot.feet + " to " + spot.aim + ", eye " + mc.player.getEyePosition() + " turn " + mc.player.getYRot() + "/" + mc.player.getXRot() + ", sees " + mc.hitResult.getType() + " " + mc.hitResult.getLocation()); spot = null; return; } said = null; rang = false; before = mc.level.getBlockState(spot.piece); press(); });
+        int[] waited = {0}; qa.until(100, () -> spot == null || ++waited[0] >= 40 || mc.level.getBlockState(spot.piece) != before || mc.screen != null || mc.player.isPassenger() || said != null || rang); qa.step(3, () -> {});          // two seconds for an answer; a busy computer needs more than a moment
         qa.step(0, () -> {
             if (spot == null) return; List<String> got = new ArrayList<>(); if (mc.level.getBlockState(spot.piece) != before) got.add("changes"); if (mc.screen != null) got.add("screen " + (mc.screen instanceof BookViewScreen ? "book" : mc.screen.getTitle().getString())); if (mc.player.isPassenger()) got.add("sits"); if (said != null) got.add("\"" + said + "\""); if (got.isEmpty() && rang) got.add("sound");
             if (got.isEmpty()) silent.add(kind); else answers.addProperty(kind, String.join(", ", got)); tidy(); spot = null;

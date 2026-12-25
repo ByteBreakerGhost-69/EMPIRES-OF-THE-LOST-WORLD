@@ -47,11 +47,13 @@ Profesi, perdagangan, dan jadwal bisa ditambahkan sebagai data per `character_id
 |---|---|
 | `Blueprint` | Membaca berkas voxel, 36 berkas NBT, dan daftar CSV; menolak bila ada yang tidak cocok |
 | `Site` | Tempat dan putaran bangunan |
-| `Survey` | Memeriksa lahan: benturan, dan kolom yang tidak rata di Y 64, berair, atau berongga. Lahan seperti itu ditolak |
+| `Survey` | Memeriksa lahan: benturan, kolom yang sudah dipakai bangunan lain, dan kolom yang tidak rata di Y 64, berair, atau berongga. Lahan seperti itu ditolak |
 | `Snapshot` | Backup blok dan isi peti; ditulis, dipaksa ke disk, lalu dibaca ulang |
 | `Project` | Satu bangunan di satu dunia: pemasangan, pemeriksaan, catatan, rollback |
-| `ConstructionManager` | Menjalankan satu pekerjaan, 25 milidetik per tick. Menolak dunia yang namanya ada di `data/empires/production_worlds.json`, kecuali untuk satu bangunan yang disebut dalam izinnya |
-| `ProductionPermit` | Membaca `empires_construction/PRODUCTION_PERMIT.json` di folder dunia sebelum setiap pekerjaan. Izin cocok hanya untuk satu blueprint, satu titik, satu arah, dan satu folder dunia. Rollback tidak memerlukannya |
+| `ConstructionManager` | Menjalankan satu pekerjaan, 25 milidetik per tick. Menolak dunia yang namanya ada di `data/empires/production_worlds.json`, kecuali untuk satu bangunan yang disebut dalam izinnya. Mengenal setiap bangunan yang sudah berdiri dan menolak menimpanya. Di dunia produksi, pekerjaan yang terputus tidak pernah dilanjutkan |
+| `ProductionPermit` | Membaca `empires_construction/PRODUCTION_PERMIT.json` di folder dunia lalu mengambilnya dari dunia saat pekerjaan dimulai. Izin cocok hanya untuk satu blueprint, satu titik, satu arah, satu folder dunia, dan **satu kali permainan berjalan** (`-Dempires.construction.session`). Rollback tidak memerlukannya, dan baru disebut selesai setelah setiap sel dibaca ulang |
+
+Alat Python di `tools/`: `buildings.py` membaca bangunan yang berdiri dan yang direncanakan, `site_check.py` memeriksa lokasi, `compare_worlds.py` membandingkan dua dunia blok demi blok, dan `production_build.py` memakai ketiganya. Dunia asal boleh berisi bangunan
 | `GhostPreview` | Preview yang hanya dikirim ke satu pemain |
 | `ConstructionCommand` | Perintah `/empires construct` |
 

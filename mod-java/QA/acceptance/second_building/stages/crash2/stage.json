@@ -1,0 +1,73 @@
+{
+ "stage": "crash",
+ "copy_equals_world": true,
+ "name_of_the_copy": "EMPIRES OF THE LOST WORLD - REHEARSAL COPY",
+ "runs": [
+  {
+   "phase": "crash1",
+   "seconds": 109,
+   "warnings_and_errors": {
+    "WARN Can't keep up! Is the server overloaded? Running #ms or # ticks behind": 2,
+    "WARN Reference map 'geckolib.refmap.json' for geckolib.mixins.json could not be read. If this is a development environment you can ignore this message": 1,
+    "WARN Missing sound for event: minecraft:item.goat_horn.play": 1,
+    "WARN Missing sound for event: minecraft:entity.goat.screaming.horn_break": 1,
+    "WARN Shader rendertype_entity_translucent_emissive could not find sampler named Sampler# in the specified shader program.": 1,
+    "WARN Client disconnected with reason: Quitting": 1
+   },
+   "crash_reports": 0,
+   "marks": [
+    "QA_PAUSED 28 percent, 169 units kept after closing and opening the world",
+    "QA_CRASH at 63 percent, 372 units"
+   ]
+  },
+  {
+   "phase": "crash2",
+   "seconds": 69,
+   "warnings_and_errors": {
+    "WARN Reference map 'geckolib.refmap.json' for geckolib.mixins.json could not be read. If this is a development environment you can ignore this message": 1,
+    "WARN Missing sound for event: minecraft:item.goat_horn.play": 1,
+    "WARN Missing sound for event: minecraft:entity.goat.screaming.horn_break": 1,
+    "WARN Shader rendertype_entity_translucent_emissive could not find sampler named Sampler# in the specified shader program.": 1,
+    "WARN Can't keep up! Is the server overloaded? Running #ms or # ticks behind": 1
+   },
+   "crash_reports": 0,
+   "marks": []
+  }
+ ],
+ "error": null,
+ "copy_after": {
+  "original_chunks": 1160,
+  "chunks_compared": 1316,
+  "chunks_new": 156,
+  "unfinished_chunks": 3191,
+  "chunks_lost": 0,
+  "blocks_compared": 443056128,
+  "different_blocks": 0,
+  "examples": [],
+  "block_entities": 165,
+  "block_entities_changed": 0,
+  "block_entity_examples": [],
+  "entities": 0,
+  "entities_lost": 0,
+  "entities_new": 0,
+  "building_cells_right": 0,
+  "building_cells_wrong": 0,
+  "building_cells_still_old": 0,
+  "grass_turned_to_dirt": 0,
+  "wrong_examples": [],
+  "foreign_examples": [],
+  "entity_examples": [],
+  "world_settings_changed": [
+   "GameRules"
+  ],
+  "surroundings_as_before": true,
+  "blocks_as_wanted": true,
+  "same_as_original": false,
+  "left_by_the_tool": [
+   "TEST_WORLD",
+   "jingren_gong-97c5b142",
+   "jingren_gong-afe7c2f1"
+  ]
+ },
+ "world_unchanged": true
+}

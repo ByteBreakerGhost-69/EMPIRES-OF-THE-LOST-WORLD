@@ -244,6 +244,7 @@ public class QaClient implements ClientModInitializer {
             case "terrain" -> new QaTerrain(this).play();
             case "production" -> new QaProduction(this).build();
             case "rollback" -> new QaProduction(this).rollback();
+            case "locked" -> new QaProduction(this).locked();
             case "site" -> new QaSite(this).survey();
             case "crash1" -> new QaConstruction(this).crash();
             case "crash2" -> new QaConstruction(this).recover();

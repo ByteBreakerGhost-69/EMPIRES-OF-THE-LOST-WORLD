@@ -59,6 +59,8 @@ Gladi bersih tidak menyentuh dunia produksi. Bila koordinatnya berubah, survei d
 
 ## 5. Menuju seluruh Forbidden City
 
+Alat konstruksi sudah siap untuk dunia yang berisi bangunan: [laporan](NEXT-BUILDING-PIPELINE-REPORT.md).
+
 Urutannya mengikuti [laporan kesiapan Forbidden City](../16_FORBIDDEN_CITY_READINESS/FORBIDDEN-CITY-CONSTRUCTION-READINESS-REPORT.md): Jingren Gong sebagai prototipe, tiga aula utama, poros upacara, tembok dan moat, istana dalam, lalu kompleks lainnya. Sekarang baru **satu dari 64 bagian**, yaitu Jingren Gong, yang sudah dibangun. Bagian lain belum punya blueprint siap bangun.
 
 Rincian sebelumnya: [laporan kesiapan dunia](MAIN-WORLD-READINESS-REPORT.md), [survei dan konfigurasi](MAIN-WORLD-CANDIDATE-REPORT.md), [catatan backup](BACKUP-RECORD.json).

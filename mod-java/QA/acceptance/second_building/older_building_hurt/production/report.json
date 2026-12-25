@@ -1,0 +1,53 @@
+{
+  "already_standing": [
+    "jingren_gong-97c5b142 COMPLETE"
+  ],
+  "permit_gone_when_the_work_began": true,
+  "placement": {
+    "project": "jingren_gong-afe7c2f1",
+    "state": "COMPLETE",
+    "note": "matches the blueprint",
+    "units_done": 585,
+    "units": 585,
+    "blocks_changed": 40183,
+    "cells_checked": 222868,
+    "work_ms": 3577,
+    "steps": 92,
+    "longest_step_ms": 213.75,
+    "world_saves": 7,
+    "world_save_ms": 864,
+    "units_redone": 0,
+    "wall_clock_s": 6.1,
+    "seconds": 6.3,
+    "same_as_blueprint": true
+  },
+  "other_buildings": [
+    {
+      "project": "jingren_gong-97c5b142",
+      "as_before": false,
+      "as_its_blueprint": false
+    }
+  ],
+  "light_after_the_work": {
+    "cells": 338328,
+    "sky_light_different_on_the_screen": 0,
+    "lamp_light_different_on_the_screen": 0,
+    "black_on_the_screen_under_open_sky": 0
+  },
+  "other_buildings_after_reopening": [
+    {
+      "project": "jingren_gong-97c5b142",
+      "as_before": false,
+      "as_its_blueprint": false
+    }
+  ],
+  "after_reopening": {
+    "state": "COMPLETE",
+    "same_as_blueprint": true
+  },
+  "game_rules_unchanged": true,
+  "characters_placed": 0,
+  "phase": "production",
+  "minecraft": "1.21.1",
+  "renderer": "Intel(R) Graphics"
+}

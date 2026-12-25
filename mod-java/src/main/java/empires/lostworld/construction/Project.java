@@ -60,6 +60,8 @@ public final class Project {
     public final Set<String> done = new HashSet<>();
     /** Work figures of the present run of the game. */
     public long blocksPlaced, cellsChecked, busyNanos, longestStep, started = System.nanoTime(); public int steps, redone, saves; public long saveNanos;
+    /** What the comparison after a rollback found; -1 as long as there was none. */
+    public int cellsCompared = -1, cellsDifferent = -1;
 
     private Project(String id, Path dir, ServerLevel level, Blueprint b, Site s, Snapshot backup, State state) { this.id = id; this.dir = dir; this.level = level; blueprint = b; site = s; this.backup = backup; this.state = state; }
 
@@ -173,13 +175,21 @@ public final class Project {
         cellsChecked += u.cells().length; return null;
     }
 
+    /** Cells of the unit that do not hold what the backup says, block entities included. */
+    List<String> notOriginal(Blueprint.Unit u) {
+        List<String> out = new ArrayList<>(); BlockPos.MutableBlockPos p = new BlockPos.MutableBlockPos();
+        for (int c : u.cells()) { BlockState now = level.getBlockState(site.at(blueprint, c, p)); if (!original(now, p) || (level.getBlockEntity(p) == null) != (backup.entityAt(p) == null)) out.add(p.toShortString() + " " + now); }
+        return out;
+    }
+
     // ------------------------------------------------------------ characters
     String tag() { return "empires_project_" + id; }
-    public List<Entity> characters() { return level.getEntities((Entity) null, AABB.of(site.box(blueprint)).inflate(16), e -> e.getTags().contains(tag())); }
+    /** All characters of this building that are loaded, however far they have walked. */
+    public List<Entity> characters() { List<Entity> out = new ArrayList<>(); for (Entity e : level.getAllEntities()) if (e.getTags().contains(tag())) out.add(e); return out; }
 
     public JsonObject report() {
         JsonObject o = new JsonObject(); o.addProperty("project", id); o.addProperty("state", state.name()); o.addProperty("note", note); o.addProperty("units_done", done.size()); o.addProperty("units", blueprint.units.size()); o.addProperty("blocks_changed", blocksPlaced); o.addProperty("cells_checked", cellsChecked);
-        o.addProperty("work_ms", busyNanos / 1_000_000); o.addProperty("steps", steps); o.addProperty("longest_step_ms", Math.round(longestStep / 1e4) / 100.0); o.addProperty("world_saves", saves); o.addProperty("world_save_ms", saveNanos / 1_000_000); o.addProperty("units_redone", redone); o.addProperty("wall_clock_s", Math.round((System.nanoTime() - started) / 1e8) / 10.0); return o;
+        o.addProperty("work_ms", busyNanos / 1_000_000); o.addProperty("steps", steps); o.addProperty("longest_step_ms", Math.round(longestStep / 1e4) / 100.0); o.addProperty("world_saves", saves); o.addProperty("world_save_ms", saveNanos / 1_000_000); o.addProperty("units_redone", redone); if (cellsCompared >= 0) { o.addProperty("cells_compared_with_the_backup", cellsCompared); o.addProperty("cells_different", cellsDifferent); } o.addProperty("wall_clock_s", Math.round((System.nanoTime() - started) / 1e8) / 10.0); return o;
     }
 
     void writeReport(String name) { try { write(dir.resolve(name + ".json"), GSON.toJson(report())); } catch (IOException e) { EmpiresMod.LOG.error("Report not written", e); } }
