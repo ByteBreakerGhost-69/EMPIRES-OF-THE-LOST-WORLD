@@ -1,0 +1,72 @@
+{
+  "resumed": false,
+  "refusals": [
+    {
+      "case": "no permit",
+      "refused": true
+    },
+    {
+      "case": "no permit, declared a test world",
+      "refused": true
+    },
+    {
+      "case": "damaged permit",
+      "refused": true
+    },
+    {
+      "case": "permit for a place one block away",
+      "refused": true
+    },
+    {
+      "case": "permit for another blueprint",
+      "refused": true
+    },
+    {
+      "case": "permit for another revision",
+      "refused": true
+    },
+    {
+      "case": "permit from another folder",
+      "refused": true
+    },
+    {
+      "case": "permit without the words of the owner",
+      "refused": true
+    },
+    {
+      "case": "permit without a backup",
+      "refused": true
+    },
+    {
+      "case": "replacing existing blocks",
+      "refused": true
+    }
+  ],
+  "placement": {
+    "project": "jingren_gong-97c5b142",
+    "state": "COMPLETE",
+    "note": "matches the blueprint",
+    "units_done": 585,
+    "units": 585,
+    "blocks_changed": 40183,
+    "cells_checked": 222868,
+    "work_ms": 3082,
+    "steps": 85,
+    "longest_step_ms": 222.86,
+    "world_saves": 7,
+    "world_save_ms": 813,
+    "units_redone": 0,
+    "wall_clock_s": 4.2,
+    "seconds": 4.4,
+    "same_as_blueprint": true
+  },
+  "after_reopening": {
+    "state": "COMPLETE",
+    "same_as_blueprint": true
+  },
+  "game_rules_unchanged": true,
+  "characters_placed": 0,
+  "phase": "production",
+  "minecraft": "1.21.1",
+  "renderer": "Intel(R) Graphics"
+}

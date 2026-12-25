@@ -4,7 +4,7 @@ Tanggal: 25 Desember 2026. Diajukan kepada pemilik proyek. Status: **menunggu ke
 
 **Semua persiapan selesai. Yang belum ada hanya izin Anda.** Persetujuan koordinat dan blueprint tidak dihitung sebagai izin membangun.
 
-![Hasil gladi di salinan dunia produksi](../../../mod-java/QA/acceptance/production/build/production/10_compound_southeast.jpg)
+![Hasil gladi di salinan dunia produksi](../../../mod-java/QA/acceptance/production/built/production/10_compound_southeast.jpg)
 
 ## 1. Yang diminta
 
