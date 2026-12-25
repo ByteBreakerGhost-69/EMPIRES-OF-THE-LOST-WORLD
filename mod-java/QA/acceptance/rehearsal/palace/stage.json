@@ -1,0 +1,71 @@
+{
+ "stage": "palace",
+ "copy_equals_world": true,
+ "name_of_the_copy": "EMPIRES OF THE LOST WORLD - REHEARSAL COPY",
+ "runs": [
+  {
+   "phase": "palace",
+   "seconds": 326,
+   "warnings_and_errors": {
+    "WARN Reference map 'geckolib.refmap.json' for geckolib.mixins.json could not be read. If this is a development environment you can ignore this message": 1,
+    "WARN Missing sound for event: minecraft:item.goat_horn.play": 1,
+    "WARN Missing sound for event: minecraft:entity.goat.screaming.horn_break": 1,
+    "WARN Shader rendertype_entity_translucent_emissive could not find sampler named Sampler# in the specified shader program.": 1
+   },
+   "crash_reports": 0,
+   "marks": []
+  }
+ ],
+ "error": null,
+ "copy_after": {
+  "original_chunks": 169,
+  "layers": {
+   "-4": [
+    "minecraft:bedrock",
+    "minecraft:deepslate[axis=y]"
+   ],
+   "-3": [
+    "minecraft:deepslate[axis=y]"
+   ],
+   "-2": [
+    "minecraft:deepslate[axis=y]"
+   ],
+   "-1": [
+    "minecraft:deepslate[axis=y]"
+   ],
+   "0": [
+    "minecraft:stone"
+   ],
+   "1": [
+    "minecraft:stone"
+   ],
+   "2": [
+    "minecraft:stone"
+   ],
+   "3": [
+    "minecraft:stone",
+    "minecraft:dirt"
+   ],
+   "4": [
+    "minecraft:air",
+    "minecraft:grass_block[snowy=false]"
+   ]
+  },
+  "chunks_compared": 1273,
+  "unfinished_chunks": 3163,
+  "blocks_compared": 436076544,
+  "different_blocks": 0,
+  "examples": [],
+  "block_entities": 0,
+  "entities": 0,
+  "sections_with_block_light": 0,
+  "points_of_interest": 0,
+  "world_settings_changed": [],
+  "same_as_original": true,
+  "left_by_the_tool": [
+   "TEST_WORLD",
+   "jingren_gong-97c5b142"
+  ]
+ },
+ "world_unchanged": true
+}

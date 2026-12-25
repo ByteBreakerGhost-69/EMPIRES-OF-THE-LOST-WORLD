@@ -96,6 +96,7 @@ public final class ConstructionCommand {
         Blueprint b = m.blueprint(StringArgumentType.getString(c, "blueprint")); BlockPos p = BlockPosArgument.getBlockPos(c, "corner"); Site site = new Site(p.getX(), p.getY(), p.getZ(), Rotation.values()[degrees / 90]); ServerPlayer player = c.getSource().getPlayer();
         m.survey(c.getSource().getLevel(), b, site, out(c), v -> {
             tell(c, "survey", site.width(b), site.depth(b), v.same, v.free, v.ground, v.cut, v.conflicts); if (p.getY() != Blueprint.COURT) tell(c, "other_height", p.getY(), Blueprint.COURT);
+            if (!v.even()) tell(c, "uneven", Blueprint.COURT, v.low, v.high, v.hollow, String.join(", ", v.unevenAt));
             if (v.conflicts > 0) tell(c, "conflicts", v.conflicts, String.join(", ", v.examples));
             if (player != null) { GhostPreview.send(player, b, site, true); shown = v; }
             tell(c, "code", v.code);

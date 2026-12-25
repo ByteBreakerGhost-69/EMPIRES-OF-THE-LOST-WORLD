@@ -34,6 +34,8 @@ Alat konstruksi terkunci sampai dunia itu dinamai sebagai dunia uji. **Jangan me
 - `/empires construct start <kode>` membuat backup, lalu memasang.
 - `/empires construct rollback <proyek>` mengembalikan lahan semula.
 
+Gladi bersih lengkap pada salinan dunia: `python tools/rehearse.py <dunia> <folder hasil>`. Dunia bernama EMPIRES OF THE LOST WORLD selalu ditolak alat konstruksi, jadi salinannya diganti nama lebih dulu.
+
 Survei lahan tanpa membangun, pada salinan dunia: `python tools/survey_site.py "<folder dunia>"`. Dunia aslinya hanya dibaca.
 
 Dunia proyek dibuat dengan `python tools/create_main_world.py` dari `17_MAIN_WORLD/WORLD-CONFIG.json`, di folder `MAIN_WORLD_CANDIDATE` di sebelah repositori. Sejak 25 Desember 2026 itu **dunia produksi**: jangan membangun atau mengubah medan di sana tanpa izin pemilik, dan jangan mendaftarkannya sebagai dunia uji.

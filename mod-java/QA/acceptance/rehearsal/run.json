@@ -1,0 +1,25 @@
+{
+ "date": "25 Desember 2026",
+ "mod_version": "0.7.0",
+ "jar_sha256": "dc00c2dd1dce805cdc49de797361f45d0775b4c2573748d67b6e19a5f3245bf1",
+ "world_files": 14,
+ "server_tests": 37,
+ "python_tests": 399,
+ "pictures": 100,
+ "guard": {
+  "world_before": {
+   "sha256": "1335aff6490e68d70bd2ef7513e6fd9b44405cab2071c85d0305e4e50acef1ad",
+   "files": 14,
+   "bytes": 5059173
+  },
+  "world_after": {
+   "sha256": "1335aff6490e68d70bd2ef7513e6fd9b44405cab2071c85d0305e4e50acef1ad",
+   "files": 14,
+   "bytes": 5059173
+  },
+  "backup_local_before": "b55fa1f97d53b3572c29f42d62ed2b78724ba1c5c10deb1bb700ced7718dccc0",
+  "backup_local_after": "b55fa1f97d53b3572c29f42d62ed2b78724ba1c5c10deb1bb700ced7718dccc0",
+  "backup_cloud_before": "b55fa1f97d53b3572c29f42d62ed2b78724ba1c5c10deb1bb700ced7718dccc0",
+  "backup_cloud_after": "b55fa1f97d53b3572c29f42d62ed2b78724ba1c5c10deb1bb700ced7718dccc0"
+ }
+}

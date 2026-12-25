@@ -95,8 +95,8 @@ public class PalaceBlock extends HorizontalDirectionalBlock {
         return InteractionResult.sidedSuccess(l.isClientSide);
     }
 
-    /** Servants bring new dishes after a while. */
-    @Override protected void tick(BlockState s, ServerLevel l, BlockPos p, RandomSource r) { if (info.is("eat")) l.setBlock(p, s.setValue(SERVINGS, 3), 3); }
+    /** Servants bring new dishes after a while; a door that a character opened closes again. */
+    @Override protected void tick(BlockState s, ServerLevel l, BlockPos p, RandomSource r) { if (info.is("eat")) l.setBlock(p, s.setValue(SERVINGS, 3), 3); else if (info.is("door")) PalaceUse.closeAgain(l, p); }
 
     @Override public void animateTick(BlockState s, Level l, BlockPos p, RandomSource r) {
         if (!s.hasProperty(LIT) || !s.getValue(LIT)) return; double x = p.getX() + .35 + r.nextDouble() * .3, z = p.getZ() + .35 + r.nextDouble() * .3;

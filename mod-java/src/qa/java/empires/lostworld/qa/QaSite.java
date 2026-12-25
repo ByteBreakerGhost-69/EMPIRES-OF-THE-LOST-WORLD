@@ -81,7 +81,8 @@ final class QaSite {
         qa.step(0, () -> site.type("empires construct preview jingren_gong " + x0 + " " + COURT + " " + z0)); qa.until(2400, () -> !site.manager().busy()); qa.step(20, () -> {});
         qa.step(0, () -> {
             Survey v = found(); JsonObject o = new JsonObject(); o.addProperty("already_right", v.same); o.addProperty("free", v.free); o.addProperty("natural_ground", v.ground); o.addProperty("ground_to_cut", v.cut); o.addProperty("conflicts", v.conflicts); JsonArray a = new JsonArray(); v.examples.forEach(a::add); o.add("examples", a);
-            projects = site.manager().projects.size(); qa.report.add("tool_survey", o); if (site.manager().isTestWorld()) { o.addProperty("start", "not tried, building is allowed in this world"); return; }
+            o.addProperty("columns_too_low_or_wet", v.low); o.addProperty("columns_too_high", v.high); o.addProperty("columns_hollow", v.hollow); projects = site.manager().projects.size(); qa.report.add("tool_survey", o);
+            String name = mc.getSingleplayerServer().getWorldData().getLevelName(); if (ConstructionManager.isProduction(name)) { site.type("empires construct testworld " + name); o.addProperty("declared_a_test_world", site.manager().isTestWorld() ? "ACCEPTED" : "refused, this is the production world"); site.need(!site.manager().isTestWorld(), "the production world became a test world"); } if (site.manager().isTestWorld()) { o.addProperty("start", "not tried, building is allowed in this world"); return; }
             site.type("empires construct start " + v.code); boolean refused = !site.manager().busy() && site.manager().projects.size() == projects; o.addProperty("start", refused ? "refused, this is not a test world" : "NOT REFUSED"); site.need(refused, "the tool did not refuse to build");
         });
         qa.until(4800, () -> loaded(x0 + 39, z0 + 47)); qa.step(20, this::markers);

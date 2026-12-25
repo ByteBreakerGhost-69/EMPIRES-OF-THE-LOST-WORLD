@@ -153,4 +153,13 @@ public class PalaceGameTests implements FabricGameTest {
         t.onEachTick(() -> { if (!PalaceUse.closedDoor(state(t, middle))) seen[0] = true; if (npc.getZ() > t.absolutePos(middle).getZ() + 1.4 && seen[0]) seen[1] = true; if (!seen[1] && npc.tickCount % 10 == 1) npc.getNavigation().moveTo(npc.getNavigation().createPath(goal.x, goal.y, goal.z, 0), 1); });
         t.succeedWhen(() -> { t.assertTrue(seen[0], "never opened the door, stands at " + t.relativeVec(npc.position())); t.assertTrue(seen[1], "did not come through, stands at " + t.relativeVec(npc.position())); t.assertTrue(PalaceUse.closedDoor(state(t, middle)), "left the door open"); npc.discard(); });
     }
+
+    /** Two doors close together, and the character is gone at once behind the second: both doors still close. */
+    @GameTest(template = EMPTY_STRUCTURE, batch = "palace8", timeoutTicks = 600)
+    public void doorsCloseBehindSomebodyWhoIsGone(GameTestHelper t) {
+        floor(t); ServerLevel l = t.getLevel(); for (int z : new int[] {3, 5}) for (int x = 0; x < 8; x++) for (int y = 2; y < 6; y++) t.setBlock(x, y, z, x >= 2 && x <= 4 && y < 5 ? block(y == 2 ? "palace_door_lower" : "palace_door").defaultBlockState().setValue(PalaceBlock.OPEN, false) : Blocks.STONE.defaultBlockState());
+        BlockPos first = new BlockPos(3, 2, 3), second = new BlockPos(3, 2, 5); QingNpcEntity npc = QingNpcEntity.spawn(l, CharacterRegistry.all().iterator().next(), Vec3.atBottomCenterOf(t.absolutePos(new BlockPos(3, 2, 1))), 0).orElseThrow(); Vec3 goal = Vec3.atBottomCenterOf(t.absolutePos(new BlockPos(3, 2, 7))); boolean[] seen = {false, false, false};
+        t.onEachTick(() -> { if (!PalaceUse.closedDoor(state(t, first))) seen[0] = true; if (!PalaceUse.closedDoor(state(t, second))) seen[1] = true; if (npc.isRemoved()) return; if (npc.getZ() > t.absolutePos(second).getZ() + 1.3) { seen[2] = true; npc.discard(); } else if (npc.tickCount % 10 == 1) npc.getNavigation().moveTo(npc.getNavigation().createPath(goal.x, goal.y, goal.z, 0), 1); });
+        t.succeedWhen(() -> { t.assertTrue(seen[0] && seen[1] && seen[2], "did not come through both doors, stands at " + t.relativeVec(npc.position())); t.assertTrue(PalaceUse.closedDoor(state(t, first)), "left the first door open"); t.assertTrue(PalaceUse.closedDoor(state(t, second)), "left the second door open"); });
+    }
 }

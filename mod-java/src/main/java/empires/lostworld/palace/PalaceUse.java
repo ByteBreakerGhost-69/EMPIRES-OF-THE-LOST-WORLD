@@ -159,6 +159,11 @@ public final class PalaceUse {
         sound(l, p, PalaceBlocks.is(s, "curtain") ? SoundEvents.WOOL_PLACE : to ? SoundEvents.WOODEN_DOOR_OPEN : SoundEvents.WOODEN_DOOR_CLOSE, 1, PalaceBlocks.info(s.getBlock()).name().startsWith("gate") ? .7F : 1); return true;
     }
 
+    /** A character goes through: the door opens and closes by itself three seconds later. */
+    public static void letThrough(ServerLevel l, BlockPos p) { if (toggle(l, p, true)) l.scheduleTick(p, l.getBlockState(p).getBlock(), 60); }
+    /** Time to close, unless somebody stands in the opening. */
+    static void closeAgain(ServerLevel l, BlockPos p) { if (clear(l, p)) toggle(l, p, false); else l.scheduleTick(p, l.getBlockState(p).getBlock(), 20); }
+
     /** True for a door panel that stands closed in its opening. */
     public static boolean closedDoor(BlockState s) { return PalaceBlocks.is(s, "door") && !s.getValue(PalaceBlock.OPEN) && !PalaceBlocks.info(s.getBlock()).name().contains("leaf"); }
     /** Nobody stands in the opening; somebody close beside it does not keep the door open. */

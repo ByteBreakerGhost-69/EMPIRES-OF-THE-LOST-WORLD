@@ -47,10 +47,10 @@ Profesi, perdagangan, dan jadwal bisa ditambahkan sebagai data per `character_id
 |---|---|
 | `Blueprint` | Membaca berkas voxel, 36 berkas NBT, dan daftar CSV; menolak bila ada yang tidak cocok |
 | `Site` | Tempat dan putaran bangunan |
-| `Survey` | Memeriksa lahan dan menghitung benturan; menghasilkan kode untuk mulai |
+| `Survey` | Memeriksa lahan: benturan, dan kolom yang tidak rata di Y 64, berair, atau berongga. Lahan seperti itu ditolak |
 | `Snapshot` | Backup blok dan isi peti; ditulis, dipaksa ke disk, lalu dibaca ulang |
 | `Project` | Satu bangunan di satu dunia: pemasangan, pemeriksaan, catatan, rollback |
-| `ConstructionManager` | Menjalankan satu pekerjaan, 25 milidetik per tick |
+| `ConstructionManager` | Menjalankan satu pekerjaan, 25 milidetik per tick. Menolak dunia yang namanya ada di `data/empires/production_worlds.json` |
 | `GhostPreview` | Preview yang hanya dikirim ke satu pemain |
 | `ConstructionCommand` | Perintah `/empires construct` |
 
@@ -69,6 +69,6 @@ Urutan di disk selalu backup, berkas proyek, blok, lalu catatan. Setelah crash, 
 | `PalaceClient` | Barang di atas meja, layar buku, dan jubah panjang |
 
 - **Kegunaan baru** cukup ditambahkan di `USE` pada `palace_blocks.py`, lalu satu `case` di `PalaceUse`.
-- **Pencari jalan NPC:** perabot adalah rintangan; pintu tertutup didaftarkan sebagai pintu kayu, dan `QingNpcEntity` membuka lalu menutupnya.
+- **Pencari jalan NPC:** perabot adalah rintangan; pintu tertutup didaftarkan sebagai pintu kayu. `QingNpcEntity` membukanya, dan pintunya sendiri yang menutup setelah 3 detik lewat tick terjadwal.
 - **Alat konstruksi** memakai `PalaceBlocks.sameApartFromUse`: lampu padam atau pintu tertutup masih dianggap blok yang sama.
 - **Uji:** `PalaceGameTests` di server; tahap `palace` di klien, dengan pemain survival yang menekan klik kanan.

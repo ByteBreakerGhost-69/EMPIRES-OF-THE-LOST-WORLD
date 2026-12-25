@@ -241,6 +241,7 @@ public class QaClient implements ClientModInitializer {
             case "construct" -> new QaConstruction(this).build();
             case "palace" -> new QaPalace(this).play();
             case "mainworld" -> new QaMainWorld(this).create();
+            case "terrain" -> new QaTerrain(this).play();
             case "site" -> new QaSite(this).survey();
             case "crash1" -> new QaConstruction(this).crash();
             case "crash2" -> new QaConstruction(this).recover();

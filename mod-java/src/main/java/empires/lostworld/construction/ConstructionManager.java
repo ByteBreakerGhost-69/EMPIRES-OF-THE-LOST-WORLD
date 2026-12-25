@@ -1,5 +1,9 @@
 package empires.lostworld.construction;
 
+import java.nio.charset.StandardCharsets;
+import java.io.InputStreamReader;
+import java.io.InputStream;
+import com.google.gson.JsonParser;
 import empires.lostworld.EmpiresMod;
 import empires.lostworld.character.CharacterRegistry;
 import empires.lostworld.entity.QingNpcEntity;
@@ -62,15 +66,28 @@ public final class ConstructionManager {
     public static ConstructionManager get() { if (current == null) throw new IllegalStateException("No server is running"); return current; }
 
     // ------------------------------------------------------------ permission for this world
-    public boolean isTestWorld() { return Files.exists(root.resolve("TEST_WORLD")); }
+    /** Names of worlds in which nothing may be built, whatever anybody types. A copy for tests needs another name. */
+    private static final Set<String> PRODUCTION = productionWorlds();
+
+    private static Set<String> productionWorlds() {
+        try (InputStream in = ConstructionManager.class.getResourceAsStream("/data/empires/production_worlds.json")) {
+            if (in == null) throw new IllegalStateException("production_worlds.json is missing"); Set<String> s = new HashSet<>();
+            JsonParser.parseReader(new InputStreamReader(in, StandardCharsets.UTF_8)).getAsJsonObject().getAsJsonArray("names").forEach(e -> s.add(plain(e.getAsString()))); return s;
+        } catch (IOException e) { throw new IllegalStateException(e); }
+    }
+
+    private static String plain(String name) { return name.strip().toUpperCase(java.util.Locale.ROOT); }
+    public static boolean isProduction(String worldName) { return PRODUCTION.contains(plain(worldName)); }
+    private boolean production() { return isProduction(server.getWorldData().getLevelName()); }
+    public boolean isTestWorld() { return !production() && Files.exists(root.resolve("TEST_WORLD")); }
 
     /** The owner of a world has to type its name before anything can be built in it. */
     public void allowTestWorld(String typed) throws Refusal, IOException {
-        String name = server.getWorldData().getLevelName(); if (!typed.equals(name)) throw new Refusal("wrong_world_name", name);
+        String name = server.getWorldData().getLevelName(); if (production()) throw new Refusal("production_world", name); if (!typed.equals(name)) throw new Refusal("wrong_world_name", name);
         Files.createDirectories(root); Project.write(root.resolve("TEST_WORLD"), "Construction is allowed in this world only because it was named as a test world: " + name);
     }
 
-    private void needTestWorld() throws Refusal { if (!isTestWorld()) throw new Refusal("not_test_world"); }
+    private void needTestWorld() throws Refusal { if (production()) throw new Refusal("production_world", server.getWorldData().getLevelName()); if (!isTestWorld()) throw new Refusal("not_test_world"); }
 
     // ------------------------------------------------------------ life of the server
     private void open() {
@@ -128,12 +145,14 @@ public final class ConstructionManager {
         Blueprint b = old.blueprint; Site site = old.site; String id = Project.id(b, site, level); Project same = projects.get(id);
         if (same != null && same.state != Project.State.ROLLED_BACK) throw new Refusal("already_exists", id, same.state.name());
         for (Project p : projects.values()) if (p.state != Project.State.ROLLED_BACK && p.level == level && p.site.box(p.blueprint).intersects(site.box(b))) throw new Refusal("overlaps", p.id);
+        if (site.courtY() != Blueprint.COURT) throw new Refusal("court_height", site.courtY(), Blueprint.COURT);
+        if (!old.even()) throw new Refusal("uneven", Blueprint.COURT, old.low, old.high, old.hollow, String.join(", ", old.unevenAt));
         if (old.conflicts > 0 && !replace) throw new Refusal("conflicts", old.conflicts, String.join(", ", old.examples));
         Snapshot s = new Snapshot(site.box(b));
         begin("backup", null, l, d -> {
             if (!s.readFrom(level, d)) return false;
             Survey now = new Survey(b, site, s, level); surveys.remove(code);
-            if (!now.code.equals(code)) { say("site_changed"); return true; }
+            if (!now.code.equals(code) || !now.even()) { say("site_changed"); return true; }
             Project p = Project.create(root, now, level); projects.put(id, p); say("backup_ready", p.id, s.size());
             job = null; run(p, what, which, l); return false;
         });

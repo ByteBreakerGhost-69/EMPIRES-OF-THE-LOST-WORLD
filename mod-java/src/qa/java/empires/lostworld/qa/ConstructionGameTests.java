@@ -193,6 +193,33 @@ public class ConstructionGameTests implements FabricGameTest {
         rollback(t, q, s, false).thenExecute(() -> { t.assertTrue(project(s).state == Project.State.ROLLED_BACK, project(s).note); t.assertTrue(((ChestBlockEntity) level0.getBlockEntity(chest)).getItem(4).getCount() == 7, "the chest is empty"); t.assertTrue(digest(s).equals(before), "the site is not as it was"); }).thenSucceed();
     }
 
+    /** Ground that does not end at Y 64 is refused, also with consent to replace things; level ground is accepted. */
+    @GameTest(template = EMPTY_STRUCTURE, batch = "construct17", timeoutTicks = 6000)
+    public void unsuitableGroundIsRefused(GameTestHelper t) {
+        Site s = land(t, 13, Rotation.NONE); allow(); String before = digest(s); int x = s.x(), z = s.z(); BlockState air = Blocks.AIR.defaultBlockState(), dirt = Blocks.DIRT.defaultBlockState(), water = Blocks.WATER.defaultBlockState(); Survey[] v = {null};
+        record Bad(String name, int[] box, BlockState with, int low, int high, int hollow) {}
+        List<Bad> cases = List.of(new Bad("one missing block", new int[] {x + 40, 64, z + 40, x + 40, 64, z + 40}, air, 1, 0, 0), new Bad("a pit", new int[] {x + 10, 62, z + 10, x + 19, 64, z + 19}, air, 100, 0, 0), new Bad("a mound", new int[] {x + 50, 65, z + 60, x + 59, 66, z + 69}, dirt, 0, 100, 0),
+                new Bad("a pond", new int[] {x + 20, 64, z + 70, x + 27, 64, z + 77}, water, 64, 0, 0), new Bad("a cave", new int[] {x + 30, 60, z + 30, x + 34, 62, z + 34}, air, 0, 0, 25), new Bad("a step along one side", new int[] {x + 70, 65, z, x + 78, 65, z + 94}, dirt, 0, 9 * 95, 0), new Bad("a ditch just outside", new int[] {x - 1, 64, z + 20, x - 1, 64, z + 29}, air, 10, 0, 0));
+        GameTestSequence q = t.startSequence();
+        for (Bad b : cases) {
+            List<BlockPos> cells = new ArrayList<>(); BlockPos.betweenClosed(b.box[0], b.box[1], b.box[2], b.box[3], b.box[4], b.box[5]).forEach(p -> cells.add(p.immutable())); List<BlockState> was = new ArrayList<>();
+            q = q.thenExecute(() -> { for (BlockPos p : cells) { was.add(level0.getBlockState(p)); level0.setBlock(p, b.with, 2 | 16); } v[0] = null; ok(() -> manager().survey(level0, blueprint(), s, ConstructionGameTests::hear, r -> v[0] = r)); }).thenWaitUntil(() -> { idle(t); t.assertTrue(v[0] != null, "no survey"); }).thenExecute(() -> {
+                t.assertTrue(v[0].low == b.low && v[0].high == b.high && v[0].hollow == b.hollow, b.name + ": " + v[0].low + " low, " + v[0].high + " high, " + v[0].hollow + " hollow " + v[0].unevenAt);
+                for (boolean replace : new boolean[] {false, true}) t.assertTrue(String.valueOf(refused(() -> manager().start(level0, v[0].code, replace, "all", ALL, ConstructionGameTests::hear))).startsWith("uneven"), "would build on " + b.name);
+                for (int i = 0; i < cells.size(); i++) level0.setBlock(cells.get(i), was.get(i), 2 | 16);
+            });
+        }
+        q.thenExecute(() -> { v[0] = null; ok(() -> manager().survey(level0, blueprint(), new Site(x, 63, z, Rotation.NONE), ConstructionGameTests::hear, r -> v[0] = r)); }).thenWaitUntil(() -> idle(t)).thenExecute(() -> { t.assertTrue(String.valueOf(refused(() -> manager().start(level0, v[0].code, true, "all", ALL, ConstructionGameTests::hear))).startsWith("court_height"), "would build with its court at Y 63"); v[0] = null; ok(() -> manager().survey(level0, blueprint(), s, ConstructionGameTests::hear, r -> v[0] = r)); })
+                .thenWaitUntil(() -> idle(t)).thenExecute(() -> { t.assertTrue(v[0].even() && v[0].conflicts == 0, "level ground is refused: " + v[0].unevenAt); t.assertTrue(digest(s).equals(before) && manager().projects.values().stream().noneMatch(p -> p.site.equals(s)), "something was built"); }).thenSucceed();
+    }
+
+    /** The production world stays locked, however its name is written; other names are free. */
+    @GameTest(template = EMPTY_STRUCTURE, batch = "construct18")
+    public void productionWorldIsLocked(GameTestHelper t) {
+        for (String n : List.of("EMPIRES OF THE LOST WORLD", "empires of the lost world", "  Empires of the Lost World ")) t.assertTrue(ConstructionManager.isProduction(n), "not locked: " + n);
+        for (String n : List.of("EMPIRES OF THE LOST WORLD - REHEARSAL COPY", "empires_construct_test", "world")) t.assertFalse(ConstructionManager.isProduction(n), "locked: " + n); t.succeed();
+    }
+
     // ------------------------------------------------------------ whole building, four directions
     private void turned(GameTestHelper t, int n, Rotation r) {
         Site s = land(t, n, r); allow(); String before = digest(s); Survey[] again = {null};

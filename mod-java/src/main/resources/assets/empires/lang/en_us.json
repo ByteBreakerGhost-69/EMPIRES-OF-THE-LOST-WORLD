@@ -225,5 +225,8 @@
   "read.empires.palace.1": "House rules\n\nLanterns are lit at dusk and put out at dawn.\n\nDoors are closed after the night gong.",
   "read.empires.palace.2": "The throne is for the master of the house.\n\nThe robe goes back on its stand.\n\n(This text was written for the game.)",
   "read.empires.painting.1": "An unfinished painting\n\nTwo blossoms on a young branch. The ink is still wet.\n\n(Written for the game.)",
-  "item.empires.dragon_robe": "Dragon Robe"
+  "item.empires.dragon_robe": "Dragon Robe",
+  "commands.empires.construct.production_world": "Refused: \"%s\" is the production world. Nothing may be built here and it cannot become a test world. For trials use a copy with another name.",
+  "commands.empires.construct.court_height": "Refused: the court was asked for at Y %s, but it must be at Y %s.",
+  "commands.empires.construct.uneven": "The ground is not level at Y %s: %s columns are too low or under water, %s too high, %s hollow below. Examples: %s"
 }

@@ -91,7 +91,7 @@ final class QaPalace {
         qa.step(20, () -> {
             Project p = site.project(); site.need(p.state == Project.State.COMPLETE, p.state + " " + p.note); BlockPos.MutableBlockPos at = new BlockPos.MutableBlockPos();
             for (Blueprint.Unit u : p.blueprint.units) for (int i = 0; i < u.cells().length; i++) { BlockPos q = p.site.at(p.blueprint, u.cells()[i], at).immutable(); BlockState s = u.states()[i]; built.put(q, s); if (PalaceBlocks.info(s.getBlock()) != null) kinds.computeIfAbsent(PalaceBlocks.info(s.getBlock()).name(), k -> new ArrayList<>()).add(q); }
-            stand(new Vec3(139.5, 65, 182.5), new Vec3(139.5, 68, 160)); ClientReceiveMessageEvents.GAME.register((m, overlay) -> { if (overlay) said = m.getString(); });
+            stand(new Vec3(site.x0 + 39.5, 65, site.z0 + 82.5), new Vec3(site.x0 + 39.5, 68, site.z0 + 60)); ClientReceiveMessageEvents.GAME.register((m, overlay) -> { if (overlay) said = m.getString(); });
             mc.getSoundManager().addListener((s, set, range) -> { if (spot != null && s.getX() == spot.piece.getX() + .5 && s.getZ() == spot.piece.getZ() + .5 && Math.abs(s.getY() - spot.piece.getY()) < 1.5) rang = true; });
         });
         qa.step(20, () -> qa.command("gamemode survival @a"));                                    // on the ground, not in the air
@@ -102,14 +102,14 @@ final class QaPalace {
             o.addProperty("kinds_used", answers.size()); o.add("no_answer", a); o.add("no_place_to_stand", b); o.add("not_in_this_building", c); JsonArray h = new JsonArray(); high.forEach(h::add); o.add("too_high_for_a_hand", h); o.addProperty("building_still_as_in_the_blueprint", site.project().worldDigest().equals(site.blueprint().sha256)); qa.report.add("one_click_on_every_kind", o);
         });
         qa.step(0, () -> site.need(mc.player.isAlive() && !mc.player.isSpectator(), "the player did not survive the furniture"));
-        mirrors(); beds(); seats(); screens(); doors();
+        mirrors(); beds(); seats(); screens(); if (site.order != null) characters(); doors(); if (site.order != null) undo();
         qa.step(0, () -> site.need(dim.isEmpty(), "light: " + dim)); qa.step(0, () -> site.need(silent.isEmpty() && unreachable.isEmpty(), "no answer: " + silent + ", no place to stand: " + unreachable));
     }
 
     /** Block light as this player sees it against the light of the server; a difference means dark lamps on the screen. */
     private void light(String name) {
         qa.step(40, () -> {}); qa.step(0, () -> {
-            int cells = 0, wrong = 0, lit = 0; for (BlockPos p : BlockPos.betweenClosed(100, 65, 103, 178, 84, 194)) { int a = mc.level.getBrightness(LightLayer.BLOCK, p), b = qa.level().getBrightness(LightLayer.BLOCK, p); cells++; if (a != b) wrong++; if (b > 0) lit++; }
+            int cells = 0, wrong = 0, lit = 0; for (BlockPos p : BlockPos.betweenClosed(site.x0, 65, site.z0 + 3, site.x0 + 78, 84, site.z0 + 94)) { int a = mc.level.getBrightness(LightLayer.BLOCK, p), b = qa.level().getBrightness(LightLayer.BLOCK, p); cells++; if (a != b) wrong++; if (b > 0) lit++; }
             JsonObject o = new JsonObject(); o.addProperty("cells", cells); o.addProperty("lit_on_the_server", lit); o.addProperty("different_on_the_screen", wrong); qa.report.add("light_" + name, o); if (wrong > 0 || lit < 5000) dim.add(name + ": " + wrong + " cells differ, " + lit + " lit");
         });
     }
@@ -172,6 +172,44 @@ final class QaPalace {
         for (String[] k : s) { qa.step(15, () -> { tidy(); String kind = kinds.containsKey(k[0]) ? k[0] : kinds.keySet().stream().filter(x -> PalaceBlocks.info(PalaceBlocks.ALL.get(x)).is("read")).findFirst().orElseThrow(); spot = reach(kind); site.need(spot != null, kind + " cannot be reached"); stand(spot.feet, spot.aim); }); click(15); qa.step(0, () -> { site.need(mc.screen != null, "no screen for " + k[0]); qa.shot(k[1]); }); }
         qa.step(15, () -> { tidy(); server(p -> p.getInventory().setItem(p.getInventory().selected, new ItemStack(Items.GOLDEN_APPLE, 2))); spot = kinds.entrySet().stream().filter(e -> PalaceBlocks.info(PalaceBlocks.ALL.get(e.getKey())).is("table")).flatMap(e -> e.getValue().stream()).filter(p -> mc.level.getBlockState(p.above()).isAir()).map(this::reach).filter(java.util.Objects::nonNull).findFirst().orElseThrow(); stand(spot.feet, spot.aim); }); click(10);
         qa.step(0, () -> site.need(mc.level.getBlockEntity(spot.piece) instanceof PalaceEntities.Table t && t.getTheItem().is(Items.GOLDEN_APPLE), "nothing lies on the table")); shot("103_item_on_the_table"); qa.step(5, () -> server(p -> ((PalaceEntities.Table) qa.level().getBlockEntity(spot.piece)).setTheItem(ItemStack.EMPTY)));
+    }
+
+    /** The eight characters of the palace: a real click on each, then all ten routes with every door closed. */
+    private void characters() {
+        List<QingNpcEntity> all = new ArrayList<>(); JsonObject greeted = new JsonObject(), routes = new JsonObject(); List<empires.lostworld.construction.ConstructionManager.Walk> walks = new ArrayList<>();
+        qa.step(60, () -> { tidy(); stand(new Vec3(site.x0 + 39.5, 65, site.z0 + 64.5), new Vec3(site.x0 + 39.5, 68, site.z0 + 50)); site.type("empires construct npc place " + site.project().id); });
+        qa.step(20, () -> server(p -> { site.project().characters().forEach(e -> { QingNpcEntity n = (QingNpcEntity) e; n.setNoAi(true); all.add(n); }); site.need(all.size() == 8, "characters " + all.size()); }));
+        for (int i = 0; i < 8; i++) {
+            int k = i; boolean[] seen = {false}; String[] last = {"nowhere to stand"};
+            for (int attempt = 0; attempt < 8; attempt++) {                                    // step aside until nothing hides the face, as anybody would
+                int a = attempt; qa.step(0, () -> { if (seen[0]) return; QingNpcEntity n = all.get(k); Vec3 aim = n.position().add(0, 1.3, 0); List<Vec3> free = beside(n.position(), aim); if (free.isEmpty()) return; stand(free.get(a * free.size() / 8), aim); });
+                qa.until(14, () -> seen[0] || wait(14)); qa.step(0, () -> { if (seen[0]) return; seen[0] = mc.hitResult instanceof net.minecraft.world.phys.EntityHitResult h && h.getEntity().getId() == all.get(k).getId(); last[0] = "from " + mc.player.position() + " sees " + mc.hitResult.getType() + " at " + mc.hitResult.getLocation(); });
+            }
+            qa.step(8, () -> { said = null; site.need(seen[0], "cannot see " + all.get(k).getName().getString() + ": " + last[0]); press(); });
+            qa.step(0, () -> { QingNpcEntity n = all.get(k); site.need(said != null && n.isBusy(), n.getName().getString() + " does not answer"); greeted.addProperty(n.getCharacterId(), said); if (k < 2) qa.shot("11" + (6 + k) + "_greeting"); });
+        }
+        qa.step(20, () -> { qa.report.add("characters_greeted", greeted); server(p -> { all.forEach(net.minecraft.world.entity.Entity::discard); for (var e : built.entrySet()) if (PalaceBlocks.is(e.getValue(), "door")) PalaceUse.toggle(qa.level(), e.getKey(), false); }); stand(new Vec3(site.x0 + 30.5, 65, site.z0 + 80.5), new Vec3(site.x0 + 41, 67, site.z0 + 60)); });
+        qa.step(100, () -> site.server(() -> { for (Blueprint.Route r : site.project().blueprint.routes) try { walks.add(site.manager().walk(site.project(), r.id(), m -> {})); } catch (empires.lostworld.construction.ConstructionManager.Refusal e) { throw new IllegalStateException(e.text.getString()); } }));
+        for (int i = 1; i <= 4; i++) { int n = i; qa.step(40, () -> {}); qa.step(0, () -> qa.shot("118_characters_on_their_way_" + n)); }
+        qa.until(9000, () -> walks.stream().allMatch(w -> w.arrived != null)); qa.step(100, () -> {});
+        qa.step(0, () -> { walks.forEach(w -> routes.addProperty(w.route.id(), (w.arrived ? "arrived after " : "stuck after ") + w.ticks / 20 + " s")); int[] open = {0}; server(p -> { for (var e : built.entrySet()) { BlockState w = qa.level().getBlockState(e.getKey()); if (PalaceBlocks.is(w, "door") && w.getValue(empires.lostworld.palace.PalaceBlock.OPEN)) open[0]++; } }); JsonObject o = new JsonObject(); o.add("routes", routes); o.addProperty("door_pieces_left_open", open[0]); qa.report.add("characters_walked", o); site.need(walks.size() == 10 && walks.stream().allMatch(w -> w.arrived), "stuck: " + routes); site.need(open[0] == 0, open[0] + " door pieces were left open"); });
+    }
+
+    private int waited;
+    /** True once so many ticks have passed. */
+    private boolean wait(int ticks) { if (++waited < ticks) return false; waited = 0; return true; }
+
+    /** Free places about two blocks from somebody, from which this person can be seen. */
+    private List<Vec3> beside(Vec3 who, Vec3 aim) {
+        List<Vec3> out = new ArrayList<>();
+        for (double far : new double[] {1.6, 2, 2.4}) for (double up : new double[] {0, .0625}) for (int i = 0; i < 16; i++) { double a = Math.PI * i / 8; Vec3 f = new Vec3(who.x + Math.sin(a) * far, who.y + up, who.z + Math.cos(a) * far), eye = f.add(0, EYE, 0); AABB body = EntityType.PLAYER.getDimensions().makeBoundingBox(f); if (!mc.level.noCollision(body) || mc.level.noCollision(body.move(0, -.05, 0))) continue; if (mc.level.clip(new ClipContext(eye, aim, ClipContext.Block.OUTLINE, ClipContext.Fluid.NONE, mc.player)).getType() == HitResult.Type.MISS) out.add(f); }
+        return out;
+    }
+
+    /** The used building goes again: doors closed, lamps out, as the visitors left it. */
+    private void undo() {
+        qa.step(20, () -> { qa.command("time set noon"); server(p -> { for (var e : built.entrySet()) if (qa.level().getBlockEntity(e.getKey()) instanceof net.minecraft.world.Container c) c.clearContent(); }); site.type("empires construct rollback " + site.project().id + " " + site.manager().rollbackCode(site.project())); }); qa.until(12000, () -> !site.manager().busy());
+        qa.step(20, () -> { JsonObject o = new JsonObject(); o.addProperty("state", site.project().state.name()); o.addProperty("site_exactly_as_before", site.digest().equals(site.before)); qa.report.add("rollback_after_use", o); site.need(site.project().state == Project.State.ROLLED_BACK && o.get("site_exactly_as_before").getAsBoolean(), "a used building does not go completely: " + site.project().state + " " + site.project().note); }); site.picture("119_after_rollback", 100, 42, 122, 39, 2, 50); qa.step(100, () -> {}); qa.step(0, () -> qa.shot("120_after_rollback_five_seconds_later"));
     }
 
     /** From the air again: all doors, windows and lamps the other way round. */

@@ -36,20 +36,20 @@ Nama folder `MAIN_WORLD_CANDIDATE` sengaja tidak diganti, agar path dan catatan 
 2. Kedua backup tidak dihapus atau ditimpa. Backup baru memakai nomor berikutnya.
 3. Survei dan percobaan dijalankan di **salinan**, bukan di dunia ini.
 4. Tidak ada blok atau medan yang diubah tanpa izin tertulis dari pemilik.
-5. Dunia ini **tidak boleh didaftarkan sebagai dunia uji** pada alat konstruksi. Pendaftaran itulah yang membuka kunci pemasangan.
+5. Dunia ini **tidak boleh didaftarkan sebagai dunia uji** pada alat konstruksi. Pendaftaran itulah yang membuka kunci pemasangan. Sejak mod 0.7.0 alat menolaknya berdasarkan nama dunia.
 
 ## 4. Yang harus selesai sebelum Jingren Gong dibangun
 
 | # | Syarat | Siapa | Status |
 |---|---|---|---|
 | 1 | Koordinat ditetapkan dan data kanonis diperbarui | Pemilik, lalu data proyek | Terbuka |
-| 2 | Alat menolak tanah yang tidak rata di Y 64 | Proyek | Terbuka |
-| 3 | Alat punya izin khusus untuk dunia produksi. Sekarang alat hanya mengenal dunia uji | Proyek | Terbuka |
-| 4 | Gladi bersih di salinan dunia ini, pada koordinat yang dipilih, termasuk rollback | Proyek | Terbuka |
+| 2 | Alat menolak tanah yang tidak rata di Y 64 | Proyek | **Selesai**, mod 0.7.0 |
+| 3 | Alat punya izin khusus untuk dunia produksi. Sejak mod 0.7.0 alat selalu menolak dunia ini | Proyek | Dibuat setelah izin konstruksi diberikan |
+| 4 | Gladi bersih di salinan dunia ini, termasuk rollback | Proyek | **Lulus** di titik kandidat: [laporan](../09_BLUEPRINTS/JINGREN_GONG/REHEARSAL/JINGREN-GONG-FULL-REHEARSAL-REPORT.md) |
 | 5 | Backup baru tepat sebelum pemasangan | Proyek | Menunggu |
 | 6 | **Izin konstruksi** | Pemilik | Menunggu |
 
-Syarat 2 sampai 4 bisa dikerjakan sekarang tanpa menyentuh dunia produksi.
+Gladi bersih tidak menyentuh dunia produksi. Bila koordinatnya berubah, survei dan gladi bersih diulang di titik yang baru.
 
 ## 5. Menuju seluruh Forbidden City
 

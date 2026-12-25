@@ -1,0 +1,25 @@
+#!/usr/bin/env python3
+"""The full rehearsal: the report is made from the stored results, every condition of the owner is met by them, and the production world stays locked in the mod."""
+import json, re, sys, unittest
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parent)); import rehearsal_report as r
+HERE, ROOT, A = r.HERE, r.ROOT, r.A; F = r.facts(); S = F['stages']; REP = (HERE/'JINGREN-GONG-FULL-REHEARSAL-REPORT.md').read_text(encoding='utf-8'); W = json.loads((HERE.parents[1].parent/'17_MAIN_WORLD/WORLD-RECORD.json').read_text(encoding='utf-8')); STATUS = json.loads((HERE.parents[1].parent/'17_MAIN_WORLD/WORLD-STATUS.json').read_text(encoding='utf-8'))
+class Rehearsal(unittest.TestCase):
+    def test_report_is_current(s): s.assertEqual(REP, r.text()); s.assertFalse([p for p in re.findall(r'\]\(([^)#]+)\)', REP) if not (HERE/p).exists()]); s.assertFalse(re.search(r'Users|gmail|WORLD_BACKUPS', REP))
+    def test_production_world_and_backups_are_untouched(s): g = F['run']['guard']; s.assertEqual((g['world_before'], g['world_after']), (W['fingerprint'], W['fingerprint'])); s.assertEqual({g['backup_local_before'], g['backup_local_after'], g['backup_cloud_before'], g['backup_cloud_after']}, {W['backup']['sha256']}); s.assertTrue(all(q['copy_equals_world'] and q['world_unchanged'] and not q['error'] for q in S.values()))
+    def test_no_permission_was_given(s): s.assertEqual((STATUS['construction_allowed'], STATUS['jingren_gong_coordinate']['status']), (False, 'CANDIDATE_NOT_CANONICAL')); t = F['survey']['tool_survey']; s.assertIn('refused', t['declared_a_test_world']); s.assertIn('refused', t['start']); s.assertEqual(S['survey']['name_of_the_copy'], 'EMPIRES OF THE LOST WORLD'); s.assertTrue(all(q['name_of_the_copy'].endswith('REHEARSAL COPY') for k, q in S.items() if k != 'survey'))
+    def test_mod_locks_the_production_world_and_does_not_know_the_place(s):
+        s.assertIn(W['saved_world']['level_name'], json.loads((ROOT/'mod-java/src/main/resources/data/empires/production_worlds.json').read_text(encoding='utf-8'))['names']); s.assertFalse([p for p in (ROOT/'mod-java/src').rglob('*') if p.suffix in ('.java', '.json') and re.search('24009|23970', p.read_text(encoding='utf-8'))])
+    def test_bad_ground_is_refused_and_good_ground_accepted(s): q = F['terrain']['refusals']; s.assertEqual({x['ground'] for x in q}, set(r.GROUND)); s.assertTrue(all(x['refused_and_untouched'] and x['answers'] for x in q)); s.assertEqual(F['terrain']['untouched_ground'], dict(accepted=True, ground_as_before=True))
+    def test_building_is_the_blueprint(s):
+        b = F['build']; p = b['placement']['tool']; s.assertEqual((p['state'], p['note'], p['units_done'], p['units'], F['survey']['tool_survey']['conflicts']), ('COMPLETE', 'matches the blueprint', 585, 585, 0)); s.assertEqual((b['models']['problems'], b['models']['roof_tile_states'], b['models']['palace_blocks']), ([], 192, 115)); s.assertTrue(b['after_reopening']['same_as_blueprint'])
+        s.assertEqual(set(b['roof_tiles']), set(r.TILES)); s.assertTrue(all(v.split()[0] == v.split()[4] for v in b['roof_tiles'].values())); s.assertEqual(sum(map(len, b['custom_blocks_shown'])), 8+115)
+    def test_every_copy_is_as_it_was(s):
+        for k, q in S.items(): c = q['copy_after']; s.assertEqual((c['different_blocks'], c['block_entities'], c['entities'], c['sections_with_block_light'], c['world_settings_changed'], c['same_as_original']), (0, 0, 0, 0, [], True), k); s.assertGreater(c['chunks_compared'], 800, k)
+        s.assertTrue(F['build']['rollback']['site_exactly_as_before'] and F['use']['rollback_after_use']['site_exactly_as_before'] and F['crash']['site_exactly_as_before_the_crash'])
+    def test_stop_and_recovery(s): m = S['crash']['runs'][0]['marks']; s.assertTrue(any(x.startswith('QA_PAUSED') for x in m) and any(x.startswith('QA_CRASH') for x in m)); s.assertEqual(F['crash']['found_after_crash']['state'], 'PAUSED'); s.assertTrue(F['crash']['resumed']['same_as_blueprint']); s.assertGreater(F['crash']['resumed']['units_redone'], 0)
+    def test_furniture_and_characters(s):
+        u = F['use']; o = u['one_click_on_every_kind']; s.assertEqual((o['kinds_used'], o['no_answer'], o['no_place_to_stand'], o['too_high_for_a_hand']), (94, [], [], ['board_jing'])); s.assertEqual(len(u['characters_greeted']), 8); w = u['characters_walked']; s.assertEqual((len(w['routes']), w['door_pieces_left_open']), (10, 0)); s.assertTrue(all(v.startswith('arrived') for v in w['routes'].values())); s.assertEqual((u['light_after_building']['different_on_the_screen'], u['light_at_night']['different_on_the_screen']), (0, 0)); s.assertTrue(all(u['great_bed'][k] for k in ('by_day_sits', 'at_night_sleeps', 'spawn_point_at_the_bed')))
+    def test_no_errors_in_the_logs(s): s.assertFalse([k for q in S.values() for x in q['runs'] for k in x['warnings_and_errors'] if not k.startswith('WARN')]); s.assertEqual(sum(x['crash_reports'] for q in S.values() for x in q['runs']), 0)
+    def test_pictures_are_there(s): s.assertEqual(len(list(A.rglob('*.jpg'))), F['run']['pictures'])
+if __name__ == '__main__': unittest.main()

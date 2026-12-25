@@ -55,8 +55,6 @@ public class QingNpcEntity extends PathfinderMob implements GeoEntity {
 
     private final AnimatableInstanceCache cache = GeckoLibUtil.createInstanceCache(this);
     private int busyTicks;
-    private BlockPos openedDoor;
-    private int closeAt;
 
     public QingNpcEntity(EntityType<? extends QingNpcEntity> type, Level level) {
         super(type, level);
@@ -137,11 +135,10 @@ public class QingNpcEntity extends PathfinderMob implements GeoEntity {
         if (level() instanceof ServerLevel l && tickCount % 4 == 0) doors(l);
     }
 
-    /** Opens a palace door on its way and closes it again behind itself, once nobody stands in it. */
+    /** Opens a closed palace door on its way. The door itself closes again, so it does not matter how many doors follow or what becomes of the character. */
     private void doors(ServerLevel l) {
-        if (openedDoor != null && tickCount > closeAt) { if (PalaceUse.clear(l, openedDoor)) { PalaceUse.toggle(l, openedDoor, false); openedDoor = null; } else closeAt = tickCount + 20; }
         if (getNavigation().isDone()) return;
-        for (BlockPos p : BlockPos.betweenClosed(blockPosition().offset(-1, 0, -1), blockPosition().offset(1, 1, 1))) if (PalaceUse.closedDoor(l.getBlockState(p))) { BlockPos door = p.immutable(); if (PalaceUse.toggle(l, door, true)) { openedDoor = door; closeAt = tickCount + 60; } return; }
+        for (BlockPos p : BlockPos.betweenClosed(blockPosition().offset(-1, 0, -1), blockPosition().offset(1, 1, 1))) if (PalaceUse.closedDoor(l.getBlockState(p))) { PalaceUse.letThrough(l, p.immutable()); return; }
     }
 
     @Override
